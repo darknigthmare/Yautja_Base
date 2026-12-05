@@ -147,6 +147,181 @@
       "resolution_rule": "Vérifier la publication réelle à la date du corpus, puis distinguer annonce, prototype et œuvre publiée.",
       "status": "open",
       "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-lost-tribe-neca-bios",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-film-lost-tribe",
+        "yautja-film-elder"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "La Bible (l. 822-834, 1301) déclare « tous canon » les rôles de la Lost Tribe (Greyback chef et fondateur, Warrior, Shaman, Scout, Guardian, Snake, Boar, Stalker, Armored Lost) d’après des biographies NECA citées par un blog fandom, et écrit Greyback. La base garde yautja-film-lost-tribe en partial (rangs et biographies non établis) et l’alias Grayback pour yautja-film-elder.",
+      "resolution_rule": "Ne pas reprendre « tous canon ». Ajouter chaque biographie en trait seulement avec la source NECA de la figurine (édition, texte de carte), attribuée au fabricant. Consigner Greyback comme graphie du projet tant qu’aucune source licenciée consultée ne l’emploie.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-flintlock-1715",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-film-flintlock-p2",
+        "yautja-film-flintlock-prey",
+        "yautja-print-golden-angel"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md",
+        "src-project-long-hunter-lore-ts"
+      ],
+      "observation": "La Bible date le pistolet de Predator 2 de 1715 (l. 235, 331) et le nomme pistolet Raphael Adolini (l. 1842); hunterLore.ts parle du pistolet à silex de 1715 de Greyback (l. 172). Au commit épinglé, la Bible ne dit pas qu’il est remis en 1719 dans Prey: 1719 y est une autre époque. La base garde des fiches par œuvre, sans date gravée ni réconciliation.",
+      "resolution_rule": "Ne pas ajouter 1715 ni Adolini à la fiche Predator 2 sans plan ou source identifiés; src-film-prey-flintlock ne vaut que pour Prey. Garder Predator: 1718 comme version distincte.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-scarface-exile",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-game-concrete-scarface"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "La Bible associe l’infraction « autodestruction dans une zone habitée » à l’exil de Scarface, de 100 ans (l. 411). La fiche verified décrit un chasseur exilé revenant récupérer sa technologie dérobée, sans durée ni motif d’autodestruction.",
+      "resolution_rule": "N’ajouter ni durée ni motif sans chapitre ou capture de Concrete Jungle (2005), distinct du comic homonyme de 1989. Le barème du tribunal reste un système du jeu.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-matriarchs",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-print-big-mama",
+        "yautja-film-dek",
+        "yautja-project-longue-chasse-matriarch-council"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "La Bible présente comme canon la Matriarche consort du Roi qui gère les affaires internes (Prey, The Hunt Begins) et la mère de Dek commandant son propre vaisseau (Badlands) (l. 596, 845). La base n’établit pas de caste de matriarches (yautja-print-big-mama), n’a aucune fiche pour la mère de Dek et n’indexe pas The Hunt Begins.",
+      "resolution_rule": "Vérifier chaque attestation dans son œuvre: Prey roman (1994) ou film (2022), The Hunt Begins à identifier puis indexer, plan ou source officielle pour Badlands. Le conseil de trois Matriarches nommées est une création du projet (yautja-project-longue-chasse-matriarch-council).",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-badlands-kinship",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-film-kwei",
+        "yautja-film-dek",
+        "yautja-game-phg-class-father"
+      ],
+      "source_ids": [
+        "src-project-long-hunter-lore-ts",
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "hunterLore.ts fait de Kwei le frère de Dek (l. 1129) et nomme Njohrr père de Dek (l. 1139); la Bible rattache la classe PHG Father à Njohrr de Badlands (l. 1607). La base: Kwei en partial (lien familial non certifié), dek-father non résolu, classe Father sans lien avec Badlands.",
+      "resolution_rule": "Ajouter la parenté seulement avec une source officielle (Disney, 20th Century Studios) ou un plan identifié. Relire src-game-phg-father (non relue pour ce point) avant de relier Father et Njohrr. Pas de rapprochement automatique de dek-father.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-val-verde-attribution",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-film-jungle-1987"
+      ],
+      "source_ids": [
+        "src-project-long-planet-lore-v148-ts",
+        "src-project-long-hunter-lore-ts",
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "planetLoreSettingsV148.ts écrit que le film nomme Val Verde (l. 25, 28); hunterLore.ts parle du chasseur classique de Val Verde (l. 116). La Bible ne nomme pas Val Verde. yautja-film-jungle-1987 ne lui donne pas de statut confirmé.",
+      "resolution_rule": "Complète review-geography-val-verde: garder Val Verde comme libellé du projet; ne pas en faire un nom donné par le film sans réplique minutée, crédit ou source officielle.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-capcom-queen-name",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-game-capcom-queen"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "La Bible nomme « San Drad Queen Mother » la reine tuée dans Alien vs. Predator (arcade, 1994) (l. 357). La fiche partial ne donne que « Boss reine ».",
+      "resolution_rule": "Vérifier le nom affiché sur une révision identifiée de la borne ou dans le manuel (src-game-avp-arcade-manual) avant tout alias; ne rien importer sur la seule foi de la Bible.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-broken-tusk-mark",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-print-broken-tusk",
+        "yautja-print-dachande"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md",
+        "src-project-long-hunter-lore-ts"
+      ],
+      "observation": "La Bible donne une marque Blooded en éclair « dans les comics » (l. 228); hunterLore.ts décrit Broken Tusk / Dachande avec un masque doré marqué d’un éclair (l. 1397). La fiche Broken Tusk (verified) n’a aucun trait visuel.",
+      "resolution_rule": "N’ajouter un trait visuel qu’avec numéro et planche de la BD originale; séparer la figurine NECA (src-print-neca18) de la BD; garder Dachande comme nom romanesque distinct (yautja-print-dachande).",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-enforcer-status",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-print-enforcer",
+        "yautja-project-longue-chasse-enforcer-command"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "La Bible laisse le statut canon des Enforcers ouvert (l. 429), comme la base. Elle ajoute un mandat et un commandement des Enforcers marqués « proposé » (l. 349, 353, 425).",
+      "resolution_rule": "Pas de correction de la fiche verified. Le statut reste une lacune suivie dans cov-print-bad-blood-enforcer-status; la voie du jeu est consignée comme création du projet.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
+    },
+    {
+      "id": "review-longue-chasse-honor-code-ranks",
+      "collections": [
+        "long-hunters"
+      ],
+      "entity_ids": [
+        "yautja-culture-honor-code",
+        "yautja-culture-ranks"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "observation": "La Bible fonde son code d’honneur, ses rangs et son lexique (l. 224-237, 339-378, 1145-1165) sur AvP Central et fandom, ce qu’elle signale. La base n’avait aucune fiche culture pour ces sujets.",
+      "resolution_rule": "Fiches yautja-culture-honor-code et yautja-culture-ranks ouvertes en to_verify, sans source de lore. Les instruire œuvre par œuvre (cov-print-prey-novel-honor-lexicon, cov-print-hunters-planet-ranks) avant toute promotion.",
+      "status": "open",
+      "automatic_correction_applied_to_games": false
     }
   ]
 }

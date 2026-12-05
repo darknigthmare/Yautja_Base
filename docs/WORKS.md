@@ -169,6 +169,7 @@ Une notice bibliographique ne vaut pas audit intégral de l’œuvre. Les éditi
 | `work-game-predators-mobile` | Predators — mobile | 2010 | voir notice | to_verify | [Predators](https://www.angrymobgames.com/predators/) · [Predators (2010) — releases](https://www.mobygames.com/game/96457/predators/) |
 | `work-game-wildlands-predator` | Ghost Recon Wildlands — Predator challenge | 2017 | voir notice | verified_metadata | [Ghost Recon Wildlands — Predator challenge announcement](https://news.ubisoft.com/en-us/article/5bMAmXswrJeBLSlnoResJT/ghost-recon-wildlands-legendary-movie-monster-the-predator-coming-in-free-dlc) |
 | `work-project-apex-hunt` | Yautja : Apex Hunt — créations propres au projet | à vérifier | voir notice | verified_metadata | [darknigthmare/yautja-apex-hunt — src/data/YautjaLoreDatabase.js](https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js) |
+| `work-project-longue-chasse` | Yautja : La Longue Chasse — créations propres au projet | à vérifier | voir notice | verified_metadata | [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md) |
 
 ## novel
 
@@ -396,4 +397,5 @@ Une notice bibliographique ne vaut pas audit intégral de l’œuvre. Les éditi
 - **Aliens vs. Predator: Xenogenesis** (`work-print-xenogenesis-avp`) : #1–4; homonyme de Predator: Xenogenesis
 - **Predator: Xenogenesis** (`work-print-xenogenesis-predator`) : #1–4; date de première édition à contrôler.
 - **Yautja : Apex Hunt — créations propres au projet** (`work-project-apex-hunt`) : Notice de provenance du jeu utilisateur, sans revendication de licence officielle.
+- **Yautja : La Longue Chasse — créations propres au projet** (`work-project-longue-chasse`) : Notice de provenance de la Bible de campagne du jeu utilisateur, sans revendication de licence officielle. Les éléments marqués « proposé » restent des propositions du projet.
 

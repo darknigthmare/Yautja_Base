@@ -618,6 +618,15 @@
 - Relever les pages/numéros de chaque fait avant validation du lore.
 - Inventorier personnages secondaires, décors, objets, variantes et contradictions.
 
+## Predator: Bad Blood — Statut des Enforcers et des Bad Bloods
+
+- ID : `cov-print-bad-blood-enforcer-status`
+- État : **to_verify**
+
+- Relever dans Predator: Bad Blood #1–4 (pages identifiées) si « Enforcer » désigne un individu, une fonction ou un titre; le coffret NECA (src-print-neca-bad-blood) n’établit qu’un adversaire de Bad Blood.
+- Ne pas déduire police, caste ou chaîne de commandement; la Bible de La Longue Chasse laisse ce statut ouvert (l. 429) et déclare en proposition du projet le mandat et le commandement des Enforcers (yautja-project-longue-chasse-enforcer-command).
+- Instruire ensuite les correspondances ouvertes Y_ENFORCER et Y_BAD_BLOOD (TCG).
+
 ## Predator: Badlands — préquelle BD — bibliographie_et_lore
 
 - ID : `cov-print-badlands-prequel`
@@ -1015,6 +1024,14 @@
 - Relever les pages/numéros de chaque fait avant validation du lore.
 - Inventorier personnages secondaires, décors, objets, variantes et contradictions.
 
+## Aliens vs. Predator: Hunter’s Planet — Rangs et encadrement des jeunes chasseurs
+
+- ID : `cov-print-hunters-planet-ranks`
+- État : **to_verify**
+
+- Vérifier par page le rôle d’Adjutant (second d’un Leader qui supervise les élèves) que la Bible de La Longue Chasse attribue au roman (l. 224, 357).
+- Relever la succession d’un Élite après défis et l’admission de Machiko Noguchi dans un clan avant d’en tirer des règles (yautja-culture-ranks).
+
 ## Predator: Hunters II — bibliographie_et_lore
 
 - ID : `cov-print-hunters2`
@@ -1369,6 +1386,15 @@
 - Relever les pages/numéros de chaque fait avant validation du lore.
 - Inventorier personnages secondaires, décors, objets, variantes et contradictions.
 
+## Aliens vs. Predator: Prey — Règles de chasse, rangs, Matriarches et vocabulaire yautja
+
+- ID : `cov-print-prey-novel-honor-lexicon`
+- État : **to_verify**
+
+- Relever chapitre et page des règles attribuées à « Prey » (interdit de la viande molle pour les non-initiés, autorité du chef, désobéissance de Tichinde) et les distinguer du film Prey (2022).
+- Vérifier la fonction de Matriarche que la Bible de La Longue Chasse attribue à Prey (consort du Roi, affaires internes, l. 596).
+- Relever avec leur page les termes yautja employés (Kainde Amedha, Pyode Amedha…); la recension AvP Central citée par la Bible n’est pas consultée ici.
+
 ## Predator: The Pride at Nghasa — bibliographie_et_lore
 
 - ID : `cov-print-pride-nghasa`
@@ -1695,4 +1721,12 @@
 - État : **partial**
 
 - Inventorier les autres créations originales des projets sans les mélanger aux références licenciées.
+
+## Yautja : La Longue Chasse — créations propres au projet — Créations locales et déclarations de la Bible de campagne
+
+- ID : `cov-project-longue-chasse-originals`
+- État : **partial**
+
+- Inventorier les autres créations marquées « proposé » (rangs Adjudicator, Philosopher et Black God, Warp, Quatza-Rij…) sans les mélanger aux références licenciées.
+- Suivre les écarts avec la base consignés dans data/research/review-issues.v1.json (préfixe review-longue-chasse-).
 

@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "ba66a05989d84c92c5cad3019c232424b2821cbe979b9ecf8b1dac63d5f5042c",
+  "dataset_sha256": "56c92bc4e1195e029b0d66a4a6b252dac441de5bcb053ef91edeac54f9efabc2",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -14,6 +14,85 @@
     "verified_only": false
   },
   "entities": [
+    {
+      "id": "yautja-culture-honor-code",
+      "name": "Code d’honneur yautja — synthèse transversale à instruire",
+      "kind": "culture",
+      "aliases": [
+        "Code de la chasse"
+      ],
+      "continuity": "multi-œuvres, non réconciliée",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987",
+        "work-film-prey-2022",
+        "work-film-badlands-2025",
+        "work-print-prey-novel",
+        "work-print-bad-blood"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Règles d’honneur souvent présentées comme communes à l’espèce; aucune source consultée par la base ne les établit encore œuvre par œuvre.",
+      "traits": [
+        {
+          "label": "Règles déclarées par la Bible de La Longue Chasse",
+          "value": "Épargner les femmes enceintes et les enfants, choisir des proies dignes, rester caché, armes égales, récupérer matériel et frères tombés, petits groupes, pas de meurtre de Yautja hors Bad Blood, pas d’hybridation (l. 234, d’après une page AvP Central non consultée ici).",
+          "source_ids": [
+            "src-project-long-chasse-bible-md"
+          ],
+          "verification": "to_verify"
+        },
+        {
+          "label": "Interdit de la « viande molle » pour les non-initiés",
+          "value": "La Bible l’attribue à « Prey » sans préciser le roman de 1994 ou le film de 2022 (l. 224, 408); la page fandom citée n’est pas consultée ici.",
+          "source_ids": [
+            "src-project-long-chasse-bible-md"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [],
+      "notes": "Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse (voir review-longue-chasse-honor-code-ranks). Cas locaux déjà documentés, à ne pas généraliser: yautja-film-sport-hunt-1987, yautja-film-earned-equipment, yautja-film-initiation-avp, yautja-print-tichinde. Correspondance ouverte: T_Y_HUNT_CODE (TCG).",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-culture-ranks",
+      "name": "Rangs et titres yautja — synthèse transversale à instruire",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "multi-œuvres, non réconciliée",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-hunters-planet",
+        "work-print-prey-novel",
+        "work-film-avp-2004",
+        "work-game-phg"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Hiérarchie de rangs (Unblooded, Young Blood, Blooded, Elite, Elder, Leader…) à reconstituer œuvre par œuvre; aucune échelle universelle n’est établie dans la base.",
+      "traits": [
+        {
+          "label": "Échelle utilisée par la Bible de La Longue Chasse",
+          "value": "Onze niveaux de Youngling à Black God (l. 339-355); la Bible déclare elle-même Adjudicator et Philosopher comme rangs du projet sans source canon (l. 357).",
+          "source_ids": [
+            "src-project-long-chasse-bible-md"
+          ],
+          "verification": "to_verify"
+        },
+        {
+          "label": "Adjutant",
+          "value": "La Bible attribue à Hunter’s Planet un Adjutant, second d’un Leader qui supervise les élèves (l. 224, 357); non relevé ici dans le roman.",
+          "source_ids": [
+            "src-project-long-chasse-bible-md"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [],
+      "notes": "Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse. Ne pas mapper un nom de rang sur un individu (voir review-generic-original-classes). Les classes PHG Elder, Father, etc. restent des profils de jeu distincts.",
+      "visual_fidelity_verified": false
+    },
     {
       "id": "yautja-film-alien-avp",
       "name": "Aliens de la pyramide",
@@ -9760,6 +9839,64 @@
       "visual_notes": [],
       "notes": "Vérification de la déclaration du projet seulement; aucun statut canonique ni modèle 1:1 déduit.",
       "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-chasse-enforcer-command",
+      "name": "Mandat et commandement des Enforcers — création La Longue Chasse",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "project-longue-chasse",
+      "origin": "project_original",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "verification": "verified",
+      "summary": "Voie propre au projet: un mandat d’Enforcer confié par le conseil, puis un commandement des Enforcers attaché au rang Adjudicator, que la Bible déclare elle-même sans source canon.",
+      "traits": [
+        {
+          "label": "Statut dans la Bible",
+          "value": "Accès et commandement marqués « proposé » (l. 349, 353, 425); la Bible rappelle que le statut canon des Enforcers n’est pas fixé (l. 429).",
+          "source_ids": [
+            "src-project-long-chasse-bible-md"
+          ],
+          "verification": "verified"
+        }
+      ],
+      "visual_notes": [],
+      "notes": "Vérification de la déclaration du projet seulement. Conditions de rang et déblocages non importés. Ne modifie pas yautja-print-enforcer, qui n’établit ni police ni caste.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-chasse-matriarch-council",
+      "name": "Conseil des Matriarches — création La Longue Chasse",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "project-longue-chasse",
+      "origin": "project_original",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "verification": "verified",
+      "summary": "Conseil de trois Matriarches nommées que la Bible de campagne propose pour arbitrer les clans, les alliances, les guerres et la reconnaissance du titre de King.",
+      "traits": [
+        {
+          "label": "Statut dans la Bible",
+          "value": "Conseil, noms et fonctions marqués « proposé » (l. 845-853 au commit épinglé).",
+          "source_ids": [
+            "src-project-long-chasse-bible-md"
+          ],
+          "verification": "verified"
+        }
+      ],
+      "visual_notes": [],
+      "notes": "Vérification de la déclaration du projet seulement; aucun statut canonique déduit. La fonction que la Bible présente comme canon (consort du Roi, mère de Dek commandant un vaisseau, l. 596) reste à vérifier: voir review-longue-chasse-matriarchs.",
+      "visual_fidelity_verified": false
     }
   ],
   "works": [
@@ -12418,6 +12555,19 @@
       ],
       "verification": "verified_metadata",
       "notes": "Notice de provenance du jeu utilisateur, sans revendication de licence officielle."
+    },
+    {
+      "id": "work-project-longue-chasse",
+      "title": "Yautja : La Longue Chasse — créations propres au projet",
+      "year": null,
+      "medium": "game",
+      "continuity": "project-longue-chasse",
+      "origin": "project_original",
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "verification": "verified_metadata",
+      "notes": "Notice de provenance de la Bible de campagne du jeu utilisateur, sans revendication de licence officielle. Les éléments marqués « proposé » restent des propositions du projet."
     }
   ],
   "sources": [
@@ -14282,12 +14432,30 @@
       "supports": "Présence des IDs et déclarations dans ce fichier public au commit indiqué; pas une preuve indépendante du lore."
     },
     {
+      "id": "src-project-long-chasse-bible-md",
+      "title": "darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md",
+      "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md",
+      "publisher": "darknigthmare/yautja-la-longue-chasse",
+      "source_type": "project",
+      "checked_at": "2026-12-05",
+      "supports": "Présence des déclarations de la Bible de campagne dans ce fichier public au commit indiqué; les pages fandom et AvP Central qu’elle cite ne sont pas consultées ici. Pas une preuve indépendante du lore."
+    },
+    {
       "id": "src-project-long-hunter-lore-ts",
       "title": "darknigthmare/yautja-la-longue-chasse — app/game/hunterLore.ts",
       "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
       "publisher": "darknigthmare/yautja-la-longue-chasse",
       "source_type": "project",
       "checked_at": "2026-11-06",
+      "supports": "Présence des IDs et déclarations dans ce fichier public au commit indiqué; pas une preuve indépendante du lore."
+    },
+    {
+      "id": "src-project-long-planet-lore-v148-ts",
+      "title": "darknigthmare/yautja-la-longue-chasse — app/game/systems/planetLoreSettingsV148.ts",
+      "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/app/game/systems/planetLoreSettingsV148.ts",
+      "publisher": "darknigthmare/yautja-la-longue-chasse",
+      "source_type": "project",
+      "checked_at": "2026-12-05",
       "supports": "Présence des IDs et déclarations dans ce fichier public au commit indiqué; pas une preuve indépendante du lore."
     },
     {
@@ -15073,6 +15241,17 @@
       ]
     },
     {
+      "id": "cov-print-bad-blood-enforcer-status",
+      "work_id": "work-print-bad-blood",
+      "area": "Statut des Enforcers et des Bad Bloods",
+      "status": "to_verify",
+      "remaining": [
+        "Relever dans Predator: Bad Blood #1–4 (pages identifiées) si « Enforcer » désigne un individu, une fonction ou un titre; le coffret NECA (src-print-neca-bad-blood) n’établit qu’un adversaire de Bad Blood.",
+        "Ne pas déduire police, caste ou chaîne de commandement; la Bible de La Longue Chasse laisse ce statut ouvert (l. 429) et déclare en proposition du projet le mandat et le commandement des Enforcers (yautja-project-longue-chasse-enforcer-command).",
+        "Instruire ensuite les correspondances ouvertes Y_ENFORCER et Y_BAD_BLOOD (TCG)."
+      ]
+    },
+    {
       "id": "cov-print-badlands-prequel",
       "work_id": "work-print-badlands-prequel",
       "area": "bibliographie_et_lore",
@@ -15660,6 +15839,16 @@
       ]
     },
     {
+      "id": "cov-print-hunters-planet-ranks",
+      "work_id": "work-print-hunters-planet",
+      "area": "Rangs et encadrement des jeunes chasseurs",
+      "status": "to_verify",
+      "remaining": [
+        "Vérifier par page le rôle d’Adjutant (second d’un Leader qui supervise les élèves) que la Bible de La Longue Chasse attribue au roman (l. 224, 357).",
+        "Relever la succession d’un Élite après défis et l’admission de Machiko Noguchi dans un clan avant d’en tirer des règles (yautja-culture-ranks)."
+      ]
+    },
+    {
       "id": "cov-print-hunters2",
       "work_id": "work-print-hunters2",
       "area": "bibliographie_et_lore",
@@ -16203,6 +16392,17 @@
       ]
     },
     {
+      "id": "cov-print-prey-novel-honor-lexicon",
+      "work_id": "work-print-prey-novel",
+      "area": "Règles de chasse, rangs, Matriarches et vocabulaire yautja",
+      "status": "to_verify",
+      "remaining": [
+        "Relever chapitre et page des règles attribuées à « Prey » (interdit de la viande molle pour les non-initiés, autorité du chef, désobéissance de Tichinde) et les distinguer du film Prey (2022).",
+        "Vérifier la fonction de Matriarche que la Bible de La Longue Chasse attribue à Prey (consort du Roi, affaires internes, l. 596).",
+        "Relever avec leur page les termes yautja employés (Kainde Amedha, Pyode Amedha…); la recension AvP Central citée par la Bible n’est pas consultée ici."
+      ]
+    },
+    {
       "id": "cov-print-pride-nghasa",
       "work_id": "work-print-pride-nghasa",
       "area": "bibliographie_et_lore",
@@ -16703,6 +16903,16 @@
       "status": "partial",
       "remaining": [
         "Inventorier les autres créations originales des projets sans les mélanger aux références licenciées."
+      ]
+    },
+    {
+      "id": "cov-project-longue-chasse-originals",
+      "work_id": "work-project-longue-chasse",
+      "area": "Créations locales et déclarations de la Bible de campagne",
+      "status": "partial",
+      "remaining": [
+        "Inventorier les autres créations marquées « proposé » (rangs Adjudicator, Philosopher et Black God, Warp, Quatza-Rij…) sans les mélanger aux références licenciées.",
+        "Suivre les écarts avec la base consignés dans data/research/review-issues.v1.json (préfixe review-longue-chasse-)."
       ]
     }
   ],
