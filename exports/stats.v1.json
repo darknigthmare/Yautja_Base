@@ -1,22 +1,22 @@
 {
   "as_of": "2026-11-06",
   "version": "0.1.0",
-  "dataset_sha256": "ba66a05989d84c92c5cad3019c232424b2821cbe979b9ecf8b1dac63d5f5042c",
-  "entities": 481,
-  "works": 178,
-  "sources": 201,
+  "dataset_sha256": "56c92bc4e1195e029b0d66a4a6b252dac441de5bcb053ef91edeac54f9efabc2",
+  "entities": 485,
+  "works": 179,
+  "sources": 203,
   "bindings": 130,
   "external_identities": 33,
   "interwork_relations": 12,
   "imported_candidates": 196,
-  "coverage_items": 191,
+  "coverage_items": 195,
   "anthology_contributions_indexed": 46,
   "by_kind": {
     "animation": 8,
     "biology": 2,
     "character": 178,
     "cosmetic": 29,
-    "culture": 6,
+    "culture": 10,
     "effect": 6,
     "equipment": 46,
     "faction": 23,
@@ -28,20 +28,20 @@
   },
   "by_verification": {
     "partial": 164,
-    "to_verify": 2,
-    "verified": 315
+    "to_verify": 4,
+    "verified": 317
   },
   "by_origin": {
     "fan": 4,
-    "licensed": 475,
-    "project_original": 2
+    "licensed": 477,
+    "project_original": 4
   },
   "works_by_medium": {
     "anthology": 3,
     "comic": 100,
     "fan_film": 1,
     "film": 9,
-    "game": 30,
+    "game": 31,
     "novel": 22,
     "reference_book": 3,
     "toy": 10
@@ -49,7 +49,7 @@
   "source_types": {
     "creator": 12,
     "official": 112,
-    "project": 7,
+    "project": 9,
     "secondary": 70
   },
   "consumer_bindings": {

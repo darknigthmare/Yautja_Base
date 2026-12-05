@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "ba66a05989d84c92c5cad3019c232424b2821cbe979b9ecf8b1dac63d5f5042c",
+  "dataset_sha256": "56c92bc4e1195e029b0d66a4a6b252dac441de5bcb053ef91edeac54f9efabc2",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -11136,6 +11136,17 @@
       ]
     },
     {
+      "id": "cov-print-bad-blood-enforcer-status",
+      "work_id": "work-print-bad-blood",
+      "area": "Statut des Enforcers et des Bad Bloods",
+      "status": "to_verify",
+      "remaining": [
+        "Relever dans Predator: Bad Blood #1–4 (pages identifiées) si « Enforcer » désigne un individu, une fonction ou un titre; le coffret NECA (src-print-neca-bad-blood) n’établit qu’un adversaire de Bad Blood.",
+        "Ne pas déduire police, caste ou chaîne de commandement; la Bible de La Longue Chasse laisse ce statut ouvert (l. 429) et déclare en proposition du projet le mandat et le commandement des Enforcers (yautja-project-longue-chasse-enforcer-command).",
+        "Instruire ensuite les correspondances ouvertes Y_ENFORCER et Y_BAD_BLOOD (TCG)."
+      ]
+    },
+    {
       "id": "cov-print-badlands-prequel",
       "work_id": "work-print-badlands-prequel",
       "area": "bibliographie_et_lore",
@@ -11723,6 +11734,16 @@
       ]
     },
     {
+      "id": "cov-print-hunters-planet-ranks",
+      "work_id": "work-print-hunters-planet",
+      "area": "Rangs et encadrement des jeunes chasseurs",
+      "status": "to_verify",
+      "remaining": [
+        "Vérifier par page le rôle d’Adjutant (second d’un Leader qui supervise les élèves) que la Bible de La Longue Chasse attribue au roman (l. 224, 357).",
+        "Relever la succession d’un Élite après défis et l’admission de Machiko Noguchi dans un clan avant d’en tirer des règles (yautja-culture-ranks)."
+      ]
+    },
+    {
       "id": "cov-print-hunters2",
       "work_id": "work-print-hunters2",
       "area": "bibliographie_et_lore",
@@ -12263,6 +12284,17 @@
         "Confirmer les métadonnées sur l’édition originale ou chez l’éditeur.",
         "Relever les pages/numéros de chaque fait avant validation du lore.",
         "Inventorier personnages secondaires, décors, objets, variantes et contradictions."
+      ]
+    },
+    {
+      "id": "cov-print-prey-novel-honor-lexicon",
+      "work_id": "work-print-prey-novel",
+      "area": "Règles de chasse, rangs, Matriarches et vocabulaire yautja",
+      "status": "to_verify",
+      "remaining": [
+        "Relever chapitre et page des règles attribuées à « Prey » (interdit de la viande molle pour les non-initiés, autorité du chef, désobéissance de Tichinde) et les distinguer du film Prey (2022).",
+        "Vérifier la fonction de Matriarche que la Bible de La Longue Chasse attribue à Prey (consort du Roi, affaires internes, l. 596).",
+        "Relever avec leur page les termes yautja employés (Kainde Amedha, Pyode Amedha…); la recension AvP Central citée par la Bible n’est pas consultée ici."
       ]
     },
     {
