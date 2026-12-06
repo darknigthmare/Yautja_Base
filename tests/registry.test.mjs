@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createRegistry, selectSnapshot } from '../src/index.mjs';
-import { validateDataset, validateLocal } from '../scripts/validate.mjs';
-import { loadDataset, digest } from '../scripts/lib.mjs';
+import { validateDataset, validateLocal, validateReviewIssues } from '../scripts/validate.mjs';
+import { loadDataset, digest, read } from '../scripts/lib.mjs';
 
 test('all data references and intake policies are structurally valid', () => assert.deepEqual(validateLocal().errors, []));
 test('malformed top-level collections report validation errors', () => {
@@ -67,4 +67,20 @@ test('missing trait fields and private or incomplete binding provenance are reje
   assert.ok(errors.some(e=>e.includes('trait label/value')));
   assert.ok(errors.some(e=>e.includes('local_id and collection')));
   assert.ok(errors.some(e=>e.includes('public repository source')));
+});
+test('review issues cite existing fiches and sources and never correct games', () => {
+  const d=loadDataset(), entries=structuredClone(read('data/research/review-issues.v1.json').entries);
+  assert.deepEqual(validateReviewIssues(entries,d), []);
+  entries.push({...entries[0], entity_ids:['missing-entity'], source_ids:['missing-source'], automatic_correction_applied_to_games:true});
+  const errors=validateReviewIssues(entries,d);
+  assert.ok(errors.some(e=>e.includes('Duplicate review issue')));
+  assert.ok(errors.some(e=>e.includes('missing-entity')) && errors.some(e=>e.includes('missing-source')));
+  assert.ok(errors.some(e=>e.includes('never correct games')));
+});
+test('project-only evidence never promotes a licensed fiche or trait', () => {
+  const d=loadDataset(), project=new Set(d.sources.filter(s=>s.source_type==='project').map(s=>s.id));
+  for (const e of d.entities.filter(e=>e.origin==='licensed')) {
+    if (e.verification!=='to_verify') assert.ok(e.source_ids.some(id=>!project.has(id)), e.id);
+    for (const t of e.traits) if (t.source_ids.length && t.source_ids.every(id=>project.has(id))) assert.equal(t.verification,'to_verify',`${e.id}/${t.label}`);
+  }
 });

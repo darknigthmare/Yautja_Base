@@ -105,7 +105,21 @@ export function validateLocal() {
     if (ids.has(r.id)) errors.push(`Duplicate intake ${r.id}`); ids.add(r.id);
     if (r.status !== 'research_only' || r.canon_verified !== false || r.gameplay_stats_included !== false || r.source?.visibility !== 'public') errors.push(`Invalid intake policy ${r.id}`);
   }
+  errors.push(...validateReviewIssues(read('data/research/review-issues.v1.json').entries, d));
   return { d, errors };
+}
+
+/** Review issues stay open notes: unique IDs, no game correction, and any cited fiche or source must exist. */
+export function validateReviewIssues(entries, d) {
+  const errors = [], seen = new Set();
+  const entities = new Set(d.entities.map(e => e.id)), sources = new Set(d.sources.map(s => s.id));
+  for (const r of entries) {
+    if (seen.has(r.id)) errors.push(`Duplicate review issue ${r.id}`); seen.add(r.id);
+    if (r.automatic_correction_applied_to_games !== false) errors.push(`${r.id}: review issues never correct games automatically`);
+    for (const id of r.entity_ids ?? []) if (!entities.has(id)) errors.push(`${r.id}: unknown entity ${id}`);
+    for (const id of r.source_ids ?? []) if (!sources.has(id)) errors.push(`${r.id}: unknown source ${id}`);
+  }
+  return errors;
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

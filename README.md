@@ -17,13 +17,13 @@ Version **0.1.0**, état documentaire au **6 novembre 2026**. Base de référenc
 
 | Mesure | Nombre |
 |---|---:|
-| Fiches documentaires | 481 |
-| Œuvres / éditions indexées | 178 |
-| Sources consultées et référencées | 201 |
+| Fiches documentaires | 485 |
+| Œuvres / éditions indexées | 179 |
+| Sources consultées et référencées | 203 |
 | Correspondances avec les IDs des jeux | 130 |
 | Liens vers des IDs Alien_base déjà publics | 33 |
 | Entrées existantes placées en recherche | 196 |
-| Sujets de couverture suivis | 191 |
+| Sujets de couverture suivis | 195 |
 | Actifs visuels certifiés 1:1 | 0 |
 
 Ces nombres décrivent des notices et des liens; ils ne représentent pas des personnages tous jouables ni des œuvres toutes dépouillées. Le corpus est **alimenté mais non exhaustif**. Les manques sont listés explicitement, en particulier les cosmétiques PHG, les détails par mission/numéro/chapitre et les ancrages visuels.
@@ -33,8 +33,8 @@ Ces nombres décrivent des notices et des liens; ils ne représentent pas des pe
 | Statut | Fiches |
 |---|---:|
 | partial | 164 |
-| to_verify | 2 |
-| verified | 315 |
+| to_verify | 4 |
+| verified | 317 |
 
 `verified` borne les assertions de la fiche aux sources citées; il ne certifie ni la totalité d’une œuvre ni la fidélité de ses adaptations dans les projets. `partial` et `to_verify` restent visibles dans les exports.
 
@@ -46,7 +46,7 @@ Ces nombres décrivent des notices et des liens; ils ne représentent pas des pe
 | [biology](catalog/biology.md) | 2 |
 | [character](catalog/character.md) | 178 |
 | [cosmetic](catalog/cosmetic.md) | 29 |
-| [culture](catalog/culture.md) | 6 |
+| [culture](catalog/culture.md) | 10 |
 | [effect](catalog/effect.md) | 6 |
 | [equipment](catalog/equipment.md) | 46 |
 | [faction](catalog/faction.md) | 23 |
