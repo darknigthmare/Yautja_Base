@@ -77,3 +77,7 @@ ayants droit. La présence d'une URL n'accorde pas de licence pour réutiliser l
 Les scripts contrôlent IDs, références, statuts, empreintes et exports. Ils ne
 lisent pas chaque œuvre et ne prouvent pas l'exhaustivité éditoriale. L'absence
 d'erreur de validation ne transforme jamais `partial` en `verified`.
+
+## Centralisation des créations originales (décision du 16 décembre 2026)
+
+Le périmètre du registre inclut toutes les créations originales des projets Yautja/AVP, même sans équivalent licencié : personnages, clans, espèces, lieux, armes, équipements, véhicules, technologies, animations et références de production. Utiliser `origin: project_original` (valeur existante), avec provenance du projet créateur, révision Git, identifiants locaux et liens vers les consommateurs. Une création partagée conserve le même ID ; ne pas créer un nouveau statut de schéma pour chaque jeu. Distinguer une variante originale d'une identité licenciée et les relier sans attribuer ses traits inventés au canon. La vérification d'une création porte sur sa source projet, pas sur une œuvre officielle. Les exports licenciés restent filtrés ; le corpus complet conserve les originaux. Les contenus privés ne sont pas publiés sans contrôle de visibilité et autorisation. Les statistiques d'équilibrage restent locales.
