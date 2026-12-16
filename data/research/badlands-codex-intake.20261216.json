@@ -6,7 +6,7 @@
     "blob_sha": "e07f6b2e34d0cffcb5636ec5363279292f8c4c4c",
     "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/docs/BADLANDS_REFERENCES_20261209.md"
   },
-  "policy": "Provenance déclarée par le projet; sources externes non revérifiées ici. Les adaptations ne sont pas automatiquement des entités originales distinctes. Aucun nouvel ID canonique.",
+  "policy": "Provenance déclarée par le projet; sources externes non revérifiées ici. Les adaptations ne sont pas automatiquement des entités originales distinctes. Aucun nouvel ID canonique. Les 16 lignes de fichiers sont séparées des 26 sujets; les identifiants de fichiers ne sont pas des identités d'entités.",
   "records": [
     {
       "local_id": "codex_yautja",
@@ -241,140 +241,168 @@
       "visual_status": "Sans objet",
       "source_keys": "",
       "canon_verified": false
-    },
+    }
+  ],
+  "asset_references": [
     {
       "local_id": "folded_sword",
-      "name": "`public/game/badlands-codex-20261209/folded-sword.png`",
-      "declared_origin": "2172 × 724",
-      "origin": null,
-      "visual_status": "1782826 octets",
-      "source_keys": "adaptation",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/folded-sword.png",
+      "dimensions": "2172 × 724",
+      "raw_metadata": [
+        "1782826 octets",
+        "adaptation"
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime_serpent",
-      "name": "`public/game/badlands-codex-20261209/prime-serpent.png`",
-      "declared_origin": "2172 × 724",
-      "origin": null,
-      "visual_status": "1237097 octets",
-      "source_keys": "original",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/prime-serpent.png",
+      "dimensions": "2172 × 724",
+      "raw_metadata": [
+        "1237097 octets",
+        "original"
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime_beetle",
-      "name": "`public/game/badlands-codex-20261209/prime-beetle.png`",
-      "declared_origin": "1361 × 1156",
-      "origin": null,
-      "visual_status": "1675327 octets",
-      "source_keys": "adaptation",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/prime-beetle.png",
+      "dimensions": "1361 × 1156",
+      "raw_metadata": [
+        "1675327 octets",
+        "adaptation"
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime_lizard",
-      "name": "`public/game/badlands-codex-20261209/prime-lizard.png`",
-      "declared_origin": "2172 × 724",
-      "origin": null,
-      "visual_status": "1402045 octets",
-      "source_keys": "adaptation",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/prime-lizard.png",
+      "dimensions": "2172 × 724",
+      "raw_metadata": [
+        "1402045 octets",
+        "adaptation"
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "tunic",
-      "name": "`public/game/badlands-codex-20261209/tunic.png`",
-      "declared_origin": "1086 × 1448",
-      "origin": null,
-      "visual_status": "1830887 octets",
-      "source_keys": "adaptation",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/tunic.png",
+      "dimensions": "1086 × 1448",
+      "raw_metadata": [
+        "1830887 octets",
+        "adaptation"
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "dek_unarmed",
-      "name": "`public/game/badlands-codex-20261209/dek-unarmed.png`",
-      "declared_origin": "1024 × 1536",
-      "origin": null,
-      "visual_status": "1810090 octets",
-      "source_keys": "adaptation",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/dek-unarmed.png",
+      "dimensions": "1024 × 1536",
+      "raw_metadata": [
+        "1810090 octets",
+        "adaptation"
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "folded_sword",
-      "name": "`dlc/predator-badlands/runtime/sprite-sheets/folded_sword.webp`",
-      "declared_origin": "1024 × 341",
-      "origin": null,
-      "visual_status": "89888 octets",
-      "canon_verified": false
+      "path": "dlc/predator-badlands/runtime/sprite-sheets/folded_sword.webp",
+      "dimensions": "1024 × 341",
+      "raw_metadata": [
+        "89888 octets",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime_serpent",
-      "name": "`dlc/predator-badlands/runtime/sprite-sheets/prime_serpent.webp`",
-      "declared_origin": "1024 × 341",
-      "origin": null,
-      "visual_status": "71298 octets",
-      "canon_verified": false
+      "path": "dlc/predator-badlands/runtime/sprite-sheets/prime_serpent.webp",
+      "dimensions": "1024 × 341",
+      "raw_metadata": [
+        "71298 octets",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime_beetle",
-      "name": "`dlc/predator-badlands/runtime/sprite-sheets/prime_beetle.webp`",
-      "declared_origin": "1024 × 870",
-      "origin": null,
-      "visual_status": "214600 octets",
-      "canon_verified": false
+      "path": "dlc/predator-badlands/runtime/sprite-sheets/prime_beetle.webp",
+      "dimensions": "1024 × 870",
+      "raw_metadata": [
+        "214600 octets",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime_lizard",
-      "name": "`dlc/predator-badlands/runtime/sprite-sheets/prime_lizard.webp`",
-      "declared_origin": "1024 × 341",
-      "origin": null,
-      "visual_status": "82934 octets",
-      "canon_verified": false
+      "path": "dlc/predator-badlands/runtime/sprite-sheets/prime_lizard.webp",
+      "dimensions": "1024 × 341",
+      "raw_metadata": [
+        "82934 octets",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "tunic",
-      "name": "`dlc/predator-badlands/runtime/sprite-sheets/tunic.webp`",
-      "declared_origin": "768 × 1024",
-      "origin": null,
-      "visual_status": "178038 octets",
-      "canon_verified": false
+      "path": "dlc/predator-badlands/runtime/sprite-sheets/tunic.webp",
+      "dimensions": "768 × 1024",
+      "raw_metadata": [
+        "178038 octets",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "dek_unarmed",
-      "name": "`dlc/predator-badlands/runtime/sprite-sheets/dek_unarmed.webp`",
-      "declared_origin": "683 × 1024",
-      "origin": null,
-      "visual_status": "104872 octets",
-      "canon_verified": false
+      "path": "dlc/predator-badlands/runtime/sprite-sheets/dek_unarmed.webp",
+      "dimensions": "683 × 1024",
+      "raw_metadata": [
+        "104872 octets",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "prime-coast",
-      "name": "`public/game/badlands-codex-20261209/prime-coast.png`",
-      "declared_origin": "1672 × 941",
-      "origin": null,
-      "visual_status": "`generated-review-pending`",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/prime-coast.png",
+      "dimensions": "1672 × 941",
+      "raw_metadata": [
+        "`generated-review-pending`",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "kwei-cockpit",
-      "name": "`public/game/badlands-codex-20261209/kwei-cockpit.png`",
-      "declared_origin": "1672 × 941",
-      "origin": null,
-      "visual_status": "`generated-review-pending`",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/kwei-cockpit.png",
+      "dimensions": "1672 × 941",
+      "raw_metadata": [
+        "`generated-review-pending`",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "amber-cave",
-      "name": "`public/game/badlands-codex-20261209/amber-cave.png`",
-      "declared_origin": "1672 × 941",
-      "origin": null,
-      "visual_status": "`generated-review-pending`",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/amber-cave.png",
+      "dimensions": "1672 × 941",
+      "raw_metadata": [
+        "`generated-review-pending`",
+        null
+      ],
+      "visual_fidelity_verified": false
     },
     {
       "local_id": "kwei-trophy-room",
-      "name": "`public/game/badlands-codex-20261209/kwei-trophy-room.png`",
-      "declared_origin": "1672 × 941",
-      "origin": null,
-      "visual_status": "`generated-review-pending`",
-      "canon_verified": false
+      "path": "public/game/badlands-codex-20261209/kwei-trophy-room.png",
+      "dimensions": "1672 × 941",
+      "raw_metadata": [
+        "`generated-review-pending`",
+        null
+      ],
+      "visual_fidelity_verified": false
     }
   ]
 }
