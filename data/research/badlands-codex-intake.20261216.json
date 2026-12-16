@@ -1,0 +1,380 @@
+{
+  "status": "research_only",
+  "source": {
+    "repository": "darknigthmare/yautja-la-longue-chasse",
+    "path": "docs/BADLANDS_REFERENCES_20261209.md",
+    "blob_sha": "e07f6b2e34d0cffcb5636ec5363279292f8c4c4c",
+    "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/docs/BADLANDS_REFERENCES_20261209.md"
+  },
+  "policy": "Provenance déclarée par le projet; sources externes non revérifiées ici. Les adaptations ne sont pas automatiquement des entités originales distinctes. Aucun nouvel ID canonique.",
+  "records": [
+    {
+      "local_id": "codex_yautja",
+      "name": "Codex yautja",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Sans objet",
+      "source_keys": "`codex-secondary`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "yautja_prime",
+      "name": "Yautja Prime",
+      "declared_origin": "Référence confirmée",
+      "origin": null,
+      "visual_status": "Référence visuelle inspectée",
+      "source_keys": "`yard-environments`, `director-lore`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "coastal_badlands",
+      "name": "Littoral aride de Yautja Prime",
+      "declared_origin": "Référence confirmée",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`yard-environments`, `yard-film`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "food_chain",
+      "name": "Insecte → prédateur intermédiaire → lézard",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Images partielles générées, revue en attente",
+      "source_keys": "`yard-creatures`, `yard-film`, `sdcc-eyewitness`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "skiff",
+      "name": "Skiff / hoverbike de surface",
+      "declared_origin": "Référence à compléter",
+      "origin": null,
+      "visual_status": "Référence manquante",
+      "source_keys": "`yard-environments`, `karl-lindberg-hover`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "serpent_skeleton",
+      "name": "Squelette côtier allongé",
+      "declared_origin": "Référence confirmée",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`yard-film`, `yard-environments`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "living_serpent",
+      "name": "Serpent côtier vivant",
+      "declared_origin": "Création originale",
+      "origin": "project_original",
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`yard-film`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "entrance_statues",
+      "name": "Deux statues monumentales Amengi",
+      "declared_origin": "Référence confirmée",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`director-amengi`, `director-lore`, `yard-environments`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "grapple",
+      "name": "Grappin énergétique",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence visuelle inspectée",
+      "source_keys": "`weta-weapons`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "tunic",
+      "name": "Tunique noire modulaire",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`yard-creatures`, `hottoys-dek`, `weta-project`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "plasma_sword",
+      "name": "Épée repliable et tranchant rouge",
+      "declared_origin": "Référence confirmée",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`weta-project`, `weta-weapons`, `hottoys-dek`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "nearby_planet",
+      "name": "Astre proche dans le ciel",
+      "declared_origin": "Référence à compléter",
+      "origin": null,
+      "visual_status": "Référence manquante",
+      "source_keys": "",
+      "canon_verified": false
+    },
+    {
+      "local_id": "cave",
+      "name": "Grotte de cristaux ambrés",
+      "declared_origin": "Référence confirmée",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`yard-environments`, `yard-film`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "pit_cave",
+      "name": "The PIT — arène de cristaux",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`yard-environments`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "biomask_triangle",
+      "name": "Biomask — détection triangulaire",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`weta-project`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "dreadlocks",
+      "name": "Dreadlocks — mouvement et inertie",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`hottoys-dek`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "wrist_release",
+      "name": "Wristblade — détachement et recharge",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`weta-weapons`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "wrist_launch",
+      "name": "Wristblade — lancer et récupération",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`weta-weapons`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "trophy_room",
+      "name": "Vaisseau — salle des trophées",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`benjamin-last-ship`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "dangerous_toy",
+      "name": "Jouet dangereux — épreuve de jeune chasseur",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`sdcc-eyewitness`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "cockpit",
+      "name": "Cockpit holographique",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Image générée, revue artistique en attente",
+      "source_keys": "`benjamin-last-ship`, `benjamin-last-cockpit`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prey_hologram",
+      "name": "Sélection holographique de proie",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`sdcc-eyewitness`, `benjamin-last-cockpit`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "dek_ritual_intro",
+      "name": "The PIT — accueil rituel de Dek",
+      "declared_origin": "Référence à compléter",
+      "origin": null,
+      "visual_status": "Référence manquante",
+      "source_keys": "",
+      "canon_verified": false
+    },
+    {
+      "local_id": "triangle_trap",
+      "name": "Piège énergétique triangulaire",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`weta-weapons`, `set-visit`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "energy_shield",
+      "name": "Bouclier énergétique de bras",
+      "declared_origin": "Adaptation du jeu",
+      "origin": null,
+      "visual_status": "Référence partielle",
+      "source_keys": "`weta-weapons`, `weta-project`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "ship_events",
+      "name": "Annonces et événements du vaisseau",
+      "declared_origin": "Création originale",
+      "origin": "project_original",
+      "visual_status": "Sans objet",
+      "source_keys": "",
+      "canon_verified": false
+    },
+    {
+      "local_id": "folded_sword",
+      "name": "`public/game/badlands-codex-20261209/folded-sword.png`",
+      "declared_origin": "2172 × 724",
+      "origin": null,
+      "visual_status": "1782826 octets",
+      "source_keys": "adaptation",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime_serpent",
+      "name": "`public/game/badlands-codex-20261209/prime-serpent.png`",
+      "declared_origin": "2172 × 724",
+      "origin": null,
+      "visual_status": "1237097 octets",
+      "source_keys": "original",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime_beetle",
+      "name": "`public/game/badlands-codex-20261209/prime-beetle.png`",
+      "declared_origin": "1361 × 1156",
+      "origin": null,
+      "visual_status": "1675327 octets",
+      "source_keys": "adaptation",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime_lizard",
+      "name": "`public/game/badlands-codex-20261209/prime-lizard.png`",
+      "declared_origin": "2172 × 724",
+      "origin": null,
+      "visual_status": "1402045 octets",
+      "source_keys": "adaptation",
+      "canon_verified": false
+    },
+    {
+      "local_id": "tunic",
+      "name": "`public/game/badlands-codex-20261209/tunic.png`",
+      "declared_origin": "1086 × 1448",
+      "origin": null,
+      "visual_status": "1830887 octets",
+      "source_keys": "adaptation",
+      "canon_verified": false
+    },
+    {
+      "local_id": "dek_unarmed",
+      "name": "`public/game/badlands-codex-20261209/dek-unarmed.png`",
+      "declared_origin": "1024 × 1536",
+      "origin": null,
+      "visual_status": "1810090 octets",
+      "source_keys": "adaptation",
+      "canon_verified": false
+    },
+    {
+      "local_id": "folded_sword",
+      "name": "`dlc/predator-badlands/runtime/sprite-sheets/folded_sword.webp`",
+      "declared_origin": "1024 × 341",
+      "origin": null,
+      "visual_status": "89888 octets",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime_serpent",
+      "name": "`dlc/predator-badlands/runtime/sprite-sheets/prime_serpent.webp`",
+      "declared_origin": "1024 × 341",
+      "origin": null,
+      "visual_status": "71298 octets",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime_beetle",
+      "name": "`dlc/predator-badlands/runtime/sprite-sheets/prime_beetle.webp`",
+      "declared_origin": "1024 × 870",
+      "origin": null,
+      "visual_status": "214600 octets",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime_lizard",
+      "name": "`dlc/predator-badlands/runtime/sprite-sheets/prime_lizard.webp`",
+      "declared_origin": "1024 × 341",
+      "origin": null,
+      "visual_status": "82934 octets",
+      "canon_verified": false
+    },
+    {
+      "local_id": "tunic",
+      "name": "`dlc/predator-badlands/runtime/sprite-sheets/tunic.webp`",
+      "declared_origin": "768 × 1024",
+      "origin": null,
+      "visual_status": "178038 octets",
+      "canon_verified": false
+    },
+    {
+      "local_id": "dek_unarmed",
+      "name": "`dlc/predator-badlands/runtime/sprite-sheets/dek_unarmed.webp`",
+      "declared_origin": "683 × 1024",
+      "origin": null,
+      "visual_status": "104872 octets",
+      "canon_verified": false
+    },
+    {
+      "local_id": "prime-coast",
+      "name": "`public/game/badlands-codex-20261209/prime-coast.png`",
+      "declared_origin": "1672 × 941",
+      "origin": null,
+      "visual_status": "`generated-review-pending`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "kwei-cockpit",
+      "name": "`public/game/badlands-codex-20261209/kwei-cockpit.png`",
+      "declared_origin": "1672 × 941",
+      "origin": null,
+      "visual_status": "`generated-review-pending`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "amber-cave",
+      "name": "`public/game/badlands-codex-20261209/amber-cave.png`",
+      "declared_origin": "1672 × 941",
+      "origin": null,
+      "visual_status": "`generated-review-pending`",
+      "canon_verified": false
+    },
+    {
+      "local_id": "kwei-trophy-room",
+      "name": "`public/game/badlands-codex-20261209/kwei-trophy-room.png`",
+      "declared_origin": "1672 × 941",
+      "origin": null,
+      "visual_status": "`generated-review-pending`",
+      "canon_verified": false
+    }
+  ]
+}
