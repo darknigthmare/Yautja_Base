@@ -144,6 +144,18 @@
         "src-film-kok"
       ],
       "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-phg-film-classic",
+      "from_id": "yautja-game-phg-class-captured",
+      "to_id": "yautja-film-classic",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party1",
+        "src-film-predators-wiki"
+      ],
+      "note": "Rapprochement documentaire de profil jouable et individu cinématographique. Pas de fusion biographique ni de certification visuelle."
     }
   ]
 }
