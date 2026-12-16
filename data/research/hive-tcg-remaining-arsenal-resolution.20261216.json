@@ -1,0 +1,182 @@
+{
+  "policy": "No automatic merge; preserve work-specific weapon identities and faction ownership.",
+  "records": [
+    {
+      "hive_id": "single_scythe",
+      "hive_name": "Extended Single Scythe Wristblade",
+      "tcg_source_id": "item.yautja.single_scythe",
+      "tcg_names": [
+        "Extended Single Scythe Wristblade"
+      ],
+      "declared_work": "Predators 2010",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "super_cleaver",
+      "hive_name": "Super Scythe Arm Cleaver",
+      "tcg_source_id": "item.yautja.super_cleaver",
+      "tcg_names": [
+        "Super Scythe Arm Cleaver"
+      ],
+      "declared_work": "Predator Concrete Jungle",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "tri_maul",
+      "hive_name": "Tri-Blade Maul",
+      "tcg_source_id": "item.yautja.tri_maul",
+      "tcg_names": [
+        "Tri-Blade Maul"
+      ],
+      "declared_work": "Concrete Jungle / AVP Capcom 1994",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-concrete-maul"
+      ],
+      "status": "shared_local_key_candidate",
+      "decision": "model_identity_review",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "broadsword",
+      "hive_name": "Ceremonial Yautja Broadsword",
+      "tcg_source_id": "item.yautja.broadsword",
+      "tcg_names": [
+        "Ceremonial Yautja Broadsword"
+      ],
+      "declared_work": "AVP Extinction",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "daggers",
+      "hive_name": "Ceremonial Yautja Daggers",
+      "tcg_source_id": "item.yautja.daggers",
+      "tcg_names": [
+        "Ceremonial Yautja Daggers"
+      ],
+      "declared_work": "Predator 2 / AVP",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "plasma_pistol",
+      "hive_name": "Handheld Plasma Pistol",
+      "tcg_source_id": "item.yautja.plasma_pistol",
+      "tcg_names": [
+        "Handheld Plasma Pistol"
+      ],
+      "declared_work": "AVP Requiem",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-avp2-plasma-pistol",
+        "yautja-game-classic-plasma-pistol"
+      ],
+      "status": "shared_local_key_candidate",
+      "decision": "multiple_work_variants_review",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "gatling_plasma",
+      "hive_name": "Gatling Plasma Heavy Cannon",
+      "tcg_source_id": "item.yautja.gatling_plasma",
+      "tcg_names": [
+        "Gatling Plasma Heavy Cannon"
+      ],
+      "declared_work": "Predators 2010",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "burner_rifle",
+      "hive_name": "Burner Plasma Rifle",
+      "tcg_source_id": "item.yautja.burner_rifle",
+      "tcg_names": [
+        "Burner Plasma Rifle"
+      ],
+      "declared_work": "AVP Extinction",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "plasma_turret",
+      "hive_name": "Plasma Deployable Sentry Turret",
+      "tcg_source_id": "item.yautja.plasma_turret",
+      "tcg_names": [
+        "Plasma Deployable Sentry Turret"
+      ],
+      "declared_work": "AVP Extinction",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "plasma_mines",
+      "hive_name": "Proximity Plasma Trip-Mines",
+      "tcg_source_id": "item.yautja.plasma_mines",
+      "tcg_names": [
+        "Proximity Plasma Trip-Mines"
+      ],
+      "declared_work": "AVP 2010",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-concrete-plasma-mine"
+      ],
+      "status": "shared_local_key_candidate",
+      "decision": "model_identity_review",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "emp_mine",
+      "hive_name": "Sonic EMP Disruption Mine",
+      "tcg_source_id": "item.yautja.emp_mine",
+      "tcg_names": [
+        "Sonic EMP Disruption Mine"
+      ],
+      "declared_work": "The Predator 2018",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-human-weapon-emp-mine"
+      ],
+      "status": "shared_local_key_candidate",
+      "decision": "faction_conflict_do_not_merge",
+      "merge_authorized": false
+    },
+    {
+      "hive_id": "audio_lure",
+      "hive_name": "Audio Lure & Voice Mimicry Module",
+      "tcg_source_id": "item.yautja.audio_lure",
+      "tcg_names": [
+        "Audio Lure & Voice Mimicry Module"
+      ],
+      "declared_work": "Predator 1987",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "shared_local_key_candidate",
+      "decision": "new_entity_candidate_pending_source",
+      "merge_authorized": false
+    }
+  ]
+}
