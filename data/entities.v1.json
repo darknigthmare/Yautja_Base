@@ -1193,11 +1193,21 @@
         "work-film-the-predator-2018"
       ],
       "source_ids": [
-        "src-film-p18-wiki"
+        "src-film-p18-wiki",
+        "src-project-long-companions-v56"
       ],
       "verification": "partial",
       "summary": "Deux créatures canines accompagnent la poursuite.",
-      "traits": [],
+      "traits": [
+        {
+          "label": "Adaptation La Longue Chasse — compagnon V56",
+          "value": "Le catalogue local référence Chien yautja — The Predator (2018) sous l’identifiant user-preddog-2018. Cette adaptation ne certifie pas la morphologie du film.",
+          "source_ids": [
+            "src-project-long-companions-v56"
+          ],
+          "verification": "verified"
+        }
+      ],
       "visual_notes": [],
       "notes": "Espèce, parenté avec les autres chiens de la franchise et taxonomie non établies.",
       "visual_fidelity_verified": false
