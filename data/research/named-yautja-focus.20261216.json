@@ -1,0 +1,983 @@
+{
+  "policy": "Curated starting index, not exhaustive; cinema designations and game classes are not necessarily personal names. PHG profiles and cross-work aliases are not automatically separate individuals.",
+  "groups": {
+    "cinema": [
+      {
+        "id": "yautja-film-berserker",
+        "name": "Berserker Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-predators-2010"
+        ]
+      },
+      {
+        "id": "yautja-film-celtic",
+        "name": "Celtic",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-avp-2004"
+        ]
+      },
+      {
+        "id": "yautja-film-chopper",
+        "name": "Chopper",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-avp-2004"
+        ]
+      },
+      {
+        "id": "yautja-film-city-hunter",
+        "name": "City Hunter",
+        "aliases": [
+          "Predator 2 Hunter"
+        ],
+        "verification": "verified",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-film-classic",
+        "name": "Classic Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-predators-2010"
+        ]
+      },
+      {
+        "id": "yautja-film-dek",
+        "name": "Dek",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-film-badlands-2025"
+        ]
+      },
+      {
+        "id": "yautja-film-elder",
+        "name": "Elder / Grayback",
+        "aliases": [
+          "Grayback",
+          "Elder Predator"
+        ],
+        "verification": "verified",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-film-elder-avp",
+        "name": "Elder d’AVP",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-avp-2004"
+        ]
+      },
+      {
+        "id": "yautja-film-falconer",
+        "name": "Falconer Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-predators-2010"
+        ]
+      },
+      {
+        "id": "yautja-film-feral",
+        "name": "Feral Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-prey-2022"
+        ]
+      },
+      {
+        "id": "yautja-film-fugitive",
+        "name": "Fugitive Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-the-predator-2018"
+        ]
+      },
+      {
+        "id": "yautja-film-grendel-king",
+        "name": "Grendel King",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-killer-of-killers-2025"
+        ]
+      },
+      {
+        "id": "yautja-film-jungle-hunter",
+        "name": "Jungle Hunter",
+        "aliases": [
+          "Predator (1987)"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-predator-1987"
+        ]
+      },
+      {
+        "id": "yautja-film-killer-pilot",
+        "name": "Chasseur du segment aérien",
+        "aliases": [
+          "Pilot Predator"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-killer-of-killers-2025"
+        ]
+      },
+      {
+        "id": "yautja-film-killer-samurai",
+        "name": "Chasseur du segment japonais",
+        "aliases": [
+          "Ninja Predator"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-killer-of-killers-2025"
+        ]
+      },
+      {
+        "id": "yautja-film-killer-viking",
+        "name": "Chasseur du segment viking",
+        "aliases": [
+          "Grendel"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-killer-of-killers-2025"
+        ]
+      },
+      {
+        "id": "yautja-film-kwei",
+        "name": "Kwei",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-badlands-2025"
+        ]
+      },
+      {
+        "id": "yautja-film-scar",
+        "name": "Scar",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-avp-2004"
+        ]
+      },
+      {
+        "id": "yautja-film-tracker",
+        "name": "Tracker Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-predators-2010"
+        ]
+      },
+      {
+        "id": "yautja-film-upgrade",
+        "name": "Upgrade Predator",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-the-predator-2018"
+        ]
+      },
+      {
+        "id": "yautja-film-wolf",
+        "name": "Wolf",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-film-avpr-2007"
+        ]
+      }
+    ],
+    "games": [
+      {
+        "id": "yautja-game-2010-dark",
+        "name": "Dark — AvP 2010",
+        "aliases": [
+          "Dark Predator"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp2010"
+        ]
+      },
+      {
+        "id": "yautja-game-2010-lord",
+        "name": "Lord — AvP 2010",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp2010"
+        ]
+      },
+      {
+        "id": "yautja-game-2010-spartan",
+        "name": "Spartan — AvP 2010",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp2010"
+        ]
+      },
+      {
+        "id": "yautja-game-avp2-prince",
+        "name": "Prince — AvP2",
+        "aliases": [
+          "The Prince"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp2-2001"
+        ]
+      },
+      {
+        "id": "yautja-game-capcom-hunter",
+        "name": "Predator Hunter — Capcom arcade",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp-capcom-1994"
+        ]
+      },
+      {
+        "id": "yautja-game-capcom-mad-predator",
+        "name": "Mad Predator — Capcom arcade",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp-capcom-1994"
+        ]
+      },
+      {
+        "id": "yautja-game-capcom-warrior",
+        "name": "Predator Warrior — Capcom arcade",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp-capcom-1994"
+        ]
+      },
+      {
+        "id": "yautja-game-concrete-long-spear",
+        "name": "Long Spear — Concrete Jungle",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-concrete-jungle"
+        ]
+      },
+      {
+        "id": "yautja-game-concrete-scarface",
+        "name": "Scarface — Concrete Jungle",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-concrete-jungle"
+        ]
+      },
+      {
+        "id": "yautja-game-concrete-stone-heart",
+        "name": "Stone Heart — Concrete Jungle",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-concrete-jungle"
+        ]
+      },
+      {
+        "id": "yautja-game-concrete-swift-knife",
+        "name": "Swift Knife — Concrete Jungle",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-concrete-jungle"
+        ]
+      },
+      {
+        "id": "yautja-game-primal-ancient",
+        "name": "Ancient Predator — Primal Hunt",
+        "aliases": [
+          "Ancient Predator (LV-1201)"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-game-avp2-primal-hunt"
+        ]
+      }
+    ],
+    "print": [
+      {
+        "id": "yautja-print-ahab",
+        "name": "Ahab",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-predator-fire",
+          "work-print-neca-ahab"
+        ]
+      },
+      {
+        "id": "yautja-print-arch",
+        "name": "Arch",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-planet-apes"
+        ]
+      },
+      {
+        "id": "yautja-print-bad-blood",
+        "name": "Bad Blood — individu de la BD",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-bad-blood",
+          "work-print-neca-bad-blood"
+        ]
+      },
+      {
+        "id": "yautja-print-big-mama",
+        "name": "Big Mama",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-deadliest"
+        ]
+      },
+      {
+        "id": "yautja-print-broken-tusk",
+        "name": "Broken Tusk",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-avp-original"
+        ]
+      },
+      {
+        "id": "yautja-print-dachande",
+        "name": "Dachande / Yeyinde",
+        "aliases": [
+          "Broken Tusk"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-prey-novel"
+        ]
+      },
+      {
+        "id": "yautja-print-enforcer",
+        "name": "Enforcer — individu de Bad Blood",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-bad-blood",
+          "work-print-neca-bad-blood"
+        ]
+      },
+      {
+        "id": "yautja-print-golden-angel",
+        "name": "Golden Angel / Elder de Predator: 1718",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-1718",
+          "work-print-neca-golden"
+        ]
+      },
+      {
+        "id": "yautja-print-hashori",
+        "name": "Hashori",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-incursion",
+          "work-print-invasion",
+          "work-print-armageddon"
+        ]
+      },
+      {
+        "id": "yautja-print-hornhead",
+        "name": "Hornhead",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-predator-life",
+          "work-print-neca18"
+        ]
+      },
+      {
+        "id": "yautja-print-shesh-kuk",
+        "name": "Shesh-Kuk",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-forever-midnight"
+        ]
+      },
+      {
+        "id": "yautja-print-shorty-hunters-planet",
+        "name": "Lar’nix’va / Shorty — version Hunter’s Planet",
+        "aliases": [
+          "Lar'nix'va",
+          "Shorty"
+        ],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-hunters-planet"
+        ]
+      },
+      {
+        "id": "yautja-print-shorty-war",
+        "name": "Shorty — version War",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-war-comic",
+          "work-print-war-novel"
+        ]
+      },
+      {
+        "id": "yautja-print-skinner",
+        "name": "Skinner",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-spider-man"
+        ]
+      },
+      {
+        "id": "yautja-print-smiley",
+        "name": "Smiley",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-civilized-beasts"
+        ]
+      },
+      {
+        "id": "yautja-print-super-last",
+        "name": "Super Predator — The Last Hunt",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-theta-last"
+        ]
+      },
+      {
+        "id": "yautja-print-tichinde",
+        "name": "Tichinde",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-prey-novel"
+        ]
+      },
+      {
+        "id": "yautja-print-top-knot",
+        "name": "Top-Knot",
+        "aliases": [],
+        "verification": "partial",
+        "work_ids": [
+          "work-print-avp-original",
+          "work-print-war-comic"
+        ]
+      },
+      {
+        "id": "yautja-print-candidate-djinn",
+        "name": "Djinn",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-print-hunters",
+          "work-print-hunters2"
+        ]
+      },
+      {
+        "id": "yautja-print-candidate-wakanda-prince",
+        "name": "Prince yautja (Wakanda)",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-print-black-panther"
+        ]
+      },
+      {
+        "id": "yautja-print-marvel-king",
+        "name": "Predator King — crossover Marvel",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-marvel-kills"
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "id": "yautja-print-cracked-tusk",
+        "name": "Cracked Tusk Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca13"
+        ]
+      },
+      {
+        "id": "yautja-print-ghost",
+        "name": "Ghost Predator — Kenner/NECA",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca16"
+        ]
+      },
+      {
+        "id": "yautja-print-hive-wars",
+        "name": "Hive Wars Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca10"
+        ]
+      },
+      {
+        "id": "yautja-print-lasershot",
+        "name": "Lasershot Clan Leader",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca-lasershot"
+        ]
+      },
+      {
+        "id": "yautja-print-lava-planet",
+        "name": "Lava Planet Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca10"
+        ]
+      },
+      {
+        "id": "yautja-print-nightstorm",
+        "name": "Nightstorm Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca10"
+        ]
+      },
+      {
+        "id": "yautja-print-renegade",
+        "name": "Renegade Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca13"
+        ]
+      },
+      {
+        "id": "yautja-print-scavage",
+        "name": "Scavage Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca13"
+        ]
+      },
+      {
+        "id": "yautja-print-spiked-tail",
+        "name": "Spiked Tail Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca16"
+        ]
+      },
+      {
+        "id": "yautja-print-stalker",
+        "name": "Stalker Predator — Kenner/NECA",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca16"
+        ]
+      },
+      {
+        "id": "yautja-print-viper",
+        "name": "Viper Predator",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-print-neca-viper"
+        ]
+      }
+    ],
+    "lost": [
+      {
+        "id": "yautja-reference-lost-tribe-boar",
+        "name": "Boar — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-shaman",
+        "name": "Shaman — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-snake",
+        "name": "Snake — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-guardian",
+        "name": "Guardian — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-stalker",
+        "name": "Stalker — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-warrior",
+        "name": "Warrior — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-armored",
+        "name": "Armored Lost — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      },
+      {
+        "id": "yautja-reference-lost-tribe-scout",
+        "name": "Scout — Lost Tribe",
+        "aliases": [],
+        "verification": "to_verify",
+        "work_ids": [
+          "work-film-predator-2-1990"
+        ]
+      }
+    ],
+    "phg": [
+      {
+        "id": "yautja-game-phg-class-alpha",
+        "name": "Alpha Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-amazon",
+        "name": "Amazon Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-anubis",
+        "name": "Anubis Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-bionic",
+        "name": "Bionic Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-captured",
+        "name": "Captured Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-celtic",
+        "name": "Celtic Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-chopper",
+        "name": "Chopper Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-city-hunter-97",
+        "name": "City Hunter 97 — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-cleopatra",
+        "name": "Cleopatra Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-elder",
+        "name": "Elder Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-emissary",
+        "name": "Emissary Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-exalted",
+        "name": "Exalted Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-exiled",
+        "name": "Exiled Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-falconer",
+        "name": "Falconer Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-father",
+        "name": "Father Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-feral",
+        "name": "Feral Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-gladiator",
+        "name": "Gladiator Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-jotun",
+        "name": "Jotun Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-jungle-hunter-87",
+        "name": "Jungle Hunter 87 — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-mr-black",
+        "name": "Mr. Black Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-oni",
+        "name": "Oni Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-pirate",
+        "name": "Pirate Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-samurai",
+        "name": "Samurai Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-scar",
+        "name": "Scar Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-valkyrie",
+        "name": "Valkyrie Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-viking",
+        "name": "Viking Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-witch",
+        "name": "Witch Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-class-wolf",
+        "name": "Wolf Predator — PHG",
+        "aliases": [],
+        "verification": "verified",
+        "work_ids": [
+          "work-game-phg"
+        ]
+      }
+    ]
+  },
+  "identity_review": [
+    {
+      "ids": [
+        "yautja-print-broken-tusk",
+        "yautja-print-dachande"
+      ],
+      "reason": "Alias / adaptation candidate"
+    },
+    {
+      "ids": [
+        "yautja-film-elder",
+        "yautja-print-golden-angel"
+      ],
+      "reason": "Cross-work identity candidate"
+    },
+    {
+      "ids": [
+        "yautja-film-berserker",
+        "yautja-game-phg-class-mr-black"
+      ],
+      "reason": "Film and game adaptation candidate"
+    }
+  ]
+}
