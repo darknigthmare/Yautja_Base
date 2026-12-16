@@ -1,0 +1,267 @@
+{
+  "source": {
+    "repository": "darknigthmare/Yautja-hive-warriors",
+    "commit": "3a6bcb077b4593002f04d9d6307bddbd06f0cd00",
+    "path": "js/data/AscensionWorlds.js",
+    "blob_sha": "9a7c9fa111c22e248e80c21aca1cf34105a16cf7"
+  },
+  "policy": "World provenance unresolved; fauna explicitly identified as project creations except Bible-linked prey. Derived herd and leader keys are not runtime IDs. No gameplay stats imported.",
+  "records": [
+    {
+      "local_id": "vara_kesh",
+      "name": "VARA-KESH",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "vara_kesh:herd",
+          "name": "Coureur de lianes",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "vara_kesh:leader",
+          "name": "Mâle dominant",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "vara_kesh_reaper",
+          "name": "Faucheur de Vara-Kesh",
+          "bible_id": "FAU-21",
+          "origin": null
+        }
+      ],
+      "reward": {
+        "ability": "netgun",
+        "label": "Lance-filet"
+      }
+    },
+    {
+      "local_id": "eshra",
+      "name": "ESHRA",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "eshra:herd",
+          "name": "Rampeur de vase",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "eshra:leader",
+          "name": "Matrone de vase",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "eshra_hydra",
+          "name": "Hydre d’Eshra",
+          "bible_id": null,
+          "origin": "project_original"
+        }
+      ],
+      "reward": {
+        "ability": "bear_trap",
+        "label": "Piège à mâchoires"
+      }
+    },
+    {
+      "local_id": "kharuun",
+      "name": "KHARUUN",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "kharuun:herd",
+          "name": "Coureur des canyons",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "kharuun:leader",
+          "name": "Fouisseur géant",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "kharuun_sand_maw",
+          "name": "Gueule des sables",
+          "bible_id": null,
+          "origin": "project_original"
+        }
+      ],
+      "reward": {
+        "ability": "voice_lure",
+        "label": "Leurre sonore"
+      }
+    },
+    {
+      "local_id": "terek_va",
+      "name": "TEREK-VA",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "terek_va:herd",
+          "name": "Nuée des puits",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "terek_va:leader",
+          "name": "Nœud de nuée",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "terek_va_hive_mind",
+          "name": "Esprit de ruche des profondeurs",
+          "bible_id": null,
+          "origin": "project_original"
+        }
+      ],
+      "reward": {
+        "ability": "tripwire_mine",
+        "label": "Mines"
+      }
+    },
+    {
+      "local_id": "nereth",
+      "name": "NERETH",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "nereth:herd",
+          "name": "Rôdeur blanc",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "nereth:leader",
+          "name": "Femelle alpha",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "nereth_jaw",
+          "name": "Mâchoire de Nereth",
+          "bible_id": "FAU-22",
+          "origin": null
+        }
+      ],
+      "reward": {
+        "ability": "smart_disc",
+        "label": "Disque"
+      }
+    },
+    {
+      "local_id": "oshara",
+      "name": "OSHARA",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "oshara:herd",
+          "name": "Pince de récif",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "oshara:leader",
+          "name": "Vieux mâle cuirassé",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "oshara_swimmer",
+          "name": "Nageur d’Oshara",
+          "bible_id": "FAU-23",
+          "origin": null
+        }
+      ],
+      "reward": {
+        "ability": "flechettes",
+        "label": "Fléchettes"
+      }
+    },
+    {
+      "local_id": "rukh_tal",
+      "name": "RUKH TAL",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "rukh_tal:herd",
+          "name": "Lézard de cendre",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "rukh_tal:leader",
+          "name": "Lézard cuirassé",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "rukh_tal_spur",
+          "name": "Éperon de Rukh Tal",
+          "bible_id": "FAU-24",
+          "origin": null
+        }
+      ],
+      "reward": {
+        "ability": "cloak",
+        "label": "Camouflage"
+      }
+    },
+    {
+      "local_id": "dharos",
+      "name": "DHAROS",
+      "origin": null,
+      "fauna": [
+        {
+          "role": "herd",
+          "local_id": "dharos:herd",
+          "name": "Charognard des rues",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "leader",
+          "local_id": "dharos:leader",
+          "name": "Sentinelle",
+          "bible_id": null,
+          "origin": "project_original"
+        },
+        {
+          "role": "prey",
+          "local_id": "dharos_watcher",
+          "name": "Guetteur de Dharos",
+          "bible_id": "FAU-26",
+          "origin": null
+        }
+      ],
+      "reward": {
+        "ability": "shuriken",
+        "label": "Shuriken"
+      }
+    }
+  ]
+}
