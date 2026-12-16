@@ -1,0 +1,590 @@
+{
+  "policy": "No automatic merge; preserve exact source colors. Thresholds based on rounded Delta E76 from channel crosswalk.",
+  "records": [
+    {
+      "apex_id": "dread_obsidienne",
+      "domain": "dread",
+      "rgb": "#0A0B0D",
+      "best": {
+        "channel": "dreads",
+        "role": "secondary",
+        "rgb": "#0C0A09",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-roots",
+        "deltaE76": 1.566
+      },
+      "decision": "priority_material_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_charbon",
+      "domain": "dread",
+      "rgb": "#252422",
+      "best": {
+        "channel": "dreads",
+        "role": "primary",
+        "rgb": "#25211E",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-roots",
+        "deltaE76": 2.084
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_terre",
+      "domain": "dread",
+      "rgb": "#3A271D",
+      "best": {
+        "channel": "dreads",
+        "role": "primary",
+        "rgb": "#28231F",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-opposite",
+        "deltaE76": 9.541
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_acajou",
+      "domain": "dread",
+      "rgb": "#542C24",
+      "best": {
+        "channel": "dreads",
+        "role": "primary",
+        "rgb": "#28231F",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-opposite",
+        "deltaE76": 20.732
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_cendre",
+      "domain": "dread",
+      "rgb": "#78736C",
+      "best": {
+        "channel": "dreads",
+        "role": "accent",
+        "rgb": "#AF9F91",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-roots",
+        "deltaE76": 18.683
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_ivoire",
+      "domain": "dread",
+      "rgb": "#B4AA91",
+      "best": {
+        "channel": "dreads",
+        "role": "accent",
+        "rgb": "#AF9F91",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-roots",
+        "deltaE76": 7.104
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_mousse",
+      "domain": "dread",
+      "rgb": "#25382F",
+      "best": {
+        "channel": "dreads",
+        "role": "primary",
+        "rgb": "#28231F",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-opposite",
+        "deltaE76": 13.78
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_sang_seche",
+      "domain": "dread",
+      "rgb": "#4C1719",
+      "best": {
+        "channel": "dreads",
+        "role": "primary",
+        "rgb": "#26201E",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-equipment-study",
+        "deltaE76": 25.063
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "dread_wolf_noir_gris",
+      "domain": "dread",
+      "rgb": "#343638",
+      "best": {
+        "channel": "dreads",
+        "role": "primary",
+        "rgb": "#28231F",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-dreads-opposite",
+        "deltaE76": 9.971
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_olive_classique",
+      "domain": "skin",
+      "rgb": "#5C6042",
+      "best": {
+        "channel": "skin",
+        "role": "primary",
+        "rgb": "#615B42",
+        "palette": "user-ref13-silhouette-d",
+        "sample": "part-ref13-silhouette-d-torso",
+        "deltaE76": 5.435
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_sable_feral",
+      "domain": "skin",
+      "rgb": "#8B8061",
+      "best": {
+        "channel": "skin",
+        "role": "primary",
+        "rgb": "#837D5E",
+        "palette": "user-ref01-comic-blue-dreads",
+        "sample": "part-ref01-comic-blue-dreads-forearm-front",
+        "deltaE76": 2.706
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_jade_sombre",
+      "domain": "skin",
+      "rgb": "#394D3C",
+      "best": {
+        "channel": "skin",
+        "role": "secondary",
+        "rgb": "#2B4128",
+        "palette": "user-series03-jade-skull-hunter",
+        "sample": "part-series03-jade-skull-hunter-thigh-back",
+        "deltaE76": 7.951
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_bronze",
+      "domain": "skin",
+      "rgb": "#76583C",
+      "best": {
+        "channel": "skin",
+        "role": "primary",
+        "rgb": "#78593D",
+        "palette": "user-series03-spiked-skull-bust",
+        "sample": "part-series03-spiked-skull-bust-foot-back",
+        "deltaE76": 0.683
+      },
+      "decision": "priority_material_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_cendre",
+      "domain": "skin",
+      "rgb": "#565B57",
+      "best": {
+        "channel": "skin",
+        "role": "primary",
+        "rgb": "#56544E",
+        "palette": "user-series02-prey-cloaked",
+        "sample": "part-series02-prey-cloaked-foot-back",
+        "deltaE76": 4.027
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_marais",
+      "domain": "skin",
+      "rgb": "#4C5235",
+      "best": {
+        "channel": "skin",
+        "role": "primary",
+        "rgb": "#404629",
+        "palette": "user-series03-dino-tomic-green",
+        "sample": "part-series03-dino-tomic-green-torso",
+        "deltaE76": 5.18
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_ocre",
+      "domain": "skin",
+      "rgb": "#8A6841",
+      "best": {
+        "channel": "skin",
+        "role": "primary",
+        "rgb": "#8B6844",
+        "palette": "user-series02-gold-skull",
+        "sample": "part-series02-gold-skull-forearm-front",
+        "deltaE76": 1.663
+      },
+      "decision": "priority_material_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_nuit",
+      "domain": "skin",
+      "rgb": "#303B42",
+      "best": {
+        "channel": "skin",
+        "role": "secondary",
+        "rgb": "#383A3E",
+        "palette": "user-series02-blue-horns",
+        "sample": "part-series02-blue-horns-forearm-back",
+        "deltaE76": 4.114
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "skin_wolf_scarred",
+      "domain": "skin",
+      "rgb": "#536258",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#656967",
+        "palette": "user-ref16-phantom",
+        "sample": "part-ref16-phantom-foot-front",
+        "deltaE76": 7.863
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_gunmetal",
+      "domain": "armor",
+      "rgb": "#55595A",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#545455",
+        "palette": "user-series02-pale-carapace",
+        "sample": "part-series02-pale-carapace-shoulder-back",
+        "deltaE76": 2.419
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_bronze_ancien",
+      "domain": "armor",
+      "rgb": "#735D3B",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#755A38",
+        "palette": "user-series02-bone-blue",
+        "sample": "part-series02-bone-blue-greave-back",
+        "deltaE76": 2.659
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_obsidienne",
+      "domain": "armor",
+      "rgb": "#202426",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#212226",
+        "palette": "user-ref14-blue-black-ornate",
+        "sample": "part-ref14-blue-black-ornate-shoulder-front",
+        "deltaE76": 2.146
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_os",
+      "domain": "armor",
+      "rgb": "#B5A989",
+      "best": {
+        "channel": "armor",
+        "role": "accent",
+        "rgb": "#C1AF8F",
+        "palette": "user-series03-green-chitin-warrior-equipment",
+        "sample": "part-series03-green-chitin-warrior-equipment-greave-front",
+        "deltaE76": 3.644
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_cuivre",
+      "domain": "armor",
+      "rgb": "#735044",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#754F44",
+        "palette": "user-series02-biomech-rider",
+        "sample": "part-series02-biomech-rider-shoulder-front",
+        "deltaE76": 1.485
+      },
+      "decision": "priority_material_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_jungle",
+      "domain": "armor",
+      "rgb": "#3F4B38",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#53503C",
+        "palette": "user-series03-green-axe-warrior",
+        "sample": "part-series03-green-axe-warrior-shoulder-back",
+        "deltaE76": 7.728
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_sable",
+      "domain": "armor",
+      "rgb": "#89785E",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#8F7762",
+        "palette": "user-ref02-heavy-twin-cannon",
+        "sample": "part-ref02-heavy-twin-cannon-shoulder-front",
+        "deltaE76": 4.04
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_sang",
+      "domain": "armor",
+      "rgb": "#641F24",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#6A282A",
+        "palette": "user-series02-black-red-blade",
+        "sample": "part-series02-black-red-blade-shoulder-back",
+        "deltaE76": 3.422
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_arctique",
+      "domain": "armor",
+      "rgb": "#89979B",
+      "best": {
+        "channel": "armor",
+        "role": "accent",
+        "rgb": "#919BA3",
+        "palette": "user-series02-blue-horns",
+        "sample": "part-series02-blue-horns-gauntlet-front",
+        "deltaE76": 3.359
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_royal",
+      "domain": "armor",
+      "rgb": "#493C5F",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#3B4960",
+        "palette": "user-ref18-gold-blue-skull-belt",
+        "sample": "part-ref18-gold-blue-skull-belt-foot-armor-back",
+        "deltaE76": 13.696
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_industriel",
+      "domain": "armor",
+      "rgb": "#687079",
+      "best": {
+        "channel": "armor",
+        "role": "primary",
+        "rgb": "#6B7279",
+        "palette": "user-series02-blue-horns",
+        "sample": "part-series02-blue-horns-shoulder-front",
+        "deltaE76": 1.488
+      },
+      "decision": "priority_material_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_xeno",
+      "domain": "armor",
+      "rgb": "#252C2D",
+      "best": {
+        "channel": "armor",
+        "role": "secondary",
+        "rgb": "#262A27",
+        "palette": "user-ref16-phantom",
+        "sample": "part-ref16-phantom-knee-front",
+        "deltaE76": 3.146
+      },
+      "decision": "retain_close_variant",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "armor_cleaner_acid",
+      "domain": "armor",
+      "rgb": "#66716A",
+      "best": {
+        "channel": "armor",
+        "role": "accent",
+        "rgb": "#726F69",
+        "palette": "user-ref07-blue-dreads-polearm",
+        "sample": "part-ref07-blue-dreads-polearm-greave-back",
+        "deltaE76": 5.77
+      },
+      "decision": "retain_distinct",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_plasma",
+      "domain": "accent",
+      "rgb": "#46D9FF",
+      "best": {
+        "channel": "armor",
+        "role": "accent",
+        "rgb": "#97ABBF",
+        "palette": "user-ref18-gold-blue-skull-belt",
+        "sample": "part-ref18-gold-blue-skull-belt-greave-back",
+        "deltaE76": 31.695
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_laser",
+      "domain": "accent",
+      "rgb": "#FF2B31",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#B71426",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-head-mark",
+        "deltaE76": 26.648
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_honneur",
+      "domain": "accent",
+      "rgb": "#D4A94D",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#DAB464",
+        "palette": "user-ref18-gold-blue-skull-belt",
+        "sample": "part-ref18-gold-blue-skull-belt-shin-back",
+        "deltaE76": 7.796
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_acide",
+      "domain": "accent",
+      "rgb": "#8EE34A",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#AAB649",
+        "palette": "user-series03-dino-tomic-green",
+        "sample": "part-series03-dino-tomic-green-pelvis",
+        "deltaE76": 34.855
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_cyan",
+      "domain": "accent",
+      "rgb": "#3FF4E2",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#B1D6B1",
+        "palette": "user-series03-jade-skull-hunter",
+        "sample": "part-series03-jade-skull-hunter-thigh-front",
+        "deltaE76": 34.679
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_ambre",
+      "domain": "accent",
+      "rgb": "#FF9D42",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#F3B061",
+        "palette": "user-spiderman-skinner",
+        "sample": "part-spiderman-skinner-forearm-front",
+        "deltaE76": 17.555
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_ivoire",
+      "domain": "accent",
+      "rgb": "#E3D8BB",
+      "best": {
+        "channel": "armor",
+        "role": "accent",
+        "rgb": "#E0D8BA",
+        "palette": "user-observations-spiked-tail",
+        "sample": "part-observations-spiked-tail-gauntlet-back",
+        "deltaE76": 1.275
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    },
+    {
+      "apex_id": "accent_neant",
+      "domain": "accent",
+      "rgb": "#17191D",
+      "best": {
+        "channel": "skin",
+        "role": "accent",
+        "rgb": "#342E2B",
+        "palette": "user-series03-grey-red-chain",
+        "sample": "part-series03-grey-red-chain-pelvis",
+        "deltaE76": 12.485
+      },
+      "decision": "manual_emissive_review",
+      "merge_authorized": false
+    }
+  ]
+}
