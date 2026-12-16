@@ -1,0 +1,121 @@
+{
+  "policy": "Documentary candidates only; wrecks, deployment systems and convoys require granularity review. No runtime binding.",
+  "records": [
+    {
+      "local_id": "vehicle_jungle_dropcraft",
+      "name": "Appareil d’insertion de la jungle",
+      "candidates": [
+        "yautja-film-drop-pod-1987"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_city_clan_ship",
+      "name": "Vaisseau du clan de Los Angeles",
+      "candidates": [
+        "yautja-film-ship-p2"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_game_preserve_ship",
+      "name": "Transport de la planète-réserve",
+      "candidates": [
+        "yautja-film-reference-vehicle-game-preserve-ship"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_preserve_parachute_drop",
+      "name": "Système de largage parachuté",
+      "candidates": [],
+      "status": "equipment_or_gameplay_review"
+    },
+    {
+      "local_id": "vehicle_feral_scout",
+      "name": "Éclaireur du Feral",
+      "candidates": [
+        "yautja-film-reference-vehicle-feral-scout"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_avp_clan_ship",
+      "name": "Vaisseau du rite antarctique",
+      "candidates": [
+        "yautja-film-reference-vehicle-avp-clan-ship"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_wolf_cleaner_ship",
+      "name": "Appareil du nettoyeur Wolf",
+      "candidates": [
+        "yautja-film-reference-vehicle-wolf-cleaner-ship"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_badlands_clan_craft",
+      "name": "Appareil du clan de Dek",
+      "candidates": [
+        "yautja-film-reference-vehicle-badlands-clan-craft"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_apex_trophy_barge",
+      "name": "Barge aux trophées Apex",
+      "candidates": [
+        "yautja-project-apex-vehicle-apex-trophy-barge"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_fugitive_escape_craft",
+      "name": "Appareil du Fugitive",
+      "candidates": [
+        "yautja-film-reference-vehicle-fugitive-escape-craft"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_apex_scout_shuttle",
+      "name": "Navette éclaireuse Apex",
+      "candidates": [
+        "yautja-project-apex-vehicle-apex-scout-shuttle"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_apex_clan_interceptor",
+      "name": "Intercepteur de clan Apex",
+      "candidates": [
+        "yautja-project-apex-vehicle-apex-clan-interceptor"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_apex_cleaner_shuttle",
+      "name": "Navette de confinement Apex",
+      "candidates": [
+        "yautja-project-apex-vehicle-apex-cleaner-shuttle"
+      ],
+      "status": "documentary_candidate"
+    },
+    {
+      "local_id": "vehicle_avpr_scout_wreck",
+      "name": "Éclaireur Yautja écrasé",
+      "candidates": [
+        "yautja-film-reference-vehicle-avpr-scout-wreck"
+      ],
+      "status": "wreck_state_review"
+    },
+    {
+      "local_id": "vehicle_gunnison_guard_convoy",
+      "name": "Convoi de la Garde nationale",
+      "candidates": [],
+      "status": "human_convoy_composition_review"
+    }
+  ]
+}
