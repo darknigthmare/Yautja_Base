@@ -1,0 +1,534 @@
+{
+  "policy": "Manifest-level integrity only; hashes not independently recomputed. Identical declared hashes are dedup candidates, not deletion authorization.",
+  "duplicate_hash_groups": [
+    {
+      "sha256": "a2ef7dbda5f5214d8c2a5e6dece8e398e79fc77021418bbd0d5bd779e920a679",
+      "assets": [
+        {
+          "id": "city-wrist-computer-open",
+          "path": "/assets/produced-arsenal/city-wrist-computer-open.png"
+        },
+        {
+          "id": "city-wrist-gauntlet",
+          "path": "/assets/produced-arsenal/city-wrist-gauntlet.png"
+        }
+      ]
+    },
+    {
+      "sha256": "57b2699b70977755197d90132662793af474d56238563d9d256ba667045e61b3",
+      "assets": [
+        {
+          "id": "feral-shield-cuff-folded",
+          "path": "/assets/produced-arsenal/feral-shield-cuff-folded.png"
+        },
+        {
+          "id": "feral-wrist-shield-folded",
+          "path": "/assets/produced-arsenal/feral-wrist-shield-folded.png"
+        }
+      ]
+    },
+    {
+      "sha256": "bfe9ff5169b94405e2ed19a9c5bf68fe20cfda159028ca8183bc8defa0b81dd8",
+      "assets": [
+        {
+          "id": "feral-shield-deployed",
+          "path": "/assets/produced-arsenal/feral-shield-deployed.png"
+        },
+        {
+          "id": "feral-wrist-shield",
+          "path": "/assets/produced-arsenal/feral-wrist-shield.png"
+        }
+      ]
+    },
+    {
+      "sha256": "396bc678ca9415a6eeeb67da088d92f6b1e37aa6189f362b36d6f46b281ab275",
+      "assets": [
+        {
+          "id": "jungle-plasmacaster-support",
+          "path": "/assets/produced-arsenal/jungle-plasmacaster-support.png"
+        },
+        {
+          "id": "jungle-articulated-arm",
+          "path": "/assets/produced-arsenal/jungle-articulated-arm.png"
+        }
+      ]
+    },
+    {
+      "sha256": "3a0e9de4ff9627cef538b4a907225657f10fea0e36fe365900451704d8ad5804",
+      "assets": [
+        {
+          "id": "jungle-wrist-computer-closed-r2",
+          "path": "/assets/produced-arsenal/jungle-wrist-computer-closed-r2.png"
+        },
+        {
+          "id": "jungle-wrist-gauntlet",
+          "path": "/assets/produced-arsenal/jungle-wrist-gauntlet.png"
+        }
+      ]
+    },
+    {
+      "sha256": "0ba6d777d070b4c4a961395d1469370e700d0cbbd1f2a69728c05d1034a7238e",
+      "assets": [
+        {
+          "id": "jungle-wrist-computer-open-r2",
+          "path": "/assets/produced-arsenal/jungle-wrist-computer-open-r2.png"
+        },
+        {
+          "id": "jungle-wrist-gauntlet-open",
+          "path": "/assets/produced-arsenal/jungle-wrist-gauntlet-open.png"
+        }
+      ]
+    }
+  ],
+  "missing_visual_references": [],
+  "kit_links": [
+    {
+      "kit_id": "jungle-articulated-arm",
+      "model_id": "jungle-articulated-arm",
+      "model_found": true,
+      "visual_id": "jungle-articulated-arm",
+      "visual_found": true
+    },
+    {
+      "kit_id": "jungle-wrist-gauntlet",
+      "model_id": "jungle-wrist-gauntlet",
+      "model_found": true,
+      "visual_id": "jungle-wrist-gauntlet",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-wrist-gauntlet",
+      "model_id": "city-wrist-gauntlet",
+      "model_found": true,
+      "visual_id": "city-wrist-gauntlet",
+      "visual_found": true
+    },
+    {
+      "kit_id": "feral-wrist-shield",
+      "model_id": "feral-wrist-shield",
+      "model_found": true,
+      "visual_id": "feral-wrist-shield",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-wrist-blades",
+      "model_id": "city-wrist-blades",
+      "model_found": true,
+      "visual_id": "city-wrist-blades",
+      "visual_found": true
+    },
+    {
+      "kit_id": "lasershot-cyber-claw",
+      "model_id": "lasershot-cyber-claw",
+      "model_found": true,
+      "visual_id": "lasershot-cyber-claw",
+      "visual_found": true
+    },
+    {
+      "kit_id": "anubis-eye-of-ra-phg",
+      "model_id": "anubis-eye-of-ra-phg",
+      "model_found": true,
+      "visual_id": "anubis-eye-of-ra-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "exalted-dual-swords-phg",
+      "model_id": "exalted-dual-swords-phg",
+      "model_found": true,
+      "visual_id": "exalted-dual-swords-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "father-yautja-sword-phg",
+      "model_id": "father-yautja-sword-phg",
+      "model_found": true,
+      "visual_id": "father-yautja-sword-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "gladiator-trident-phg",
+      "model_id": "gladiator-trident-phg",
+      "model_found": true,
+      "visual_id": "gladiator-trident-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "jotun-shock-gauntlet-phg",
+      "model_id": "jotun-shock-gauntlet-phg",
+      "model_found": true,
+      "visual_id": "jotun-shock-gauntlet-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "jungle-wrist-blades",
+      "model_id": "jungle-wrist-blades",
+      "model_found": true,
+      "visual_id": "jungle-wrist-blades",
+      "visual_found": true
+    },
+    {
+      "kit_id": "witch-scout-drone-phg",
+      "model_id": "witch-scout-drone-phg",
+      "model_found": true,
+      "visual_id": "witch-scout-drone-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-plasma-caster",
+      "model_id": "city-plasma-caster",
+      "model_found": true,
+      "visual_id": "city-plasma-caster",
+      "visual_found": true
+    },
+    {
+      "kit_id": "clan-leader-tentacle-neca",
+      "model_id": "clan-leader-tentacle-neca",
+      "model_found": true,
+      "visual_id": "clan-leader-tentacle-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "cleopatra-ancient-disc-phg",
+      "model_id": "cleopatra-ancient-disc-phg",
+      "model_found": true,
+      "visual_id": "cleopatra-ancient-disc-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "lasershot-assault-cannon-neca",
+      "model_id": "lasershot-assault-cannon-neca",
+      "model_found": true,
+      "visual_id": "lasershot-assault-cannon-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "war-club-phg",
+      "model_id": "war-club-phg",
+      "model_found": true,
+      "visual_id": "war-club-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-chain-whip-avpr",
+      "model_id": "wolf-chain-whip-avpr",
+      "model_found": true,
+      "visual_id": "wolf-chain-whip-avpr",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-plasma-caster-avpr",
+      "model_id": "wolf-plasma-caster-avpr",
+      "model_found": true,
+      "visual_id": "wolf-plasma-caster-avpr",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-wrist-blades-avpr",
+      "model_id": "wolf-wrist-blades-avpr",
+      "model_found": true,
+      "visual_id": "wolf-wrist-blades-avpr",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-articulated-arm",
+      "model_id": "wolf-articulated-arm",
+      "model_found": true,
+      "visual_id": "wolf-articulated-arm",
+      "visual_found": true
+    },
+    {
+      "kit_id": "smart-disc-phg",
+      "model_id": "smart-disc-phg",
+      "model_found": true,
+      "visual_id": "smart-disc-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "dek-bow-badlands",
+      "model_id": "dek-bow-badlands",
+      "model_found": true,
+      "visual_id": "dek-bow-badlands",
+      "visual_found": true
+    },
+    {
+      "kit_id": "dek-combistick-badlands",
+      "model_id": "dek-combistick-badlands",
+      "model_found": true,
+      "visual_id": "dek-combistick-badlands",
+      "visual_found": true
+    },
+    {
+      "kit_id": "dek-sword-badlands",
+      "model_id": "dek-sword-badlands",
+      "model_found": true,
+      "visual_id": "dek-sword-badlands",
+      "visual_found": true
+    },
+    {
+      "kit_id": "feral-wrist-blades",
+      "model_id": "feral-wrist-blades",
+      "model_found": true,
+      "visual_id": "feral-wrist-blades",
+      "visual_found": true
+    },
+    {
+      "kit_id": "kwei-shield-badlands",
+      "model_id": "kwei-shield-badlands",
+      "model_found": true,
+      "visual_id": "kwei-shield-badlands",
+      "visual_found": true
+    },
+    {
+      "kit_id": "samurai-katana-phg",
+      "model_id": "samurai-katana-phg",
+      "model_found": true,
+      "visual_id": "samurai-katana-phg",
+      "visual_found": true
+    },
+    {
+      "kit_id": "dek-training-wrist-blades",
+      "model_id": "dek-training-wrist-blades",
+      "model_found": true,
+      "visual_id": "dek-training-wrist-blades",
+      "visual_found": true
+    },
+    {
+      "kit_id": "lasershot-wrist-shield-neca",
+      "model_id": "lasershot-wrist-shield-neca",
+      "model_found": true,
+      "visual_id": "lasershot-wrist-shield-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-plasma-pistol-avpr",
+      "model_id": "wolf-plasma-pistol-avpr",
+      "model_found": true,
+      "visual_id": "wolf-plasma-pistol-avpr",
+      "visual_found": true
+    },
+    {
+      "kit_id": "scar-plasma-caster-avp",
+      "model_id": "scar-plasma-caster-avp",
+      "model_found": true,
+      "visual_id": "scar-plasma-caster-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "celtic-plasma-caster-avp",
+      "model_id": "celtic-plasma-caster-avp",
+      "model_found": true,
+      "visual_id": "celtic-plasma-caster-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "chopper-plasma-caster-avp",
+      "model_id": "chopper-plasma-caster-avp",
+      "model_found": true,
+      "visual_id": "chopper-plasma-caster-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "scar-wrist-blades-avp",
+      "model_id": "scar-wrist-blades-avp",
+      "model_found": true,
+      "visual_id": "scar-wrist-blades-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "celtic-wrist-blades-avp",
+      "model_id": "celtic-wrist-blades-avp",
+      "model_found": true,
+      "visual_id": "celtic-wrist-blades-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "chopper-right-gauntlet-avp",
+      "model_id": "chopper-right-gauntlet-avp",
+      "model_found": true,
+      "visual_id": "chopper-right-gauntlet-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "scar-articulated-arm-avp",
+      "model_id": "scar-articulated-arm-avp",
+      "model_found": true,
+      "visual_id": "scar-articulated-arm-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "celtic-articulated-arm-avp",
+      "model_id": "celtic-articulated-arm-avp",
+      "model_found": true,
+      "visual_id": "celtic-articulated-arm-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "chopper-articulated-arm-avp",
+      "model_id": "chopper-articulated-arm-avp",
+      "model_found": true,
+      "visual_id": "chopper-articulated-arm-avp",
+      "visual_found": true
+    },
+    {
+      "kit_id": "viper-wrist-gauntlet-right-neca",
+      "model_id": "viper-wrist-gauntlet-right-neca",
+      "model_found": true,
+      "visual_id": "viper-wrist-gauntlet-right-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "viper-wrist-gauntlet-left-neca",
+      "model_id": "viper-wrist-gauntlet-left-neca",
+      "model_found": true,
+      "visual_id": "viper-wrist-gauntlet-left-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "ahab-wrist-blades-three-neca",
+      "model_id": "ahab-wrist-blades-three-neca",
+      "model_found": true,
+      "visual_id": "ahab-wrist-blades-three-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "falconer-drone",
+      "model_id": "falconer-drone",
+      "model_found": true,
+      "visual_id": "falconer-drone",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-combistick-avpr",
+      "model_id": "wolf-combistick-avpr",
+      "model_found": true,
+      "visual_id": "wolf-combistick-avpr",
+      "visual_found": true
+    },
+    {
+      "kit_id": "wolf-shuriken-avpr",
+      "model_id": "wolf-shuriken-avpr",
+      "model_found": true,
+      "visual_id": "wolf-shuriken-avpr",
+      "visual_found": true
+    },
+    {
+      "kit_id": "armored-lost-sword-neca",
+      "model_id": "armored-lost-sword-neca",
+      "model_found": true,
+      "visual_id": "armored-lost-sword-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "scout-long-range-blaster-neca",
+      "model_id": "scout-long-range-blaster-neca",
+      "model_found": true,
+      "visual_id": "scout-long-range-blaster-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "blade-fighter-wing-gun-a-neca",
+      "model_id": "blade-fighter-wing-gun-a-neca",
+      "model_found": true,
+      "visual_id": "blade-fighter-wing-gun-a-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "renegade-battle-blade-neca",
+      "model_id": "renegade-battle-blade-neca",
+      "model_found": true,
+      "visual_id": "renegade-battle-blade-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "renegade-rifle-neca",
+      "model_id": "renegade-rifle-neca",
+      "model_found": true,
+      "visual_id": "renegade-rifle-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "golden-angel-smart-disc-neca",
+      "model_id": "golden-angel-smart-disc-neca",
+      "model_found": true,
+      "visual_id": "golden-angel-smart-disc-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "feral-combistick-collapsed",
+      "model_id": "feral-combistick",
+      "model_found": true,
+      "visual_id": "feral-combistick-collapsed",
+      "visual_found": true
+    },
+    {
+      "kit_id": "golden-angel-sword-r2",
+      "model_id": "golden-angel-sword",
+      "model_found": true,
+      "visual_id": "golden-angel-sword-r2",
+      "visual_found": true
+    },
+    {
+      "kit_id": "feral-spear-gun-neca-r2",
+      "model_id": "feral-spear-gun-neca",
+      "model_found": true,
+      "visual_id": "feral-spear-gun-neca-r2",
+      "visual_found": true
+    },
+    {
+      "kit_id": "jungle-plasmacaster-barrel",
+      "model_id": "jungle-plasmacaster",
+      "model_found": true,
+      "visual_id": "jungle-plasmacaster-barrel",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-combistick-extended",
+      "model_id": "city-combistick",
+      "model_found": true,
+      "visual_id": "city-combistick-extended",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-combistick-collapsed",
+      "model_id": "city-combistick",
+      "model_found": true,
+      "visual_id": "city-combistick-collapsed",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-smart-disc-front",
+      "model_id": "city-smart-disc",
+      "model_found": true,
+      "visual_id": "city-smart-disc-front",
+      "visual_found": true
+    },
+    {
+      "kit_id": "feral-gauntlet-neca",
+      "model_id": "feral-gauntlet-neca",
+      "model_found": true,
+      "visual_id": "feral-gauntlet-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "assassin-wrist-cannon-neca",
+      "model_id": "assassin-wrist-cannon-neca",
+      "model_found": true,
+      "visual_id": "assassin-wrist-cannon-neca",
+      "visual_found": true
+    },
+    {
+      "kit_id": "warrior-flail-neca-r2",
+      "model_id": "warrior-flail-neca",
+      "model_found": true,
+      "visual_id": "warrior-flail-neca-r2",
+      "visual_found": true
+    },
+    {
+      "kit_id": "city-neca-short-mount-study-v261",
+      "model_id": "city-neca-short-mount-study-v261",
+      "model_found": true,
+      "visual_id": "city-neca-short-mount-study-v261",
+      "visual_found": true
+    }
+  ]
+}
