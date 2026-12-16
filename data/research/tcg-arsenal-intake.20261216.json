@@ -1,0 +1,975 @@
+{
+  "status": "research_only",
+  "source": {
+    "repository": "darknigthmare/avp-hunt-hive-tcg",
+    "commit": "43dab7b8d0241b23f3eb70543e0fb6c9210af113",
+    "path": "content-plan/coverage-arsenal.csv",
+    "blob_sha": "639c3567a1f507e89302449ec34afcfa349bf2c7"
+  },
+  "policy": "Une entrée par SourceID TCG, cartes et modules regroupés. SourceID externe, pas un ID canonique Yautja_Base. Aucun chiffre de gameplay ni preuve canonique importé. Les identités inter-SourceID restent à résoudre.",
+  "records": [
+    {
+      "source_id": "card.avp.eq_falcon_drone",
+      "names": [
+        "Module Falcon Drone"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "EQ_FALCON_DRONE",
+        "AR_YA_D88F37F5_G",
+        "AR_YA_D88F37F5_M",
+        "AR_YA_D88F37F5_S"
+      ]
+    },
+    {
+      "source_id": "card.avp.eq_razor_whip",
+      "names": [
+        "Razor Whip"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "EQ_RAZOR_WHIP",
+        "AR_YA_DCD06B22_W",
+        "AR_YA_DCD06B22_M1",
+        "AR_YA_DCD06B22_M2",
+        "AR_YA_DCD06B22_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.acid_solvent",
+      "names": [
+        "Dissolving Blue Acid Solvent Flask"
+      ],
+      "categories": [
+        "consumable"
+      ],
+      "card_ids": [
+        "BX_0140",
+        "AR_YA_35B97A27_C"
+      ]
+    },
+    {
+      "source_id": "item.yautja.alpha_sickle",
+      "names": [
+        "Alpha Bone Sickle"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0141",
+        "AR_YA_86E1396C_W",
+        "AR_YA_86E1396C_M1",
+        "AR_YA_86E1396C_M2",
+        "AR_YA_86E1396C_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.audio_lure",
+      "names": [
+        "Audio Lure & Voice Mimicry Module"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "AR_YA_76E072E1_G",
+        "AR_YA_76E072E1_M",
+        "AR_YA_76E072E1_S"
+      ]
+    },
+    {
+      "source_id": "item.yautja.bear_trap",
+      "names": [
+        "Yautja Steel Bear Trap"
+      ],
+      "categories": [
+        "consumable"
+      ],
+      "card_ids": [
+        "AR_YA_7FA21E48_C"
+      ]
+    },
+    {
+      "source_id": "item.yautja.broadsword",
+      "names": [
+        "Ceremonial Yautja Broadsword"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0143",
+        "AR_YA_89187999_W",
+        "AR_YA_89187999_M1",
+        "AR_YA_89187999_M2",
+        "AR_YA_89187999_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.burner_rifle",
+      "names": [
+        "Burner Plasma Rifle"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_066",
+        "MX_YA_016",
+        "AR_YA_855CAB47_W",
+        "AR_YA_855CAB47_P",
+        "AR_YA_855CAB47_M1",
+        "AR_YA_855CAB47_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_855CAB47_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.cloak",
+      "names": [
+        "Active Camouflage Cloaking Device"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "AX_YA_069",
+        "AR_YA_9719A584_G",
+        "AR_YA_9719A584_M",
+        "AR_YA_9719A584_S"
+      ]
+    },
+    {
+      "source_id": "item.yautja.combistick",
+      "names": [
+        "Combi-Stick"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_061",
+        "EQ_COMBISTICK",
+        "AR_YA_794AAEE8_W",
+        "AR_YA_794AAEE8_M1",
+        "AR_YA_794AAEE8_M2",
+        "AR_YA_794AAEE8_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.compound_bow",
+      "names": [
+        "Yautja Compound Bow"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0144",
+        "AR_YA_E6FC98C6_W",
+        "AR_YA_E6FC98C6_A1",
+        "AR_YA_E6FC98C6_A2",
+        "AR_YA_E6FC98C6_M1",
+        "AR_YA_E6FC98C6_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_E6FC98C6_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.crossbow",
+      "names": [
+        "Homing Bolt Crossbow"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_067",
+        "AR_YA_84198B58_W",
+        "AR_YA_84198B58_A1",
+        "AR_YA_84198B58_A2",
+        "AR_YA_84198B58_M1",
+        "AR_YA_84198B58_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_84198B58_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.daggers",
+      "names": [
+        "Ceremonial Yautja Daggers"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0145",
+        "AR_YA_3005F59B_W",
+        "AR_YA_3005F59B_M1",
+        "AR_YA_3005F59B_M2",
+        "AR_YA_3005F59B_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.dual_caster",
+      "names": [
+        "Dual Shoulder Plasma Cannons"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0146",
+        "MX_YA_013",
+        "AR_YA_2C9EE2BF_W",
+        "AR_YA_2C9EE2BF_P",
+        "AR_YA_2C9EE2BF_M1",
+        "AR_YA_2C9EE2BF_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_2C9EE2BF_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.emp_mine",
+      "names": [
+        "Sonic EMP Disruption Mine"
+      ],
+      "categories": [
+        "consumable"
+      ],
+      "card_ids": [
+        "AR_YA_17E56450_C"
+      ]
+    },
+    {
+      "source_id": "item.yautja.feral_bolt_launcher_2022",
+      "names": [
+        "Lance-traits du Feral"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_065",
+        "AR_YA_24C0C50E_W",
+        "AR_YA_24C0C50E_A1",
+        "AR_YA_24C0C50E_A2",
+        "AR_YA_24C0C50E_M1",
+        "AR_YA_24C0C50E_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_24C0C50E_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.feral_shield",
+      "names": [
+        "Feral Shield & Cut Blade"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "BX_0148",
+        "AR_YA_ED4A6C74_G",
+        "AR_YA_ED4A6C74_M",
+        "AR_YA_ED4A6C74_S"
+      ]
+    },
+    {
+      "source_id": "item.yautja.gatling_plasma",
+      "names": [
+        "Gatling Plasma Heavy Cannon"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0149",
+        "MX_YA_012",
+        "MX_YA_020",
+        "AR_YA_1B1EFC77_W",
+        "AR_YA_1B1EFC77_P",
+        "AR_YA_1B1EFC77_M1",
+        "AR_YA_1B1EFC77_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_1B1EFC77_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.glaive",
+      "names": [
+        "Yautja Glaive Spear"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0150",
+        "AR_YA_2E51D1D8_W",
+        "AR_YA_2E51D1D8_M1",
+        "AR_YA_2E51D1D8_M2",
+        "AR_YA_2E51D1D8_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.katana",
+      "names": [
+        "Samurai Yautja Katana"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0151",
+        "AR_YA_4616EB62_W",
+        "AR_YA_4616EB62_M1",
+        "AR_YA_4616EB62_M2",
+        "AR_YA_4616EB62_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.medicomp",
+      "names": [
+        "Medicomp Bio-Gel Injection Kit"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "AX_YA_070",
+        "MX_YA_057",
+        "MX_YA_059",
+        "MX_YA_061",
+        "EQ_MEDICOMP",
+        "AR_YA_9F91284E_G",
+        "AR_YA_9F91284E_M",
+        "AR_YA_9F91284E_S"
+      ]
+    },
+    {
+      "source_id": "item.yautja.netgun",
+      "names": [
+        "Razor-Wire Netgun"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_062",
+        "EQ_NET_GUN",
+        "AR_YA_50BD4E4B_W",
+        "AR_YA_50BD4E4B_A1",
+        "AR_YA_50BD4E4B_A2",
+        "AR_YA_50BD4E4B_M1",
+        "AR_YA_50BD4E4B_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_50BD4E4B_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.nuke_gauntlet",
+      "names": [
+        "Tactical Nuke Wrist Computer"
+      ],
+      "categories": [
+        "consumable"
+      ],
+      "card_ids": [
+        "BX_0152",
+        "AR_YA_86FD59B0_C"
+      ]
+    },
+    {
+      "source_id": "item.yautja.pirate_hook",
+      "names": [
+        "Pirate Arm Hook"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0153",
+        "AR_YA_54851E89_W",
+        "AR_YA_54851E89_M1",
+        "AR_YA_54851E89_M2",
+        "AR_YA_54851E89_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.plasma_caster",
+      "names": [
+        "Shoulder Plasma Caster (Single)"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_060",
+        "MX_YA_011",
+        "MX_YA_017",
+        "MX_YA_018",
+        "MX_YA_019",
+        "MX_YA_022",
+        "EQ_PLASMACASTER",
+        "AR_YA_89952C5F_W",
+        "AR_YA_89952C5F_P",
+        "AR_YA_89952C5F_M1",
+        "AR_YA_89952C5F_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_89952C5F_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.plasma_mines",
+      "names": [
+        "Proximity Plasma Trip-Mines"
+      ],
+      "categories": [
+        "consumable"
+      ],
+      "card_ids": [
+        "AR_YA_B481A22D_C"
+      ]
+    },
+    {
+      "source_id": "item.yautja.plasma_pistol",
+      "names": [
+        "Handheld Plasma Pistol"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0154",
+        "MX_YA_014",
+        "AR_YA_32AC1258_W",
+        "AR_YA_32AC1258_P",
+        "AR_YA_32AC1258_M1",
+        "AR_YA_32AC1258_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_32AC1258_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.plasma_turret",
+      "names": [
+        "Plasma Deployable Sentry Turret"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0155",
+        "MX_YA_015",
+        "MX_YA_021",
+        "AR_YA_0F19D251_W",
+        "AR_YA_0F19D251_P",
+        "AR_YA_0F19D251_M1",
+        "AR_YA_0F19D251_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_0F19D251_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.plasma_whip",
+      "names": [
+        "Vertebrae Plasma Whip"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0156",
+        "AR_YA_ACCD5FD9_W",
+        "AR_YA_ACCD5FD9_M1",
+        "AR_YA_ACCD5FD9_M2",
+        "AR_YA_ACCD5FD9_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.self_destruct",
+      "names": [
+        "Autodestruction du brassard"
+      ],
+      "categories": [
+        "consumable"
+      ],
+      "card_ids": [
+        "AR_YA_62969931_C"
+      ]
+    },
+    {
+      "source_id": "item.yautja.shuriken",
+      "names": [
+        "6-Blade Telescopic Shuriken"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0157",
+        "AR_YA_1D9C7DBF_W",
+        "AR_YA_1D9C7DBF_M1",
+        "AR_YA_1D9C7DBF_M2",
+        "AR_YA_1D9C7DBF_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.single_scythe",
+      "names": [
+        "Extended Single Scythe Wristblade"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0158",
+        "AR_YA_2CCDC3BD_W",
+        "AR_YA_2CCDC3BD_M1",
+        "AR_YA_2CCDC3BD_M2",
+        "AR_YA_2CCDC3BD_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.smart_disc",
+      "names": [
+        "Smart Disc"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_063",
+        "EQ_SMART_DISC",
+        "AR_YA_1584649B_W",
+        "AR_YA_1584649B_M1",
+        "AR_YA_1584649B_M2",
+        "AR_YA_1584649B_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.speargun",
+      "names": [
+        "Laser Needle SpearGun"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0159",
+        "AR_YA_3B4116ED_W",
+        "AR_YA_3B4116ED_A1",
+        "AR_YA_3B4116ED_A2",
+        "AR_YA_3B4116ED_M1",
+        "AR_YA_3B4116ED_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_3B4116ED_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.super_cleaver",
+      "names": [
+        "Super Scythe Arm Cleaver"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0160",
+        "AR_YA_A596AC72_W",
+        "AR_YA_A596AC72_M1",
+        "AR_YA_A596AC72_M2",
+        "AR_YA_A596AC72_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.thermal_mask",
+      "names": [
+        "Thermal Multi-Vision Bio-Mask"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "AX_YA_068",
+        "MX_YA_055",
+        "MX_YA_056",
+        "MX_YA_058",
+        "MX_YA_060",
+        "MX_YA_062",
+        "EQ_BIOMASK",
+        "AR_YA_C4D581EC_G",
+        "AR_YA_C4D581EC_M",
+        "AR_YA_C4D581EC_S"
+      ]
+    },
+    {
+      "source_id": "item.yautja.tri_laser_targeting",
+      "names": [
+        "Viseur à trois points"
+      ],
+      "categories": [
+        "modification"
+      ],
+      "card_ids": [
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_89952C5F_P",
+        "AR_YA_89952C5F_W",
+        "AR_YA_89952C5F_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.tri_maul",
+      "names": [
+        "Tri-Blade Maul"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0161",
+        "AR_YA_7222E1B9_W",
+        "AR_YA_7222E1B9_M1",
+        "AR_YA_7222E1B9_M2",
+        "AR_YA_7222E1B9_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.viking_axe",
+      "names": [
+        "Viking Double-Headed Battle Axe"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0162",
+        "AR_YA_9D059ABD_W",
+        "AR_YA_9D059ABD_M1",
+        "AR_YA_9D059ABD_M2",
+        "AR_YA_9D059ABD_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.war_club",
+      "names": [
+        "Bone War Club"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0163",
+        "AR_YA_3B591D73_W",
+        "AR_YA_3B591D73_M1",
+        "AR_YA_3B591D73_M2",
+        "AR_YA_3B591D73_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.wolf_dual_plasma_2007",
+      "names": [
+        "Double canon à plasma de Wolf"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "BX_0342",
+        "AR_YA_0D4CAE20_W",
+        "AR_YA_0D4CAE20_P",
+        "AR_YA_0D4CAE20_M1",
+        "AR_YA_0D4CAE20_M2",
+        "AR_YA_2FBB9C01_M",
+        "AR_YA_0D4CAE20_T"
+      ]
+    },
+    {
+      "source_id": "item.yautja.wrist_computer",
+      "names": [
+        "Ordinateur de poignet"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "card_ids": [
+        "AX_YA_071",
+        "AR_YA_6341FAF1_G",
+        "AR_YA_6341FAF1_M",
+        "AR_YA_6341FAF1_S"
+      ]
+    },
+    {
+      "source_id": "item.yautja.wristblades",
+      "names": [
+        "Wrist Blades"
+      ],
+      "categories": [
+        "weapon"
+      ],
+      "card_ids": [
+        "AX_YA_064",
+        "EQ_WRISTBLADES",
+        "AR_YA_55534E28_W",
+        "AR_YA_55534E28_M1",
+        "AR_YA_55534E28_M2",
+        "AR_YA_55534E28_T"
+      ]
+    },
+    {
+      "source_id": "proposed-speargun-avp2",
+      "names": [
+        "Speargun (AVP2)"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-netgun-avp2",
+      "names": [
+        "Netgun (AVP2)"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-plasma-pistol-avp2",
+      "names": [
+        "Plasma Pistol (AVP2)"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-energy-flechette-primal-hunt",
+      "names": [
+        "Energy Flechette (Primal Hunt)"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-shoulder-plasmacaster",
+      "names": [
+        "Shoulder Plasmacaster"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-wristgun",
+      "names": [
+        "Predator Wristgun"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-speargun",
+      "names": [
+        "Predator Speargun"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-netgun",
+      "names": [
+        "Predator Netgun"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-shuriken",
+      "names": [
+        "Predator Shuriken"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-remote-mines",
+      "names": [
+        "Predator Remote Mines"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-plasma-pistol-wolf",
+      "names": [
+        "Predator Plasma Pistol (Wolf)"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-whip-wolf",
+      "names": [
+        "Predator Whip (Wolf)"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-wrist-shield",
+      "names": [
+        "Predator Wrist Shield"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-bow-bolt-caster",
+      "names": [
+        "Predator Bow / Bolt Caster"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-laser-discs",
+      "names": [
+        "Predator Laser Discs"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-sword",
+      "names": [
+        "Predator Sword"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-axe",
+      "names": [
+        "Predator Axe"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-kujhad",
+      "names": [
+        "Predator Kujhad"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-killer-suit",
+      "names": [
+        "Predator Killer Suit"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-plasma-glaive",
+      "names": [
+        "Predator Plasma Glaive"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-plasma-scythe",
+      "names": [
+        "Predator Plasma Scythe"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-blazer",
+      "names": [
+        "Predator Blazer"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-pred-gun",
+      "names": [
+        "Predator Pred-Gun"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-aurora-weapon",
+      "names": [
+        "Predator AURORA Weapon"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    },
+    {
+      "source_id": "proposed-predator-fireliner",
+      "names": [
+        "Predator Fireliner"
+      ],
+      "categories": [
+        "research"
+      ],
+      "card_ids": []
+    }
+  ]
+}
