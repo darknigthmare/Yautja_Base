@@ -1,0 +1,19 @@
+{
+  "method": "Connector-side static subset of validate.mjs; not npm execution.",
+  "counts": {
+    "sources": 210,
+    "works": 180,
+    "entities": 739,
+    "coverage": 195,
+    "relations": 12,
+    "bindings": 130,
+    "external-identities": 33,
+    "consumers": 4
+  },
+  "errors": [],
+  "checks": [
+    "global ID uniqueness",
+    "entity source and work references",
+    "binding target verification"
+  ]
+}
