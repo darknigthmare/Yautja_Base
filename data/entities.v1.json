@@ -13882,10 +13882,11 @@
       ],
       "source_ids": [
         "src-print-black-panther",
-        "src-project-long-biomask-editions-index"
+        "src-project-long-biomask-editions-index",
+        "src-avpc-marvel-hunters"
       ],
-      "verification": "to_verify",
-      "summary": "Candidat de personnage déclaré dans le catalogue local des références comics.",
+      "verification": "partial",
+      "summary": "Fils cadet du Predator King et frère de Graveyard ; né avec une seule jambe, dirige une expédition pour obtenir le vibranium.",
       "traits": [],
       "visual_notes": [],
       "notes": "Références locales : comics-predator-prince. Attribution individuelle et identité entre apparitions à confirmer dans les publications; sources d’œuvre ne prouvent pas à elles seules le personnage.",
@@ -16397,10 +16398,11 @@
         "work-print-marvel-kills"
       ],
       "source_ids": [
-        "src-print-marvel-kills"
+        "src-print-marvel-kills",
+        "src-avpc-marvel-hunters"
       ],
-      "verification": "to_verify",
-      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator Kills the Marvel Universe.",
+      "verification": "partial",
+      "summary": "Frère du Predator Prince, membre de la famille royale Yautja du crossover Marvel.",
       "traits": [],
       "visual_notes": [],
       "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
@@ -16417,10 +16419,11 @@
         "work-print-marvel-kills"
       ],
       "source_ids": [
-        "src-print-marvel-kills"
+        "src-print-marvel-kills",
+        "src-avpc-marvel-hunters"
       ],
-      "verification": "to_verify",
-      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator Kills the Marvel Universe.",
+      "verification": "partial",
+      "summary": "Yautja capturé et conditionné par Weapon Plus dans le crossover Marvel.",
       "traits": [],
       "visual_notes": [],
       "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
@@ -16792,6 +16795,86 @@
       "traits": [],
       "visual_notes": [],
       "notes": "Piste de recherche antérieure ; la référence bibliographique ne confirme pas à elle seule le personnage ni son apparence.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-bear-skull",
+      "name": "Bear Skull Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_wolverine",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-wolverine"
+      ],
+      "source_ids": [
+        "src-avpc-bear-skull"
+      ],
+      "verification": "partial",
+      "summary": "Chasseur anonyme poursuivant Logan sur plusieurs générations ; porte un crâne d’ours.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-lucky-boy",
+      "name": "Lucky Boy",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-bw-blood"
+      ],
+      "source_ids": [
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Jeune Yautja amputé d’un bras dans le récit Bloodwood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-punisher",
+      "name": "Punisher Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_invasion",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-marvel-kills"
+      ],
+      "source_ids": [
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Chasseur portant l’emblème du Punisher, associé à la liste de Kraven.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-planet-apes",
+      "name": "Planet of the Apes Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "planet_of_the_apes_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-planet-apes"
+      ],
+      "source_ids": [
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Chasseur blessé soumis à une influence télépathique par le général Ursus.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
       "visual_fidelity_verified": false
     }
   ]
