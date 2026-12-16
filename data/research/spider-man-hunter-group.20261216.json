@@ -1,0 +1,35 @@
+{
+  "work_id": "work-print-spider-man",
+  "policy": "User project reference describes four hunters including Skinner. Three placeholders are not verified individual identities; numbering is local only.",
+  "records": [
+    {
+      "local_id": "spider-man-skinner",
+      "entity_id": "yautja-print-skinner",
+      "status": "existing"
+    },
+    {
+      "local_id": "spider-man-hunter-1",
+      "entity_id": null,
+      "status": "pending_panel_identification",
+      "personal_name": null,
+      "clan": null,
+      "visual_fidelity_verified": false
+    },
+    {
+      "local_id": "spider-man-hunter-2",
+      "entity_id": null,
+      "status": "pending_panel_identification",
+      "personal_name": null,
+      "clan": null,
+      "visual_fidelity_verified": false
+    },
+    {
+      "local_id": "spider-man-hunter-3",
+      "entity_id": null,
+      "status": "pending_panel_identification",
+      "personal_name": null,
+      "clan": null,
+      "visual_fidelity_verified": false
+    }
+  ]
+}
