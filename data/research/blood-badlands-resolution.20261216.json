@@ -1,0 +1,277 @@
+{
+  "policy": "Documentary pointers only. Local original roles remain distinct from referenced licensed identities.",
+  "blood_arena": [
+    {
+      "local_id": "yautja_young",
+      "name": "Young Blood",
+      "origin": "project_original",
+      "reference_candidates": [
+        "yautja-culture-ranks"
+      ],
+      "declared_reference": "Appellation de progression reprise ; fonction de joueur original."
+    },
+    {
+      "local_id": "yautja_hunter",
+      "name": "Hunter",
+      "origin": "project_original",
+      "reference_candidates": [],
+      "declared_reference": "Classe et armes : Predator: Hunting Grounds [S2]."
+    },
+    {
+      "local_id": "yautja_scout",
+      "name": "Scout",
+      "origin": "project_original",
+      "reference_candidates": [],
+      "declared_reference": "Classe : Predator: Hunting Grounds [S2] ; règles originales."
+    },
+    {
+      "local_id": "yautja_spear",
+      "name": "Spécialiste du combi-stick",
+      "origin": "project_original",
+      "reference_candidates": [
+        "yautja-film-combistick-p2"
+      ],
+      "declared_reference": "Arme ancrée dans Predator ; spécialisation originale [S2]."
+    },
+    {
+      "local_id": "yautja_net",
+      "name": "Netcaster",
+      "origin": "project_original",
+      "reference_candidates": [
+        "yautja-film-netgun"
+      ],
+      "declared_reference": "Filet Predator ; nom de spécialisation de Blood Arena."
+    },
+    {
+      "local_id": "yautja_disc",
+      "name": "Spécialiste du smart disc",
+      "origin": "project_original",
+      "reference_candidates": [
+        "yautja-film-smart-disc-p2"
+      ],
+      "declared_reference": "Smart disc référencé officiellement [S2] ; spécialisation originale."
+    },
+    {
+      "local_id": "yautja_bow",
+      "name": "Chasseur à l’arc",
+      "origin": "project_original",
+      "reference_candidates": [
+        "yautja-game-phg-yautja-bow"
+      ],
+      "declared_reference": "Arc : Predator: Hunting Grounds [S2]."
+    },
+    {
+      "local_id": "yautja_berserker",
+      "name": "Berserker de clan",
+      "origin": "project_original",
+      "reference_candidates": [],
+      "declared_reference": "Classe de Hunting Grounds [S2] ; ne désigne pas automatiquement Mr. Black."
+    },
+    {
+      "local_id": "yautja_elder",
+      "name": "Elder",
+      "origin": "project_original",
+      "reference_candidates": [
+        "yautja-culture-ranks"
+      ],
+      "declared_reference": "Appellation de personnage/ancien reprise ; rôle sportif original."
+    },
+    {
+      "local_id": "yautja_tech",
+      "name": "Technicien de chasse",
+      "origin": "project_original",
+      "reference_candidates": [],
+      "declared_reference": "Spécialisation originale ; pas une caste officielle de chaman."
+    }
+  ],
+  "badlands": [
+    {
+      "local_id": "codex_yautja",
+      "name": "Codex yautja",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "yautja_prime",
+      "name": "Yautja Prime",
+      "origin": null,
+      "reference_candidates": [
+        "yautja-film-yautja-prime"
+      ],
+      "status": "review_required"
+    },
+    {
+      "local_id": "coastal_badlands",
+      "name": "Littoral aride de Yautja Prime",
+      "origin": null,
+      "reference_candidates": [
+        "yautja-film-yautja-prime"
+      ],
+      "status": "review_required"
+    },
+    {
+      "local_id": "food_chain",
+      "name": "Insecte → prédateur intermédiaire → lézard",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "skiff",
+      "name": "Skiff / hoverbike de surface",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "serpent_skeleton",
+      "name": "Squelette côtier allongé",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "living_serpent",
+      "name": "Serpent côtier vivant",
+      "origin": "project_original",
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "entrance_statues",
+      "name": "Deux statues monumentales Amengi",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "grapple",
+      "name": "Grappin énergétique",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "tunic",
+      "name": "Tunique noire modulaire",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "plasma_sword",
+      "name": "Épée repliable et tranchant rouge",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "nearby_planet",
+      "name": "Astre proche dans le ciel",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "cave",
+      "name": "Grotte de cristaux ambrés",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "pit_cave",
+      "name": "The PIT — arène de cristaux",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "biomask_triangle",
+      "name": "Biomask — détection triangulaire",
+      "origin": null,
+      "reference_candidates": [
+        "yautja-film-mask-targeting-prey"
+      ],
+      "status": "review_required"
+    },
+    {
+      "local_id": "dreadlocks",
+      "name": "Dreadlocks — mouvement et inertie",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "wrist_release",
+      "name": "Wristblade — détachement et recharge",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "wrist_launch",
+      "name": "Wristblade — lancer et récupération",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "trophy_room",
+      "name": "Vaisseau — salle des trophées",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "dangerous_toy",
+      "name": "Jouet dangereux — épreuve de jeune chasseur",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "cockpit",
+      "name": "Cockpit holographique",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "prey_hologram",
+      "name": "Sélection holographique de proie",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "dek_ritual_intro",
+      "name": "The PIT — accueil rituel de Dek",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "triangle_trap",
+      "name": "Piège énergétique triangulaire",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "energy_shield",
+      "name": "Bouclier énergétique de bras",
+      "origin": null,
+      "reference_candidates": [],
+      "status": "review_required"
+    },
+    {
+      "local_id": "ship_events",
+      "name": "Annonces et événements du vaisseau",
+      "origin": "project_original",
+      "reference_candidates": [],
+      "status": "review_required"
+    }
+  ]
+}
