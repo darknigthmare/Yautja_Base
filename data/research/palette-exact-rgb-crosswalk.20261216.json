@@ -1,0 +1,254 @@
+{
+  "policy": "Exact RGB equality only, not semantic or material equivalence. Source samples retain roles.",
+  "source_blob": "7e6b565face4eadb6844f7aae8a926283dfe5254",
+  "distinct_longue_chasse_rgb": 22111,
+  "records": [
+    {
+      "apex_id": "dread_obsidienne",
+      "domain": "dread",
+      "rgb": "#0A0B0D",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_charbon",
+      "domain": "dread",
+      "rgb": "#252422",
+      "longue_chasse_matches": [
+        {
+          "palette": "user-series02-prey-cloaked",
+          "sample": "part-series02-prey-cloaked-thigh-clothing-front",
+          "role": "primary",
+          "channel": "outfit"
+        }
+      ]
+    },
+    {
+      "apex_id": "dread_terre",
+      "domain": "dread",
+      "rgb": "#3A271D",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_acajou",
+      "domain": "dread",
+      "rgb": "#542C24",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_cendre",
+      "domain": "dread",
+      "rgb": "#78736C",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_ivoire",
+      "domain": "dread",
+      "rgb": "#B4AA91",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_mousse",
+      "domain": "dread",
+      "rgb": "#25382F",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_sang_seche",
+      "domain": "dread",
+      "rgb": "#4C1719",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "dread_wolf_noir_gris",
+      "domain": "dread",
+      "rgb": "#343638",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_olive_classique",
+      "domain": "skin",
+      "rgb": "#5C6042",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_sable_feral",
+      "domain": "skin",
+      "rgb": "#8B8061",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_jade_sombre",
+      "domain": "skin",
+      "rgb": "#394D3C",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_bronze",
+      "domain": "skin",
+      "rgb": "#76583C",
+      "longue_chasse_matches": [
+        {
+          "palette": "user-series03-spiked-skull-bust",
+          "sample": "part-series03-spiked-skull-bust-thigh-front",
+          "role": "sampled_pigment"
+        }
+      ]
+    },
+    {
+      "apex_id": "skin_cendre",
+      "domain": "skin",
+      "rgb": "#565B57",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_marais",
+      "domain": "skin",
+      "rgb": "#4C5235",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_ocre",
+      "domain": "skin",
+      "rgb": "#8A6841",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_nuit",
+      "domain": "skin",
+      "rgb": "#303B42",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "skin_wolf_scarred",
+      "domain": "skin",
+      "rgb": "#536258",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_gunmetal",
+      "domain": "armor",
+      "rgb": "#55595A",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_bronze_ancien",
+      "domain": "armor",
+      "rgb": "#735D3B",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_obsidienne",
+      "domain": "armor",
+      "rgb": "#202426",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_os",
+      "domain": "armor",
+      "rgb": "#B5A989",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_cuivre",
+      "domain": "armor",
+      "rgb": "#735044",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_jungle",
+      "domain": "armor",
+      "rgb": "#3F4B38",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_sable",
+      "domain": "armor",
+      "rgb": "#89785E",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_sang",
+      "domain": "armor",
+      "rgb": "#641F24",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_arctique",
+      "domain": "armor",
+      "rgb": "#89979B",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_royal",
+      "domain": "armor",
+      "rgb": "#493C5F",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_industriel",
+      "domain": "armor",
+      "rgb": "#687079",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_xeno",
+      "domain": "armor",
+      "rgb": "#252C2D",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "armor_cleaner_acid",
+      "domain": "armor",
+      "rgb": "#66716A",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_plasma",
+      "domain": "accent",
+      "rgb": "#46D9FF",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_laser",
+      "domain": "accent",
+      "rgb": "#FF2B31",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_honneur",
+      "domain": "accent",
+      "rgb": "#D4A94D",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_acide",
+      "domain": "accent",
+      "rgb": "#8EE34A",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_cyan",
+      "domain": "accent",
+      "rgb": "#3FF4E2",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_ambre",
+      "domain": "accent",
+      "rgb": "#FF9D42",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_ivoire",
+      "domain": "accent",
+      "rgb": "#E3D8BB",
+      "longue_chasse_matches": []
+    },
+    {
+      "apex_id": "accent_neant",
+      "domain": "accent",
+      "rgb": "#17191D",
+      "longue_chasse_matches": []
+    }
+  ]
+}
