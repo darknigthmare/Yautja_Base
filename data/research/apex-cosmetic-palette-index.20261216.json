@@ -1,5 +1,5 @@
 {
-  "policy": "Palette references, not independent equipment or characters. Color values not inferred from names. Preserve domain and local ID.",
+  "policy": "Palette references, not independent equipment or characters. Color values not inferred from names. Preserve domain and local ID. Exact RGB values extracted from originalPalette calls; these are project values, not official film colors.",
   "groups": {
     "dread": [
       {
@@ -14,7 +14,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#0A0B0D"
       },
       {
         "local_id": "dread_charbon",
@@ -28,7 +28,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#252422"
       },
       {
         "local_id": "dread_terre",
@@ -42,7 +42,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#3A271D"
       },
       {
         "local_id": "dread_acajou",
@@ -56,7 +56,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#542C24"
       },
       {
         "local_id": "dread_cendre",
@@ -70,7 +70,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#78736C"
       },
       {
         "local_id": "dread_ivoire",
@@ -84,7 +84,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#B4AA91"
       },
       {
         "local_id": "dread_mousse",
@@ -98,7 +98,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#25382F"
       },
       {
         "local_id": "dread_sang_seche",
@@ -112,7 +112,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#4C1719"
       },
       {
         "local_id": "dread_wolf_noir_gris",
@@ -126,7 +126,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#343638"
       }
     ],
     "skin": [
@@ -142,7 +142,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#5C6042"
       },
       {
         "local_id": "skin_sable_feral",
@@ -156,7 +156,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#8B8061"
       },
       {
         "local_id": "skin_jade_sombre",
@@ -170,7 +170,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#394D3C"
       },
       {
         "local_id": "skin_bronze",
@@ -184,7 +184,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#76583C"
       },
       {
         "local_id": "skin_cendre",
@@ -198,7 +198,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#565B57"
       },
       {
         "local_id": "skin_marais",
@@ -212,7 +212,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#4C5235"
       },
       {
         "local_id": "skin_ocre",
@@ -226,7 +226,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#8A6841"
       },
       {
         "local_id": "skin_nuit",
@@ -240,7 +240,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#303B42"
       },
       {
         "local_id": "skin_wolf_scarred",
@@ -254,7 +254,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#536258"
       }
     ],
     "armor": [
@@ -270,7 +270,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#55595A"
       },
       {
         "local_id": "armor_bronze_ancien",
@@ -284,7 +284,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#735D3B"
       },
       {
         "local_id": "armor_obsidienne",
@@ -298,7 +298,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#202426"
       },
       {
         "local_id": "armor_os",
@@ -312,7 +312,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#B5A989"
       },
       {
         "local_id": "armor_cuivre",
@@ -326,7 +326,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#735044"
       },
       {
         "local_id": "armor_jungle",
@@ -340,7 +340,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#3F4B38"
       },
       {
         "local_id": "armor_sable",
@@ -354,7 +354,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#89785E"
       },
       {
         "local_id": "armor_sang",
@@ -368,7 +368,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#641F24"
       },
       {
         "local_id": "armor_arctique",
@@ -382,7 +382,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#89979B"
       },
       {
         "local_id": "armor_royal",
@@ -396,7 +396,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#493C5F"
       },
       {
         "local_id": "armor_industriel",
@@ -410,7 +410,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#687079"
       },
       {
         "local_id": "armor_xeno",
@@ -424,7 +424,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#252C2D"
       },
       {
         "local_id": "armor_cleaner_acid",
@@ -438,7 +438,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#66716A"
       }
     ],
     "accent": [
@@ -454,7 +454,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#46D9FF"
       },
       {
         "local_id": "accent_laser",
@@ -468,7 +468,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#FF2B31"
       },
       {
         "local_id": "accent_honneur",
@@ -482,7 +482,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#D4A94D"
       },
       {
         "local_id": "accent_acide",
@@ -496,7 +496,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#8EE34A"
       },
       {
         "local_id": "accent_cyan",
@@ -510,7 +510,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#3FF4E2"
       },
       {
         "local_id": "accent_ambre",
@@ -524,7 +524,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#FF9D42"
       },
       {
         "local_id": "accent_ivoire",
@@ -538,7 +538,7 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#E3D8BB"
       },
       {
         "local_id": "accent_neant",
@@ -552,8 +552,14 @@
           }
         ],
         "origin": "project_original",
-        "color_value": null
+        "color_value": "#17191D"
       }
     ]
+  },
+  "source": {
+    "repository": "darknigthmare/yautja-apex-hunt",
+    "commit": "445d5a80ea65be9330b81348485cf7ff3f8462dd",
+    "path": "src/data/YautjaContentCatalog.js",
+    "blob_sha": "d03d62eb495e1e04a0bc30aaa9fff407c3f8bfc5"
   }
 }
