@@ -8,7 +8,10 @@
       "bible_id": "FAU-21",
       "origin": null,
       "world": "vara_kesh",
-      "candidates": []
+      "candidates": [],
+      "world_bible_id": "PLAN03",
+      "source_line": 610,
+      "status": "local_bible_reference_confirmed_origin_unresolved"
     },
     {
       "role": "prey",
@@ -17,7 +20,10 @@
       "bible_id": "FAU-22",
       "origin": null,
       "world": "nereth",
-      "candidates": []
+      "candidates": [],
+      "world_bible_id": "PLAN04",
+      "source_line": 614,
+      "status": "local_bible_reference_confirmed_origin_unresolved"
     },
     {
       "role": "prey",
@@ -26,7 +32,10 @@
       "bible_id": "FAU-23",
       "origin": null,
       "world": "oshara",
-      "candidates": []
+      "candidates": [],
+      "world_bible_id": "PLAN05",
+      "source_line": 615,
+      "status": "local_bible_reference_confirmed_origin_unresolved"
     },
     {
       "role": "prey",
@@ -35,7 +44,10 @@
       "bible_id": "FAU-24",
       "origin": null,
       "world": "rukh_tal",
-      "candidates": []
+      "candidates": [],
+      "world_bible_id": "PLAN06",
+      "source_line": 616,
+      "status": "local_bible_reference_confirmed_origin_unresolved"
     },
     {
       "role": "prey",
@@ -44,7 +56,17 @@
       "bible_id": "FAU-26",
       "origin": null,
       "world": "dharos",
-      "candidates": []
+      "candidates": [],
+      "world_bible_id": "PLAN09",
+      "source_line": 617,
+      "status": "local_bible_reference_confirmed_origin_unresolved"
     }
-  ]
+  ],
+  "source": {
+    "repository": "darknigthmare/Yautja-hive-warriors",
+    "commit": "3a6bcb077b4593002f04d9d6307bddbd06f0cd00",
+    "path": "tools/bible/build_bible.py",
+    "blob_sha": "6207961e413469c956ff85fbfb195ef0e00e88dc"
+  },
+  "finding": "V58 builder confirms FAU and PLAN associations; original V6 source not retrieved. Decision HW-DEC-61 records invented fauna pending V6 reconciliation."
 }
