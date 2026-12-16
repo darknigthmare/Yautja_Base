@@ -1,0 +1,24 @@
+{
+  "policy": "Exact normalized names and aliases across all character records. Collisions are not proof of identity.",
+  "character_count": 335,
+  "records": [
+    {
+      "normalized": "brokentusk",
+      "entities": [
+        {
+          "id": "yautja-print-broken-tusk",
+          "name": "Broken Tusk",
+          "continuity": "avp_dark_horse",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-dachande",
+          "name": "Dachande / Yeyinde",
+          "continuity": "avp_novels_machiko",
+          "origin": "licensed"
+        }
+      ],
+      "decision": "manual_identity_review"
+    }
+  ]
+}
