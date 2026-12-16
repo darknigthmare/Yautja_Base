@@ -1,0 +1,491 @@
+{
+  "policy": "Existing links reused verbatim; candidate links are documentary leads, not identity merges. Unresolved entries require provenance review including project_original. No canonical records created.",
+  "source": "data/research/tcg-arsenal-intake.20261216.json",
+  "records": [
+    {
+      "source_id": "card.avp.eq_falcon_drone",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-film-falconer-drone"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "card.avp.eq_razor_whip",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-film-razor-whip-wolf"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.acid_solvent",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-film-dissolving-liquid-wolf"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.alpha_sickle",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-alpha-sickle"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.audio_lure",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-concrete-vocal-mimicry"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.bear_trap",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-bear-trap"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.broadsword",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.burner_rifle",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.cloak",
+      "existing_registry_links": [
+        "yautja-film-cloak-1987"
+      ],
+      "candidate_ids": [],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.combistick",
+      "existing_registry_links": [
+        "yautja-film-combistick-p2"
+      ],
+      "candidate_ids": [
+        "yautja-film-combistick-p2",
+        "yautja-game-phg-combistick",
+        "yautja-game-avp2-combistick"
+      ],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.compound_bow",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-yautja-bow"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.crossbow",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.daggers",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.dual_caster",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.emp_mine",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.feral_bolt_launcher_2022",
+      "existing_registry_links": [
+        "yautja-film-boltgun-prey"
+      ],
+      "candidate_ids": [
+        "yautja-film-boltgun-prey"
+      ],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.feral_shield",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-film-shield-prey",
+        "yautja-game-phg-feral-shield"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.gatling_plasma",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.glaive",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.katana",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-katana"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.medicomp",
+      "existing_registry_links": [
+        "yautja-film-medicomp-1987"
+      ],
+      "candidate_ids": [],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.netgun",
+      "existing_registry_links": [
+        "yautja-film-netgun"
+      ],
+      "candidate_ids": [
+        "yautja-film-netgun",
+        "yautja-game-phg-netgun"
+      ],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.nuke_gauntlet",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.pirate_hook",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.plasma_caster",
+      "existing_registry_links": [
+        "yautja-film-plasmacaster-1987"
+      ],
+      "candidate_ids": [],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.plasma_mines",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-concrete-plasma-mine"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.plasma_pistol",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.plasma_turret",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.plasma_whip",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.self_destruct",
+      "existing_registry_links": [
+        "yautja-film-self-destruct-1987"
+      ],
+      "candidate_ids": [
+        "yautja-film-self-destruct-1987"
+      ],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.shuriken",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.single_scythe",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.smart_disc",
+      "existing_registry_links": [
+        "yautja-film-smart-disc-p2"
+      ],
+      "candidate_ids": [
+        "yautja-film-smart-disc-p2",
+        "yautja-game-phg-smart-disc"
+      ],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.speargun",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.super_cleaver",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.thermal_mask",
+      "existing_registry_links": [
+        "yautja-film-biomask-1987"
+      ],
+      "candidate_ids": [],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.tri_laser_targeting",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.tri_maul",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.viking_axe",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-battle-axe"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.war_club",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-phg-war-club"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "item.yautja.wolf_dual_plasma_2007",
+      "existing_registry_links": [
+        "yautja-film-dual-plasmacasters-wolf"
+      ],
+      "candidate_ids": [
+        "yautja-film-dual-plasmacasters-wolf"
+      ],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "item.yautja.wrist_computer",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "item.yautja.wristblades",
+      "existing_registry_links": [
+        "yautja-film-wristblades-1987"
+      ],
+      "candidate_ids": [],
+      "status": "existing_link"
+    },
+    {
+      "source_id": "proposed-speargun-avp2",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-avp2-speargun"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-netgun-avp2",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-avp2-netgun"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-plasma-pistol-avp2",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-avp2-plasma-pistol"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-energy-flechette-primal-hunt",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-primal-energy-flechette"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-shoulder-plasmacaster",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-wristgun",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-speargun",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-netgun",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-shuriken",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-remote-mines",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-plasma-pistol-wolf",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-whip-wolf",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-film-razor-whip-wolf"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-predator-wrist-shield",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-bow-bolt-caster",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-laser-discs",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-sword",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-axe",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-kujhad",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-killer-suit",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-plasma-glaive",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-extinction-plasma-glaive"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-predator-plasma-scythe",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-blazer",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-pred-gun",
+      "existing_registry_links": [],
+      "candidate_ids": [
+        "yautja-game-extinction-predgun"
+      ],
+      "status": "candidate_review"
+    },
+    {
+      "source_id": "proposed-predator-aurora-weapon",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    },
+    {
+      "source_id": "proposed-predator-fireliner",
+      "existing_registry_links": [],
+      "candidate_ids": [],
+      "status": "unresolved"
+    }
+  ]
+}
