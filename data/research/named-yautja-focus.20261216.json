@@ -333,15 +333,6 @@
         ]
       },
       {
-        "id": "yautja-print-arch",
-        "name": "Arch",
-        "aliases": [],
-        "verification": "verified",
-        "work_ids": [
-          "work-print-planet-apes"
-        ]
-      },
-      {
         "id": "yautja-print-bad-blood",
         "name": "Bad Blood — individu de la BD",
         "aliases": [],
@@ -419,15 +410,6 @@
         "work_ids": [
           "work-print-predator-life",
           "work-print-neca18"
-        ]
-      },
-      {
-        "id": "yautja-print-shesh-kuk",
-        "name": "Shesh-Kuk",
-        "aliases": [],
-        "verification": "partial",
-        "work_ids": [
-          "work-print-forever-midnight"
         ]
       },
       {
@@ -978,6 +960,16 @@
         "yautja-game-phg-class-mr-black"
       ],
       "reason": "Film and game adaptation candidate"
+    }
+  ],
+  "related_non_yautja": [
+    {
+      "id": "yautja-print-arch",
+      "reason": "Human astronaut per central entry; excluded from Yautja roster."
+    },
+    {
+      "id": "yautja-print-shesh-kuk",
+      "reason": "Hish continuity; retain separately pending taxonomy review."
     }
   ]
 }
