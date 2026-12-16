@@ -1,5 +1,5 @@
 {
-  "policy": "Exact normalized label candidates only; names do not establish geometry or identity. No original concepts merged automatically.",
+  "policy": "Exact normalized label candidates only; names do not establish geometry or identity. No original concepts merged automatically. Manual character/work-based candidates added; damaged and licensed figure variants not merged.",
   "records": [
     {
       "apex_id": "mask_jungle_hunter_1987",
@@ -29,13 +29,29 @@
       "apex_id": "mask_tracker_2010",
       "name": "Tracker",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "film-film-predators-2010-biomask-tracker-silhouette-de-masque",
+          "name": "Tracker — Predators",
+          "work": "Predators (2010)",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_feral_2022",
       "name": "Feral",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "film-film-prey-2022-biomask-feral-masque-en-materiaux-organiques",
+          "name": "Feral — Prey",
+          "work": "Prey (2022)",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_scar_avp",
@@ -53,13 +69,29 @@
       "apex_id": "mask_wolf_avpr",
       "name": "Wolf — nettoyeur",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "film-film-avpr-2007-biomask-wolf-usure-et-degats-du-casque",
+          "name": "Wolf — usure de la coque",
+          "work": "Aliens vs. Predator: Requiem (2007)",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_dek_badlands",
       "name": "Dek — exilé",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "figure-biomask-necadek-dek-bone-bison",
+          "name": "Dek — Bone Bison",
+          "work": "NECA · Predator: Badlands",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_apex_ancestral",
@@ -131,19 +163,43 @@
       "apex_id": "mask_fugitive_2018",
       "name": "Fugitive — 2018",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "figure-neca-fugitif-lab-escape-endommage-2019",
+          "name": "Fugitif · masque endommagé du laboratoire",
+          "work": "The Predator (2018), figurine Ultimate Fugitive Predator (Lab Escape), NECA 2019",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_kok_viking",
       "name": "Chasseur de l’ère viking",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "film-film-kok-2025-biomask-chasseur-viking-masque",
+          "name": "Grendel — Le Bouclier",
+          "work": "Predator: Killer of Killers (2025)",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_kok_feudal",
       "name": "Chasseur du Japon féodal",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "film-film-kok-2025-biomask-chasseur-feodal-masque",
+          "name": "Oni — Le Sabre",
+          "work": "Predator: Killer of Killers (2025)",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_kok_wartime",
@@ -155,7 +211,15 @@
       "apex_id": "mask_kwei_badlands",
       "name": "Kwei — guerrier du clan",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "film-film-badlands-2025-biomask-kwei-casque-et-silhouette",
+          "name": "Kwei · masque de Badlands",
+          "work": "Predator: Badlands (2025)",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_alpha_hg",
@@ -185,7 +249,15 @@
       "apex_id": "mask_samurai_hg",
       "name": "Samurai Predator",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "figure-biomask-necasamurai-samurai-phg-neca",
+          "name": "Samurai — figurine PHG / NECA",
+          "work": "NECA · Predator: Hunting Grounds",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_gladiator_hg",
@@ -197,7 +269,15 @@
       "apex_id": "mask_anubis_hg",
       "name": "Anubis Predator",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "phg-biomask-phganubis-anubis",
+          "name": "Anubis",
+          "work": "Predator: Hunting Grounds",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_exalted_hg",
@@ -215,19 +295,43 @@
       "apex_id": "mask_oni_hg",
       "name": "Oni Predator",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "phg-biomask-phgoni-oni",
+          "name": "Oni",
+          "work": "Predator: Hunting Grounds",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_jotun_hg",
       "name": "Jotun Predator",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "phg-biomask-phgjotun-jotun",
+          "name": "Jotun",
+          "work": "Predator: Hunting Grounds",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     },
     {
       "apex_id": "mask_father_hg",
       "name": "Father Predator",
       "origin": null,
-      "candidates": []
+      "candidates": [
+        {
+          "id": "phg-biomask-phgfather-father-njohrr",
+          "name": "Father / Njohrr",
+          "work": "Predator: Hunting Grounds",
+          "relationship": "same_character_or_design_family_candidate",
+          "geometry_verified": false
+        }
+      ]
     }
   ]
 }
