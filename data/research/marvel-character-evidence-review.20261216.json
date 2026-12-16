@@ -1,0 +1,144 @@
+{
+  "policy": "Audit of declared source metadata only; missing fields indicate evidence to inspect, not absence in published comics.",
+  "records": [
+    {
+      "id": "yautja-print-marvel-king",
+      "name": "Predator King — crossover Marvel",
+      "verification": "verified",
+      "sources": [
+        {
+          "id": "src-print-marvel-kills",
+          "title": "Predator Kills the Marvel Universe (2025) #1",
+          "supports": "Predator King, arsenal de vibranium et invasion de la Terre dans ce crossover."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    },
+    {
+      "id": "yautja-print-skinner",
+      "name": "Skinner",
+      "verification": "verified",
+      "sources": [
+        {
+          "id": "src-print-spider-man",
+          "title": "Predator vs. Spider-Man (2025) #1",
+          "supports": "Skinner et sa présentation hors clan."
+        },
+        {
+          "id": "src-project-long-biomask-editions-index",
+          "title": "Yautja_Base — index des éditions biomask de La Longue Chasse",
+          "supports": "Références déclarées de modèles et vues locales; ne certifie pas les designs officiels."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    },
+    {
+      "id": "yautja-print-theta",
+      "name": "Theta Berwick",
+      "verification": "verified",
+      "sources": [
+        {
+          "id": "src-print-theta2022",
+          "title": "Predator (2022) #1",
+          "supports": "Début de Theta dans la série 2022."
+        },
+        {
+          "id": "src-print-theta-saga",
+          "title": "Predator: The Theta Saga",
+          "supports": "Recueil: Predator 2022 #1–6, 2023 #1–5, The Last Hunt #1–4."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    },
+    {
+      "id": "yautja-print-candidate-wakanda-prince",
+      "name": "Prince yautja (Wakanda)",
+      "verification": "to_verify",
+      "sources": [
+        {
+          "id": "src-print-black-panther",
+          "title": "Predator vs. Black Panther (2024) #1",
+          "supports": "Wakanda, vibranium et jeune chasseur."
+        },
+        {
+          "id": "src-project-long-biomask-editions-index",
+          "title": "Yautja_Base — index des éditions biomask de La Longue Chasse",
+          "supports": "Références déclarées de modèles et vues locales; ne certifie pas les designs officiels."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    },
+    {
+      "id": "yautja-print-candidate-graveyard",
+      "name": "Graveyard",
+      "verification": "to_verify",
+      "sources": [
+        {
+          "id": "src-print-marvel-kills",
+          "title": "Predator Kills the Marvel Universe (2025) #1",
+          "supports": "Predator King, arsenal de vibranium et invasion de la Terre dans ce crossover."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    },
+    {
+      "id": "yautja-print-candidate-predator-x",
+      "name": "Predator X",
+      "verification": "to_verify",
+      "sources": [
+        {
+          "id": "src-print-marvel-kills",
+          "title": "Predator Kills the Marvel Universe (2025) #1",
+          "supports": "Predator King, arsenal de vibranium et invasion de la Terre dans ce crossover."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    },
+    {
+      "id": "yautja-print-candidate-three-mandibled",
+      "name": "Three-Mandibled",
+      "verification": "to_verify",
+      "sources": [
+        {
+          "id": "src-print-theta2022",
+          "title": "Predator (2022) #1",
+          "supports": "Début de Theta dans la série 2022."
+        },
+        {
+          "id": "src-print-theta-saga",
+          "title": "Predator: The Theta Saga",
+          "supports": "Recueil: Predator 2022 #1–6, 2023 #1–5, The Last Hunt #1–4."
+        }
+      ],
+      "missing": [
+        "personal_name_evidence",
+        "panel_reference",
+        "individual_equipment_evidence"
+      ]
+    }
+  ]
+}
