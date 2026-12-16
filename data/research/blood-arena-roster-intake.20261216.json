@@ -1,0 +1,475 @@
+{
+  "schema_version": "1.0.0",
+  "status": "research_only",
+  "source": {
+    "repository": "darknigthmare/avp-blood-arena",
+    "commit": "84c36c5f6c725464e601e7f6f33fa54aad6249f5",
+    "path": "docs/bible/original-0.1/02_ROSTERS_COMPLETS.md",
+    "blob_sha": "883e2a4fa73c22db2285b6134d44f507cd95430e"
+  },
+  "policy": "Index de profils locaux, pas de nouvelles entités canoniques. Les liens candidats désignent une inspiration et non une identité. Aucun équilibrage importé.",
+  "records": [
+    {
+      "name": "Auxiliaire colonial",
+      "local_id": "uscm_recruit",
+      "declared_reference": "Spécialisation originale de Blood Arena ; vocabulaire Colonial Marines.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Fusilier Colonial Marine",
+      "local_id": "uscm_rifle",
+      "declared_reference": "Silhouette et équipement ancrés dans Aliens (1986) ; rôle sportif original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Relayeur de reconnaissance",
+      "local_id": "uscm_runner",
+      "declared_reference": "Spécialisation originale de Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Sergent de ligne",
+      "local_id": "uscm_sergeant",
+      "declared_reference": "Grade militaire repris ; capacités sportives originales.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Smartgunner",
+      "local_id": "uscm_smartgun",
+      "declared_reference": "Arme et silhouette : Aliens (1986) ; règles adaptées.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Breacher",
+      "local_id": "uscm_breacher",
+      "declared_reference": "Spécialisation d’assaut originale utilisant un équipement humain cohérent.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Infirmier de combat",
+      "local_id": "uscm_medic",
+      "declared_reference": "Rôle médical adapté, original dans ce règlement.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Ingénieur de combat",
+      "local_id": "uscm_engineer",
+      "declared_reference": "Tourelles : référence Aliens (1986) ; opérateur sportif original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Éclaireur au détecteur",
+      "local_id": "uscm_recon",
+      "declared_reference": "Détecteur de mouvements : référence Aliens (1986).",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Synthétique de soutien",
+      "local_id": "uscm_synthetic",
+      "declared_reference": "Androïdes Alien ; profil de combat de Blood Arena, pas une transformation de Bishop.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Drone",
+      "local_id": "hive_drone",
+      "declared_reference": "Silhouette Alien (1979), adaptation sportive originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Runner",
+      "local_id": "hive_runner",
+      "declared_reference": "Forme quadrupède : Alien 3 (1992) ; règles originales.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Warrior",
+      "local_id": "hive_warrior",
+      "declared_reference": "Aspect guerrier : Aliens (1986) ; nomenclature de gameplay adaptée.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Prowler",
+      "local_id": "hive_prowler",
+      "declared_reference": "Point d’ancrage : Aliens: Fireteam Elite ; rôle adapté.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Spitter",
+      "local_id": "hive_spitter",
+      "declared_reference": "Nom présent dans des jeux Alien, référence de travail Fireteam Elite ; valeurs originales.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Lurker",
+      "local_id": "hive_lurker",
+      "declared_reference": "Point d’ancrage : Aliens: Colonial Marines ; silhouette à valider selon référence précise.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Praetorian",
+      "local_id": "hive_praetorian",
+      "declared_reference": "Caste présente dans plusieurs jeux Alien/AVP ; version visuelle à choisir, pas un mélange.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Crusher",
+      "local_id": "hive_crusher",
+      "declared_reference": "Point d’ancrage : Aliens: Colonial Marines ; adaptation tactique.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Carrier",
+      "local_id": "hive_carrier",
+      "declared_reference": "Point d’ancrage : Aliens versus Predator: Extinction ; réservé aux scénarios.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Ravager",
+      "local_id": "hive_ravager",
+      "declared_reference": "Point d’ancrage : Aliens versus Predator: Extinction ; modèle à référencer.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Young Blood",
+      "local_id": "yautja_young",
+      "declared_reference": "Appellation de progression reprise ; fonction de joueur original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Hunter",
+      "local_id": "yautja_hunter",
+      "declared_reference": "Classe et armes : Predator: Hunting Grounds [S2].",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Scout",
+      "local_id": "yautja_scout",
+      "declared_reference": "Classe : Predator: Hunting Grounds [S2] ; règles originales.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Spécialiste du combi-stick",
+      "local_id": "yautja_spear",
+      "declared_reference": "Arme ancrée dans Predator ; spécialisation originale [S2].",
+      "canon_verified": false,
+      "candidate_reference_id": "yautja-film-combistick-p2"
+    },
+    {
+      "name": "Netcaster",
+      "local_id": "yautja_net",
+      "declared_reference": "Filet Predator ; nom de spécialisation de Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": "yautja-film-netgun"
+    },
+    {
+      "name": "Spécialiste du smart disc",
+      "local_id": "yautja_disc",
+      "declared_reference": "Smart disc référencé officiellement [S2] ; spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": "yautja-film-smart-disc-p2"
+    },
+    {
+      "name": "Chasseur à l’arc",
+      "local_id": "yautja_bow",
+      "declared_reference": "Arc : Predator: Hunting Grounds [S2].",
+      "canon_verified": false,
+      "candidate_reference_id": "yautja-game-phg-yautja-bow"
+    },
+    {
+      "name": "Berserker de clan",
+      "local_id": "yautja_berserker",
+      "declared_reference": "Classe de Hunting Grounds [S2] ; ne désigne pas automatiquement Mr. Black.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Elder",
+      "local_id": "yautja_elder",
+      "declared_reference": "Appellation de personnage/ancien reprise ; rôle sportif original.",
+      "canon_verified": false,
+      "candidate_reference_id": "yautja-game-phg-class-elder"
+    },
+    {
+      "name": "Technicien de chasse",
+      "local_id": "yautja_tech",
+      "declared_reference": "Spécialisation originale ; pas une caste officielle de chaman.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Agent de sécurité",
+      "local_id": "corp_security",
+      "declared_reference": "Sécurité d’entreprise : spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Récupérateur d’actifs",
+      "local_id": "corp_retrieval",
+      "declared_reference": "Spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Opérateur de confinement",
+      "local_id": "corp_handler",
+      "declared_reference": "Spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Technicien de laboratoire",
+      "local_id": "corp_scientist",
+      "declared_reference": "Spécialisation originale ; ne soigne pas automatiquement une espèce alien.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Synthétique d’intervention",
+      "local_id": "corp_assault_synth",
+      "declared_reference": "Synthétiques Weyland-Yutani comme ancrage [S3] ; modèle original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Superviseur de contrat",
+      "local_id": "corp_director",
+      "declared_reference": "Personnage de fonction original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Maraudeur",
+      "local_id": "bad_blood_raider",
+      "declared_reference": "Bad Blood comme orientation ; rôle sportif original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Traqueur dissident",
+      "local_id": "bad_blood_stalker",
+      "declared_reference": "Spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Poseur de pièges",
+      "local_id": "bad_blood_trapper",
+      "declared_reference": "Spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Exécuteur",
+      "local_id": "bad_blood_executioner",
+      "declared_reference": "Spécialisation originale, pas Enforcer.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Récupérateur de clan",
+      "local_id": "bad_blood_scavenger",
+      "declared_reference": "Spécialisation originale.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Chef dissident",
+      "local_id": "bad_blood_tyrant",
+      "declared_reference": "Personnage original ; aucun honneur universel attribué au clan.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Unité de service",
+      "local_id": "synthetics_service",
+      "declared_reference": "Profil synthétique original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Unité logistique",
+      "local_id": "synthetics_logistics",
+      "declared_reference": "Profil synthétique original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Unité de protection",
+      "local_id": "synthetics_guard",
+      "declared_reference": "Profil synthétique original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Unité d’analyse",
+      "local_id": "synthetics_analyst",
+      "declared_reference": "Profil synthétique original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Unité industrielle lourde",
+      "local_id": "synthetics_siege",
+      "declared_reference": "Profil synthétique original ; pas une copie de Working Joe renforcée sans source.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Nœud de coordination",
+      "local_id": "synthetics_overseer",
+      "declared_reference": "Profil synthétique original.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Récupérateur pénal",
+      "local_id": "penal_scavenger",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Coursier",
+      "local_id": "penal_courier",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Bagarreur",
+      "local_id": "penal_brawler",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Saboteur",
+      "local_id": "penal_saboteur",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Secouriste de fortune",
+      "local_id": "penal_medic",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Meneur des condamnés",
+      "local_id": "penal_foreman",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Acolyte",
+      "local_id": "cult_acolyte",
+      "declared_reference": "Culte du Circuit Noir : organisation originale, non canon universel.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Porte-offrande",
+      "local_id": "cult_bearer",
+      "declared_reference": "Spécialisation originale ; le Nexus reste une capsule.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Opérateur de résine",
+      "local_id": "cult_resin_worker",
+      "declared_reference": "Création Blood Arena ; humain, pas pouvoir surnaturel canon.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Zélote",
+      "local_id": "cult_zealot",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Gardien de confinement",
+      "local_id": "cult_warden",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Voix du culte",
+      "local_id": "cult_voice",
+      "declared_reference": "Création Blood Arena.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Drone — souche rouge",
+      "local_id": "black_lab_red_drone",
+      "declared_reference": "Souche/variante de notre laboratoire ; ne désigne pas une espèce canon distincte.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Runner — souche rouge",
+      "local_id": "black_lab_red_runner",
+      "declared_reference": "Variante de Blood Arena sur base Runner.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Warrior — souche rouge",
+      "local_id": "black_lab_red_warrior",
+      "declared_reference": "Variante de Blood Arena sur base Warrior.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Spécimen épineux",
+      "local_id": "black_lab_spined",
+      "declared_reference": "Créature de laboratoire originale, pas caste officielle.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Spécimen rempart",
+      "local_id": "black_lab_bulwark",
+      "declared_reference": "Créature originale, dérivée visuellement d’un dossier de carapace validé.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    },
+    {
+      "name": "Alpha expérimental",
+      "local_id": "black_lab_alpha",
+      "declared_reference": "Rôle original ; ni Queen ni Predalien renommé.",
+      "canon_verified": false,
+      "candidate_reference_id": null
+    }
+  ]
+}
