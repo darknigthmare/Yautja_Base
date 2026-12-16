@@ -1,0 +1,3492 @@
+{
+  "repository": "darknigthmare/yautja-apex-hunt",
+  "commit": "445d5a80ea65be9330b81348485cf7ff3f8462dd",
+  "sources": [
+    {
+      "path": "src/data/YautjaContentCatalog.js",
+      "blob_sha": "d03d62eb495e1e04a0bc30aaa9fff407c3f8bfc5"
+    },
+    {
+      "path": "src/data/YautjaExpandedContent.js",
+      "blob_sha": "8663208bd897fc14ea8136a46b0760f65afe007b"
+    },
+    {
+      "path": "src/data/YautjaLoreDatabase.js",
+      "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb"
+    }
+  ],
+  "policy": "Static extraction of literal IDs and names; not complete JS evaluation. Existing intake flagged, no new canonical entities. Original labels retained.",
+  "records": [
+    {
+      "local_id": "mask_jungle_hunter_1987",
+      "variants": [
+        {
+          "name": "Chasseur de la jungle",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_city_hunter_1990",
+      "variants": [
+        {
+          "name": "Chasseur urbain",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_berserker_2010",
+      "variants": [
+        {
+          "name": "Berserker Super Predator",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_falconer_2010",
+      "variants": [
+        {
+          "name": "Falconer",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_tracker_2010",
+      "variants": [
+        {
+          "name": "Tracker",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_feral_2022",
+      "variants": [
+        {
+          "name": "Feral",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_scar_avp",
+      "variants": [
+        {
+          "name": "Scar — rite AVP",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_celtic_avp",
+      "variants": [
+        {
+          "name": "Celtic — rite AVP",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_wolf_avpr",
+      "variants": [
+        {
+          "name": "Wolf — nettoyeur",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_dek_badlands",
+      "variants": [
+        {
+          "name": "Dek — exilé",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_apex_ancestral",
+      "variants": [
+        {
+          "name": "Gardien ancestral Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_biomask",
+      "variants": [
+        {
+          "name": "Biomasque multispectral",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_cloak",
+      "variants": [
+        {
+          "name": "Camouflage réfractif",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wrist_computer",
+      "variants": [
+        {
+          "name": "Ordinateur de poignet",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wrist_blades",
+      "variants": [
+        {
+          "name": "Lames de poignet",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_plasma_caster",
+      "variants": [
+        {
+          "name": "Canon à plasma",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_tri_laser",
+      "variants": [
+        {
+          "name": "Viseur à trois points",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_self_destruct",
+      "variants": [
+        {
+          "name": "Autodestruction du brassard",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_medicomp",
+      "variants": [
+        {
+          "name": "Nécessaire de soins",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_voice_mimic",
+      "variants": [
+        {
+          "name": "Imitation vocale",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_smart_disc",
+      "variants": [
+        {
+          "name": "Disque intelligent",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_combistick",
+      "variants": [
+        {
+          "name": "Combi-stick",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_net_launcher",
+      "variants": [
+        {
+          "name": "Lance-filet",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_speargun",
+      "variants": [
+        {
+          "name": "Lance-harpons",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wrist_rocket",
+      "variants": [
+        {
+          "name": "Fusée de poignet",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_falcon_drone",
+      "variants": [
+        {
+          "name": "Drone-faucon",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_hunting_hounds",
+      "variants": [
+        {
+          "name": "Créatures de pistage",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_yautja_bow",
+      "variants": [
+        {
+          "name": "Arc composite Yautja",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wrist_shield",
+      "variants": [
+        {
+          "name": "Bouclier de poignet",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_apex_decoy",
+      "variants": [
+        {
+          "name": "Leurre holographique Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_jungle_dropcraft",
+      "variants": [
+        {
+          "name": "Appareil d’insertion de la jungle",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_city_clan_ship",
+      "variants": [
+        {
+          "name": "Vaisseau du clan de Los Angeles",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_game_preserve_ship",
+      "variants": [
+        {
+          "name": "Transport de la planète-réserve",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_preserve_parachute_drop",
+      "variants": [
+        {
+          "name": "Système de largage parachuté",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_feral_scout",
+      "variants": [
+        {
+          "name": "Éclaireur du Feral",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_avp_clan_ship",
+      "variants": [
+        {
+          "name": "Vaisseau du rite antarctique",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_wolf_cleaner_ship",
+      "variants": [
+        {
+          "name": "Appareil du nettoyeur Wolf",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_badlands_clan_craft",
+      "variants": [
+        {
+          "name": "Appareil du clan de Dek",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_apex_trophy_barge",
+      "variants": [
+        {
+          "name": "Barge aux trophées Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_elite_commando",
+      "variants": [
+        {
+          "name": "Commando d’élite",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_city_enforcer",
+      "variants": [
+        {
+          "name": "Force urbaine armée",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_thermal_trap_team",
+      "variants": [
+        {
+          "name": "Équipe de capture thermique",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_preserve_mercenary",
+      "variants": [
+        {
+          "name": "Mercenaire de la réserve",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_hunting_hound",
+      "variants": [
+        {
+          "name": "Bête de chasse du Tracker",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_super_predator",
+      "variants": [
+        {
+          "name": "Super Predator",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_grizzly",
+      "variants": [
+        {
+          "name": "Grand prédateur terrestre",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_comanche_hunter",
+      "variants": [
+        {
+          "name": "Chasseur comanche",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_viking_raider",
+      "variants": [
+        {
+          "name": "Guerrier viking",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_feudal_assassin",
+      "variants": [
+        {
+          "name": "Assassin du Japon féodal",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_wartime_pilot",
+      "variants": [
+        {
+          "name": "Pilote de guerre",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_xenomorph_drone",
+      "variants": [
+        {
+          "name": "Drone xénomorphe",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_facehugger",
+      "variants": [
+        {
+          "name": "Facehugger",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_xenomorph_queen",
+      "variants": [
+        {
+          "name": "Reine xénomorphe",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_predalien",
+      "variants": [
+        {
+          "name": "Predalien",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_kalisk",
+      "variants": [
+        {
+          "name": "Kalisk",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_goliath_akumo",
+      "variants": [
+        {
+          "name": "Goliath Xeno-Akumo",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_rain_cloak_reveal",
+      "variants": [
+        {
+          "name": "Pluie révélatrice",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_mud_thermal_mask",
+      "variants": [
+        {
+          "name": "Boue froide",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_blood_trail",
+      "variants": [
+        {
+          "name": "Piste luminescente",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_city_lightning",
+      "variants": [
+        {
+          "name": "Orage urbain",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_preserve_hound_release",
+      "variants": [
+        {
+          "name": "Lâcher de bêtes",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_preserve_totem_warning",
+      "variants": [
+        {
+          "name": "Camp des trophées",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_pyramid_shift",
+      "variants": [
+        {
+          "name": "Reconfiguration de la pyramide",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_hive_outbreak",
+      "variants": [
+        {
+          "name": "Rupture de confinement",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_self_destruct_countdown",
+      "variants": [
+        {
+          "name": "Compte à rebours du brassard",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_killer_eras",
+      "variants": [
+        {
+          "name": "Échos des trois ères",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_genna_predation_cycle",
+      "variants": [
+        {
+          "name": "Cycle de prédation de Genna",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_jungle_fireteam_directive",
+      "variants": [
+        {
+          "name": "Directive de l’escouade jungle",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_avp_blooding_directive",
+      "variants": [
+        {
+          "name": "Directive du rite du sang",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_apex_trophy_convoy",
+      "variants": [
+        {
+          "name": "Convoi de trophées Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "goliath",
+      "variants": [
+        {
+          "name": "Goliath Xeno-Akumo",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "xeno_queen",
+      "variants": [
+        {
+          "name": "Reine xénomorphe de la ruche",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "bad_blood",
+      "variants": [
+        {
+          "name": "Rival Yautja « Bad Blood »",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "predalien",
+      "variants": [
+        {
+          "name": "Predalien de Gunnison",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_berserker_super_predator",
+      "variants": [
+        {
+          "name": "Super Predator — Berserker",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_feral_2022",
+      "variants": [
+        {
+          "name": "Feral Predator",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_wolf_cleaner",
+      "variants": [
+        {
+          "name": "Wolf — nettoyeur",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_kalisk_badlands",
+      "variants": [
+        {
+          "name": "Kalisk de Badlands",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_obsidienne",
+      "variants": [
+        {
+          "name": "Obsidienne",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_charbon",
+      "variants": [
+        {
+          "name": "Charbon",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_terre",
+      "variants": [
+        {
+          "name": "Terre brûlée",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_acajou",
+      "variants": [
+        {
+          "name": "Acajou",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_cendre",
+      "variants": [
+        {
+          "name": "Cendre",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_ivoire",
+      "variants": [
+        {
+          "name": "Ivoire patiné",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_mousse",
+      "variants": [
+        {
+          "name": "Mousse nocturne",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_sang_seche",
+      "variants": [
+        {
+          "name": "Sang séché",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "dread_wolf_noir_gris",
+      "variants": [
+        {
+          "name": "Noir-gris de Wolf",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_olive_classique",
+      "variants": [
+        {
+          "name": "Olive classique",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_sable_feral",
+      "variants": [
+        {
+          "name": "Sable pâle",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_jade_sombre",
+      "variants": [
+        {
+          "name": "Jade sombre",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_bronze",
+      "variants": [
+        {
+          "name": "Bronze",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_cendre",
+      "variants": [
+        {
+          "name": "Cendre froide",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_marais",
+      "variants": [
+        {
+          "name": "Marais",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_ocre",
+      "variants": [
+        {
+          "name": "Ocre",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_nuit",
+      "variants": [
+        {
+          "name": "Nuit bleutée",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "skin_wolf_scarred",
+      "variants": [
+        {
+          "name": "Gris-vert cicatrisé",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_gunmetal",
+      "variants": [
+        {
+          "name": "Métal de chasse",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_bronze_ancien",
+      "variants": [
+        {
+          "name": "Bronze ancien",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_obsidienne",
+      "variants": [
+        {
+          "name": "Obsidienne",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_os",
+      "variants": [
+        {
+          "name": "Os patiné",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_cuivre",
+      "variants": [
+        {
+          "name": "Cuivre oxydé",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_jungle",
+      "variants": [
+        {
+          "name": "Vert jungle",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_sable",
+      "variants": [
+        {
+          "name": "Sable de Genna",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_sang",
+      "variants": [
+        {
+          "name": "Rouge du défi",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_arctique",
+      "variants": [
+        {
+          "name": "Givre",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_royal",
+      "variants": [
+        {
+          "name": "Violet du clan Apex",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_industriel",
+      "variants": [
+        {
+          "name": "Acier industriel",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_xeno",
+      "variants": [
+        {
+          "name": "Résine noire",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "armor_cleaner_acid",
+      "variants": [
+        {
+          "name": "Composite Cleaner anti-acide",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_plasma",
+      "variants": [
+        {
+          "name": "Plasma azur",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_laser",
+      "variants": [
+        {
+          "name": "Laser rubis",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_honneur",
+      "variants": [
+        {
+          "name": "Or d’honneur",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_acide",
+      "variants": [
+        {
+          "name": "Acide",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_cyan",
+      "variants": [
+        {
+          "name": "Glyphes cyan",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_ambre",
+      "variants": [
+        {
+          "name": "Ambre",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_ivoire",
+      "variants": [
+        {
+          "name": "Ivoire",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "accent_neant",
+      "variants": [
+        {
+          "name": "Néant",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaContentCatalog.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_boar_lost_tribe",
+      "variants": [
+        {
+          "name": "Boar — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_shaman_lost_tribe",
+      "variants": [
+        {
+          "name": "Shaman — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_snake_lost_tribe",
+      "variants": [
+        {
+          "name": "Snake — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_guardian_lost_tribe",
+      "variants": [
+        {
+          "name": "Guardian — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_stalker_lost_tribe",
+      "variants": [
+        {
+          "name": "Stalker — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_warrior_lost_tribe",
+      "variants": [
+        {
+          "name": "Warrior — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_armored_lost_tribe",
+      "variants": [
+        {
+          "name": "Armored Lost — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_scout_lost_tribe",
+      "variants": [
+        {
+          "name": "Scout — Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_chopper_avp",
+      "variants": [
+        {
+          "name": "Chopper — rite AVP",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_elder_lost_tribe_1990",
+      "variants": [
+        {
+          "name": "Ancien du Lost Tribe",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_fugitive_2018",
+      "variants": [
+        {
+          "name": "Fugitive — 2018",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_kok_viking",
+      "variants": [
+        {
+          "name": "Chasseur de l’ère viking",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_kok_feudal",
+      "variants": [
+        {
+          "name": "Chasseur du Japon féodal",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_kok_wartime",
+      "variants": [
+        {
+          "name": "Chasseur de l’ère aérienne",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_kwei_badlands",
+      "variants": [
+        {
+          "name": "Kwei — guerrier du clan",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_alpha_hg",
+      "variants": [
+        {
+          "name": "Alpha Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_captured_hg",
+      "variants": [
+        {
+          "name": "Captured Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_cleopatra_hg",
+      "variants": [
+        {
+          "name": "Cleopatra",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_exiled_hg",
+      "variants": [
+        {
+          "name": "Exiled Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_samurai_hg",
+      "variants": [
+        {
+          "name": "Samurai Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_gladiator_hg",
+      "variants": [
+        {
+          "name": "Gladiator Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_anubis_hg",
+      "variants": [
+        {
+          "name": "Anubis Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_exalted_hg",
+      "variants": [
+        {
+          "name": "Exalted Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_witch_hg",
+      "variants": [
+        {
+          "name": "Witch Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_oni_hg",
+      "variants": [
+        {
+          "name": "Oni Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_jotun_hg",
+      "variants": [
+        {
+          "name": "Jotun Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "mask_father_hg",
+      "variants": [
+        {
+          "name": "Father Predator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_shuriken_avp",
+      "variants": [
+        {
+          "name": "Shuriken déployable",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_city_rebreather",
+      "variants": [
+        {
+          "name": "Respirateur du chasseur urbain",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_city_medicomp",
+      "variants": [
+        {
+          "name": "Medicomp urbain",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_city_trophy_necklace",
+      "variants": [
+        {
+          "name": "Parure de trophées urbaine",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_city_multispectral_lock",
+      "variants": [
+        {
+          "name": "Verrou multispectral urbain",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_feral_bolt_launcher",
+      "variants": [
+        {
+          "name": "Lance-traits du Feral",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_feral_combistick",
+      "variants": [
+        {
+          "name": "Lance du Feral",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_dual_plasma",
+      "variants": [
+        {
+          "name": "Double canon à plasma de Wolf",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_segmented_whip",
+      "variants": [
+        {
+          "name": "Fouet segmenté de Wolf",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_cleaner_case",
+      "variants": [
+        {
+          "name": "Mallette Cleaner",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_dissolving_fluid",
+      "variants": [
+        {
+          "name": "Agent de dissolution Cleaner",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_laser_mines",
+      "variants": [
+        {
+          "name": "Mines laser de Wolf",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_power_glove",
+      "variants": [
+        {
+          "name": "Gantelet de puissance de Wolf",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_acid_resistant_armor",
+      "variants": [
+        {
+          "name": "Armure Cleaner anti-acide",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_wolf_sampling_syringe",
+      "variants": [
+        {
+          "name": "Seringue de prélèvement Cleaner",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_yautja_distress_beacon",
+      "variants": [
+        {
+          "name": "Balise de détresse Yautja",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_lost_shaman_staff_dagger",
+      "variants": [
+        {
+          "name": "Bâton et dague du Shaman",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_lost_snake_scythes",
+      "variants": [
+        {
+          "name": "Faucilles du Snake",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_lost_warrior_axe_flail",
+      "variants": [
+        {
+          "name": "Hache et fléau du Warrior",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_lost_armored_sword_shuriken",
+      "variants": [
+        {
+          "name": "Épée et shuriken de l’Armored Lost",
+          "declared_origin": null,
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_lost_scout_sniper_merch",
+      "variants": [
+        {
+          "name": "Fusil du Scout — concept de collection",
+          "declared_origin": null,
+          "source_tier": "MERCH_CONCEPT",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_badlands_spray_snake",
+      "variants": [
+        {
+          "name": "Spray Snake de Genna",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_dek_yautja_swords",
+      "variants": [
+        {
+          "name": "Épées Yautja de Dek",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_predator_killer_armor",
+      "variants": [
+        {
+          "name": "Armure Predator Killer",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_gladiator_trident_hg",
+      "variants": [
+        {
+          "name": "Trident du Gladiator",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_eye_of_ra_hg",
+      "variants": [
+        {
+          "name": "Eye of Ra",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_shock_gauntlet_hg",
+      "variants": [
+        {
+          "name": "Shock Gauntlet",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_father_yautja_sword_hg",
+      "variants": [
+        {
+          "name": "Épée Yautja — Father",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "tech_chopper_extended_wristblades",
+      "variants": [
+        {
+          "name": "Longues lames de Chopper",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_fugitive_escape_craft",
+      "variants": [
+        {
+          "name": "Appareil du Fugitive",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_apex_scout_shuttle",
+      "variants": [
+        {
+          "name": "Navette éclaireuse Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_apex_clan_interceptor",
+      "variants": [
+        {
+          "name": "Intercepteur de clan Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_apex_cleaner_shuttle",
+      "variants": [
+        {
+          "name": "Navette de confinement Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_avpr_scout_wreck",
+      "variants": [
+        {
+          "name": "Éclaireur Yautja écrasé",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "vehicle_gunnison_guard_convoy",
+      "variants": [
+        {
+          "name": "Convoi de la Garde nationale",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_upgrade_predator_2018",
+      "variants": [
+        {
+          "name": "Assassin Predator (2018)",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_modified_predator_hound_2018",
+      "variants": [
+        {
+          "name": "Predator Hound modifié",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_stargazer_capture_team",
+      "variants": [
+        {
+          "name": "Équipe de capture Stargazer",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_combat_synthetic_badlands",
+      "variants": [
+        {
+          "name": "Synthétique de combat",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_kok_viking_predator",
+      "variants": [
+        {
+          "name": "Yautja de l’ère viking",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_kok_feudal_predator",
+      "variants": [
+        {
+          "name": "Yautja du Japon féodal",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_kok_wartime_predator",
+      "variants": [
+        {
+          "name": "Yautja de l’ère aérienne",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_genna_hostile_fauna",
+      "variants": [
+        {
+          "name": "Faune hostile de Genna",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_xenomorph_warrior",
+      "variants": [
+        {
+          "name": "Guerrier xénomorphe",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "enemy_kok_warlord_predator",
+      "variants": [
+        {
+          "name": "Warlord Predator — roi Grendel",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_gunnison_cleanup_directive",
+      "variants": [
+        {
+          "name": "Directive Cleaner — Gunnison",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_city_heatwave_directive",
+      "variants": [
+        {
+          "name": "Directive de la chasse de chaleur",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_los_angeles_living_city",
+      "variants": [
+        {
+          "name": "Los Angeles sous canicule",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_stargazer_lab_breach",
+      "variants": [
+        {
+          "name": "Brèche du laboratoire Stargazer",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_kok_final_arena",
+      "variants": [
+        {
+          "name": "Arène des survivants",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_gunnison_cleaner_duel",
+      "variants": [
+        {
+          "name": "Opération Cleaner — Gunnison",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_kalisk_regeneration",
+      "variants": [
+        {
+          "name": "Cycle de régénération du Kalisk",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_apex_shuttle_flyby",
+      "variants": [
+        {
+          "name": "Survol de navette Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_apex_supply_drop",
+      "variants": [
+        {
+          "name": "Largage de conteneur Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_apex_thermal_storm",
+      "variants": [
+        {
+          "name": "Tempête thermique Apex",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "event_avp_pyramid_trial_directive",
+      "variants": [
+        {
+          "name": "Épreuve rituelle de Bouvetøya",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_city_hunter_1990",
+      "variants": [
+        {
+          "name": "City Hunter — épreuve urbaine",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_upgrade_predator_2018",
+      "variants": [
+        {
+          "name": "Assassin Predator (2018)",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_kok_viking_hunter",
+      "variants": [
+        {
+          "name": "Chasseur de l’ère viking",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_kok_feudal_hunter",
+      "variants": [
+        {
+          "name": "Chasseur du Japon féodal",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_kok_wartime_hunter",
+      "variants": [
+        {
+          "name": "Chasseur de l’ère aérienne",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "boss_kok_warlord_predator",
+      "variants": [
+        {
+          "name": "Warlord Predator — roi Grendel",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "grid_alien",
+      "variants": [
+        {
+          "name": "Grid Alien — champion de la pyramide",
+          "declared_origin": null,
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_cache_balanced",
+      "variants": [
+        {
+          "name": "Conteneur de chasse polyvalent",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_cache_medicomp",
+      "variants": [
+        {
+          "name": "Cache Medicomp",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_cache_energy",
+      "variants": [
+        {
+          "name": "Cellule d’énergie de terrain",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_cache_trophy",
+      "variants": [
+        {
+          "name": "Reliquaire de trophées",
+          "declared_origin": null,
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_trophy_gallery",
+      "variants": [
+        {
+          "name": "Galerie de trophées",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_tracker_hound",
+      "variants": [
+        {
+          "name": "Bête du Tracker",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_thia_badlands",
+      "variants": [
+        {
+          "name": "Thia",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_kwei_badlands",
+      "variants": [
+        {
+          "name": "Kwei",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_machiko_eu",
+      "variants": [
+        {
+          "name": "Machiko Noguchi",
+          "declared_origin": null,
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_clan_elder",
+      "variants": [
+        {
+          "name": "Ancien du clan",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_tessa_badlands",
+      "variants": [
+        {
+          "name": "Tessa",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_bud_badlands",
+      "variants": [
+        {
+          "name": "Bud",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "support_njohrr_badlands",
+      "variants": [
+        {
+          "name": "Njohrr — père de Dek",
+          "declared_origin": null,
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaExpandedContent.js"
+        }
+      ],
+      "already_in_intake": false
+    },
+    {
+      "local_id": "jungle_1987",
+      "variants": [
+        {
+          "name": "Jungle Hunter (1987)",
+          "declared_origin": "Film : Predator (1987)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "city_1990",
+      "variants": [
+        {
+          "name": "City Hunter (1990)",
+          "declared_origin": "Film : Predator 2 (1990)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "elder_lost_tribe",
+      "variants": [
+        {
+          "name": "Ancien du Lost Tribe",
+          "declared_origin": "Film : Predator 2 (1990)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "boar_lost_tribe",
+      "variants": [
+        {
+          "name": "Boar — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "shaman_lost_tribe",
+      "variants": [
+        {
+          "name": "Shaman — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "snake_lost_tribe",
+      "variants": [
+        {
+          "name": "Snake — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "guardian_lost_tribe",
+      "variants": [
+        {
+          "name": "Guardian — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "stalker_lost_tribe",
+      "variants": [
+        {
+          "name": "Stalker — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "warrior_lost_tribe",
+      "variants": [
+        {
+          "name": "Warrior — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "armored_lost_tribe",
+      "variants": [
+        {
+          "name": "Armored Lost — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "scout_lost_tribe",
+      "variants": [
+        {
+          "name": "Scout — Lost Tribe",
+          "declared_origin": "Predator 2 : silhouette écran · design licencié documenté",
+          "source_tier": "LICENSED_SCREEN_DESIGN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "scar_avp",
+      "variants": [
+        {
+          "name": "Scar Predator",
+          "declared_origin": "Film : Alien vs. Predator (2004)",
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "celtic_avp",
+      "variants": [
+        {
+          "name": "Celtic Predator",
+          "declared_origin": "Film : Alien vs. Predator (2004)",
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "chopper_avp",
+      "variants": [
+        {
+          "name": "Chopper Predator",
+          "declared_origin": "Film : Alien vs. Predator (2004)",
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "wolf_avpr",
+      "variants": [
+        {
+          "name": "Wolf Predator",
+          "declared_origin": "Film : Aliens vs. Predator: Requiem (2007)",
+          "source_tier": "AVP_SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "berserker_2010",
+      "variants": [
+        {
+          "name": "Berserker Predator",
+          "declared_origin": "Film : Predators (2010)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "falconer_2010",
+      "variants": [
+        {
+          "name": "Falconer Predator",
+          "declared_origin": "Film : Predators (2010)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "tracker_2010",
+      "variants": [
+        {
+          "name": "Tracker Predator",
+          "declared_origin": "Film : Predators (2010)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "fugitive_2018",
+      "variants": [
+        {
+          "name": "Fugitive Predator",
+          "declared_origin": "Film : The Predator (2018)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "feral_2022",
+      "variants": [
+        {
+          "name": "Feral Predator",
+          "declared_origin": "Film : Prey (2022)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "kok_viking_hunter",
+      "variants": [
+        {
+          "name": "Chasseur de l’ère viking",
+          "declared_origin": "Film : Predator: Killer of Killers (2025)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "kok_feudal_hunter",
+      "variants": [
+        {
+          "name": "Chasseur du Japon féodal",
+          "declared_origin": "Film : Predator: Killer of Killers (2025)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "kok_wartime_hunter",
+      "variants": [
+        {
+          "name": "Chasseur de l’ère aérienne",
+          "declared_origin": "Film : Predator: Killer of Killers (2025)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "dek_badlands",
+      "variants": [
+        {
+          "name": "Dek",
+          "declared_origin": "Film : Predator: Badlands (2025)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "kwei_badlands",
+      "variants": [
+        {
+          "name": "Kwei",
+          "declared_origin": "Film : Predator: Badlands (2025)",
+          "source_tier": "SCREEN",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "alpha_yautja",
+      "variants": [
+        {
+          "name": "Alpha Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds · concept NECA",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "captured_hg",
+      "variants": [
+        {
+          "name": "Captured Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "cleopatra_hg",
+      "variants": [
+        {
+          "name": "Cleopatra Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "exiled_hg",
+      "variants": [
+        {
+          "name": "Exiled Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "bionic_hg",
+      "variants": [
+        {
+          "name": "Bionic Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "emissary_hg",
+      "variants": [
+        {
+          "name": "Emissary Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "valkyrie_hg",
+      "variants": [
+        {
+          "name": "Valkyrie Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "amazon_hg",
+      "variants": [
+        {
+          "name": "Amazon Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "pirate_hg",
+      "variants": [
+        {
+          "name": "Pirate Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "mr_black_hg",
+      "variants": [
+        {
+          "name": "Mr. Black",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds · Predators (2010)",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "gladiator_hg",
+      "variants": [
+        {
+          "name": "Gladiator Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "anubis_hg",
+      "variants": [
+        {
+          "name": "Anubis Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "exalted_hg",
+      "variants": [
+        {
+          "name": "Exalted Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "witch_hg",
+      "variants": [
+        {
+          "name": "Witch Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "oni_hg",
+      "variants": [
+        {
+          "name": "Oni Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "jotun_hg",
+      "variants": [
+        {
+          "name": "Jotun Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "father_hg",
+      "variants": [
+        {
+          "name": "Father Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "ahab_comic",
+      "variants": [
+        {
+          "name": "Ahab Predator",
+          "declared_origin": "Comics licenciés : Fire and Stone",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "scarface_game",
+      "variants": [
+        {
+          "name": "Scarface",
+          "declared_origin": "Jeu licencié : Predator: Concrete Jungle",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "dark_avp2010",
+      "variants": [
+        {
+          "name": "Dark Predator",
+          "declared_origin": "Jeu licencié : Aliens vs. Predator (2010)",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "machiko_yautja",
+      "variants": [
+        {
+          "name": "Machiko Noguchi",
+          "declared_origin": "Comics et romans licenciés : Aliens vs. Predator",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "samurai_yautja",
+      "variants": [
+        {
+          "name": "Samurai Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "viking_yautja",
+      "variants": [
+        {
+          "name": "Viking Predator",
+          "declared_origin": "Jeu licencié : Predator: Hunting Grounds",
+          "source_tier": "LICENSED_EU",
+          "origin": null,
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "cyborg_yautja",
+      "variants": [
+        {
+          "name": "Cyborg Yautja — Apex Hunt",
+          "declared_origin": "Création : Yautja: Apex Hunt",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    },
+    {
+      "local_id": "deadend_fanfilm",
+      "variants": [
+        {
+          "name": "Dead End Predator — hommage",
+          "declared_origin": "Hommage non licencié : Batman: Dead End (2003)",
+          "source_tier": "ORIGINAL",
+          "origin": "project_original",
+          "path": "src/data/YautjaLoreDatabase.js"
+        }
+      ],
+      "already_in_intake": true
+    }
+  ]
+}
