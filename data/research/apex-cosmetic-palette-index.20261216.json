@@ -1,0 +1,559 @@
+{
+  "policy": "Palette references, not independent equipment or characters. Color values not inferred from names. Preserve domain and local ID.",
+  "groups": {
+    "dread": [
+      {
+        "local_id": "dread_obsidienne",
+        "name": "Obsidienne",
+        "source_variants": [
+          {
+            "name": "Obsidienne",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_charbon",
+        "name": "Charbon",
+        "source_variants": [
+          {
+            "name": "Charbon",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_terre",
+        "name": "Terre brûlée",
+        "source_variants": [
+          {
+            "name": "Terre brûlée",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_acajou",
+        "name": "Acajou",
+        "source_variants": [
+          {
+            "name": "Acajou",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_cendre",
+        "name": "Cendre",
+        "source_variants": [
+          {
+            "name": "Cendre",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_ivoire",
+        "name": "Ivoire patiné",
+        "source_variants": [
+          {
+            "name": "Ivoire patiné",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_mousse",
+        "name": "Mousse nocturne",
+        "source_variants": [
+          {
+            "name": "Mousse nocturne",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_sang_seche",
+        "name": "Sang séché",
+        "source_variants": [
+          {
+            "name": "Sang séché",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "dread_wolf_noir_gris",
+        "name": "Noir-gris de Wolf",
+        "source_variants": [
+          {
+            "name": "Noir-gris de Wolf",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      }
+    ],
+    "skin": [
+      {
+        "local_id": "skin_olive_classique",
+        "name": "Olive classique",
+        "source_variants": [
+          {
+            "name": "Olive classique",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_sable_feral",
+        "name": "Sable pâle",
+        "source_variants": [
+          {
+            "name": "Sable pâle",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_jade_sombre",
+        "name": "Jade sombre",
+        "source_variants": [
+          {
+            "name": "Jade sombre",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_bronze",
+        "name": "Bronze",
+        "source_variants": [
+          {
+            "name": "Bronze",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_cendre",
+        "name": "Cendre froide",
+        "source_variants": [
+          {
+            "name": "Cendre froide",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_marais",
+        "name": "Marais",
+        "source_variants": [
+          {
+            "name": "Marais",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_ocre",
+        "name": "Ocre",
+        "source_variants": [
+          {
+            "name": "Ocre",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_nuit",
+        "name": "Nuit bleutée",
+        "source_variants": [
+          {
+            "name": "Nuit bleutée",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "skin_wolf_scarred",
+        "name": "Gris-vert cicatrisé",
+        "source_variants": [
+          {
+            "name": "Gris-vert cicatrisé",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      }
+    ],
+    "armor": [
+      {
+        "local_id": "armor_gunmetal",
+        "name": "Métal de chasse",
+        "source_variants": [
+          {
+            "name": "Métal de chasse",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_bronze_ancien",
+        "name": "Bronze ancien",
+        "source_variants": [
+          {
+            "name": "Bronze ancien",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_obsidienne",
+        "name": "Obsidienne",
+        "source_variants": [
+          {
+            "name": "Obsidienne",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_os",
+        "name": "Os patiné",
+        "source_variants": [
+          {
+            "name": "Os patiné",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_cuivre",
+        "name": "Cuivre oxydé",
+        "source_variants": [
+          {
+            "name": "Cuivre oxydé",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_jungle",
+        "name": "Vert jungle",
+        "source_variants": [
+          {
+            "name": "Vert jungle",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_sable",
+        "name": "Sable de Genna",
+        "source_variants": [
+          {
+            "name": "Sable de Genna",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_sang",
+        "name": "Rouge du défi",
+        "source_variants": [
+          {
+            "name": "Rouge du défi",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_arctique",
+        "name": "Givre",
+        "source_variants": [
+          {
+            "name": "Givre",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_royal",
+        "name": "Violet du clan Apex",
+        "source_variants": [
+          {
+            "name": "Violet du clan Apex",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_industriel",
+        "name": "Acier industriel",
+        "source_variants": [
+          {
+            "name": "Acier industriel",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_xeno",
+        "name": "Résine noire",
+        "source_variants": [
+          {
+            "name": "Résine noire",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "armor_cleaner_acid",
+        "name": "Composite Cleaner anti-acide",
+        "source_variants": [
+          {
+            "name": "Composite Cleaner anti-acide",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      }
+    ],
+    "accent": [
+      {
+        "local_id": "accent_plasma",
+        "name": "Plasma azur",
+        "source_variants": [
+          {
+            "name": "Plasma azur",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_laser",
+        "name": "Laser rubis",
+        "source_variants": [
+          {
+            "name": "Laser rubis",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_honneur",
+        "name": "Or d’honneur",
+        "source_variants": [
+          {
+            "name": "Or d’honneur",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_acide",
+        "name": "Acide",
+        "source_variants": [
+          {
+            "name": "Acide",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_cyan",
+        "name": "Glyphes cyan",
+        "source_variants": [
+          {
+            "name": "Glyphes cyan",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_ambre",
+        "name": "Ambre",
+        "source_variants": [
+          {
+            "name": "Ambre",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_ivoire",
+        "name": "Ivoire",
+        "source_variants": [
+          {
+            "name": "Ivoire",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      },
+      {
+        "local_id": "accent_neant",
+        "name": "Néant",
+        "source_variants": [
+          {
+            "name": "Néant",
+            "source_tier": "ORIGINAL",
+            "origin": "project_original",
+            "path": "src/data/YautjaContentCatalog.js"
+          }
+        ],
+        "origin": "project_original",
+        "color_value": null
+      }
+    ]
+  }
+}
