@@ -1077,6 +1077,41 @@
         "src-game-phg-bionic242"
       ],
       "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-feral-cranial-morphology",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-biology-feral-cranial-morphology",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-berserker-cranial-morphology",
+      "from_id": "yautja-film-berserker",
+      "to_id": "yautja-biology-berserker-cranial-morphology",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-predators-wiki"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-three-mandibled-anatomy",
+      "from_id": "yautja-print-candidate-three-mandibled",
+      "to_id": "yautja-biology-three-mandibled-anatomy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-theta2022",
+        "src-print-theta-saga"
+      ],
+      "note": "Observation individuelle à vérifier."
     }
   ]
 }
