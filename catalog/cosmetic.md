@@ -1,4 +1,4 @@
-# cosmetic — 62 références
+# cosmetic — 73 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -914,4 +914,191 @@ Candidat Set de la famille Berserker, à confirmer dans le menu original.
 **Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
 
 **Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Hunter's Trophy — fortnite-predator
+
+- **ID** : `yautja-game-fortnite-hunter-s-trophy`
+- **Œuvres** : Fortnite — Predator / Jungle Hunter Quests
+- **Provenance** : licensed · fortnite-predator
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Predator Joins the Fortnite Chapter 2 Season 5 Battle Pass](https://www.fortnite.com/news/predator-joins-the-fortnite-chapter-2-season-5-battle-pass)
+
+## Drone — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-drone`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Runner — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-runner`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Warrior — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-warrior`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Warrior Carved — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-warrior-carved`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Resurrection Warrior — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-resurrection-warrior`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Praetorian — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-praetorian`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Berserker-Alien — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-berserker-alien`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Predalien — avp-evolution
+
+- **ID** : `yautja-game-bestiarum-avp-evolution-predalien`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Alternate costume — mkx-predator
+
+- **ID** : `yautja-game-mkx-crossover-alternate-costume`
+- **Œuvres** : Mortal Kombat X — Predator DLC
+- **Provenance** : licensed · mkx-predator
+- **Vérification** : to_verify
+
+Candidat de crossover, distinct de la continuité principale.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence originale à vérifier.
+
+**Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
+
+**Sources de la fiche** : [Mortal Kombat X — Predator DLC](https://store.steampowered.com/app/351550/Predator/)
+
+## Yautja Wristblades — fortnite-predator
+
+- **ID** : `yautja-game-fortnite-crossover-yautja-wristblades`
+- **Œuvres** : Fortnite — Predator / Jungle Hunter Quests
+- **Provenance** : licensed · fortnite-predator
+- **Vérification** : to_verify
+
+Candidat de crossover, distinct de la continuité principale.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence originale à vérifier.
+
+**Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
+
+**Sources de la fiche** : [Predator Joins the Fortnite Chapter 2 Season 5 Battle Pass](https://www.fortnite.com/news/predator-joins-the-fortnite-chapter-2-season-5-battle-pass)
 

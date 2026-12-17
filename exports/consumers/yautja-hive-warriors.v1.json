@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "f77c23e5428eebb8db66216b8114474602c0aedf968d433b70fd3a91315fdf94",
+  "dataset_sha256": "1091b6e6224b26b90a5bb358714c94690a7334b94d197aebe9d52babe2c387eb",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -14543,6 +14543,3881 @@
         "Modèle et effets à contrôler dans le jeu original."
       ],
       "notes": "Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-omni-viewer",
+      "name": "Omni-viewer — avp-extinction",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-killscreen-generator",
+      "name": "Killscreen Generator — avp-extinction",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-warhead-swarm",
+      "name": "Warhead Swarm — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-dual-blazer",
+      "name": "Dual Blazer — avp-extinction",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-glory-strike",
+      "name": "Glory Strike — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-primal-stasis-field",
+      "name": "Stasis field — avp2-primal-hunt",
+      "kind": "effect",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-primal-ancient-cloak",
+      "name": "Ancient cloak — avp2-primal-hunt",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-medikit",
+      "name": "Medikit — avp-evolution",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-energy-recharger",
+      "name": "Energy Recharger — avp-evolution",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-falconer-drone",
+      "name": "Falconer drone — avp-evolution",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-target-tagging",
+      "name": "Target tagging — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-evidence-removal",
+      "name": "Evidence removal — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-cloak",
+      "name": "Cloak — avp-requiem-psp",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-tech-vision",
+      "name": "Tech vision — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-thermal-vision",
+      "name": "Thermal vision — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-alien-vision",
+      "name": "Alien vision — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-hunter-s-trophy",
+      "name": "Hunter's Trophy — fortnite-predator",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "fortnite-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-cloaking-device",
+      "name": "Cloaking Device — fortnite-predator",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "fortnite-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-rookie",
+      "name": "Rookie — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-tequila",
+      "name": "Tequila — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-katya",
+      "name": "Katya — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-karl-bishop-weyland",
+      "name": "Karl Bishop Weyland — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-specimen-6",
+      "name": "Specimen 6 — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-sergeant",
+      "name": "Sergeant — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-gibson",
+      "name": "Gibson — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-andrew-harrison",
+      "name": "Andrew Harrison — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-dunya",
+      "name": "Dunya — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-general-rykov",
+      "name": "General Rykov — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-dr-eisenberg",
+      "name": "Dr. Eisenberg — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-major-mccain",
+      "name": "Major McCain — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-tomiko",
+      "name": "Tomiko — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-character-el-hongo",
+      "name": "El Hongo — concrete-jungle",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-character-baby-blew",
+      "name": "Baby Blew — concrete-jungle",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-character-jungle-hunter-protagonist",
+      "name": "Jungle Hunter protagonist — avp-evolution",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-character-super-predator-leader",
+      "name": "Super Predator leader — avp-evolution",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-character-alien-protagonist",
+      "name": "Alien protagonist — avp-evolution",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-capcom-1994-rogue-marine",
+      "name": "Rogue Marine — avp-capcom-1994",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-capcom-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-capcom-1994-power-loader-pilot",
+      "name": "Power Loader pilot — avp-capcom-1994",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-capcom-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-gang-member",
+      "name": "Gang member — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-borgia-security-guard",
+      "name": "Borgia security guard — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-cyborg-soldier",
+      "name": "Cyborg soldier — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-police-officer",
+      "name": "Police officer — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-civilian",
+      "name": "Civilian — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-scientist",
+      "name": "Scientist — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-colonial-marine",
+      "name": "Colonial Marine — avp2010",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-combat-android",
+      "name": "Combat android — avp2010",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-civilian-colonist",
+      "name": "Civilian colonist — avp2010",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-facehugger",
+      "name": "Facehugger — avp2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-alien-warrior",
+      "name": "Alien Warrior — avp2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-colonial-marine",
+      "name": "Colonial Marine — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-corporate-mercenary",
+      "name": "Corporate mercenary — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-combat-synthetic",
+      "name": "Combat synthetic — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-scientist",
+      "name": "Scientist — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-predalien",
+      "name": "Predalien — avp2-2001",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-marine-infantry",
+      "name": "Marine infantry — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-smartgunner",
+      "name": "Smartgunner — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-sentry-gun",
+      "name": "Sentry gun — avp-extinction",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-combat-synthetic",
+      "name": "Combat synthetic — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-alien-runner",
+      "name": "Alien Runner — avp-extinction",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-alien-drone",
+      "name": "Alien Drone — avp-extinction",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-alien-praetorian",
+      "name": "Alien Praetorian — avp-extinction",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-species-avp2010-predalien",
+      "name": "Predalien — avp2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "intro",
+        "full body",
+        "arena",
+        "phase transitions",
+        "attacks",
+        "defeat"
+      ],
+      "notes": "Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-species-avp2010-alien-queen",
+      "name": "Alien Queen — avp2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "intro",
+        "full body",
+        "arena",
+        "phase transitions",
+        "attacks",
+        "defeat"
+      ],
+      "notes": "Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-species-avp2-2001-alien-queen",
+      "name": "Alien Queen — avp2-2001",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "intro",
+        "full body",
+        "arena",
+        "phase transitions",
+        "attacks",
+        "defeat"
+      ],
+      "notes": "Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-species-avp-last-clan-1993-alien-queen",
+      "name": "Alien Queen — avp-last-clan-1993",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-last-clan-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-last-clan-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-gb"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "intro",
+        "full body",
+        "arena",
+        "phase transitions",
+        "attacks",
+        "defeat"
+      ],
+      "notes": "Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-drone",
+      "name": "Drone — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-runner",
+      "name": "Runner — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-warrior",
+      "name": "Warrior — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-warrior-carved",
+      "name": "Warrior Carved — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-resurrection-warrior",
+      "name": "Resurrection Warrior — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-praetorian",
+      "name": "Praetorian — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-berserker-alien",
+      "name": "Berserker-Alien — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-predalien",
+      "name": "Predalien — avp-evolution",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-snes-crocodile-alien",
+      "name": "Crocodile Alien — avp-snes-1993",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-snes-gorilla-alien",
+      "name": "Gorilla Alien — avp-snes-1993",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-snes-gargoyle-alien",
+      "name": "Gargoyle Alien — avp-snes-1993",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-snes-snake-alien",
+      "name": "Snake Alien — avp-snes-1993",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-bestiarum-avp2-primal-hunt-predalien",
+      "name": "Predalien — avp2-primal-hunt",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de bestiaire ou apparence xénomorphe propre au jeu.",
+      "traits": [],
+      "visual_notes": [
+        "Silhouette, modèle, animations et menu à vérifier."
+      ],
+      "notes": "Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-lv-1201",
+      "name": "LV-1201 — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-pilot-ruins",
+      "name": "Pilot ruins — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-artifact-chamber",
+      "name": "Artifact chamber — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-egg-chamber",
+      "name": "Egg chamber — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-stasis-chamber",
+      "name": "Stasis chamber — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-zeta-hive",
+      "name": "Zeta Hive — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-pod-5",
+      "name": "Pod 5 — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp2-primal-hunt-korari",
+      "name": "Korari — avp2-primal-hunt",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-new-way-ruins",
+      "name": "New Way Ruins — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-inner-city",
+      "name": "Inner City — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-church-of-the-dead",
+      "name": "Church of the Dead — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-new-way-field",
+      "name": "New Way Field — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-south-point-docks",
+      "name": "South Point Docks — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-borgia-depot",
+      "name": "Borgia Depot — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-uptown-south",
+      "name": "Uptown South — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-concrete-jungle-uptown-west",
+      "name": "Uptown West — concrete-jungle",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-snes-sewer",
+      "name": "Sewer — avp-snes-1993",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-snes-mountains",
+      "name": "Mountains — avp-snes-1993",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-snes-waterfall-hive",
+      "name": "Waterfall Hive — avp-snes-1993",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-snes-spaceport",
+      "name": "Spaceport — avp-snes-1993",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-snes-orion-nebula",
+      "name": "Orion Nebula — avp-snes-1993",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-snes-1993",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-evolution-temple",
+      "name": "Temple — avp-evolution",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-evolution-berserker-arena",
+      "name": "Berserker Arena — avp-evolution",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-evolution-predator-ship-interior",
+      "name": "Predator Ship interior — avp-evolution",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-evolution-facility",
+      "name": "Facility — avp-evolution",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-evolution-hangars",
+      "name": "Hangars — avp-evolution",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-evolution-medbays",
+      "name": "MedBays — avp-evolution",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-requiem-psp-crash-site",
+      "name": "Crash Site — avp-requiem-psp",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-requiem-psp-forest",
+      "name": "Forest — avp-requiem-psp",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-requiem-psp-cemetery",
+      "name": "Cemetery — avp-requiem-psp",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-requiem-psp-exterior-hospital",
+      "name": "Exterior Hospital — avp-requiem-psp",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-classic-waterfall",
+      "name": "Waterfall — avp-gold-2000",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-gold-2000",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-classic-area-52",
+      "name": "Area 52 — avp-gold-2000",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-gold-2000",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-classic-vaults",
+      "name": "Vaults — avp-gold-2000",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-gold-2000",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-classic-fury-161",
+      "name": "Fury 161 — avp-gold-2000",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-gold-2000",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-classic-caverns",
+      "name": "Caverns — avp-gold-2000",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-gold-2000",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-location-avp-capcom-san-drad",
+      "name": "San Drad — avp-capcom-1994",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "avp-capcom-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify original intro spelling. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp2-primal-hunt-uss-verloc",
+      "name": "USS Verloc — avp2-primal-hunt",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-predator-ship",
+      "name": "Predator Ship — avp-evolution",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-power-loader",
+      "name": "Power Loader — avp-evolution",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-dropship",
+      "name": "Dropship — avp-evolution",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-apc",
+      "name": "APC — avp-evolution",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp-jaguar-predator-ship",
+      "name": "Predator Ship — avp-jaguar-1994",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp-jaguar-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-vehicle-avp-jaguar-alien-ship",
+      "name": "Alien Ship — avp-jaguar-1994",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "avp-jaguar-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de localisation ou véhicule propre à cette adaptation.",
+      "traits": [],
+      "visual_notes": [
+        "Références originales, géométrie et variantes à contrôler."
+      ],
+      "notes": "Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-wristblades-upgrade-1",
+      "name": "Wristblades upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-wristblades",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Copycat",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-wristblades; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-wristblades-upgrade-2",
+      "name": "Wristblades upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-wristblades",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "The Machine Men",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-wristblades; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-combistick-upgrade-1",
+      "name": "Combistick upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-combistick",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Dead Man Walking",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-combistick; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-combistick-upgrade-2",
+      "name": "Combistick upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-combistick",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Rescue",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-combistick; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-glaive-upgrade-1",
+      "name": "Glaive upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-glaive",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "The Monster Squad",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-glaive; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-glaive-upgrade-2",
+      "name": "Glaive upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-glaive",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Ten Thousand Ways to Die",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-glaive; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-maul-upgrade-1",
+      "name": "Maul upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-maul",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Rescue",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-maul; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-maul-upgrade-2",
+      "name": "Maul upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-maul",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "The New Flesh",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-maul; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-speargun-upgrade-1",
+      "name": "Spear Gun upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-speargun",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "La Famiglia",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-speargun; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-speargun-upgrade-2",
+      "name": "Spear Gun upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-speargun",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Rescue",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-speargun; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-plasmacaster-upgrade-1",
+      "name": "Plasmacaster upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-plasmacaster",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Under the Gun",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-plasmacaster; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-plasmacaster-upgrade-2",
+      "name": "Plasmacaster upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-plasmacaster",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Hot Time in the Old Town",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-plasmacaster; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-smart-disc-upgrade-1",
+      "name": "Smart Disc upgrade 1 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-smart-disc",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "Rescue",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-smart-disc; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-smart-disc-upgrade-2",
+      "name": "Smart Disc upgrade 2 — Concrete Jungle",
+      "summary": "Amélioration candidate de l'arme yautja-game-concrete-smart-disc",
+      "traits": [
+        {
+          "label": "Mission candidate",
+          "value": "If It Bleeds",
+          "source_ids": [
+            "src-game-concrete-walkthrough"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "before and after",
+        "inventory label",
+        "equipped model",
+        "attack animation",
+        "effect"
+      ],
+      "notes": "Parent: yautja-game-concrete-smart-disc; ordre provisoire, pas un nom officiel."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-armor-1",
+      "name": "Armor upgrade 1 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-armor-2",
+      "name": "Armor upgrade 2 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-armor-3",
+      "name": "Armor upgrade 3 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-bandolier-1",
+      "name": "Bandolier upgrade 1 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-bandolier-2",
+      "name": "Bandolier upgrade 2 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-bandolier-3",
+      "name": "Bandolier upgrade 3 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-energy-1",
+      "name": "Energy upgrade 1 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-energy-2",
+      "name": "Energy upgrade 2 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-energy-3",
+      "name": "Energy upgrade 3 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-health-1",
+      "name": "Health upgrade 1 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-health-2",
+      "name": "Health upgrade 2 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "verification": "to_verify",
+      "visual_fidelity_verified": false,
+      "id": "yautja-game-concrete-attribute-health-3",
+      "name": "Health upgrade 3 — Concrete Jungle",
+      "summary": "Palier candidat de progression d'attribut.",
+      "traits": [],
+      "visual_notes": [
+        "Menu et effet à vérifier."
+      ],
+      "notes": "Ordre provisoire; valeur statistique non établie."
+    },
+    {
+      "id": "yautja-game-mkx-crossover-warrior",
+      "name": "Warrior — mkx-predator",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "mkx-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-mkx-predator"
+      ],
+      "source_ids": [
+        "src-game-mkx-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-mkx-crossover-hunter",
+      "name": "Hunter — mkx-predator",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "mkx-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-mkx-predator"
+      ],
+      "source_ids": [
+        "src-game-mkx-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-mkx-crossover-hish-qu-ten",
+      "name": "Hish-Qu-Ten — mkx-predator",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "mkx-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-mkx-predator"
+      ],
+      "source_ids": [
+        "src-game-mkx-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-mkx-crossover-alternate-costume",
+      "name": "Alternate costume — mkx-predator",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "mkx-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-mkx-predator"
+      ],
+      "source_ids": [
+        "src-game-mkx-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-wildlands-crossover-predator-boss",
+      "name": "Predator boss — wildlands-predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "wildlands-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-wildlands-predator"
+      ],
+      "source_ids": [
+        "src-game-wildlands-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-crossover-yautja-wristblades",
+      "name": "Yautja Wristblades — fortnite-predator",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "fortnite-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-crossover-jungle-hunter-quests",
+      "name": "Jungle Hunter quests — fortnite-predator",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "fortnite-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-ghosts-crossover-wristblades",
+      "name": "Wristblades — ghosts-predator",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "ghosts-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-ghosts-predator"
+      ],
+      "source_ids": [
+        "src-game-ghosts-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-ghosts-crossover-plasmacaster",
+      "name": "Plasmacaster — ghosts-predator",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "ghosts-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-ghosts-predator"
+      ],
+      "source_ids": [
+        "src-game-ghosts-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-ghosts-crossover-cloak",
+      "name": "Cloak — ghosts-predator",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "ghosts-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-ghosts-predator"
+      ],
+      "source_ids": [
+        "src-game-ghosts-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-ghosts-crossover-self-destruct",
+      "name": "Self-destruct — ghosts-predator",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "ghosts-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-ghosts-predator"
+      ],
+      "source_ids": [
+        "src-game-ghosts-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de crossover, distinct de la continuité principale.",
+      "traits": [],
+      "visual_notes": [
+        "Référence originale à vérifier."
+      ],
+      "notes": "Source générale; disponibilité actuelle et preuve individuelle non établies.",
       "visual_fidelity_verified": false
     }
   ],

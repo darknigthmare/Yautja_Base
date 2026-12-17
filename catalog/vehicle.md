@@ -1,4 +1,4 @@
-# vehicle — 21 références
+# vehicle — 28 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -272,4 +272,123 @@ Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
 **Notes** : Référence locale vehicle_avpr_scout_wreck. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
 
 **Sources de la fiche** : [Aliens vs. Predator: Requiem — fiche officielle](https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## USS Verloc — avp2-primal-hunt
+
+- **ID** : `yautja-game-vehicle-avp2-primal-hunt-uss-verloc`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Predator Ship — avp-evolution
+
+- **ID** : `yautja-game-vehicle-avp-evolution-predator-ship`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Power Loader — avp-evolution
+
+- **ID** : `yautja-game-vehicle-avp-evolution-power-loader`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Dropship — avp-evolution
+
+- **ID** : `yautja-game-vehicle-avp-evolution-dropship`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## APC — avp-evolution
+
+- **ID** : `yautja-game-vehicle-avp-evolution-apc`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Predator Ship — avp-jaguar-1994
+
+- **ID** : `yautja-game-vehicle-avp-jaguar-predator-ship`
+- **Œuvres** : Alien vs. Predator — Atari Jaguar
+- **Provenance** : licensed · avp-jaguar-1994
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator — Atari Jaguar manual](https://atariage.com/manual_html_page.php?SoftwareID=2538)
+
+## Alien Ship — avp-jaguar-1994
+
+- **ID** : `yautja-game-vehicle-avp-jaguar-alien-ship`
+- **Œuvres** : Alien vs. Predator — Atari Jaguar
+- **Provenance** : licensed · avp-jaguar-1994
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator — Atari Jaguar manual](https://atariage.com/manual_html_page.php?SoftwareID=2538)
 
