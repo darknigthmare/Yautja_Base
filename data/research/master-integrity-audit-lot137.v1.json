@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "entities": {
+      "total": 896,
+      "unique": 896
+    },
+    "works": {
+      "total": 183,
+      "unique": 183
+    },
+    "sources": {
+      "total": 220,
+      "unique": 220
+    },
+    "relations": {
+      "total": 72,
+      "unique": 72
+    }
+  },
+  "errors": [],
+  "scope": "Entity work/source references, relation endpoints/source references/type, visual_notes array, ID uniqueness; not full test suite."
+}
