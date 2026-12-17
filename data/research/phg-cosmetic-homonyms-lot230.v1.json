@@ -1,0 +1,172 @@
+{
+  "count": 94,
+  "collisions": [
+    [
+      "requiem",
+      [
+        {
+          "id": "yautja-game-phg-cosmetic-armor-requiem",
+          "name": "Requiem — PHG"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-mask-tint-requiem",
+          "name": "Requiem — PHG (mask-tint)"
+        }
+      ]
+    ],
+    [
+      "tank",
+      [
+        {
+          "id": "yautja-game-phg-cosmetic-tank-predlocks",
+          "name": "Tank — PHG"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-mask-tank",
+          "name": "Tank — PHG (mask)"
+        }
+      ]
+    ],
+    [
+      "sunburst",
+      [
+        {
+          "id": "yautja-game-phg-cosmetic-dutch-knife-shader-sunburst",
+          "name": "Sunburst — PHG (dutch-knife-shader)"
+        },
+        {
+          "id": "yautja-game-phg-knife-shader-sunburst",
+          "name": "Sunburst — PHG (knife-shader)"
+        }
+      ]
+    ],
+    [
+      "nova",
+      [
+        {
+          "id": "yautja-game-phg-cosmetic-mask-tint-nova",
+          "name": "Nova — PHG (mask-tint)"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-armor-tint-nova",
+          "name": "Nova — PHG (armor-tint)"
+        }
+      ]
+    ],
+    [
+      "paroxysm",
+      [
+        {
+          "id": "yautja-game-phg-cosmetic-mask-tint-paroxysm",
+          "name": "Paroxysm — PHG (mask-tint)"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-armor-paroxysm",
+          "name": "Paroxysm — finition d’armure — PHG"
+        }
+      ]
+    ],
+    [
+      "valkyrie",
+      [
+        {
+          "id": "yautja-game-phg-cosmetic-valkyrie-ps-tint",
+          "name": "Valkyrie — teinte exclusive PlayStation — PHG"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-valkyrie-epic-tint",
+          "name": "Valkyrie — teinte exclusive Epic — PHG"
+        }
+      ]
+    ]
+  ],
+  "decision": "Preserve distinct cosmetic slots; compare same-slot records before merging. No visual verification.",
+  "missing_visual_notes": [
+    "yautja-game-phg-ancient-disc",
+    "yautja-game-phg-cosmetic-armor-crimson",
+    "yautja-game-phg-cosmetic-armor-gold",
+    "yautja-game-phg-cosmetic-armor-platinum",
+    "yautja-game-phg-cosmetic-armor-requiem",
+    "yautja-game-phg-cosmetic-armor-sage",
+    "yautja-game-phg-cosmetic-aurora",
+    "yautja-game-phg-cosmetic-mask-bone",
+    "yautja-game-phg-cosmetic-mask-eclipse",
+    "yautja-game-phg-cosmetic-mask-falconer",
+    "yautja-game-phg-cosmetic-mask-foxtrot",
+    "yautja-game-phg-cosmetic-mask-journeyman",
+    "yautja-game-phg-cosmetic-mask-mors",
+    "yautja-game-phg-cosmetic-mask-mr-black",
+    "yautja-game-phg-cosmetic-mask-prophet",
+    "yautja-game-phg-cosmetic-mask-rebreather",
+    "yautja-game-phg-cosmetic-mask-salamander",
+    "yautja-game-phg-cosmetic-obsidian",
+    "yautja-game-phg-cosmetic-playstation-warpaint",
+    "yautja-game-phg-cosmetic-skin-cell",
+    "yautja-game-phg-cosmetic-skin-hydra",
+    "yautja-game-phg-cosmetic-skin-ivy",
+    "yautja-game-phg-cosmetic-skin-slice",
+    "yautja-game-phg-cosmetic-skin-terror",
+    "yautja-game-phg-cosmetic-skin-virus",
+    "yautja-game-phg-cosmetic-tank-predlocks",
+    "yautja-game-phg-cosmetic-warpaint-rise",
+    "yautja-game-phg-hook",
+    "yautja-game-phg-cosmetic-mask-anubis",
+    "yautja-game-phg-cosmetic-mask-father",
+    "yautja-game-phg-cosmetic-mask-jotun",
+    "yautja-game-phg-cosmetic-mask-oni",
+    "yautja-game-phg-cosmetic-trophy-massacre-machete",
+    "yautja-game-phg-cosmetic-trophy-russian-pernach",
+    "yautja-game-phg-cosmetic-trophy-lorena-s-amorcito",
+    "yautja-game-phg-cosmetic-trophy-broken-ancient-sword",
+    "yautja-game-phg-cosmetic-trophy-indonesian-kris-dagger",
+    "yautja-game-phg-cosmetic-trophy-gold-medal",
+    "yautja-game-phg-cosmetic-trophy-unidentified-alien-skull",
+    "yautja-game-phg-cosmetic-mask-tank",
+    "yautja-game-phg-cosmetic-predlocks-tint-exiled-predator",
+    "yautja-game-phg-cosmetic-dutch-knife-shader-green-viper",
+    "yautja-game-phg-cosmetic-dutch-knife-shader-damascus-steel",
+    "yautja-game-phg-cosmetic-dutch-knife-shader-shard",
+    "yautja-game-phg-cosmetic-dutch-knife-shader-sunburst",
+    "yautja-game-phg-cosmetic-dutch-knife-shader-violet",
+    "yautja-game-phg-cosmetic-mask-tint-requiem",
+    "yautja-game-phg-cosmetic-mask-tint-nova",
+    "yautja-game-phg-cosmetic-mask-tint-ogre",
+    "yautja-game-phg-cosmetic-mask-tint-instinct",
+    "yautja-game-phg-cosmetic-mask-tint-glypic",
+    "yautja-game-phg-cosmetic-mask-tint-tyrant",
+    "yautja-game-phg-cosmetic-mask-tint-warlord",
+    "yautja-game-phg-cosmetic-mask-tint-paroxysm",
+    "yautja-game-phg-cosmetic-armor-tint-nova",
+    "yautja-game-phg-cosmetic-skin-tint-waves-gator",
+    "yautja-game-phg-cosmetic-fireteam-weapon-shader-schism",
+    "yautja-game-phg-cosmetic-fireteam-weapon-shader-breakdown",
+    "yautja-game-phg-cosmetic-fireteam-weapon-shader-force",
+    "yautja-game-phg-cosmetic-fireteam-weapon-shader-hazard",
+    "yautja-game-phg-cosmetic-fireteam-weapon-shader-blue-viper",
+    "yautja-game-phg-cosmetic-fireteam-weapon-shader-elite",
+    "yautja-game-phg-cosmetic-fireteam-outfit-tint-digital",
+    "yautja-game-phg-nolan-mask",
+    "yautja-game-phg-poncho-face-paint",
+    "yautja-game-phg-isabelle-steam-skin",
+    "yautja-game-phg-mr-black-olive-shader",
+    "yautja-game-phg-skin-tint-blood",
+    "yautja-game-phg-skin-tint-smash",
+    "yautja-game-phg-skin-tint-swamp",
+    "yautja-game-phg-skin-tint-buried",
+    "yautja-game-phg-skin-tint-nuke",
+    "yautja-game-phg-skin-tint-menace",
+    "yautja-game-phg-skin-tint-mottle-grape",
+    "yautja-game-phg-skin-tint-mottle-dread",
+    "yautja-game-phg-weapon-shader-decoy",
+    "yautja-game-phg-weapon-shader-ruin",
+    "yautja-game-phg-weapon-shader-harm",
+    "yautja-game-phg-knife-shader-sunburst",
+    "yautja-game-phg-outfit-tint-hostile-camo",
+    "yautja-game-phg-face-paint-bones",
+    "yautja-game-phg-cosmetic-valkyrie-ps-tint",
+    "yautja-game-phg-cosmetic-valkyrie-epic-tint",
+    "yautja-game-phg-cosmetic-exiled-steam-armor",
+    "yautja-game-phg-cosmetic-armor-paroxysm",
+    "yautja-game-phg-cosmetic-feral-predlocks"
+  ]
+}
