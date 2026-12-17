@@ -1,0 +1,18 @@
+{
+  "status": "resolved_existing_candidates",
+  "records": [
+    {
+      "historical_id": "EC056",
+      "master_id": "yautja-print-candidate-hishinde",
+      "action": "enrich_existing",
+      "verification": "to_verify"
+    },
+    {
+      "historical_id": "EC057",
+      "master_id": "yautja-print-lucky-boy",
+      "action": "enrich_existing",
+      "verification": "partial"
+    }
+  ],
+  "policy": "Source entities take precedence over stale export; no duplicate insertion or verification promotion."
+}
