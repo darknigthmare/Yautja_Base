@@ -403,3 +403,12 @@ Pour La Longue Chasse et Hive Warriors : distinguer autorité politique, prestig
 
 ### Documentation visuelle à contrôler
 Vues avant/arrière du costume, masque, cape, arène, dispositifs de stase ; distinguer concepts, images finales et adaptations. Sources déjà indexées : `src-avpg-kok-warlord`, `src-avpg-kok-farzad`. Aucun nouveau contrôle primaire dans ce lot.
+
+## 69. Concrete Jungle : exil, responsabilité et rédemption
+
+Le dossier Scarface constitue un exemple narratif de sanction et de retour à la chasse. Les fiches `yautja-culture-scarface-exile` et `yautja-game-concrete-scarface` servent de points d'entrée. Distinguer faute initiale, sanction, durée, autorité qui la prononce et conditions du retour ; vérifier ces éléments dans les cinématiques avant de généraliser. L'exil ne prouve pas à lui seul un statut Bad Blood. Les Yautja capturés et modifiés (Stone Heart, Long Spear, Swift Knife) nécessitent une distinction entre actes volontaires et actes sous contrainte.
+
+### Applications originales, non canoniques
+Prévoir une réputation distincte de l'alignement, des sanctions graduées, une procédure de réintégration propre au clan, des missions de réparation et un traitement spécifique des chasseurs sous contrainte. Ne pas attribuer automatiquement une culpabilité à un personnage modifié contre son gré. Les règles et seuils sont des choix de gameplay à valider.
+
+Sources existantes : `src-game-concrete-index`, `src-game-concrete-neca`, `src-game-concrete-xenopedia`. Aucun nouveau contrôle primaire dans ce lot.
