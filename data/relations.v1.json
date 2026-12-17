@@ -15484,6 +15484,72 @@
         "src-secondary-avpc-novel-hunters"
       ],
       "note": "Co-indexation documentaire explicite dans Skeld's Keep selon les résumés existants; aucune interaction, parenté ou affiliation inférée. Texte primaire non relu."
+    },
+    {
+      "id": "rel-lot307-eshra-herd",
+      "from_id": "yautja-project-hive-ascension-eshra-hydra",
+      "to_id": "yautja-project-hive-ascension-eshra-herd",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
+    },
+    {
+      "id": "rel-lot307-eshra-leader",
+      "from_id": "yautja-project-hive-ascension-eshra-hydra",
+      "to_id": "yautja-project-hive-ascension-eshra-leader",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
+    },
+    {
+      "id": "rel-lot307-kharuun-herd",
+      "from_id": "yautja-project-hive-ascension-kharuun-sand-maw",
+      "to_id": "yautja-project-hive-ascension-kharuun-herd",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
+    },
+    {
+      "id": "rel-lot307-kharuun-leader",
+      "from_id": "yautja-project-hive-ascension-kharuun-sand-maw",
+      "to_id": "yautja-project-hive-ascension-kharuun-leader",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
+    },
+    {
+      "id": "rel-lot307-terek-va-herd",
+      "from_id": "yautja-project-hive-ascension-terek-va-hive-mind",
+      "to_id": "yautja-project-hive-ascension-terek-va-herd",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
+    },
+    {
+      "id": "rel-lot307-terek-va-leader",
+      "from_id": "yautja-project-hive-ascension-terek-va-hive-mind",
+      "to_id": "yautja-project-hive-ascension-terek-va-leader",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
     }
   ]
 }
