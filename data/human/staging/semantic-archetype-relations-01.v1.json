@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-semantic-relation-001",
+      "subject_ref": "human-draft-pecheur-prehistorique",
+      "object_ref": "human-draft-pecheur",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-002",
+      "subject_ref": "human-draft-pecheur-nordique",
+      "object_ref": "human-draft-pecheur",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-003",
+      "subject_ref": "human-draft-patron-pecheur",
+      "object_ref": "human-draft-pecheur",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-004",
+      "subject_ref": "human-draft-mecanicien-naval",
+      "object_ref": "human-draft-mecanicien",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-005",
+      "subject_ref": "human-draft-mecanicien-militaire",
+      "object_ref": "human-draft-mecanicien",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-006",
+      "subject_ref": "human-draft-chef-mecanicien-naval",
+      "object_ref": "human-draft-mecanicien-naval",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-007",
+      "subject_ref": "human-draft-medecin-militaire",
+      "object_ref": "human-draft-medecin",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-008",
+      "subject_ref": "human-draft-medecin-colonial",
+      "object_ref": "human-draft-medecin",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-009",
+      "subject_ref": "human-draft-medecin-antique",
+      "object_ref": "human-draft-medecin",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-010",
+      "subject_ref": "human-draft-infirmier-militaire",
+      "object_ref": "human-draft-infirmier",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-011",
+      "subject_ref": "human-draft-chirurgien-militaire",
+      "object_ref": "human-draft-chirurgien",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-012",
+      "subject_ref": "human-draft-chirurgien-cybernetique",
+      "object_ref": "human-draft-chirurgien",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-013",
+      "subject_ref": "human-draft-policier-municipal",
+      "object_ref": "human-draft-policier",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-014",
+      "subject_ref": "human-draft-policier-maritime",
+      "object_ref": "human-draft-policier",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-015",
+      "subject_ref": "human-draft-policier-scientifique",
+      "object_ref": "human-draft-policier",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-016",
+      "subject_ref": "human-draft-meunier-industriel",
+      "object_ref": "human-draft-meunier",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-017",
+      "subject_ref": "human-draft-meunier-medieval",
+      "object_ref": "human-draft-meunier",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-018",
+      "subject_ref": "human-draft-mineur-historique",
+      "object_ref": "human-draft-mineur",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-019",
+      "subject_ref": "human-draft-mineur-extraterrestre",
+      "object_ref": "human-draft-mineur",
+      "relation": "setting_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-020",
+      "subject_ref": "human-draft-marchand-antique",
+      "object_ref": "human-draft-commercant",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-021",
+      "subject_ref": "human-draft-marchand-medieval",
+      "object_ref": "human-draft-commercant",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-022",
+      "subject_ref": "human-draft-marchand-interplanetaire",
+      "object_ref": "human-draft-commercant",
+      "relation": "setting_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-023",
+      "subject_ref": "human-draft-jardinier",
+      "object_ref": "human-draft-horticulteur",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-024",
+      "subject_ref": "human-draft-agent-administratif",
+      "object_ref": "human-draft-assistant-administratif",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-025",
+      "subject_ref": "human-draft-charpentier-naval",
+      "object_ref": "human-draft-charpentier",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-026",
+      "subject_ref": "human-draft-charpentier-antique",
+      "object_ref": "human-draft-charpentier",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-027",
+      "subject_ref": "human-draft-photographe-historique",
+      "object_ref": "human-draft-photographe",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-028",
+      "subject_ref": "human-draft-journaliste-colonial",
+      "object_ref": "human-draft-journaliste",
+      "relation": "setting_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-029",
+      "subject_ref": "human-draft-enseignant-colonial",
+      "object_ref": "human-draft-enseignant",
+      "relation": "setting_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-030",
+      "subject_ref": "human-draft-archiviste-orbital",
+      "object_ref": "human-draft-archiviste",
+      "relation": "setting_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-031",
+      "subject_ref": "human-draft-diplomate-insulaire",
+      "object_ref": "human-draft-diplomate",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-semantic-relation-032",
+      "subject_ref": "human-draft-diplomate-interespeces",
+      "object_ref": "human-draft-diplomate",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    }
+  ],
+  "unresolved_candidates": [
+    [
+      "Pêcheur antique",
+      "Pêcheur",
+      "era_variant"
+    ]
+  ]
+}
