@@ -1043,6 +1043,40 @@
         "src-film-p2"
       ],
       "note": "Association de scène à contrôler sur le film."
+    },
+    {
+      "id": "relation-yautja-biology-city-hunter-forearm-loss",
+      "from_id": "yautja-film-city-hunter",
+      "to_id": "yautja-biology-city-hunter-forearm-loss",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-wolf-facial-injury",
+      "from_id": "yautja-film-wolf",
+      "to_id": "yautja-biology-wolf-facial-injury",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-bionic-augmentation",
+      "from_id": "yautja-game-phg-class-bionic",
+      "to_id": "yautja-biology-bionic-augmentation",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-bionic242"
+      ],
+      "note": "Observation individuelle à vérifier."
     }
   ]
 }
