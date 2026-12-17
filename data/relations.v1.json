@@ -11746,6 +11746,67 @@
         "src-phg-gear-xenopedia"
       ],
       "note": "Regroupement documentaire arsenal Predator; restrictions et disponibilité à vérifier."
+    },
+    {
+      "id": "rel-lot259-oni-chain-whip",
+      "from_id": "yautja-game-phg-class-oni",
+      "to_id": "yautja-game-phg-chain-whip",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-oni",
+        "src-project-long-biomask-editions-index",
+        "src-avpg-phg-oni-gallery"
+      ],
+      "note": "Association thématique ou équipement emblématique; exclusivité et compatibilité runtime non certifiées."
+    },
+    {
+      "id": "rel-lot259-samurai-katana",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-katana",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-samurai",
+        "src-avpc-samurai-profile",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Association thématique ou équipement emblématique; exclusivité et compatibilité runtime non certifiées."
+    },
+    {
+      "id": "rel-lot259-valkyrie-norse-hammer",
+      "from_id": "yautja-game-phg-class-valkyrie",
+      "to_id": "yautja-game-phg-norse-hammer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-valkyrie"
+      ],
+      "note": "Association thématique ou équipement emblématique; exclusivité et compatibilité runtime non certifiées."
+    },
+    {
+      "id": "rel-lot259-viking-battle-axe",
+      "from_id": "yautja-game-phg-class-viking",
+      "to_id": "yautja-game-phg-battle-axe",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Association thématique ou équipement emblématique; exclusivité et compatibilité runtime non certifiées."
+    },
+    {
+      "id": "rel-lot259-city-hunter-97-classic-combistick",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-classic-combistick",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-home",
+        "src-game-phg-city116"
+      ],
+      "note": "Association thématique ou équipement emblématique; exclusivité et compatibilité runtime non certifiées."
     }
   ]
 }
