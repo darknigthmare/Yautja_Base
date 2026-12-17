@@ -1191,6 +1191,39 @@
         "src-film-p87"
       ],
       "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-film-rebreather-1990",
+      "from_id": "yautja-film-city-hunter",
+      "to_id": "yautja-film-rebreather-1990",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-jungle-vocalisations",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-biology-jungle-vocalisations",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-film-vocal-mimicry-1987",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-film-vocal-mimicry-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Observation individuelle à vérifier."
     }
   ]
 }
