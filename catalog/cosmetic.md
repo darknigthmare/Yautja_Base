@@ -1,4 +1,4 @@
-# cosmetic — 49 références
+# cosmetic — 62 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -693,4 +693,225 @@ Bonus de précommande, aussi appelé Serpent Hunter.
 **Notes** : Cosmétique multijoueur, pas un individu distinct.
 
 **Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Jungle Hunter — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-costume-jungle-hunter`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Costume bonus candidat pour Scarface, recensé dans les recherches préparatoires.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et composants à contrôler dans le jeu original.
+
+**Notes** : Source leads not reopened; unlock condition unverified. Cosmetic, not a separate individual.
+
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## City Hunter — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-costume-city-hunter`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Costume bonus candidat pour Scarface, recensé dans les recherches préparatoires.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et composants à contrôler dans le jeu original.
+
+**Notes** : Source leads not reopened; unlock condition unverified. Cosmetic, not a separate individual.
+
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Alien Hunter — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-costume-alien-hunter`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Costume bonus candidat pour Scarface, recensé dans les recherches préparatoires.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et composants à contrôler dans le jeu original.
+
+**Notes** : Source leads not reopened; unlock condition unverified. Cosmetic, not a separate individual.
+
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Dark Blade Clan — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-costume-dark-blade-clan`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Costume bonus candidat pour Scarface, recensé dans les recherches préparatoires.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et composants à contrôler dans le jeu original.
+
+**Notes** : Source leads not reopened; unlock condition unverified. Cosmetic, not a separate individual.
+
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Ritual Armor — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-costume-ritual-armor`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Costume bonus candidat pour Scarface, recensé dans les recherches préparatoires.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et composants à contrôler dans le jeu original.
+
+**Notes** : Source leads not reopened; unlock condition unverified. Cosmetic, not a separate individual.
+
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Bad Blood — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-costume-bad-blood`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Costume bonus candidat pour Scarface, recensé dans les recherches préparatoires.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et composants à contrôler dans le jeu original.
+
+**Notes** : Source leads not reopened; unlock condition unverified. Cosmetic, not a separate individual.
+
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Classic Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-classic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Classic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Wolf Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-wolf`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Wolf, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Falconer Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-falconer`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Falconer, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Tracker Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-tracker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Tracker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Celtic Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-celtic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Celtic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Chopper Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-chopper`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Chopper, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Berserker Set — Evolution
+
+- **ID** : `yautja-game-evolution-set-berserker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Set de la famille Berserker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
 

@@ -1,4 +1,4 @@
-# weapon — 82 références
+# weapon — 122 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1055,4 +1055,684 @@ Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TC
 **Notes** : Identifiants locaux : plasma_turret ; item.yautja.plasma_turret. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
 
 **Sources de la fiche** : [Aliens versus Predator: Extinction — interview Zono](https://www.avpunknown.com/games/2000/avpextinction) · [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Classic Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-classic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Classic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Wolf Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-wolf`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Wolf, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Falconer Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-falconer`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Falconer, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Tracker Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-tracker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Tracker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Celtic Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-celtic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Celtic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Chopper Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-chopper`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Chopper, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Berserker Plasma Cannon — Evolution
+
+- **ID** : `yautja-game-evolution-plasmacaster-berserker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Plasma Cannon de la famille Berserker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Novice Blades — Evolution
+
+- **ID** : `yautja-game-evolution-novice-blades`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille wristblades dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Tracker Blades — Evolution
+
+- **ID** : `yautja-game-evolution-tracker-blades`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille wristblades dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Falconer Blades — Evolution
+
+- **ID** : `yautja-game-evolution-falconer-blades`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille wristblades dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Yautja Blades — Evolution
+
+- **ID** : `yautja-game-evolution-yautja-blades`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille wristblades dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Long Blades — Evolution
+
+- **ID** : `yautja-game-evolution-long-blades`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille wristblades dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Inquisitor Combi Stick — Evolution
+
+- **ID** : `yautja-game-evolution-inquisitor-combi-stick`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille combistick dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Executioner Combi Stick — Evolution
+
+- **ID** : `yautja-game-evolution-executioner-combi-stick`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille combistick dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Autarch Combi Stick — Evolution
+
+- **ID** : `yautja-game-evolution-autarch-combi-stick`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille combistick dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Shiucutter Razor Whip — Evolution
+
+- **ID** : `yautja-game-evolution-shiucutter-razor-whip`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille whip dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Lifescythe Razor Whip — Evolution
+
+- **ID** : `yautja-game-evolution-lifescythe-razor-whip`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille whip dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Praetorian's Tip Razor Whip — Evolution
+
+- **ID** : `yautja-game-evolution-praetorian-s-tip-razor-whip`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille whip dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Nanovibronic Disc — Evolution
+
+- **ID** : `yautja-game-evolution-nanovibronic-disc`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille disc dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Poli Nanovibronic Disc — Evolution
+
+- **ID** : `yautja-game-evolution-poli-nanovibronic-disc`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille disc dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Smart Disc — Evolution
+
+- **ID** : `yautja-game-evolution-smart-disc`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille disc dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Shuriken — Evolution
+
+- **ID** : `yautja-game-evolution-shuriken`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille disc dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Net Gun — Evolution
+
+- **ID** : `yautja-game-evolution-net-gun`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille net dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Double Net Gun — Evolution
+
+- **ID** : `yautja-game-evolution-double-net-gun`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille net dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Triple Net Gun — Evolution
+
+- **ID** : `yautja-game-evolution-triple-net-gun`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille net dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Proximity Mines — Evolution
+
+- **ID** : `yautja-game-evolution-proximity-mines`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille trap dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Laser Traps — Evolution
+
+- **ID** : `yautja-game-evolution-laser-traps`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Arme candidate de la famille trap dans Evolution.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu.
+
+**Notes** : Piste issue de evolution-arsenal-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Wristblades — AVP 2010
+
+- **ID** : `yautja-game-2010-wristblades`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: avp2010-manual-evidence-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Plasma Caster — AVP 2010
+
+- **ID** : `yautja-game-2010-plasma-caster`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: avp2010-manual-evidence-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Combi Stick — AVP 2010
+
+- **ID** : `yautja-game-2010-combi-stick`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: avp2010-manual-evidence-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Proximity Mines — AVP 2010
+
+- **ID** : `yautja-game-2010-proximity-mines`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: avp2010-manual-evidence-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Smart Disc — AVP 2010
+
+- **ID** : `yautja-game-2010-smart-disc`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: avp2010-manual-evidence-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Wristblades — Requiem PSP
+
+- **ID** : `yautja-game-requiem-wristblades`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Shoulder Cannon — Requiem PSP
+
+- **ID** : `yautja-game-requiem-shoulder-cannon`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Dual Shoulder Cannons — Requiem PSP
+
+- **ID** : `yautja-game-requiem-dual-shoulder-cannons`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Combistick — Requiem PSP
+
+- **ID** : `yautja-game-requiem-combistick`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Shuriken — Requiem PSP
+
+- **ID** : `yautja-game-requiem-shuriken`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Smart Disk — Requiem PSP
+
+- **ID** : `yautja-game-requiem-smart-disk`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Hand-Held Cannon — Requiem PSP
+
+- **ID** : `yautja-game-requiem-hand-held-cannon`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Trip Mine — Requiem PSP
+
+- **ID** : `yautja-game-requiem-trip-mine`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Arme candidate propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et effets à contrôler dans le jeu original.
+
+**Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
 

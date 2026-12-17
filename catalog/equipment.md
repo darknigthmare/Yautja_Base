@@ -1,4 +1,4 @@
-# equipment — 81 références
+# equipment — 95 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1046,4 +1046,242 @@ Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TC
 **Notes** : Identifiants locaux : audio_lure ; item.yautja.audio_lure. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
 
 **Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Classic Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-classic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Classic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Classic Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-classic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Classic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Wolf Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-wolf`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Wolf, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Wolf Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-wolf`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Wolf, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Falconer Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-falconer`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Falconer, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Falconer Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-falconer`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Falconer, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Tracker Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-tracker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Tracker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Tracker Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-tracker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Tracker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Celtic Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-celtic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Celtic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Celtic Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-celtic`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Celtic, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Chopper Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-chopper`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Chopper, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Chopper Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-chopper`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Chopper, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Berserker Mask — Evolution
+
+- **ID** : `yautja-game-evolution-mask-berserker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Mask de la famille Berserker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Berserker Armor — Evolution
+
+- **ID** : `yautja-game-evolution-armor-berserker`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat Armor de la famille Berserker, à confirmer dans le menu original.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Modèle et composants à vérifier.
+
+**Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
 
