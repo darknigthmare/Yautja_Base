@@ -1,0 +1,166 @@
+{
+  "lot": 297,
+  "entries": [
+    {
+      "id": "yautja-game-2010-trophy-ambush",
+      "name": "Chasse et trophées — AvP 2010",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-store"
+      ],
+      "verification": "verified",
+      "summary": "Embuscades depuis les hauteurs et prises de trophées rapprochées.",
+      "kind": "gameplay",
+      "sources": [
+        {
+          "id": "src-game-avp2010-store",
+          "title": "Aliens vs. Predator — Steam",
+          "url": "https://store.steampowered.com/app/10680/Aliens_vs_Predator",
+          "publisher": "SEGA / Steam",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+        }
+      ],
+      "next_check": "Verify exact mechanic, conditions and version in manual or patch notes."
+    },
+    {
+      "id": "yautja-game-classic-cloak-weapons",
+      "name": "Armes et camouflage — AvP Classic",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "verified",
+      "summary": "Wristblades et Plasmacaster utilisables camouflé dans cette édition.",
+      "kind": "gameplay",
+      "sources": [
+        {
+          "id": "src-game-avp-classic-manual",
+          "title": "Aliens versus Predator Classic 2000 — manual",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217",
+          "publisher": "Rebellion / Fox, manuel distribué sur Steam",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Section Predator, pages imprimées 9–11; armes, énergie, camouflage, médecine, grappin."
+        }
+      ],
+      "next_check": "Verify exact mechanic, conditions and version in manual or patch notes."
+    },
+    {
+      "id": "yautja-game-classic-field-energy",
+      "name": "Field Energy — AvP Classic",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "verification": "verified",
+      "summary": "Réserve énergétique partagée entre équipements.",
+      "kind": "gameplay",
+      "sources": [
+        {
+          "id": "src-game-avp-classic-manual",
+          "title": "Aliens versus Predator Classic 2000 — manual",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217",
+          "publisher": "Rebellion / Fox, manuel distribué sur Steam",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Section Predator, pages imprimées 9–11; armes, énergie, camouflage, médecine, grappin."
+        }
+      ],
+      "next_check": "Verify exact mechanic, conditions and version in manual or patch notes."
+    },
+    {
+      "id": "yautja-game-phg-mission-smooth-talk",
+      "name": "Smooth Talk — PHG",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément explicitement nommé dans les notes officielles de mise à jour ; caractéristiques détaillées à relever.",
+      "kind": "gameplay",
+      "sources": [
+        {
+          "id": "src-game-phg-exiled228",
+          "title": "Patch Notes 2.28 — Exiled, night maps and masks",
+          "url": "https://forum.predator.illfonic.com/t/patch-notes-2-28/24642",
+          "publisher": "IllFonic, premier message officiel",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+        }
+      ],
+      "next_check": "Verify exact mechanic, conditions and version in manual or patch notes."
+    },
+    {
+      "id": "yautja-film-cave-duel",
+      "name": "Duel dans la grotte de cristal",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-yard-cave"
+      ],
+      "verification": "partial",
+      "summary": "Séquence combinant doublures numériques et effets de combat.",
+      "kind": "animation",
+      "sources": [
+        {
+          "id": "src-film-yard-cave",
+          "title": "Creatures take the lead in Predator: Badlands",
+          "url": "https://theyard-vfx.com/2026/04/01/creatures-take-the-lead-in-predator-badlands/",
+          "publisher": "The Yard VFX",
+          "source_type": "creator",
+          "checked_at": "2026-11-06",
+          "supports": "Créatures et duel dans la grotte de cristal."
+        }
+      ],
+      "next_check": "Identify sequence and distinguish film production from gameplay adaptation."
+    },
+    {
+      "id": "yautja-game-concrete-costume-dark-blade-candidate",
+      "name": "Dark Blade Clan — costume candidat Concrete Jungle",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-concrete-costumes-gamefaqs",
+        "src-concrete-costumes-gamerevolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Costume nommé dans deux guides selon le relevé lot222 ; correspondance avec les six fiches numérotées non résolue.",
+      "kind": "cosmetic",
+      "sources": [
+        {
+          "id": "src-concrete-costumes-gamefaqs",
+          "url": "https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/cheats",
+          "publisher": "GameFAQs",
+          "title": "Concrete Jungle — bonus costumes",
+          "source_type": "secondary",
+          "checked_at": "2026-12-17",
+          "supports": "Noms et déblocages rapportés ; divergences City Hunter / Alien Hunter."
+        },
+        {
+          "id": "src-concrete-costumes-gamerevolution",
+          "url": "https://www.gamerevolution.com/guides/30582-predator-concrete-jungle-ps2-cheats",
+          "publisher": "GameRevolution",
+          "title": "Concrete Jungle — bonus costumes",
+          "source_type": "secondary",
+          "checked_at": "2026-12-17",
+          "supports": "Noms et déblocages rapportés ; divergences City Hunter / Alien Hunter."
+        }
+      ],
+      "next_check": "Verify costume name, unlock conditions and model geometry."
+    }
+  ],
+  "policy": "No inferred mechanics or unlock conditions; distinguish adaptations from official content."
+}
