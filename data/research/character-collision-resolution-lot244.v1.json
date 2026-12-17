@@ -1,0 +1,383 @@
+{
+  "groups": [
+    {
+      "key": "character|falconerpredator",
+      "entries": [
+        {
+          "id": "yautja-film-falconer",
+          "name": "Falconer Predator",
+          "continuity": "Predators",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-game-phg-class-falconer",
+          "name": "Falconer Predator — PHG",
+          "continuity": "phg",
+          "origin": "licensed"
+        }
+      ],
+      "decision": "existing_adaptation_relation"
+    },
+    {
+      "key": "character|feralpredator",
+      "entries": [
+        {
+          "id": "yautja-film-feral",
+          "name": "Feral Predator",
+          "continuity": "Prey",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-game-phg-class-feral",
+          "name": "Feral Predator — PHG",
+          "continuity": "phg",
+          "origin": "licensed"
+        }
+      ],
+      "decision": "existing_adaptation_relation"
+    },
+    {
+      "key": "character|stalker",
+      "entries": [
+        {
+          "id": "yautja-game-extinction-stalker",
+          "name": "Stalker — Extinction",
+          "continuity": "avp-extinction",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-reference-lost-tribe-stalker",
+          "name": "Stalker — Lost Tribe",
+          "continuity": "Predator 2",
+          "origin": "licensed"
+        }
+      ],
+      "decision": "distinct_homonyms"
+    },
+    {
+      "key": "character|representantduclan",
+      "entries": [
+        {
+          "id": "yautja-project-longue-npc-ash-marches-service-hall",
+          "name": "Représentant du clan — ash-marches",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-glass-desert-service-hall",
+          "name": "Représentant du clan — glass-desert",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-pillar-jungle-service-hall",
+          "name": "Représentant du clan — pillar-jungle",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-luminous-marshes-service-hall",
+          "name": "Représentant du clan — luminous-marshes",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-storm-chain-service-hall",
+          "name": "Représentant du clan — storm-chain",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-leviathan-coast-service-hall",
+          "name": "Représentant du clan — leviathan-coast",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-thermal-caves-service-hall",
+          "name": "Représentant du clan — thermal-caves",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-cold-crown-service-hall",
+          "name": "Représentant du clan — cold-crown",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-first-city-ruins-service-hall",
+          "name": "Représentant du clan — first-city-ruins",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-forbidden-reserve-service-hall",
+          "name": "Représentant du clan — forbidden-reserve",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        }
+      ],
+      "decision": "distinct_regional_npc_instances"
+    },
+    {
+      "key": "character|maitredeforgelocal",
+      "entries": [
+        {
+          "id": "yautja-project-longue-npc-ash-marches-service-forge",
+          "name": "Maître de forge local — ash-marches",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-glass-desert-service-forge",
+          "name": "Maître de forge local — glass-desert",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-pillar-jungle-service-forge",
+          "name": "Maître de forge local — pillar-jungle",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-luminous-marshes-service-forge",
+          "name": "Maître de forge local — luminous-marshes",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-storm-chain-service-forge",
+          "name": "Maître de forge local — storm-chain",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-leviathan-coast-service-forge",
+          "name": "Maître de forge local — leviathan-coast",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-thermal-caves-service-forge",
+          "name": "Maître de forge local — thermal-caves",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-cold-crown-service-forge",
+          "name": "Maître de forge local — cold-crown",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-first-city-ruins-service-forge",
+          "name": "Maître de forge local — first-city-ruins",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-forbidden-reserve-service-forge",
+          "name": "Maître de forge local — forbidden-reserve",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        }
+      ],
+      "decision": "distinct_regional_npc_instances"
+    },
+    {
+      "key": "character|soigneurlocal",
+      "entries": [
+        {
+          "id": "yautja-project-longue-npc-ash-marches-service-clinic",
+          "name": "Soigneur local — ash-marches",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-glass-desert-service-clinic",
+          "name": "Soigneur local — glass-desert",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-pillar-jungle-service-clinic",
+          "name": "Soigneur local — pillar-jungle",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-luminous-marshes-service-clinic",
+          "name": "Soigneur local — luminous-marshes",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-storm-chain-service-clinic",
+          "name": "Soigneur local — storm-chain",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-leviathan-coast-service-clinic",
+          "name": "Soigneur local — leviathan-coast",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-thermal-caves-service-clinic",
+          "name": "Soigneur local — thermal-caves",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-cold-crown-service-clinic",
+          "name": "Soigneur local — cold-crown",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-first-city-ruins-service-clinic",
+          "name": "Soigneur local — first-city-ruins",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-forbidden-reserve-service-clinic",
+          "name": "Soigneur local — forbidden-reserve",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        }
+      ],
+      "decision": "distinct_regional_npc_instances"
+    },
+    {
+      "key": "character|archivistelocal",
+      "entries": [
+        {
+          "id": "yautja-project-longue-npc-ash-marches-service-archive",
+          "name": "Archiviste local — ash-marches",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-glass-desert-service-archive",
+          "name": "Archiviste local — glass-desert",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-pillar-jungle-service-archive",
+          "name": "Archiviste local — pillar-jungle",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-luminous-marshes-service-archive",
+          "name": "Archiviste local — luminous-marshes",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-storm-chain-service-archive",
+          "name": "Archiviste local — storm-chain",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-leviathan-coast-service-archive",
+          "name": "Archiviste local — leviathan-coast",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-thermal-caves-service-archive",
+          "name": "Archiviste local — thermal-caves",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-cold-crown-service-archive",
+          "name": "Archiviste local — cold-crown",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-first-city-ruins-service-archive",
+          "name": "Archiviste local — first-city-ruins",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        },
+        {
+          "id": "yautja-project-longue-npc-forbidden-reserve-service-archive",
+          "name": "Archiviste local — forbidden-reserve",
+          "continuity": "project-longue-chasse",
+          "origin": "project_original"
+        }
+      ],
+      "decision": "distinct_regional_npc_instances"
+    },
+    {
+      "key": "character|metapredator",
+      "entries": [
+        {
+          "id": "yautja-print-meta-predator-atom",
+          "name": "Meta-Predator — Atom",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-flash",
+          "name": "Meta-Predator — Flash",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-green-lantern",
+          "name": "Meta-Predator — Green Lantern",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-martian-manhunter",
+          "name": "Meta-Predator — Martian Manhunter",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-wonder-woman",
+          "name": "Meta-Predator — Wonder Woman",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-aquaman",
+          "name": "Meta-Predator — Aquaman",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-batman",
+          "name": "Meta-Predator — Batman",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-plastic-man",
+          "name": "Meta-Predator — Plastic Man",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-meta-predator-superman",
+          "name": "Meta-Predator — Superman",
+          "continuity": "dc_jla_crossover",
+          "origin": "licensed"
+        }
+      ],
+      "decision": "distinct_power_variants"
+    }
+  ],
+  "notes": "Regional NPC instances and Meta-Predator variants retained; no identity merges."
+}
