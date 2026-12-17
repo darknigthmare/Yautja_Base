@@ -1,4 +1,4 @@
-# character — 403 références
+# character — 404 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -5381,6 +5381,7 @@ Candidat de documentation du film Prey.
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
+- **Alias** : Njohrr, Njhorr, Father Predator
 
 Piste documentaire du film Badlands; présence et appellation à confirmer.
 
@@ -5388,7 +5389,24 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Squirt
+
+- **ID** : `yautja-film-genna-squirt`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. Individu candidat de l'espèce Spray Snake.
+
+**Sources de la fiche** : À documenter
 

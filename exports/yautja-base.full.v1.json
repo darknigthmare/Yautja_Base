@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "5b7f2d65cea9503b6704b4a1a970629bdf2114500ad09d6e7d8008b42a531123",
+  "dataset_sha256": "d232a86a4e7b91f9397be07ec23193ddf5948a3a9c945f82012a5d480e5390a4",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -26937,7 +26937,11 @@
       "id": "yautja-film-badlands25-dek-father",
       "name": "Dek father — Badlands",
       "kind": "character",
-      "aliases": [],
+      "aliases": [
+        "Njohrr",
+        "Njhorr",
+        "Father Predator"
+      ],
       "continuity": "Predator: Badlands",
       "origin": "licensed",
       "work_ids": [
@@ -26952,7 +26956,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; rapprochement avec les parents existants à vérifier.",
+      "notes": "Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.",
       "visual_fidelity_verified": false
     },
     {
@@ -27217,6 +27221,230 @@
         "Capture originale et contexte à rechercher."
       ],
       "notes": "Source générale; rapprochement avec les parents existants à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-bone-bison",
+      "name": "Bone Bison",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/bone-bison/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-spray-snake",
+      "name": "Spray Snake",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-squirt",
+      "name": "Squirt",
+      "aliases": [],
+      "kind": "character",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. Individu candidat de l'espèce Spray Snake.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-vulture",
+      "name": "Vulture",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-explosive-worm",
+      "name": "Explosive Worm",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/worms/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-razor-grass",
+      "name": "Razor Grass",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-puffer-plant",
+      "name": "Puffer Plant",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-vine-creature",
+      "name": "Vine Creature",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpcentral.com/badlands-creatures-genna-monsters-guide ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-luna-bug",
+      "name": "Luna Bug",
+      "aliases": [
+        "Pod Creature"
+      ],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/luna-bug/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-giant-worm",
+      "name": "Giant Worm",
+      "aliases": [
+        "Rock Biter"
+      ],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpcentral.com/badlands-creatures-genna-monsters-guide ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-bone-bison-mask",
+      "name": "Bone Bison mask",
+      "aliases": [],
+      "kind": "equipment",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
       "visual_fidelity_verified": false
     }
   ],
@@ -32033,6 +32261,60 @@
       "source_type": "secondary",
       "checked_at": "2026-12-17",
       "supports": "Platform credits; excerpt inspected."
+    },
+    {
+      "id": "src-badlands-genna-secondary-1",
+      "title": "Genna — Bone Bison",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/bone-bison/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-2",
+      "title": "Genna — Spray Snake, Squirt",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-3",
+      "title": "Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask",
+      "url": "https://www.avpgalaxy.net/predator/dek/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-4",
+      "title": "Genna — Explosive Worm",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/worms/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-5",
+      "title": "Genna — Vine Creature, Giant Worm / Rock Biter, Sand Spider",
+      "url": "https://www.avpcentral.com/badlands-creatures-genna-monsters-guide",
+      "publisher": "AVP Central",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-6",
+      "title": "Genna — Luna Bug / Pod Creature",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/luna-bug/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
     }
   ],
   "coverage": [
