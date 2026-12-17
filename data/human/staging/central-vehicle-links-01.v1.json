@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-central-vehicle-link-001",
+      "canonical_ref": "yautja-game-capcom-power-loader",
+      "name": "Power Loader — Capcom arcade",
+      "kind": "vehicle",
+      "profile_type": "mech",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "continuity": "avp-capcom-1994",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-002",
+      "canonical_ref": "yautja-print-helios",
+      "name": "Helios",
+      "kind": "vehicle",
+      "profile_type": "spacecraft",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "continuity": "fire_and_stone",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-003",
+      "canonical_ref": "yautja-print-liberte",
+      "name": "Liberté",
+      "kind": "vehicle",
+      "profile_type": "spacecraft",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-deadliest"
+      ],
+      "source_ids": [
+        "src-print-deadliest"
+      ],
+      "continuity": "avp_deadliest",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-004",
+      "canonical_ref": "yautja-print-perses",
+      "name": "Perses",
+      "kind": "vehicle",
+      "profile_type": "spacecraft",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire",
+        "work-print-predator-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "continuity": "fire_and_stone",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-005",
+      "canonical_ref": "yautja-print-sandpiper",
+      "name": "Sandpiper",
+      "kind": "vehicle",
+      "profile_type": "spacecraft",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-theta2023"
+      ],
+      "source_ids": [
+        "src-print-theta2023"
+      ],
+      "continuity": "marvel_theta",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-006",
+      "canonical_ref": "yautja-game-vehicle-avp2-primal-hunt-uss-verloc",
+      "name": "USS Verloc — avp2-primal-hunt",
+      "kind": "vehicle",
+      "profile_type": "spacecraft",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-primal-ancient"
+      ],
+      "continuity": "avp2-primal-hunt",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-007",
+      "canonical_ref": "yautja-game-vehicle-avp-evolution-power-loader",
+      "name": "Power Loader — avp-evolution",
+      "kind": "vehicle",
+      "profile_type": "mech",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "continuity": "avp-evolution",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-008",
+      "canonical_ref": "yautja-game-vehicle-avp-evolution-dropship",
+      "name": "Dropship — avp-evolution",
+      "kind": "vehicle",
+      "profile_type": "aircraft",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "continuity": "avp-evolution",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-009",
+      "canonical_ref": "yautja-game-vehicle-avp-evolution-apc",
+      "name": "APC — avp-evolution",
+      "kind": "vehicle",
+      "profile_type": "ground",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "continuity": "avp-evolution",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-010",
+      "canonical_ref": "yautja-film-p87-helicopter",
+      "name": "Hélicoptère de transport — Predator 1987",
+      "kind": "vehicle",
+      "profile_type": "aircraft",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-011",
+      "canonical_ref": "yautja-film-p87-detail-guerrilla-truck",
+      "name": "Guerrilla truck — Predator 1987",
+      "kind": "vehicle",
+      "profile_type": "ground",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-012",
+      "canonical_ref": "yautja-film-kok25-human-fighter-aircraft",
+      "name": "Human fighter aircraft — Killer of Killers",
+      "kind": "vehicle",
+      "profile_type": "aircraft",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok-wiki"
+      ],
+      "continuity": "Predator: Killer of Killers",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-vehicle-link-013",
+      "canonical_ref": "yautja-film-badlands-super-power-loader",
+      "name": "Super Power Loader",
+      "kind": "vehicle",
+      "profile_type": "mech",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-trachtenberg-interview-2"
+      ],
+      "continuity": "Predator: Badlands",
+      "status": "linked_existing_no_duplicate",
+      "association": "human_or_corporate_candidate",
+      "merge_allowed": false
+    }
+  ],
+  "classification_note": "Human association and vehicle class are provisional; no inference of common model across adaptations.",
+  "coverage_gaps": [
+    "maritime vehicles",
+    "civilian ground vehicles",
+    "additional colonial spacecraft"
+  ]
+}
