@@ -1,0 +1,4631 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-animation-cycle-001",
+      "animation_ref": "human-draft-professional-animation-001",
+      "object_ref": "human-draft-professional-object-medical-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-002",
+      "animation_ref": "human-draft-professional-animation-002",
+      "object_ref": "human-draft-professional-object-medical-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-003",
+      "animation_ref": "human-draft-professional-animation-003",
+      "object_ref": "human-draft-professional-object-medical-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-004",
+      "animation_ref": "human-draft-professional-animation-004",
+      "object_ref": "human-draft-professional-object-medical-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-005",
+      "animation_ref": "human-draft-professional-animation-005",
+      "object_ref": "human-draft-professional-object-medical-007",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-006",
+      "animation_ref": "human-draft-professional-animation-006",
+      "object_ref": "human-draft-professional-object-education-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-007",
+      "animation_ref": "human-draft-professional-animation-007",
+      "object_ref": "human-draft-professional-object-education-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-008",
+      "animation_ref": "human-draft-professional-animation-008",
+      "object_ref": "human-draft-professional-object-education-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-009",
+      "animation_ref": "human-draft-professional-animation-009",
+      "object_ref": "human-draft-professional-object-education-008",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-010",
+      "animation_ref": "human-draft-professional-animation-010",
+      "object_ref": "human-draft-professional-object-retail-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-011",
+      "animation_ref": "human-draft-professional-animation-011",
+      "object_ref": "human-draft-professional-object-retail-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-012",
+      "animation_ref": "human-draft-professional-animation-012",
+      "object_ref": "human-draft-professional-object-retail-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-013",
+      "animation_ref": "human-draft-professional-animation-013",
+      "object_ref": "human-draft-professional-object-retail-008",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-014",
+      "animation_ref": "human-draft-professional-animation-014",
+      "object_ref": "human-draft-professional-object-retail-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-015",
+      "animation_ref": "human-draft-professional-animation-015",
+      "object_ref": "human-draft-professional-object-hospitality-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-016",
+      "animation_ref": "human-draft-professional-animation-016",
+      "object_ref": "human-draft-professional-object-hospitality-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-017",
+      "animation_ref": "human-draft-professional-animation-017",
+      "object_ref": "human-draft-professional-object-hospitality-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-018",
+      "animation_ref": "human-draft-professional-animation-018",
+      "object_ref": "human-draft-professional-object-hospitality-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-019",
+      "animation_ref": "human-draft-professional-animation-019",
+      "object_ref": "human-draft-professional-object-hospitality-007",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-020",
+      "animation_ref": "human-draft-professional-animation-020",
+      "object_ref": "human-draft-professional-object-industrial-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-021",
+      "animation_ref": "human-draft-professional-animation-021",
+      "object_ref": "human-draft-professional-object-industrial-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-022",
+      "animation_ref": "human-draft-professional-animation-022",
+      "object_ref": "human-draft-professional-object-industrial-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-023",
+      "animation_ref": "human-draft-professional-animation-023",
+      "object_ref": "human-draft-professional-object-industrial-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-024",
+      "animation_ref": "human-draft-professional-animation-024",
+      "object_ref": "human-draft-professional-object-industrial-007",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-025",
+      "animation_ref": "human-draft-professional-animation-025",
+      "object_ref": "human-draft-professional-object-maritime-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-026",
+      "animation_ref": "human-draft-professional-animation-026",
+      "object_ref": "human-draft-professional-object-maritime-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-027",
+      "animation_ref": "human-draft-professional-animation-027",
+      "object_ref": "human-draft-professional-object-maritime-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-028",
+      "animation_ref": "human-draft-professional-animation-028",
+      "object_ref": "human-draft-professional-object-maritime-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-029",
+      "animation_ref": "human-draft-professional-animation-029",
+      "object_ref": "human-draft-professional-object-science-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-030",
+      "animation_ref": "human-draft-professional-animation-030",
+      "object_ref": "human-draft-professional-object-science-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-031",
+      "animation_ref": "human-draft-professional-animation-031",
+      "object_ref": "human-draft-professional-object-science-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-032",
+      "animation_ref": "human-draft-professional-animation-032",
+      "object_ref": "human-draft-professional-object-science-008",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-033",
+      "animation_ref": "human-draft-professional-animation-033",
+      "object_ref": "human-draft-professional-object-administration-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-034",
+      "animation_ref": "human-draft-professional-animation-034",
+      "object_ref": "human-draft-professional-object-administration-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-035",
+      "animation_ref": "human-draft-professional-animation-035",
+      "object_ref": "human-draft-professional-object-administration-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-036",
+      "animation_ref": "human-draft-professional-animation-036",
+      "object_ref": "human-draft-professional-object-administration-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-037",
+      "animation_ref": "human-draft-professional-animation-037",
+      "object_ref": "human-draft-professional-object-security-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-038",
+      "animation_ref": "human-draft-professional-animation-038",
+      "object_ref": "human-draft-professional-object-security-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-039",
+      "animation_ref": "human-draft-professional-animation-039",
+      "object_ref": "human-draft-professional-object-security-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-040",
+      "animation_ref": "human-draft-professional-animation-040",
+      "object_ref": "human-draft-professional-object-security-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-041",
+      "animation_ref": "human-draft-professional-animation-041",
+      "object_ref": "human-draft-professional-object-medical-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-042",
+      "animation_ref": "human-draft-professional-animation-042",
+      "object_ref": "human-draft-professional-object-medical-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-043",
+      "animation_ref": "human-draft-professional-animation-043",
+      "object_ref": "human-draft-professional-object-medical-008",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-044",
+      "animation_ref": "human-draft-professional-animation-044",
+      "object_ref": "human-draft-professional-object-medical-009",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-045",
+      "animation_ref": "human-draft-professional-animation-045",
+      "object_ref": "human-draft-professional-object-medical-010",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-046",
+      "animation_ref": "human-draft-professional-animation-046",
+      "object_ref": "human-draft-professional-object-education-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-047",
+      "animation_ref": "human-draft-professional-animation-047",
+      "object_ref": "human-draft-professional-object-education-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-048",
+      "animation_ref": "human-draft-professional-animation-048",
+      "object_ref": "human-draft-professional-object-education-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-049",
+      "animation_ref": "human-draft-professional-animation-049",
+      "object_ref": "human-draft-professional-object-education-007",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-050",
+      "animation_ref": "human-draft-professional-animation-050",
+      "object_ref": "human-draft-professional-object-retail-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-051",
+      "animation_ref": "human-draft-professional-animation-051",
+      "object_ref": "human-draft-professional-object-retail-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-052",
+      "animation_ref": "human-draft-professional-animation-052",
+      "object_ref": "human-draft-professional-object-retail-007",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-053",
+      "animation_ref": "human-draft-professional-animation-053",
+      "object_ref": "human-draft-professional-object-hospitality-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-054",
+      "animation_ref": "human-draft-professional-animation-054",
+      "object_ref": "human-draft-professional-object-hospitality-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-055",
+      "animation_ref": "human-draft-professional-animation-055",
+      "object_ref": "human-draft-professional-object-hospitality-008",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-056",
+      "animation_ref": "human-draft-professional-animation-056",
+      "object_ref": "human-draft-professional-object-industrial-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-057",
+      "animation_ref": "human-draft-professional-animation-057",
+      "object_ref": "human-draft-professional-object-industrial-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-058",
+      "animation_ref": "human-draft-professional-animation-058",
+      "object_ref": "human-draft-professional-object-industrial-008",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-059",
+      "animation_ref": "human-draft-professional-animation-059",
+      "object_ref": "human-draft-professional-object-maritime-001",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-060",
+      "animation_ref": "human-draft-professional-animation-060",
+      "object_ref": "human-draft-professional-object-maritime-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-061",
+      "animation_ref": "human-draft-professional-animation-061",
+      "object_ref": "human-draft-professional-object-science-002",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-062",
+      "animation_ref": "human-draft-professional-animation-062",
+      "object_ref": "human-draft-professional-object-science-003",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-063",
+      "animation_ref": "human-draft-professional-animation-063",
+      "object_ref": "human-draft-professional-object-science-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-064",
+      "animation_ref": "human-draft-professional-animation-064",
+      "object_ref": "human-draft-professional-object-science-007",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-065",
+      "animation_ref": "human-draft-professional-animation-065",
+      "object_ref": "human-draft-professional-object-administration-004",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-066",
+      "animation_ref": "human-draft-professional-animation-066",
+      "object_ref": "human-draft-professional-object-administration-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-067",
+      "animation_ref": "human-draft-professional-animation-067",
+      "object_ref": "human-draft-professional-object-security-005",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-animation-cycle-068",
+      "animation_ref": "human-draft-professional-animation-068",
+      "object_ref": "human-draft-professional-object-security-006",
+      "phases": [
+        {
+          "key": "start",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "enter",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "activity",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "task_specific_review"
+        },
+        {
+          "key": "end",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        },
+        {
+          "key": "exit",
+          "asset_ref": null,
+          "duration_ms": null,
+          "repeat_policy": "once"
+        }
+      ],
+      "transitions": [
+        [
+          "start",
+          "enter",
+          "alignment_ready"
+        ],
+        [
+          "enter",
+          "activity",
+          "interaction_ready"
+        ],
+        [
+          "activity",
+          "end",
+          "task_complete"
+        ],
+        [
+          "end",
+          "exit",
+          "cleanup_complete"
+        ]
+      ],
+      "interruptions": [
+        "reservation_lost",
+        "object_unavailable",
+        "schedule_changed",
+        "npc_unavailable"
+      ],
+      "interrupt_policy": "cancel_and_release_reservation",
+      "status": "planned",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Logical phase templates only; actual loops, interruption clips, timings and runtime transitions require task-specific review."
+}
