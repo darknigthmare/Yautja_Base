@@ -1,4 +1,4 @@
-# culture — 10 références
+# culture — 16 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -150,4 +150,106 @@ Conseil de trois Matriarches nommées que la Bible de campagne propose pour arbi
 **Notes** : Vérification de la déclaration du projet seulement; aucun statut canonique déduit. La fonction que la Bible présente comme canon (consort du Roi, mère de Dek commandant un vaisseau, l. 596) reste à vérifier: voir review-longue-chasse-matriarchs.
 
 **Sources de la fiche** : [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md)
+
+## Recognition of Harrigan — Predator 2
+
+- **ID** : `yautja-film-p2-detail-recognition-of-harrigan`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Recovery of fallen hunter — Predator 2
+
+- **ID** : `yautja-film-p2-detail-recovery-of-fallen-hunter`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Ancient human worship — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-ancient-human-worship`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Ritual sacrifice — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-ritual-sacrifice`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Ritual marking — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-ritual-marking`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Clan duel — Badlands
+
+- **ID** : `yautja-film-badlands25-clan-duel`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire du film Badlands; présence et appellation à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+
+**Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
 

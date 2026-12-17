@@ -225,3 +225,6 @@ La portée de chaque source borne les faits qu’elle peut établir. Les comment
 | `src-avpc-bear-skull` | [Bear Skull Predator](https://www.avpcentral.com/bear-skull-predator) | secondary | 2026-12-16 | Individual hunter profiles and descriptive identities. |
 | `src-avpc-comic-hunters` | [Predators From Comics](https://www.avpcentral.com/predators-from-the-comics) | secondary | 2026-12-16 | Individual hunter profiles and descriptive identities. |
 | `src-game-avp2010-multiplayer-skins` | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) | secondary | 2026-12-17 | Eight Predator skins and screenshot links; Stalker rank 9 conflicts with multiple other guides reporting 7. |
+| `src-game-predator2-amiga-manual` | [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279) | secondary | 2026-12-17 | Arsenal, pickups, four level tips. |
+| `src-game-predator2-avpcentral` | [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2) | secondary | 2026-12-17 | Four stages, protagonist, cloak and targeting. |
+| `src-game-predator2-spanish-manual` | [Predator 2 Spanish manual scan](https://spa2.speccy.org/Instructions/p/Predator2%28MCM%29.pdf) | secondary | 2026-12-17 | Platform credits; excerpt inspected. |
