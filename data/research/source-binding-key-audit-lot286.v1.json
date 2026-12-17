@@ -1,0 +1,31 @@
+{
+  "lot": 286,
+  "counts": {
+    "sources": 262,
+    "bindings": 130,
+    "external-identities": 33,
+    "consumers": 4,
+    "works": 183,
+    "coverage": 195
+  },
+  "source_url_candidates": [],
+  "local_binding_collisions": [
+    {
+      "key": "[\"yautja-la-longue-chasse\",\"long-hunters\",\"broken-tusk\"]",
+      "entries": [
+        {
+          "id": "binding-044c44d9082b7dad",
+          "entity_id": "yautja-print-broken-tusk"
+        },
+        {
+          "id": "binding-94cf10e460599710",
+          "entity_id": "yautja-print-dachande"
+        }
+      ]
+    }
+  ],
+  "external_identity_collisions": [],
+  "invalid_coverage_works": [],
+  "invalid_binding_consumers": [],
+  "policy": "URL normalization is a candidate check only; preserve case-sensitive paths and query parameters."
+}
