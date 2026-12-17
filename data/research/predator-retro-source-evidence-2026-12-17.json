@@ -1,0 +1,125 @@
+{
+  "status": "source_review",
+  "checked_at": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.avpgalaxy.net/games/predator/",
+      "type": "secondary",
+      "claims": [
+        {
+          "platform": "computer versions",
+          "items": [
+            "Dutch",
+            "rifle",
+            "grenades",
+            "Blain minigun",
+            "Poncho grenade launcher",
+            "Predator infrared targeting"
+          ],
+          "levels": 5
+        },
+        {
+          "platform": "MSX",
+          "items": [
+            "Dutch",
+            "machine gun",
+            "grenades",
+            "mines",
+            "limited ammunition",
+            "extra lives"
+          ]
+        },
+        {
+          "platform": "NES",
+          "items": [
+            "Dutch",
+            "machine gun",
+            "laser gun",
+            "grenades",
+            "Big Mode",
+            "Predator encounters"
+          ],
+          "note": "Regional level order differs."
+        }
+      ]
+    },
+    {
+      "url": "https://www.digitpress.com/library/manuals/nes/Predator.pdf",
+      "type": "manual scan",
+      "claims": [
+        {
+          "platform": "NES",
+          "items": [
+            "Punch",
+            "Machinegun",
+            "Laser Rifle",
+            "guerrillas",
+            "scorpions",
+            "rolling rocks",
+            "Predator"
+          ],
+          "note": "Search excerpts inspected, not complete manual."
+        }
+      ]
+    },
+    {
+      "url": "https://frameadvance.net/sources/predator-nes-manual/",
+      "type": "manual index",
+      "claims": [
+        {
+          "platform": "NES",
+          "items": [
+            "Ethereal Zone",
+            "skull shield",
+            "branching cave exits"
+          ],
+          "note": "Secondary transcription of manual; 30 stages, 20 traversed according to index."
+        }
+      ]
+    },
+    {
+      "url": "https://www.gamesdatabase.org/game/sega-genesis/predator-2",
+      "type": "secondary",
+      "claims": [
+        {
+          "platform": "Genesis",
+          "items": [
+            "Mike Harrigan",
+            "hostages",
+            "gang members",
+            "Predator",
+            "isometric view"
+          ],
+          "levels": 7
+        }
+      ]
+    },
+    {
+      "url": "https://www.gamesdatabase.org/game/sega-master-system/predator-2",
+      "type": "secondary",
+      "claims": [
+        {
+          "platform": "Master System",
+          "items": [
+            "Mike Harrigan",
+            "hostages",
+            "gang members",
+            "pistol",
+            "grenades",
+            "shotgun",
+            "machine gun",
+            "rifle",
+            "body armor",
+            "medkit"
+          ],
+          "levels": 7,
+          "note": "Side-scrolling; do not assume Game Gear parity."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Search excerpts consulted. No screenshots inspected; no visual certification.",
+    "Computer Predator 2 still requires independent evidence. Do not infer platform parity."
+  ]
+}
