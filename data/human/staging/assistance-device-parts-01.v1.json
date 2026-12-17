@@ -1,0 +1,711 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-assistance-part-stroller-001",
+      "name": "Châssis",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.001",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-002",
+      "name": "Roue avant",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.002",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-003",
+      "name": "Roue arrière",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.003",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-004",
+      "name": "Guidon",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.004",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-005",
+      "name": "Capote",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.005",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-006",
+      "name": "Assise",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.006",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-007",
+      "name": "Nacelle",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.007",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-008",
+      "name": "Panier inférieur",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.008",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-009",
+      "name": "Harnais",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.009",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-010",
+      "name": "Frein",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.010",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-011",
+      "name": "Suspension",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.011",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-012",
+      "name": "Repose-pieds",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.012",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-013",
+      "name": "Habillage pluie",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.013",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-stroller-014",
+      "name": "Adaptateur nacelle",
+      "family": "stroller",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "stroller.014",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-001",
+      "name": "Châssis",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.001",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-002",
+      "name": "Assise",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.002",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-003",
+      "name": "Dossier",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.003",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-004",
+      "name": "Accoudoir gauche",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.004",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-005",
+      "name": "Accoudoir droit",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.005",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-006",
+      "name": "Repose-pied gauche",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.006",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-007",
+      "name": "Repose-pied droit",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.007",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-008",
+      "name": "Roue motrice",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.008",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-009",
+      "name": "Roulette avant",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.009",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-010",
+      "name": "Poignée de poussée",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.010",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-011",
+      "name": "Frein de stationnement",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.011",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-012",
+      "name": "Coussin",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.012",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-wheelchair-013",
+      "name": "Support latéral",
+      "family": "wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "wheelchair.013",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-powered-wheelchair-001",
+      "name": "Boîtier de commande",
+      "family": "powered-wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "powered-wheelchair.001",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-powered-wheelchair-002",
+      "name": "Joystick",
+      "family": "powered-wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "powered-wheelchair.002",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-powered-wheelchair-003",
+      "name": "Batterie",
+      "family": "powered-wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "powered-wheelchair.003",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-powered-wheelchair-004",
+      "name": "Carter moteur",
+      "family": "powered-wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "powered-wheelchair.004",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-powered-wheelchair-005",
+      "name": "Connecteur de charge",
+      "family": "powered-wheelchair",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "powered-wheelchair.005",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-001",
+      "name": "Cadre",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.001",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-002",
+      "name": "Poignée gauche",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.002",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-003",
+      "name": "Poignée droite",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.003",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-004",
+      "name": "Embout",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.004",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-005",
+      "name": "Roulette",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.005",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-006",
+      "name": "Assise",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.006",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-walker-007",
+      "name": "Panier",
+      "family": "walker",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "walker.007",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-cane-crutch-001",
+      "name": "Tube principal",
+      "family": "cane-crutch",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "cane-crutch.001",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-cane-crutch-002",
+      "name": "Poignée",
+      "family": "cane-crutch",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "cane-crutch.002",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-cane-crutch-003",
+      "name": "Embout antidérapant",
+      "family": "cane-crutch",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "cane-crutch.003",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    },
+    {
+      "id": "human-draft-assistance-part-cane-crutch-004",
+      "name": "Bague de réglage",
+      "family": "cane-crutch",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "origin": "original_generic_template",
+      "status": "planned",
+      "asset_ref": null,
+      "visual_refs": [],
+      "mount_key": "cane-crutch.004",
+      "compatibility_status": "requires_model_specific_review",
+      "palette_independent": true
+    }
+  ],
+  "policy": "Conceptual game asset modules only; parent links are candidates, not universal physical compatibility or real-world modification instructions."
+}
