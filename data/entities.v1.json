@@ -23010,12 +23010,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements predator ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-predator",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "5",
+          "source_ids": [
+            "src-phg-gear-predator"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Par défaut",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23028,12 +23048,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements predator ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-predator",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "2",
+          "source_ids": [
+            "src-phg-gear-predator"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 17",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23046,12 +23086,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements predator ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-predator",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "3",
+          "source_ids": [
+            "src-phg-gear-predator"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 44",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23064,12 +23124,23 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements predator ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Déblocage historique",
+          "value": "Par défaut",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23082,12 +23153,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "4",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Par défaut",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23100,12 +23191,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "5",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 21",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23118,12 +23229,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "5",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 13",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23136,12 +23267,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "3",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Par défaut",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23154,12 +23305,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "1",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 37",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23172,12 +23343,32 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "2",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 62",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23190,48 +23381,112 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "1",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 48",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
       "id": "yautja-game-phg-gear-fireteam-anti-cloaking-grenade",
-      "name": "Anti-Cloaking Grenade — PHG (fireteam)",
+      "name": "A.C.I.G. — PHG (fireteam)",
       "kind": "equipment",
-      "aliases": [],
+      "aliases": [
+        "Anti-Cloaking Grenade"
+      ],
       "continuity": "Predator: Hunting Grounds",
       "origin": "licensed",
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "3",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 85",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
       "id": "yautja-game-phg-gear-fireteam-self-revive",
-      "name": "Self Revive — PHG (fireteam)",
+      "name": "Self Revive Syrette — PHG (fireteam)",
       "kind": "equipment",
-      "aliases": [],
+      "aliases": [
+        "Self Revive"
+      ],
       "continuity": "Predator: Hunting Grounds",
       "origin": "licensed",
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
-      "traits": [],
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Équipement attesté par un inventaire communautaire consulté.",
+      "traits": [
+        {
+          "label": "Coût équipement (points)",
+          "value": "4",
+          "source_ids": [
+            "src-phg-gear-fireteam"
+          ],
+          "verification": "verified_metadata"
+        },
+        {
+          "label": "Déblocage historique",
+          "value": "Niveau 25",
+          "source_ids": [
+            "src-phg-gear-xenopedia"
+          ],
+          "verification": "verified_metadata"
+        }
+      ],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Sources secondaires ; valeurs non vérifiées directement en jeu.",
       "visual_fidelity_verified": false
     },
     {
@@ -23249,7 +23504,7 @@
       "summary": "Candidat à l'inventaire des équipements fireteam ; présence et appellation officielle à confirmer.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Piste de recherche non sourcée ; ne pas compter comme contenu officiel confirmé ni générer d'asset avant validation.",
+      "notes": "Absent des deux listes d'équipements consultées ; possible confusion avec Drone Predator ou UAV Scanner. Ne pas considérer confirmé.",
       "visual_fidelity_verified": false
     }
   ]
