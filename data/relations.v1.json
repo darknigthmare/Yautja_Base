@@ -5145,6 +5145,138 @@
         "src-game-concrete-walkthrough2"
       ],
       "note": "Association attestée par le guide ; contrôle en jeu restant."
+    },
+    {
+      "id": "relation-lot221-health-1",
+      "from_id": "yautja-game-concrete-mission-02",
+      "to_id": "yautja-game-concrete-upgrade-health-1",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-health-2",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-upgrade-health-2",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-health-3",
+      "from_id": "yautja-game-concrete-mission-18",
+      "to_id": "yautja-game-concrete-upgrade-health-3",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-energy-1",
+      "from_id": "yautja-game-concrete-mission-04",
+      "to_id": "yautja-game-concrete-upgrade-energy-1",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-energy-2",
+      "from_id": "yautja-game-concrete-mission-12",
+      "to_id": "yautja-game-concrete-upgrade-energy-2",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-energy-3",
+      "from_id": "yautja-game-concrete-mission-21",
+      "to_id": "yautja-game-concrete-upgrade-energy-3",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-armor-1",
+      "from_id": "yautja-game-concrete-mission-07",
+      "to_id": "yautja-game-concrete-upgrade-armor-1",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-armor-2",
+      "from_id": "yautja-game-concrete-mission-15",
+      "to_id": "yautja-game-concrete-upgrade-armor-2",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Contradiction entre tableau et description du niveau ; contrôle en jeu requis."
+    },
+    {
+      "id": "relation-lot221-armor-3",
+      "from_id": "yautja-game-concrete-mission-21",
+      "to_id": "yautja-game-concrete-upgrade-armor-3",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-ammo-1",
+      "from_id": "yautja-game-concrete-mission-09",
+      "to_id": "yautja-game-concrete-upgrade-ammo-1",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot221-ammo-2",
+      "from_id": "yautja-game-concrete-mission-17",
+      "to_id": "yautja-game-concrete-upgrade-ammo-2",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Contradiction entre tableau et description du niveau ; contrôle en jeu requis."
+    },
+    {
+      "id": "relation-lot221-ammo-3",
+      "from_id": "yautja-game-concrete-mission-24",
+      "to_id": "yautja-game-concrete-upgrade-ammo-3",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Tableau Unlocks consulté ; valeur numérique non établie."
     }
   ]
 }
