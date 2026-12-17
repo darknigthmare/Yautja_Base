@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-personal-inventory-context-001",
+      "name": "Parent en promenade",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-005",
+        "human-draft-portable-items-001"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-002",
+      "name": "Parent en randonnée",
+      "inventory_profile_ref": "human-draft-inventory-profiles-005",
+      "optional_item_refs": [
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-007",
+        "human-draft-portable-items-001"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-003",
+      "name": "Parent avec porte-bébé",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-005"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-004",
+      "name": "Famille avec deux jeunes enfants",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-family-010",
+        "human-draft-accessories-family-007"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-005",
+      "name": "Transport familial",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-family-008",
+        "human-draft-accessories-family-006"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-006",
+      "name": "Sortie avec nourrisson",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-005"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-007",
+      "name": "Grossesse premier trimestre",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-portable-items-001",
+        "human-draft-accessories-personal-004"
+      ],
+      "optional_clothing_refs": [
+        "human-draft-clothing-maternity-001",
+        "human-draft-clothing-maternity-007"
+      ],
+      "medical_context_refs": [
+        "human-draft-medical-021"
+      ],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-008",
+      "name": "Grossesse deuxième trimestre",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-portable-items-001",
+        "human-draft-accessories-personal-004"
+      ],
+      "optional_clothing_refs": [
+        "human-draft-clothing-maternity-002",
+        "human-draft-clothing-maternity-005"
+      ],
+      "medical_context_refs": [
+        "human-draft-medical-022"
+      ],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-009",
+      "name": "Grossesse troisième trimestre",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-portable-items-001",
+        "human-draft-accessories-personal-004"
+      ],
+      "optional_clothing_refs": [
+        "human-draft-clothing-maternity-006",
+        "human-draft-clothing-maternity-009"
+      ],
+      "medical_context_refs": [
+        "human-draft-medical-023"
+      ],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-010",
+      "name": "Maternité au domicile",
+      "inventory_profile_ref": "human-draft-inventory-profiles-001",
+      "optional_item_refs": [
+        "human-draft-portable-items-001",
+        "human-draft-accessories-personal-004"
+      ],
+      "optional_clothing_refs": [
+        "human-draft-clothing-maternity-014"
+      ],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-011",
+      "name": "Maternité par temps de pluie",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-personal-010"
+      ],
+      "optional_clothing_refs": [
+        "human-draft-clothing-maternity-017"
+      ],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-012",
+      "name": "Retraité au marché",
+      "inventory_profile_ref": "human-draft-inventory-profiles-103",
+      "optional_item_refs": [
+        "human-draft-accessories-bags-010",
+        "human-draft-accessories-eyewear-006",
+        "human-draft-portable-items-046"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-013",
+      "name": "Retraité en déplacement",
+      "inventory_profile_ref": "human-draft-inventory-profiles-103",
+      "optional_item_refs": [
+        "human-draft-accessories-personal-004",
+        "human-draft-portable-items-047",
+        "human-draft-portable-items-001"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-014",
+      "name": "Mobilité réduite temporaire",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-personal-004",
+        "human-draft-portable-items-001"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [
+        "human-draft-medical-031"
+      ],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-015",
+      "name": "Mobilité réduite permanente",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-personal-004",
+        "human-draft-portable-items-001"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [
+        "human-draft-medical-032"
+      ],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-016",
+      "name": "Déplacement en fauteuil sous la pluie",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "optional_item_refs": [
+        "human-draft-accessories-personal-004"
+      ],
+      "optional_clothing_refs": [
+        "human-draft-clothing-adaptive-006",
+        "human-draft-clothing-adaptive-020"
+      ],
+      "medical_context_refs": [
+        "human-draft-medical-037"
+      ],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-017",
+      "name": "Étudiant en déplacement",
+      "inventory_profile_ref": "human-draft-inventory-profiles-104",
+      "optional_item_refs": [
+        "human-draft-accessories-bags-001",
+        "human-draft-portable-items-016",
+        "human-draft-portable-items-011"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-personal-inventory-context-018",
+      "name": "Civil au domicile",
+      "inventory_profile_ref": "human-draft-inventory-profiles-001",
+      "optional_item_refs": [
+        "human-draft-portable-items-048",
+        "human-draft-portable-items-049",
+        "human-draft-accessories-personal-004"
+      ],
+      "optional_clothing_refs": [],
+      "medical_context_refs": [],
+      "status": "review_required",
+      "weapon_required": false,
+      "inherit_hostility": false,
+      "replace_existing": false
+    }
+  ],
+  "policy": "Optional fictional NPC contexts; pregnancy and disability do not prescribe appearance or equipment; no automatic hostility or hunt eligibility."
+}
