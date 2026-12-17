@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-outfit-001",
+      "name": "Habitant rural",
+      "archetype_ref": "human-draft-habitant-rural",
+      "clothing_refs": [
+        "human-draft-clothing-civil-001",
+        "human-draft-clothing-civil-017",
+        "human-draft-clothing-footwear-001"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-002",
+      "name": "Habitant urbain",
+      "archetype_ref": "human-draft-habitant-urbain",
+      "clothing_refs": [
+        "human-draft-clothing-civil-003",
+        "human-draft-clothing-civil-019",
+        "human-draft-clothing-footwear-006"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-003",
+      "name": "Habitant côtier",
+      "archetype_ref": "human-draft-habitant-cotier",
+      "clothing_refs": [
+        "human-draft-clothing-civil-040",
+        "human-draft-clothing-civil-022",
+        "human-draft-clothing-footwear-003"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-004",
+      "name": "Touriste",
+      "archetype_ref": "human-draft-touriste",
+      "clothing_refs": [
+        "human-draft-clothing-tropical-001",
+        "human-draft-clothing-tropical-008",
+        "human-draft-clothing-tropical-023"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-005",
+      "name": "Étudiant",
+      "archetype_ref": "human-draft-etudiant",
+      "clothing_refs": [
+        "human-draft-clothing-civil-009",
+        "human-draft-clothing-civil-017",
+        "human-draft-clothing-footwear-002"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-006",
+      "name": "Retraité",
+      "archetype_ref": "human-draft-retraite",
+      "clothing_refs": [
+        "human-draft-clothing-civil-010",
+        "human-draft-clothing-adaptive-018",
+        "human-draft-clothing-footwear-006"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-007",
+      "name": "Pêcheur",
+      "archetype_ref": "human-draft-pecheur",
+      "clothing_refs": [
+        "human-draft-clothing-professional-008",
+        "human-draft-clothing-professional-009",
+        "human-draft-clothing-footwear-007"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-008",
+      "name": "Mécanicien",
+      "archetype_ref": "human-draft-mecanicien",
+      "clothing_refs": [
+        "human-draft-clothing-professional-005",
+        "human-draft-clothing-footwear-008"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-009",
+      "name": "Médecin",
+      "archetype_ref": "human-draft-medecin",
+      "clothing_refs": [
+        "human-draft-clothing-professional-002",
+        "human-draft-clothing-professional-003",
+        "human-draft-clothing-footwear-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-010",
+      "name": "Infirmier",
+      "archetype_ref": "human-draft-infirmier",
+      "clothing_refs": [
+        "human-draft-clothing-professional-002",
+        "human-draft-clothing-professional-003",
+        "human-draft-clothing-footwear-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-011",
+      "name": "Biologiste",
+      "archetype_ref": "human-draft-biologiste",
+      "clothing_refs": [
+        "human-draft-clothing-professional-004",
+        "human-draft-clothing-civil-019",
+        "human-draft-clothing-footwear-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-012",
+      "name": "Cuisinier",
+      "archetype_ref": "human-draft-cuisinier",
+      "clothing_refs": [
+        "human-draft-clothing-professional-013",
+        "human-draft-clothing-professional-014",
+        "human-draft-clothing-headwear-008"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-013",
+      "name": "Serveur",
+      "archetype_ref": "human-draft-serveur",
+      "clothing_refs": [
+        "human-draft-clothing-formal-005",
+        "human-draft-clothing-civil-030",
+        "human-draft-clothing-professional-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-014",
+      "name": "Agriculteur",
+      "archetype_ref": "human-draft-agriculteur",
+      "clothing_refs": [
+        "human-draft-clothing-professional-019",
+        "human-draft-clothing-footwear-007"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-015",
+      "name": "Docker",
+      "archetype_ref": "human-draft-docker",
+      "clothing_refs": [
+        "human-draft-clothing-professional-006",
+        "human-draft-clothing-professional-007",
+        "human-draft-clothing-footwear-008"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-016",
+      "name": "Policier",
+      "archetype_ref": "human-draft-policier",
+      "clothing_refs": [
+        "human-draft-clothing-police-001",
+        "human-draft-clothing-police-003",
+        "human-draft-clothing-police-007"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-017",
+      "name": "Fantassin",
+      "archetype_ref": "human-draft-fantassin",
+      "clothing_refs": [
+        "human-draft-clothing-military-001",
+        "human-draft-clothing-military-002",
+        "human-draft-clothing-military-023"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-018",
+      "name": "Technicien orbital",
+      "archetype_ref": "human-draft-technicien-orbital",
+      "clothing_refs": [
+        "human-draft-clothing-future-007",
+        "human-draft-clothing-future-018"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-019",
+      "name": "Mineur extraterrestre",
+      "archetype_ref": "human-draft-mineur-extraterrestre",
+      "clothing_refs": [
+        "human-draft-clothing-future-005",
+        "human-draft-clothing-future-006",
+        "human-draft-clothing-corporate-014"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-020",
+      "name": "Pilote de navette",
+      "archetype_ref": "human-draft-pilote-de-navette",
+      "clothing_refs": [
+        "human-draft-clothing-future-009",
+        "human-draft-clothing-colonial_inspired-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-021",
+      "name": "Scribe antique",
+      "archetype_ref": "human-draft-scribe-antique",
+      "clothing_refs": [
+        "human-draft-clothing-ancient-001",
+        "human-draft-clothing-ancient-011"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-022",
+      "name": "Paysan médiéval",
+      "archetype_ref": "human-draft-paysan-medieval",
+      "clothing_refs": [
+        "human-draft-clothing-medieval-001",
+        "human-draft-clothing-medieval-003",
+        "human-draft-clothing-medieval-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-023",
+      "name": "Marchand japonais historique",
+      "archetype_ref": "human-draft-marchand-japonais-historique",
+      "clothing_refs": [
+        "human-draft-clothing-japanese-001",
+        "human-draft-clothing-japanese-006",
+        "human-draft-clothing-japanese-008"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-024",
+      "name": "Pêcheur nordique",
+      "archetype_ref": "human-draft-pecheur-nordique",
+      "clothing_refs": [
+        "human-draft-clothing-nordic-001",
+        "human-draft-clothing-nordic-003",
+        "human-draft-clothing-nordic-008"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    },
+    {
+      "id": "human-draft-outfit-025",
+      "name": "Explorateur polaire",
+      "archetype_ref": "human-draft-explorateur-polaire",
+      "clothing_refs": [
+        "human-draft-clothing-environment-013",
+        "human-draft-clothing-environment-014",
+        "human-draft-clothing-environment-018"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "fit_validation": "pending",
+      "historical_accuracy": "not_verified"
+    }
+  ]
+}
