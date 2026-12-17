@@ -15303,6 +15303,41 @@
         "src-game-avp-classic-manual"
       ],
       "note": "Le canon figure explicitement parmi les armes utilisables camouflé dans cette édition. Association fondée sur les résumés existants; manuel non relu dans ce lot."
+    },
+    {
+      "id": "rel-lot303-yautja-film-casey",
+      "from_id": "yautja-film-casey",
+      "to_id": "yautja-film-fugitive",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "La biologiste examine le chasseur capturé; les fiches du film identifient le Fugitive comme ce chasseur. Fondé sur les résumés existants; source primaire non relue."
+    },
+    {
+      "id": "rel-lot303-yautja-film-sebastian",
+      "from_id": "yautja-film-sebastian",
+      "to_id": "yautja-film-weyland",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-plot",
+        "src-film-avp-wiki"
+      ],
+      "note": "L’archéologue participe à l’expédition organisée par Weyland. Fondé sur les résumés existants; source primaire non relue."
+    },
+    {
+      "id": "rel-lot303-yautja-film-torres",
+      "from_id": "yautja-film-torres",
+      "to_id": "yautja-film-kok-air-battle",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok-wiki",
+        "src-film-kok"
+      ],
+      "note": "Rapprochement de la séquence aérienne et du pilote de la Seconde Guerre mondiale; attribution précise à confirmer. Fondé sur les résumés existants; source primaire non relue."
     }
   ]
 }
