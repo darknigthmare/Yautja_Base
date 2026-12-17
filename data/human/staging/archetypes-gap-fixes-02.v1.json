@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-jardinier",
+      "name": "Jardinier",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-agent-administratif",
+      "name": "Agent administratif",
+      "family": "administration",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-agent-d-entretien",
+      "name": "Agent d'entretien",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null,
+      "automatic_hostility": false
+    }
+  ],
+  "corrections": [
+    {
+      "inventory_profile_ref": "human-draft-inventory-profiles-010",
+      "archetype_ref": "human-draft-jardinier",
+      "status": "proposed_exact_match"
+    },
+    {
+      "inventory_profile_ref": "human-draft-inventory-profiles-034",
+      "archetype_ref": "human-draft-agent-administratif",
+      "status": "proposed_exact_match"
+    },
+    {
+      "inventory_profile_ref": "human-draft-inventory-profiles-035",
+      "archetype_ref": "human-draft-agent-d-entretien",
+      "status": "proposed_exact_match"
+    }
+  ],
+  "note": "Semantic overlap with horticulturist and administrative assistant requires central review."
+}
