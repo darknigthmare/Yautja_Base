@@ -1,0 +1,1212 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-routine-variant-001",
+      "routine_ref": "human-draft-routine-001",
+      "archetype_ref": "human-draft-pecheur",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 4,
+          "activity": "wake"
+        },
+        {
+          "hour": 5,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 6,
+          "activity": "fishing"
+        },
+        {
+          "hour": 11,
+          "activity": "meal"
+        },
+        {
+          "hour": 12,
+          "activity": "fishing"
+        },
+        {
+          "hour": 15,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 18,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-002",
+      "routine_ref": "human-draft-routine-002",
+      "archetype_ref": "human-draft-agriculteur",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "farming"
+        },
+        {
+          "hour": 11,
+          "activity": "meal"
+        },
+        {
+          "hour": 12,
+          "activity": "farming"
+        },
+        {
+          "hour": 16,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-003",
+      "routine_ref": "human-draft-routine-003",
+      "archetype_ref": "human-draft-medecin",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "care"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "care"
+        },
+        {
+          "hour": 18,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 20,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-004",
+      "routine_ref": "human-draft-routine-004",
+      "archetype_ref": "human-draft-infirmier",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "care"
+        },
+        {
+          "hour": 11,
+          "activity": "meal"
+        },
+        {
+          "hour": 12,
+          "activity": "care"
+        },
+        {
+          "hour": 15,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 18,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-005",
+      "routine_ref": "human-draft-routine-005",
+      "archetype_ref": "human-draft-biologiste",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 7,
+          "activity": "wake"
+        },
+        {
+          "hour": 8,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 9,
+          "activity": "research"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "research"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-006",
+      "routine_ref": "human-draft-routine-006",
+      "archetype_ref": "human-draft-mecanicien",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "repair"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "repair"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-007",
+      "routine_ref": "human-draft-routine-007",
+      "archetype_ref": "human-draft-cuisinier",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 0,
+          "activity": "sleep"
+        },
+        {
+          "hour": 8,
+          "activity": "wake"
+        },
+        {
+          "hour": 9,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 10,
+          "activity": "cooking"
+        },
+        {
+          "hour": 14,
+          "activity": "meal"
+        },
+        {
+          "hour": 16,
+          "activity": "cooking"
+        },
+        {
+          "hour": 22,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 23,
+          "activity": "meal"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-008",
+      "routine_ref": "human-draft-routine-008",
+      "archetype_ref": "human-draft-serveur",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 0,
+          "activity": "sleep"
+        },
+        {
+          "hour": 9,
+          "activity": "wake"
+        },
+        {
+          "hour": 10,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 11,
+          "activity": "service"
+        },
+        {
+          "hour": 15,
+          "activity": "meal"
+        },
+        {
+          "hour": 17,
+          "activity": "service"
+        },
+        {
+          "hour": 22,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 23,
+          "activity": "meal"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-009",
+      "routine_ref": "human-draft-routine-009",
+      "archetype_ref": "human-draft-enseignant",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "teaching"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "teaching"
+        },
+        {
+          "hour": 16,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-010",
+      "routine_ref": "human-draft-routine-010",
+      "archetype_ref": "human-draft-docker",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 4,
+          "activity": "wake"
+        },
+        {
+          "hour": 5,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 6,
+          "activity": "cargo"
+        },
+        {
+          "hour": 10,
+          "activity": "meal"
+        },
+        {
+          "hour": 11,
+          "activity": "cargo"
+        },
+        {
+          "hour": 14,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 18,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-011",
+      "routine_ref": "human-draft-routine-011",
+      "archetype_ref": "human-draft-marin",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "navigation"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "navigation"
+        },
+        {
+          "hour": 18,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-012",
+      "routine_ref": "human-draft-routine-012",
+      "archetype_ref": "human-draft-commercant",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 7,
+          "activity": "wake"
+        },
+        {
+          "hour": 8,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 9,
+          "activity": "trade"
+        },
+        {
+          "hour": 13,
+          "activity": "meal"
+        },
+        {
+          "hour": 14,
+          "activity": "trade"
+        },
+        {
+          "hour": 19,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 20,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-013",
+      "routine_ref": "human-draft-routine-013",
+      "archetype_ref": "human-draft-mineur",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 4,
+          "activity": "wake"
+        },
+        {
+          "hour": 5,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 6,
+          "activity": "mining"
+        },
+        {
+          "hour": 10,
+          "activity": "meal"
+        },
+        {
+          "hour": 11,
+          "activity": "mining"
+        },
+        {
+          "hour": 15,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 18,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-014",
+      "routine_ref": "human-draft-routine-014",
+      "archetype_ref": "human-draft-electricien",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 16,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-015",
+      "routine_ref": "human-draft-routine-015",
+      "archetype_ref": "human-draft-journaliste",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 8,
+          "activity": "wake"
+        },
+        {
+          "hour": 9,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 10,
+          "activity": "reporting"
+        },
+        {
+          "hour": 13,
+          "activity": "meal"
+        },
+        {
+          "hour": 14,
+          "activity": "reporting"
+        },
+        {
+          "hour": 19,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 21,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-016",
+      "routine_ref": "human-draft-routine-016",
+      "archetype_ref": "human-draft-pilote-civil",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "transport"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "transport"
+        },
+        {
+          "hour": 16,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-017",
+      "routine_ref": "human-draft-routine-017",
+      "archetype_ref": "human-draft-retraite",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 8,
+          "activity": "wake"
+        },
+        {
+          "hour": 9,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 10,
+          "activity": "leisure"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 14,
+          "activity": "leisure"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-018",
+      "routine_ref": "human-draft-routine-018",
+      "archetype_ref": "human-draft-touriste",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 9,
+          "activity": "wake"
+        },
+        {
+          "hour": 10,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 11,
+          "activity": "sightseeing"
+        },
+        {
+          "hour": 13,
+          "activity": "meal"
+        },
+        {
+          "hour": 14,
+          "activity": "sightseeing"
+        },
+        {
+          "hour": 18,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 20,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-019",
+      "routine_ref": "human-draft-routine-019",
+      "archetype_ref": "human-draft-etudiant",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 7,
+          "activity": "wake"
+        },
+        {
+          "hour": 8,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 9,
+          "activity": "study"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "study"
+        },
+        {
+          "hour": 18,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 20,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-020",
+      "routine_ref": "human-draft-routine-020",
+      "archetype_ref": "human-draft-agent-de-securite",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "service"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "service"
+        },
+        {
+          "hour": 16,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-021",
+      "routine_ref": "human-draft-routine-021",
+      "archetype_ref": "human-draft-policier",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "service"
+        },
+        {
+          "hour": 11,
+          "activity": "meal"
+        },
+        {
+          "hour": 12,
+          "activity": "service"
+        },
+        {
+          "hour": 15,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-022",
+      "routine_ref": "human-draft-routine-022",
+      "archetype_ref": "human-draft-fantassin",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "service"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "service"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 18,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-023",
+      "routine_ref": "human-draft-routine-023",
+      "archetype_ref": "human-draft-colon-spatial",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 18,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 20,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-024",
+      "routine_ref": "human-draft-routine-024",
+      "archetype_ref": "human-draft-archeologue",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 5,
+          "activity": "wake"
+        },
+        {
+          "hour": 6,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 7,
+          "activity": "research"
+        },
+        {
+          "hour": 11,
+          "activity": "meal"
+        },
+        {
+          "hour": 12,
+          "activity": "research"
+        },
+        {
+          "hour": 16,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 21,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    },
+    {
+      "id": "human-draft-routine-variant-025",
+      "routine_ref": "human-draft-routine-025",
+      "archetype_ref": "human-draft-sage-femme",
+      "status": "proposed_review",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "care"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "care"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 20,
+          "activity": "meal"
+        },
+        {
+          "hour": 23,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ],
+      "day_type": "illustrative_workday",
+      "timezone": "local_game_time"
+    }
+  ],
+  "rules": {
+    "cyclic_day": true,
+    "carry_last_activity_across_midnight": true,
+    "not_real_work_schedule": true,
+    "base_routines_preserved": true
+  }
+}
