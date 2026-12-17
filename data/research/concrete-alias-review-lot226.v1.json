@@ -17,11 +17,29 @@
     "yautja-game-concrete-ritual-7",
     "yautja-game-concrete-mission-19"
   ],
-  "decision": "No one-to-one assignment until independent evidence establishes identity.",
+  "decision": "No definitive alias assignment until primary evidence; sniper correspondence supported by secondary profile recorded in lot227.",
   "checks": [
     "Compare boss names in walkthrough and game subtitles",
     "Compare character models and equipment",
     "Check whether aliases are descriptive rather than official names"
   ],
-  "primary_checked": false
+  "primary_checked": false,
+  "findings": [
+    {
+      "alias": "Sniper Predator",
+      "candidate_id": "yautja-game-concrete-long-spear",
+      "status": "supported_secondary",
+      "source_ids": [
+        "src-avpc-long-spear"
+      ]
+    },
+    {
+      "alias": "Rat Predator",
+      "candidate_id": "yautja-game-concrete-swift-knife",
+      "status": "to_verify",
+      "source_ids": [
+        "src-avpc-swift-knife"
+      ]
+    }
+  ]
 }
