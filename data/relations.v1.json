@@ -4199,6 +4199,314 @@
         "src-game-concrete-walkthrough2"
       ],
       "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-2-les-serviteurs",
+      "from_id": "yautja-game-concrete-mission-02",
+      "to_id": "yautja-game-concrete-les-serviteurs",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-3-les-serviteurs",
+      "from_id": "yautja-game-concrete-mission-03",
+      "to_id": "yautja-game-concrete-les-serviteurs",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-11-les-serviteurs",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-les-serviteurs",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-2-copycat-killers",
+      "from_id": "yautja-game-concrete-mission-02",
+      "to_id": "yautja-game-concrete-copycat-killers",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-8-matadors",
+      "from_id": "yautja-game-concrete-mission-08",
+      "to_id": "yautja-game-concrete-matadors",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-9-matadors",
+      "from_id": "yautja-game-concrete-mission-09",
+      "to_id": "yautja-game-concrete-matadors",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-2-wristblades",
+      "from_id": "yautja-game-concrete-mission-02",
+      "to_id": "yautja-game-concrete-wristblades",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-10-wristblades",
+      "from_id": "yautja-game-concrete-mission-10",
+      "to_id": "yautja-game-concrete-wristblades",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-4-combistick",
+      "from_id": "yautja-game-concrete-mission-04",
+      "to_id": "yautja-game-concrete-combistick",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-4-vocal-mimicry",
+      "from_id": "yautja-game-concrete-mission-04",
+      "to_id": "yautja-game-concrete-vocal-mimicry",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-11-vocal-mimicry",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-vocal-mimicry",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-3-speargun",
+      "from_id": "yautja-game-concrete-mission-03",
+      "to_id": "yautja-game-concrete-speargun",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-6-speargun",
+      "from_id": "yautja-game-concrete-mission-06",
+      "to_id": "yautja-game-concrete-speargun",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-16-speargun",
+      "from_id": "yautja-game-concrete-mission-16",
+      "to_id": "yautja-game-concrete-speargun",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-7-glaive",
+      "from_id": "yautja-game-concrete-mission-07",
+      "to_id": "yautja-game-concrete-glaive",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-13-glaive",
+      "from_id": "yautja-game-concrete-mission-13",
+      "to_id": "yautja-game-concrete-glaive",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-7-plasmacaster",
+      "from_id": "yautja-game-concrete-mission-07",
+      "to_id": "yautja-game-concrete-plasmacaster",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-8-plasmacaster",
+      "from_id": "yautja-game-concrete-mission-08",
+      "to_id": "yautja-game-concrete-plasmacaster",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-9-neuro-scan",
+      "from_id": "yautja-game-concrete-mission-09",
+      "to_id": "yautja-game-concrete-neuro-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-14-neuro-scan",
+      "from_id": "yautja-game-concrete-mission-14",
+      "to_id": "yautja-game-concrete-neuro-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-11-pulse-mine",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-pulse-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-11-maul",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-maul",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-12-ulysses",
+      "from_id": "yautja-game-concrete-mission-12",
+      "to_id": "yautja-game-concrete-ulysses",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-12-dna-scanner",
+      "from_id": "yautja-game-concrete-mission-12",
+      "to_id": "yautja-game-concrete-dna-scanner",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-16-bruno-borgia",
+      "from_id": "yautja-game-concrete-mission-16",
+      "to_id": "yautja-game-concrete-bruno-borgia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-3-tech-scan",
+      "from_id": "yautja-game-concrete-mission-03",
+      "to_id": "yautja-game-concrete-tech-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-6-tech-scan",
+      "from_id": "yautja-game-concrete-mission-06",
+      "to_id": "yautja-game-concrete-tech-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot214-12-tech-scan",
+      "from_id": "yautja-game-concrete-mission-12",
+      "to_id": "yautja-game-concrete-tech-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association explicitement décrite dans le guide AVP Galaxy, consulté le 17/12/2026 ; nature exacte (usage, amélioration ou apparition) à contrôler dans le jeu."
     }
   ]
 }
