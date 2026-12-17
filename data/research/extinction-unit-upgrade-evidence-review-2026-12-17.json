@@ -1,0 +1,246 @@
+{
+  "status": "existing_evidence_review",
+  "base_blob": "57ba139459f0a3896d813dbb2b80a38c5ccd8776",
+  "rows": [
+    {
+      "id": "yautja-game-extinction-bleeder-spears",
+      "kind": "weapon",
+      "summary": "Amélioration du Stalker.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-brawler",
+      "kind": "character",
+      "summary": "Combattant aux lames de poignet.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-disc-master",
+      "kind": "character",
+      "summary": "Spécialiste des disques.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-honor-economy",
+      "kind": "gameplay",
+      "summary": "Récompenses liées aux ennemis et trophées collectés.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-hunter",
+      "kind": "character",
+      "summary": "Unité à distance bénéficiant des visions améliorées.",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-extinction-military-blazer",
+      "kind": "character",
+      "summary": "Unité militaire nouvelle identifiée par les concepteurs.",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-extinction-military-hydra",
+      "kind": "character",
+      "summary": "Unité militaire nouvelle identifiée par les concepteurs.",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-extinction-nanovibronic",
+      "kind": "weapon",
+      "summary": "Amélioration des disques.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-omni-caster",
+      "kind": "weapon",
+      "summary": "Amélioration du Hunter.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-phoenix-armor",
+      "kind": "equipment",
+      "summary": "Armure associée au Spear Master.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-plasma-glaive",
+      "kind": "weapon",
+      "summary": "Amélioration du Spear Master.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-predgun",
+      "kind": "weapon",
+      "summary": "Système nouveau identifié par les concepteurs.",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-extinction-shrine",
+      "kind": "equipment",
+      "summary": "Sanctuaire mobile utilisé pour renforts et améliorations.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-spear-master",
+      "kind": "character",
+      "summary": "Spécialiste de la lance.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-extinction-stalker",
+      "kind": "character",
+      "summary": "Unité à distance bénéficiant des visions améliorées.",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-extinction-vanguard",
+      "kind": "character",
+      "summary": "Unité nouvelle identifiée par les concepteurs.",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-extinction-vydrach",
+      "kind": "species",
+      "summary": "Créature mentionnée dans la description de l’armure.",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-reference-arsenal-broadsword",
+      "kind": "weapon",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify"
+    },
+    {
+      "id": "yautja-reference-arsenal-burner-rifle",
+      "kind": "weapon",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify"
+    },
+    {
+      "id": "yautja-reference-arsenal-plasma-turret",
+      "kind": "weapon",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify"
+    }
+  ],
+  "links": [
+    {
+      "unit_id": "yautja-game-extinction-stalker",
+      "upgrade_id": "yautja-game-extinction-bleeder-spears",
+      "status": "existing_summary_support"
+    },
+    {
+      "unit_id": "yautja-game-extinction-disc-master",
+      "upgrade_id": "yautja-game-extinction-nanovibronic",
+      "status": "existing_summary_support"
+    },
+    {
+      "unit_id": "yautja-game-extinction-hunter",
+      "upgrade_id": "yautja-game-extinction-omni-caster",
+      "status": "existing_summary_support"
+    },
+    {
+      "unit_id": "yautja-game-extinction-spear-master",
+      "upgrade_id": "yautja-game-extinction-phoenix-armor",
+      "status": "existing_summary_support"
+    },
+    {
+      "unit_id": "yautja-game-extinction-spear-master",
+      "upgrade_id": "yautja-game-extinction-plasma-glaive",
+      "status": "existing_summary_support"
+    }
+  ],
+  "additional_candidates": [
+    {
+      "name": "Glory Strike",
+      "status": "to_verify"
+    },
+    {
+      "name": "Omni-viewer",
+      "status": "to_verify"
+    },
+    {
+      "name": "Killscreen Generator",
+      "status": "to_verify"
+    },
+    {
+      "name": "Warhead Swarm",
+      "status": "to_verify"
+    },
+    {
+      "name": "Dual Blazer",
+      "status": "to_verify"
+    }
+  ],
+  "source_leads": [
+    "https://www.avpunknown.com/games/2000/avpextinction",
+    "https://www.avpgalaxy.net/games/avp-extinction/predators/"
+  ],
+  "notes": "Existing repository evidence only. External sources not reopened. No central changes or certified visuals."
+}
