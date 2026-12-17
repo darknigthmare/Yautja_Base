@@ -1,0 +1,217 @@
+{
+  "status": "review_only",
+  "sources": [
+    "catalog/weapon.md",
+    "catalog/equipment.md"
+  ],
+  "records": [
+    {
+      "local_id": "single_scythe",
+      "collection": "hive-armory",
+      "name": "Extended Single Scythe Wristblade",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "super_cleaver",
+      "collection": "hive-armory",
+      "name": "Super Scythe Arm Cleaver",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "tri_maul",
+      "collection": "hive-armory",
+      "name": "Tri-Blade Maul",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-game-concrete-maul"
+      ]
+    },
+    {
+      "local_id": "broadsword",
+      "collection": "hive-armory",
+      "name": "Ceremonial Yautja Broadsword",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "daggers",
+      "collection": "hive-armory",
+      "name": "Ceremonial Yautja Daggers",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "pirate_hook",
+      "collection": "hive-armory",
+      "name": "Pirate Arm Hook",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "glaive",
+      "collection": "hive-armory",
+      "name": "Yautja Glaive Spear",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-game-concrete-glaive"
+      ]
+    },
+    {
+      "local_id": "shuriken",
+      "collection": "hive-armory",
+      "name": "6-Blade Telescopic Shuriken",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-film-shuriken-wolf"
+      ]
+    },
+    {
+      "local_id": "speargun",
+      "collection": "hive-armory",
+      "name": "Laser Needle SpearGun",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-game-classic-speargun",
+        "yautja-game-avp2-speargun"
+      ]
+    },
+    {
+      "local_id": "plasma_pistol",
+      "collection": "hive-armory",
+      "name": "Handheld Plasma Pistol",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-game-classic-plasma-pistol",
+        "yautja-game-avp2-plasma-pistol"
+      ],
+      "note": "Related game implementation only; declared film/game origin differs. Do not equate."
+    },
+    {
+      "local_id": "gatling_plasma",
+      "collection": "hive-armory",
+      "name": "Gatling Plasma Heavy Cannon",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "burner_rifle",
+      "collection": "hive-armory",
+      "name": "Burner Plasma Rifle",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "plasma_whip",
+      "collection": "hive-armory",
+      "name": "Wolf Segmented Whip",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-film-razor-whip-wolf"
+      ]
+    },
+    {
+      "local_id": "plasma_turret",
+      "collection": "hive-armory",
+      "name": "Plasma Deployable Sentry Turret",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "plasma_mines",
+      "collection": "hive-armory",
+      "name": "Proximity Plasma Trip-Mines",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-game-concrete-plasma-mine"
+      ],
+      "note": "Related game implementation only; declared film/game origin differs. Do not equate."
+    },
+    {
+      "local_id": "emp_mine",
+      "collection": "hive-armory",
+      "name": "Sonic EMP Disruption Mine",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": []
+    },
+    {
+      "local_id": "audio_lure",
+      "collection": "hive-armory",
+      "name": "Audio Lure & Voice Mimicry Module",
+      "targets": [],
+      "status": "related_reference_review",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ],
+      "candidates": [
+        "yautja-game-concrete-vocal-mimicry"
+      ],
+      "note": "Related game implementation only; declared film/game origin differs. Do not equate."
+    }
+  ]
+}
