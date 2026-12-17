@@ -1112,6 +1112,52 @@
         "src-print-theta-saga"
       ],
       "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-upgrade-body-morphology",
+      "from_id": "yautja-film-upgrade",
+      "to_id": "yautja-biology-upgrade-body-morphology",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-hornhead-cranial-reference",
+      "from_id": "yautja-print-hornhead",
+      "to_id": "yautja-biology-hornhead-cranial-reference",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-spiked-tail-visual-reference",
+      "from_id": "yautja-print-spiked-tail",
+      "to_id": "yautja-biology-spiked-tail-visual-reference",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-neca16",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-alpha-anatomical-reference",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-biology-alpha-anatomical-reference",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Observation individuelle à vérifier."
     }
   ]
 }
