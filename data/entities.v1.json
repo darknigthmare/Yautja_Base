@@ -17,7 +17,9 @@
         "work-print-prey-novel",
         "work-print-bad-blood"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
       "verification": "to_verify",
       "summary": "Règles d’honneur souvent présentées comme communes à l’espèce; aucune source consultée par la base ne les établit encore œuvre par œuvre.",
       "traits": [
@@ -39,7 +41,7 @@
         }
       ],
       "visual_notes": [],
-      "notes": "Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse (voir review-longue-chasse-honor-code-ranks). Cas locaux déjà documentés, à ne pas généraliser: yautja-film-sport-hunt-1987, yautja-film-earned-equipment, yautja-film-initiation-avp, yautja-print-tichinde. Correspondance ouverte: T_Y_HUNT_CODE (TCG).",
+      "notes": "Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse (voir review-longue-chasse-honor-code-ranks). Cas locaux déjà documentés, à ne pas généraliser: yautja-film-sport-hunt-1987, yautja-film-earned-equipment, yautja-film-initiation-avp, yautja-print-tichinde. Correspondance ouverte: T_Y_HUNT_CODE (TCG). Source de projet uniquement, pas une preuve canonique.",
       "visual_fidelity_verified": false
     },
     {
@@ -55,7 +57,9 @@
         "work-film-avp-2004",
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
       "verification": "to_verify",
       "summary": "Hiérarchie de rangs (Unblooded, Young Blood, Blooded, Elite, Elder, Leader…) à reconstituer œuvre par œuvre; aucune échelle universelle n’est établie dans la base.",
       "traits": [
@@ -77,7 +81,7 @@
         }
       ],
       "visual_notes": [],
-      "notes": "Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse. Ne pas mapper un nom de rang sur un individu (voir review-generic-original-classes). Les classes PHG Elder, Father, etc. restent des profils de jeu distincts.",
+      "notes": "Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse. Ne pas mapper un nom de rang sur un individu (voir review-generic-original-classes). Les classes PHG Elder, Father, etc. restent des profils de jeu distincts. Source de projet uniquement, pas une preuve canonique.",
       "visual_fidelity_verified": false
     },
     {
@@ -16919,7 +16923,7 @@
     },
     {
       "id": "yautja-game-2010-skin-dark",
-      "name": "Dark — AVP 2010",
+      "name": "Dark — Skin multijoueur AVP 2010",
       "kind": "cosmetic",
       "aliases": [],
       "continuity": "avp2010",
@@ -16945,7 +16949,7 @@
       "visual_notes": [
         "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
       ],
-      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "notes": "Cosmétique multijoueur, pas un individu distinct. Personnage de comparaison : yautja-game-2010-dark ; identités distinctes.",
       "visual_fidelity_verified": false
     },
     {
@@ -17065,7 +17069,7 @@
     },
     {
       "id": "yautja-game-2010-skin-spartan",
-      "name": "Spartan — AVP 2010",
+      "name": "Spartan — Skin multijoueur AVP 2010",
       "kind": "cosmetic",
       "aliases": [],
       "continuity": "avp2010",
@@ -17091,12 +17095,12 @@
       "visual_notes": [
         "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
       ],
-      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "notes": "Cosmétique multijoueur, pas un individu distinct. Personnage de comparaison : yautja-game-2010-spartan ; identités distinctes.",
       "visual_fidelity_verified": false
     },
     {
       "id": "yautja-game-2010-skin-lord",
-      "name": "Lord — AVP 2010",
+      "name": "Lord — Skin multijoueur AVP 2010",
       "kind": "cosmetic",
       "aliases": [],
       "continuity": "avp2010",
@@ -17122,7 +17126,7 @@
       "visual_notes": [
         "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
       ],
-      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "notes": "Cosmétique multijoueur, pas un individu distinct. Personnage de comparaison : yautja-game-2010-lord ; identités distinctes.",
       "visual_fidelity_verified": false
     },
     {
