@@ -197,7 +197,7 @@
         "src-game-phg-dante"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -215,7 +215,7 @@
         "src-game-phg-dutch"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -233,7 +233,7 @@
         "src-game-phg-dante"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -251,7 +251,7 @@
         "src-game-phg-dutch"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -269,7 +269,7 @@
         "src-game-phg-dutch87"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -287,7 +287,7 @@
         "src-game-phg-isabelle"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -305,7 +305,7 @@
         "src-game-phg-dante"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     },
@@ -323,7 +323,7 @@
         "src-game-phg-dante"
       ],
       "continuity": "phg",
-      "profile_type": "playable_class",
+      "profile_type": "weapon",
       "status": "linked_existing_no_duplicate",
       "merge_allowed": false
     }
@@ -332,5 +332,6 @@
     "yautja-game-phg-human-dutch1987",
     "yautja-game-phg-human-dutch2025",
     "yautja-game-phg-human-isabelle"
-  ]
+  ],
+  "classification_note": "Human-prefixed central IDs include weapons and equipment; kind takes precedence over prefix."
 }
