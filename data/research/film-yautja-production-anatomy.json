@@ -510,6 +510,196 @@
           "status": "prior_text_evidence_only"
         }
       ]
+    },
+    {
+      "name": "Wolf — facial and helmet concepts",
+      "classification": "production_reference",
+      "canonical_final_cut": false,
+      "components": [
+        {
+          "name": "Helmet variants",
+          "source_url": "https://www.avpgalaxy.net/avp-movies/avp-requiem/gallery/concept-art/",
+          "scope": "production_design",
+          "verification": "secondary_text_or_gallery_caption_supported",
+          "visual_fidelity_verified": false,
+          "matches": []
+        },
+        {
+          "name": "Wolf face variants",
+          "source_url": "https://www.avpgalaxy.net/avp-movies/avp-requiem/gallery/concept-art/",
+          "scope": "production_design",
+          "verification": "secondary_text_or_gallery_caption_supported",
+          "visual_fidelity_verified": false,
+          "matches": []
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "Helmet variants",
+          "status": "prior_text_evidence_only"
+        },
+        {
+          "name": "Wolf face variants",
+          "status": "prior_text_evidence_only"
+        }
+      ],
+      "source_ledger": "avpr-unrated-production-concepts.json"
+    },
+    {
+      "name": "Predalien — alternative spines",
+      "classification": "production_reference",
+      "canonical_final_cut": false,
+      "components": [
+        {
+          "name": "Predalien horizontal headspines",
+          "source_url": "https://www.avpgalaxy.net/avp-movies/avp-requiem/gallery/concept-art/",
+          "scope": "production_design",
+          "verification": "secondary_text_or_gallery_caption_supported",
+          "visual_fidelity_verified": false,
+          "matches": []
+        },
+        {
+          "name": "Predalien claw-like dorsal spines",
+          "source_url": "https://www.avpgalaxy.net/avp-movies/avp-requiem/gallery/concept-art/",
+          "scope": "production_design",
+          "verification": "secondary_text_or_gallery_caption_supported",
+          "visual_fidelity_verified": false,
+          "matches": []
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "Predalien horizontal headspines",
+          "status": "prior_text_evidence_only"
+        },
+        {
+          "name": "Predalien claw-like dorsal spines",
+          "status": "prior_text_evidence_only"
+        }
+      ],
+      "source_ledger": "avpr-unrated-production-concepts.json"
+    },
+    {
+      "name": "Super Predator — design",
+      "classification": "production_reference",
+      "canonical_final_cut": false,
+      "components": [
+        {
+          "name": "Backward-sweeping Super Predator dreadlocks",
+          "source_url": "https://www.avpgalaxy.net/wordpress/wp-content/uploads/2020/11/201007-sfx.pdf#page=8",
+          "scope": "production_design",
+          "verification": "text_supported",
+          "matches": [],
+          "visual_fidelity_verified": false
+        },
+        {
+          "name": "Streamlined Super Predator head",
+          "source_url": "https://www.avpgalaxy.net/wordpress/wp-content/uploads/2020/11/201007-sfx.pdf#page=8",
+          "scope": "production_design",
+          "verification": "text_supported",
+          "matches": [],
+          "visual_fidelity_verified": false
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "Backward-sweeping Super Predator dreadlocks",
+          "status": "prior_text_evidence_only"
+        },
+        {
+          "name": "Streamlined Super Predator head",
+          "status": "prior_text_evidence_only"
+        }
+      ],
+      "source_ledger": "predators-2010-drafts-deleted-design.json"
+    },
+    {
+      "name": "Female Predator — reported concept",
+      "classification": "production_reference",
+      "canonical_final_cut": false,
+      "components": [
+        {
+          "name": "Female Predator concept art",
+          "source_url": "https://www.avpgalaxy.net/2010/04/01/robert-rodriguez-chat-summary/",
+          "scope": "production_report",
+          "verification": "text_supported",
+          "matches": [],
+          "visual_fidelity_verified": false
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "Female Predator concept art",
+          "status": "prior_text_evidence_only"
+        }
+      ],
+      "source_ledger": "predators-2010-drafts-deleted-design.json"
+    },
+    {
+      "name": "Feral — anatomy and practical head",
+      "classification": "production_reference",
+      "canonical_final_cut": false,
+      "components": [
+        {
+          "name": "Foot dewclaw",
+          "source_url": "https://www.avpgalaxy.net/website/interviews/dan-trachtenberg/",
+          "scope": "design",
+          "verification": "text_supported",
+          "visual_fidelity_verified": false
+        },
+        {
+          "name": "Tree sliding movement",
+          "source_url": "https://www.avpgalaxy.net/website/interviews/dan-trachtenberg/",
+          "scope": "design",
+          "verification": "text_supported",
+          "visual_fidelity_verified": false
+        },
+        {
+          "name": "Reduced animatronic head",
+          "source_url": "https://www.avpgalaxy.net/predator-movies/prey/",
+          "scope": "production",
+          "verification": "text_supported",
+          "visual_fidelity_verified": false
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "Foot dewclaw",
+          "status": "prior_text_evidence_only"
+        },
+        {
+          "name": "Tree sliding movement",
+          "status": "prior_text_evidence_only"
+        },
+        {
+          "name": "Reduced animatronic head",
+          "status": "prior_text_evidence_only"
+        }
+      ],
+      "source_ledger": "prey-2022-production-script-review.json"
+    },
+    {
+      "name": "Dek — early script",
+      "classification": "production_reference",
+      "canonical_final_cut": false,
+      "components": [
+        {
+          "name": "Blind Dek",
+          "kind": "character_concept",
+          "scope": "early_script",
+          "source_url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/deleted-scenes/",
+          "verification": "secondary_text_supported",
+          "matches": [],
+          "visual_fidelity_verified": false
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "Blind Dek",
+          "status": "prior_text_evidence_only"
+        }
+      ],
+      "source_ledger": "badlands-production-and-weyland-review.json"
     }
   ],
   "notes": "Derived from existing production ledger, not newly verified. Hybrid labels do not establish Yautja species. PHG excluded. No final-cut identity inferred. 1987 references grouped by design, not new species; final costume components are production artifacts rather than in-universe variants."
