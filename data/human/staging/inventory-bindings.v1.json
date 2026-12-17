@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-inventory-binding-001",
+      "name": "Pêcheur côtier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-006",
+      "equipment_refs": [
+        "human-draft-portable-items-036",
+        "human-draft-portable-items-037",
+        "human-draft-portable-items-001"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-002",
+      "name": "Pêcheur hauturier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-007",
+      "equipment_refs": [
+        "human-draft-portable-items-035",
+        "human-draft-portable-items-038",
+        "human-draft-portable-items-022"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-003",
+      "name": "Agriculteur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-008",
+      "equipment_refs": [
+        "human-draft-portable-items-033",
+        "human-draft-portable-items-034",
+        "human-draft-portable-items-001"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-004",
+      "name": "Jardinier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-010",
+      "equipment_refs": [
+        "human-draft-portable-items-031",
+        "human-draft-portable-items-032",
+        "human-draft-portable-items-034"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-005",
+      "name": "Mécanicien",
+      "inventory_profile_ref": "human-draft-inventory-profiles-011",
+      "equipment_refs": [
+        "human-draft-portable-items-023",
+        "human-draft-portable-items-026",
+        "human-draft-portable-items-027"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-006",
+      "name": "Électricien",
+      "inventory_profile_ref": "human-draft-inventory-profiles-012",
+      "equipment_refs": [
+        "human-draft-portable-items-023",
+        "human-draft-portable-items-025",
+        "human-draft-portable-items-004"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-007",
+      "name": "Photographe",
+      "inventory_profile_ref": "human-draft-inventory-profiles-026",
+      "equipment_refs": [
+        "human-draft-portable-items-009",
+        "human-draft-portable-items-006",
+        "human-draft-portable-items-001"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-008",
+      "name": "Journaliste",
+      "inventory_profile_ref": "human-draft-inventory-profiles-027",
+      "equipment_refs": [
+        "human-draft-portable-items-009",
+        "human-draft-portable-items-010"
+      ],
+      "unresolved_item_names": [
+        "Carnet personnel"
+      ],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-009",
+      "name": "Géologue",
+      "inventory_profile_ref": "human-draft-inventory-profiles-025",
+      "equipment_refs": [
+        "human-draft-portable-items-039",
+        "human-draft-portable-items-041",
+        "human-draft-portable-items-006"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-010",
+      "name": "Archéologue",
+      "inventory_profile_ref": "human-draft-inventory-profiles-024",
+      "equipment_refs": [
+        "human-draft-portable-items-029",
+        "human-draft-portable-items-024",
+        "human-draft-portable-items-009"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-011",
+      "name": "Touriste en randonnée",
+      "inventory_profile_ref": "human-draft-inventory-profiles-005",
+      "equipment_refs": [
+        "human-draft-portable-items-006",
+        "human-draft-portable-items-007",
+        "human-draft-portable-items-001"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-012",
+      "name": "Sauveteur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-031",
+      "equipment_refs": [
+        "human-draft-portable-items-020",
+        "human-draft-portable-items-021",
+        "human-draft-portable-items-045"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    }
+  ]
+}
