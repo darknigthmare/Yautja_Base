@@ -1,0 +1,43 @@
+{
+  "status": "historical_lookup",
+  "resolved_targets": [
+    {
+      "id": "G4K027",
+      "label": "Helmet off",
+      "table": "22_Personnalisation"
+    },
+    {
+      "id": "G4K028",
+      "label": "Helmet on",
+      "table": "22_Personnalisation"
+    },
+    {
+      "id": "G4K030",
+      "label": "Hunter’s Arsenal",
+      "table": "22_Personnalisation"
+    },
+    {
+      "id": "E6K001",
+      "label": "Akaoni — protection buccale rouge",
+      "table": "22_Personnalisation"
+    },
+    {
+      "id": "E6K002",
+      "label": "Akaoni — protection buccale noire",
+      "table": "22_Personnalisation"
+    }
+  ],
+  "visual_links": {
+    "total": 5065,
+    "resolved": 5065,
+    "unresolved": 0
+  },
+  "source_urls": {
+    "total": 600,
+    "explicit": 461,
+    "distinct_normalized": 458,
+    "duplicate_groups": 3,
+    "missing_explicit": 139
+  },
+  "policy": "Exact historical ID lookup; URL comparison strips fragments and trailing slashes; no external source verification."
+}
