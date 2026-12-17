@@ -1,0 +1,639 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-room-set-001",
+      "name": "Salle d'attente médicale",
+      "setting": "medical",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-010",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-021"
+          ]
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-002",
+      "name": "Cabinet de consultation",
+      "setting": "medical",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-025"
+          ]
+        },
+        {
+          "object_ref": "human-draft-assistance-item-medical-001",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-medical-002",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-medical-009",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-003",
+      "name": "Salle de maternité",
+      "setting": "medical",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-015"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-016"
+          ]
+        },
+        {
+          "object_ref": "human-draft-assistance-item-maternity-001",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-maternity-005",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-004",
+      "name": "Salle de soins",
+      "setting": "medical",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-020",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-medical-007",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-medical-008",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-medical-003",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-005",
+      "name": "Salon de maison de retraite",
+      "setting": "medical",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-007",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-018"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-021"
+          ]
+        },
+        {
+          "object_ref": "human-draft-assistance-item-accessibility-002",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-006",
+      "name": "Salle de crèche",
+      "setting": "education",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-toys-001",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-040"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-010",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-assistance-item-childcare-006",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-007",
+      "name": "Salle de classe",
+      "setting": "education",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-025"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-education-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-058"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-education-003",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-education-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-062"
+          ]
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-008",
+      "name": "Bibliothèque publique",
+      "setting": "education",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-012",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-013",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-009",
+      "name": "Salle de restaurant",
+      "setting": "commercial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-017"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-001",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-003",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-010",
+      "name": "Cuisine de restaurant",
+      "setting": "commercial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-007",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-008",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-009",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-056"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-019"
+          ]
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-011",
+      "name": "Chambre d'hôtel",
+      "setting": "commercial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-002",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-021"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-010",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-012",
+      "name": "Réserve de commerce",
+      "setting": "commercial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-accessories-bags-010",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-accessories-personal-009",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-011",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-013",
+      "name": "Atelier mécanique",
+      "setting": "industrial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-023",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-026",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-025",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-027",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-014",
+      "name": "Atelier de menuiserie",
+      "setting": "industrial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-028",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-024",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-023",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-015",
+      "name": "Local d'entretien",
+      "setting": "industrial",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-003",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-034",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-008",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-067"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-065"
+          ]
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-016",
+      "name": "Bureau de port",
+      "setting": "maritime",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-006",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-010",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-008",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-017",
+      "name": "Local de pêche",
+      "setting": "maritime",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-035",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-036",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-038",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-018",
+      "name": "Salle de repos de caserne",
+      "setting": "military",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-015"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-017"
+          ]
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-019",
+      "name": "Bureau de sécurité",
+      "setting": "security",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-010",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-accessories-personal-009",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-004",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-020",
+      "name": "Laboratoire de terrain",
+      "setting": "science",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-042",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-040",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-041",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-021",
+      "name": "Salle de géologie",
+      "setting": "science",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-portable-items-039",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-041",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-accessories-personal-009",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-022",
+      "name": "Bureau administratif",
+      "setting": "administration",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-025"
+          ]
+        },
+        {
+          "object_ref": "human-draft-portable-items-012",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-accessories-professional-010",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-023",
+      "name": "Salle communautaire",
+      "setting": "community",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-017"
+          ]
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-008",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-024",
+      "name": "Local de secours",
+      "setting": "medical",
+      "era": "modern",
+      "objects": [
+        {
+          "object_ref": "human-draft-accessories-professional-009",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-021",
+          "variant_candidate_refs": []
+        },
+        {
+          "object_ref": "human-draft-portable-items-020",
+          "variant_candidate_refs": []
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    }
+  ],
+  "policy": "Partial fictional room furnishing sets, not real facility specifications; specialist furniture, accessibility, layouts and assets require review."
+}
