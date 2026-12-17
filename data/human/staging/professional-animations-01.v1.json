@@ -1,0 +1,807 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-animation-001",
+      "name": "Ajuster un lit médicalisé fictif",
+      "family": "medical",
+      "object_ref": "human-draft-professional-object-medical-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-002",
+      "name": "Consulter un moniteur patient",
+      "family": "medical",
+      "object_ref": "human-draft-professional-object-medical-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-003",
+      "name": "Pousser un chariot médical",
+      "family": "medical",
+      "object_ref": "human-draft-professional-object-medical-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-004",
+      "name": "Préparer une table d'examen",
+      "family": "medical",
+      "object_ref": "human-draft-professional-object-medical-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-005",
+      "name": "Ranger du matériel médical",
+      "family": "medical",
+      "object_ref": "human-draft-professional-object-medical-007",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-006",
+      "name": "Écrire au tableau scolaire",
+      "family": "education",
+      "object_ref": "human-draft-professional-object-education-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-007",
+      "name": "Consulter un cahier au pupitre",
+      "family": "education",
+      "object_ref": "human-draft-professional-object-education-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-008",
+      "name": "Ranger un cartable au casier",
+      "family": "education",
+      "object_ref": "human-draft-professional-object-education-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-009",
+      "name": "Préparer des cours au bureau",
+      "family": "education",
+      "object_ref": "human-draft-professional-object-education-008",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-010",
+      "name": "Encaisser un achat",
+      "family": "retail",
+      "object_ref": "human-draft-professional-object-retail-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-011",
+      "name": "Présenter un terminal de paiement",
+      "family": "retail",
+      "object_ref": "human-draft-professional-object-retail-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-012",
+      "name": "Réapprovisionner un rayonnage",
+      "family": "retail",
+      "object_ref": "human-draft-professional-object-retail-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-013",
+      "name": "Peser un article",
+      "family": "retail",
+      "object_ref": "human-draft-professional-object-retail-008",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-014",
+      "name": "Pousser un chariot de courses",
+      "family": "retail",
+      "object_ref": "human-draft-professional-object-retail-006",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-015",
+      "name": "Accueillir un visiteur au comptoir",
+      "family": "hospitality",
+      "object_ref": "human-draft-professional-object-hospitality-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-016",
+      "name": "Déplacer un chariot hôtelier",
+      "family": "hospitality",
+      "object_ref": "human-draft-professional-object-hospitality-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-017",
+      "name": "Consulter un four professionnel",
+      "family": "hospitality",
+      "object_ref": "human-draft-professional-object-hospitality-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-018",
+      "name": "Nettoyer la vaisselle professionnelle",
+      "family": "hospitality",
+      "object_ref": "human-draft-professional-object-hospitality-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-019",
+      "name": "Préparer une boisson au comptoir",
+      "family": "hospitality",
+      "object_ref": "human-draft-professional-object-hospitality-007",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-020",
+      "name": "Inspecter une pièce sur établi",
+      "family": "industrial",
+      "object_ref": "human-draft-professional-object-industrial-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-021",
+      "name": "Sélectionner un outil dans une armoire",
+      "family": "industrial",
+      "object_ref": "human-draft-professional-object-industrial-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-022",
+      "name": "Déplacer une servante d'atelier",
+      "family": "industrial",
+      "object_ref": "human-draft-professional-object-industrial-005",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-023",
+      "name": "Observer un convoyeur industriel",
+      "family": "industrial",
+      "object_ref": "human-draft-professional-object-industrial-006",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-024",
+      "name": "Déposer un colis sur palette",
+      "family": "industrial",
+      "object_ref": "human-draft-professional-object-industrial-007",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-025",
+      "name": "Déplacer une caisse maritime",
+      "family": "maritime",
+      "object_ref": "human-draft-professional-object-maritime-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-026",
+      "name": "Ranger un filet au râtelier",
+      "family": "maritime",
+      "object_ref": "human-draft-professional-object-maritime-005",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-027",
+      "name": "Trier du poisson sur table",
+      "family": "maritime",
+      "object_ref": "human-draft-professional-object-maritime-006",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-028",
+      "name": "Consulter une commande de grue fictive",
+      "family": "maritime",
+      "object_ref": "human-draft-professional-object-maritime-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-029",
+      "name": "Préparer un poste de laboratoire",
+      "family": "science",
+      "object_ref": "human-draft-professional-object-science-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-030",
+      "name": "Observer au microscope de paillasse",
+      "family": "science",
+      "object_ref": "human-draft-professional-object-science-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-031",
+      "name": "Classer des échantillons",
+      "family": "science",
+      "object_ref": "human-draft-professional-object-science-006",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-032",
+      "name": "Ranger des tubes au portoir",
+      "family": "science",
+      "object_ref": "human-draft-professional-object-science-008",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-033",
+      "name": "Recevoir un document au guichet",
+      "family": "administration",
+      "object_ref": "human-draft-professional-object-administration-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-034",
+      "name": "Archiver un dossier",
+      "family": "administration",
+      "object_ref": "human-draft-professional-object-administration-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-035",
+      "name": "Récupérer une impression",
+      "family": "administration",
+      "object_ref": "human-draft-professional-object-administration-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-036",
+      "name": "Saisir des données au bureau",
+      "family": "administration",
+      "object_ref": "human-draft-professional-object-administration-005",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-037",
+      "name": "Consulter un écran de surveillance",
+      "family": "security",
+      "object_ref": "human-draft-professional-object-security-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-038",
+      "name": "Consulter une console de contrôle",
+      "family": "security",
+      "object_ref": "human-draft-professional-object-security-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-039",
+      "name": "Ranger des effets au casier",
+      "family": "security",
+      "object_ref": "human-draft-professional-object-security-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    },
+    {
+      "id": "human-draft-professional-animation-040",
+      "name": "Accueillir un visiteur au poste de contrôle",
+      "family": "security",
+      "object_ref": "human-draft-professional-object-security-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "requires_rig_review": true,
+      "noncombat": true
+    }
+  ],
+  "policy": "Fictional noncombat animation specifications; not real equipment operating instructions. Rig and task compatibility pending."
+}
