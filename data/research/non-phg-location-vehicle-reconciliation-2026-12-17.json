@@ -1,0 +1,186 @@
+{
+  "status": "partial",
+  "catalogs_checked": [
+    "catalog/location.md",
+    "catalog/vehicle.md"
+  ],
+  "matches": [
+    {
+      "existing_id": "yautja-game-2010-bg386",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-2010-freyas-prospect",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-2010-lord-sarcophagus",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-neonopolis",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-new-way-city",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-fortnite-stronghold",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-gb-alpha-centauri3",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-ghosts-ruins",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-camp-golgotha",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-requiem-gunnison",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-snes-new-shanghai",
+      "catalog": "location",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-capcom-power-loader",
+      "catalog": "vehicle",
+      "action": "enrich_existing"
+    }
+  ],
+  "candidates": [
+    {
+      "work": "avp2-primal-hunt",
+      "kind": "location",
+      "names": [
+        "LV-1201",
+        "Pilot ruins",
+        "Artifact chamber",
+        "Egg chamber",
+        "Stasis chamber",
+        "Zeta Hive",
+        "Pod 5",
+        "Korari"
+      ],
+      "note": "Verify parent location, proper names and overlap."
+    },
+    {
+      "work": "concrete-jungle",
+      "kind": "location",
+      "names": [
+        "New Way Ruins",
+        "Inner City",
+        "Church of the Dead",
+        "New Way Field",
+        "South Point Docks",
+        "Borgia Depot",
+        "Uptown South",
+        "Uptown West"
+      ],
+      "note": "Ritual challenge labels, not necessarily distinct locations."
+    },
+    {
+      "work": "avp-snes",
+      "kind": "location",
+      "names": [
+        "Sewer",
+        "Mountains",
+        "Waterfall Hive",
+        "Spaceport",
+        "Orion Nebula"
+      ],
+      "note": "Stage labels from earlier video research; verify."
+    },
+    {
+      "work": "avp-evolution",
+      "kind": "location",
+      "names": [
+        "Temple",
+        "Berserker Arena",
+        "Predator Ship interior",
+        "Facility",
+        "Hangars",
+        "MedBays"
+      ]
+    },
+    {
+      "work": "avp-requiem-psp",
+      "kind": "location",
+      "names": [
+        "Crash Site",
+        "Forest",
+        "Cemetery",
+        "Exterior Hospital"
+      ]
+    },
+    {
+      "work": "avp-classic",
+      "kind": "location",
+      "names": [
+        "Waterfall",
+        "Area 52",
+        "Vaults",
+        "Fury 161",
+        "Caverns"
+      ]
+    },
+    {
+      "work": "avp-capcom",
+      "kind": "location",
+      "names": [
+        "San Drad"
+      ],
+      "note": "Verify original intro spelling."
+    },
+    {
+      "work": "avp2-primal-hunt",
+      "kind": "vehicle",
+      "names": [
+        "USS Verloc"
+      ]
+    },
+    {
+      "work": "avp-evolution",
+      "kind": "vehicle",
+      "names": [
+        "Predator Ship",
+        "Power Loader",
+        "Dropship",
+        "APC"
+      ]
+    },
+    {
+      "work": "avp-jaguar",
+      "kind": "vehicle",
+      "names": [
+        "Predator Ship",
+        "Alien Ship"
+      ]
+    }
+  ],
+  "rules": [
+    "Candidate names are not verified new entities.",
+    "Distinguish stage, mission, subzone, planet and physical vehicle.",
+    "Link vehicle interiors to vehicle ID rather than duplicate physical objects.",
+    "Check film and Alien_base relations before promotion.",
+    "External sources not opened in this pass; no generated exports changed."
+  ]
+}
