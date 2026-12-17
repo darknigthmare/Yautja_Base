@@ -1,0 +1,31 @@
+{
+  "catalogues": [
+    "catalog/weapon.md",
+    "catalog/equipment.md",
+    "catalog/cosmetic.md",
+    "catalog/animation.md",
+    "catalog/species.md",
+    "catalog/vehicle.md",
+    "catalog/character.md",
+    "catalog/biology.md"
+  ],
+  "crosswalk_files": [
+    "data/research/hot-toys-component-crosswalk-01.json",
+    "data/research/hot-toys-component-crosswalk-02.json",
+    "data/research/hot-toys-component-crosswalk-03.json",
+    "data/research/neca-component-crosswalk-01.json",
+    "data/research/neca-component-crosswalk-02.json",
+    "data/research/neca-component-crosswalk-03.json",
+    "data/research/hiya-component-crosswalk-01.json",
+    "data/research/hiya-component-crosswalk-02.json",
+    "data/research/monsterarts-wolf-component-crosswalk-01.json",
+    "data/research/prime1-component-crosswalk-01.json",
+    "data/research/prime1-component-crosswalk-02.json",
+    "data/research/prime1-component-crosswalk-03.json"
+  ],
+  "catalogue_unique_ids": 890,
+  "links_checked": 101,
+  "unique_targets": 54,
+  "missing_targets": 0,
+  "notes": "Summary of observed read-only audit; detailed per-link output not persisted. Generated Markdown existence only, not semantic equivalence, full repository validation or source verification."
+}
