@@ -1,0 +1,717 @@
+{
+  "status": "research_only",
+  "repository": "darknigthmare/yautja-la-longue-chasse",
+  "source": "app/game/systems/clanWarPlanetsV96.ts",
+  "source_blob": "18dc076f01c74e93661eefd24d2b75d40c4f63d3",
+  "origin": "project-original",
+  "records": [
+    {
+      "id": "korthas",
+      "name": "Korthas",
+      "subtitle": "Les six dorsales de la chasse",
+      "description": "Six terres proches, des détroits courts et les routes historiques de Korthas. Les mers de cobalt restent hors des zones de conquête.",
+      "surfaceKind": "water",
+      "surfaceName": "Mers de cobalt",
+      "regionNames": [],
+      "terrain": []
+    },
+    {
+      "id": "thalassa",
+      "name": "Thalassa",
+      "subtitle": "Archipels aux lagons turquoise",
+      "description": "De larges archipels emboîtés entourent des chenaux peu étendus. Les lagons turquoise séparent des côtes faciles à rejoindre.",
+      "surfaceKind": "water",
+      "surfaceName": "Lagons turquoise",
+      "regionNames": [
+        "Couronne des Marées",
+        "Îles des Nacres",
+        "Caps du Ressac",
+        "Estuaire des Voiles",
+        "Récifs des Veilleurs",
+        "Plateaux de l'Écume"
+      ],
+      "terrain": [
+        "falaises coralliennes",
+        "terrasses de nacre",
+        "jungle littorale",
+        "caps calcaires",
+        "mangrove haute",
+        "roche battue par les embruns"
+      ]
+    },
+    {
+      "id": "vitriol",
+      "name": "Vitriol",
+      "subtitle": "Plaques au-dessus de l'acide",
+      "description": "Six plateaux crénelés émergent de cuves d'acide vert. Les passages traversent uniquement les détroits balisés entre deux rives proches.",
+      "surfaceKind": "acid",
+      "surfaceName": "Acide émeraude",
+      "regionNames": [
+        "Plateaux des Filtres",
+        "Crêtes des Cuves",
+        "Dalles des Soupapes",
+        "Arches du Soufre",
+        "Corniches des Masques",
+        "Remparts des Alambics"
+      ],
+      "terrain": [
+        "basalte vitrifié",
+        "crêtes sulfurées",
+        "terrasses filtrantes",
+        "dalles étanches",
+        "ravins de soufre",
+        "roche délavée"
+      ]
+    },
+    {
+      "id": "nivalis",
+      "name": "Nivalis",
+      "subtitle": "Ceintures sous les aurores",
+      "description": "Des continents en rubans se suivent entre des banquises crevassées. Les côtes rapprochées forment une chaîne de fronts courts.",
+      "surfaceKind": "ice",
+      "surfaceName": "Banquise azurée",
+      "regionNames": [
+        "Ruban des Aurores",
+        "Dorsale des Balises",
+        "Ceinture des Fjords",
+        "Marches du Givre",
+        "Terres des Refuges",
+        "Front des Cristaux"
+      ],
+      "terrain": [
+        "schiste givré",
+        "toundra pierreuse",
+        "falaise de glace",
+        "moraine compacte",
+        "plateau enneigé",
+        "roche sous les aurores"
+      ]
+    },
+    {
+      "id": "serak",
+      "name": "Serak",
+      "subtitle": "Dunes aux mers de sable",
+      "description": "Six dorsales de pierre coupent les mers de dunes ocre. Les couloirs sableux non jouables restent assez étroits pour relier les régions voisines.",
+      "surfaceKind": "sand",
+      "surfaceName": "Mers de dunes ocre",
+      "regionNames": [
+        "Dorsale des Ombres",
+        "Éperons de l'Aube",
+        "Falaises du Zénith",
+        "Tables des Caravanes",
+        "Rochers du Couchant",
+        "Crêtes de la Veille"
+      ],
+      "terrain": [
+        "grès en terrasses",
+        "pierre brûlée",
+        "buttes de quartz",
+        "mesa ocre",
+        "canyon sec",
+        "dalles sablonneuses"
+      ]
+    },
+    {
+      "id": "pyroclaste",
+      "name": "Pyroclaste",
+      "subtitle": "Bassins de lave et côtes noires",
+      "description": "Des blocs volcaniques massifs s'emboîtent autour de fleuves de lave. Les goulets entre les continents rendent chaque front immédiatement accessible.",
+      "surfaceKind": "lava",
+      "surfaceName": "Lave incandescente",
+      "regionNames": [
+        "Couronne des Cendres",
+        "Massif des Fumerolles",
+        "Plateaux du Brasier",
+        "Crêtes du Creuset",
+        "Terres des Scories",
+        "Caps du Magma"
+      ],
+      "terrain": [
+        "basalte noir",
+        "scories refroidies",
+        "cratères éteints",
+        "cendres compactes",
+        "obsidienne",
+        "coulée solidifiée"
+      ]
+    },
+    {
+      "id": "halycon",
+      "name": "Halycon",
+      "subtitle": "Salines roses et dalles blanches",
+      "description": "De grands plateaux salins se répondent de part et d'autre de saumures roses. Les golfes découpent les côtes sans isoler les fronts.",
+      "surfaceKind": "brine",
+      "surfaceName": "Saumure rose",
+      "regionNames": [
+        "Tables des Sauniers",
+        "Arches des Salines",
+        "Plaques des Mirages",
+        "Îlots du Cristal Blanc",
+        "Rives des Vasques",
+        "Terrasses de la Rose"
+      ],
+      "terrain": [
+        "croûte saline",
+        "calcaire blanc",
+        "cristaux de sel",
+        "plateau rose",
+        "roche poreuse",
+        "dalles calcifiées"
+      ]
+    },
+    {
+      "id": "uranth",
+      "name": "Uranth",
+      "subtitle": "Anneaux de roche et lumière radioactive",
+      "description": "Des ceintures rocheuses encerclent des nappes radioactives lumineuses. Des passages courts unissent les terres, tandis que les zones vert acide demeurent impraticables.",
+      "surfaceKind": "radioactive",
+      "surfaceName": "Nappes radioactives",
+      "regionNames": [
+        "Anneau des Dosimètres",
+        "Ceinture des Boucliers",
+        "Terres du Signal Vert",
+        "Marches des Sondes",
+        "Ruban des Blindages",
+        "Dorsale des Réacteurs"
+      ],
+      "terrain": [
+        "roche plombifère",
+        "béton minéral",
+        "schiste fluorescent",
+        "cuirasse sombre",
+        "crêtes blindées",
+        "quartz irradié"
+      ]
+    },
+    {
+      "id": "amethys",
+      "name": "Améthys",
+      "subtitle": "Dorsales sur l'océan violet",
+      "description": "Des dorsales taillées en aiguilles entourent un océan de cristaux violets. Les détroits sont resserrés et les frontières terrestres très découpées.",
+      "surfaceKind": "crystal",
+      "surfaceName": "Océan de cristaux violets",
+      "regionNames": [
+        "Dorsale des Géodes",
+        "Crêtes des Prismes",
+        "Aiguilles de l'Iris",
+        "Failles des Échos",
+        "Arêtes de l'Améthyste",
+        "Lames du Crépuscule"
+      ],
+      "terrain": [
+        "quartz violet",
+        "géodes ouvertes",
+        "arêtes cristallines",
+        "schiste irisé",
+        "granit mauve",
+        "prismes émoussés"
+      ]
+    },
+    {
+      "id": "mycelia",
+      "name": "Mycélia",
+      "subtitle": "Bassins de spores phosphorescentes",
+      "description": "Des terres fongiques forment des masses compactes autour de nappes de spores. Les chenaux brillants créent de petits goulets entre les régions.",
+      "surfaceKind": "spores",
+      "surfaceName": "Nappes de spores",
+      "regionNames": [
+        "Canopée des Sporées",
+        "Plateaux des Hyphes",
+        "Caps des Lanternes",
+        "Forêt des Corolles",
+        "Roches du Mycélium",
+        "Vallées des Veilleuses"
+      ],
+      "terrain": [
+        "sol fongique ferme",
+        "racines minéralisées",
+        "canopée basse",
+        "roches couvertes de mousses",
+        "terrasses d'hyphes",
+        "corolles géantes"
+      ]
+    },
+    {
+      "id": "nebulis",
+      "name": "Nébulis",
+      "subtitle": "Terres hautes sur les brumes cyan",
+      "description": "Des plateaux étagés émergent d'une brume cyan. Les masses terrestres se font face à courte distance au-dessus des bassins non jouables.",
+      "surfaceKind": "mist",
+      "surfaceName": "Brume cyan",
+      "regionNames": [
+        "Terrasses des Vigies",
+        "Dalles des Nuées",
+        "Crêtes des Horizons",
+        "Arches des Siffleurs",
+        "Plateaux des Voiles",
+        "Marches de la Brume"
+      ],
+      "terrain": [
+        "roche humide",
+        "terrasses de schiste",
+        "crêtes balayées",
+        "dalles grises",
+        "mousses bleues",
+        "falaises brumeuses"
+      ]
+    },
+    {
+      "id": "abyssia",
+      "name": "Abyssia",
+      "subtitle": "Longs continents et fosses indigo",
+      "description": "Des continents en ceintures étroites bordent des fosses indigo. Les zones jouables occupent les deux hémisphères et se rejoignent par de courts détroits.",
+      "surfaceKind": "water",
+      "surfaceName": "Fosses indigo",
+      "regionNames": [
+        "Ceinture des Abysses",
+        "Rives des Profondeurs",
+        "Caps des Balises Bleues",
+        "Marches des Courants",
+        "Ruban des Naufrages",
+        "Terres du Dernier Phare"
+      ],
+      "terrain": [
+        "falaises sombres",
+        "roches humides",
+        "granit marin",
+        "corail noir",
+        "terrasses d'ardoise",
+        "caps basaltiques"
+      ]
+    },
+    {
+      "id": "chloris",
+      "name": "Chloris",
+      "subtitle": "Dorsales au-dessus des lacs de chlore",
+      "description": "Des dorsales sinueuses découpent des lacs jaune citron. Les côtes voisines gardent des routes courtes au milieu de cette surface corrosive.",
+      "surfaceKind": "acid",
+      "surfaceName": "Lacs de chlore citron",
+      "regionNames": [
+        "Crêtes des Masques",
+        "Dorsale des Filtres",
+        "Corniches Citron",
+        "Terres des Cuves Jaunes",
+        "Arches du Chlore",
+        "Roches des Purges"
+      ],
+      "terrain": [
+        "roche soufrée",
+        "grès jauni",
+        "basalte protégé",
+        "calcaire corrodé",
+        "terrasses étanches",
+        "schiste cuivré"
+      ]
+    },
+    {
+      "id": "cryovant",
+      "name": "Cryovant",
+      "subtitle": "Banquises noires et glace électrique",
+      "description": "Six bassins rapprochés entourent de la glace bleue électrique. Le relief forme des péninsules emboîtées, sans continent perdu à l'autre bout du globe.",
+      "surfaceKind": "ice",
+      "surfaceName": "Glace électrique",
+      "regionNames": [
+        "Bassins du Tonnerre",
+        "Caps du Bleu Froid",
+        "Terres des Séracs",
+        "Mâchoires du Glacier",
+        "Plateaux du Givre Noir",
+        "Rives des Aiguilles"
+      ],
+      "terrain": [
+        "basalte sous glace",
+        "moraine noire",
+        "terrasses gelées",
+        "crêtes de givre",
+        "roche polie",
+        "névé compact"
+      ]
+    },
+    {
+      "id": "ochria",
+      "name": "Ochria",
+      "subtitle": "Tables de pierre et poussière mauve",
+      "description": "Les plateaux rocheux s'imbriquent dans un désert de poussière mauve. De courts couloirs désertiques séparent six régions proches.",
+      "surfaceKind": "sand",
+      "surfaceName": "Poussière mauve",
+      "regionNames": [
+        "Tables des Mauves",
+        "Marches des Mirages",
+        "Dalles de l'Ocre",
+        "Crêtes des Poussières",
+        "Arches du Soleil Bas",
+        "Terrasses des Ombres Roses"
+      ],
+      "terrain": [
+        "grès violacé",
+        "pierre ocre",
+        "mesa pourpre",
+        "dalles striées",
+        "argile durcie",
+        "quartz rose"
+      ]
+    },
+    {
+      "id": "obsidra",
+      "name": "Obsidra",
+      "subtitle": "Ceintures de basalte et lave bleue",
+      "description": "Des ceintures de basalte noir divisent une lave bleue extraterrestre. Les détroits et passages sont rapprochés autour de tout le globe.",
+      "surfaceKind": "lava",
+      "surfaceName": "Lave bleue",
+      "regionNames": [
+        "Ruban de l'Obsidienne",
+        "Ceinture du Brasier Bleu",
+        "Marches des Éclats",
+        "Terres des Fournaises",
+        "Dorsale des Verres",
+        "Caps du Feu Froid"
+      ],
+      "terrain": [
+        "obsidienne noire",
+        "coulée vitrifiée",
+        "scories bleues",
+        "basalte nervuré",
+        "roche fendue",
+        "cendres compactes"
+      ]
+    },
+    {
+      "id": "salarka",
+      "name": "Salarka",
+      "subtitle": "Dorsales de sel et saumures ambrées",
+      "description": "Six longues terres salines se suivent autour de saumures ambrées. Le relief dessine des éperons et des goulets courts.",
+      "surfaceKind": "brine",
+      "surfaceName": "Saumure ambrée",
+      "regionNames": [
+        "Dorsale du Sel Noir",
+        "Éperons de l'Ambre",
+        "Crêtes des Dépôts",
+        "Terres des Vasques Sèches",
+        "Arêtes des Sauniers",
+        "Caps des Croûtes"
+      ],
+      "terrain": [
+        "sel noir",
+        "calcaire ambré",
+        "grès salin",
+        "cristaux brunis",
+        "croûte compacte",
+        "schiste saumâtre"
+      ]
+    },
+    {
+      "id": "radixa",
+      "name": "Radixa",
+      "subtitle": "Bassins irradiés sous les aurores",
+      "description": "Des continents compacts entourent des bassins cyan radioactifs. Les failles et les côtes découpées laissent de nombreux fronts voisins.",
+      "surfaceKind": "radioactive",
+      "surfaceName": "Bassins cyan irradiés",
+      "regionNames": [
+        "Bassins des Balises",
+        "Caps de l'Aurore Verte",
+        "Crêtes des Écrans",
+        "Terres des Capteurs",
+        "Arches des Blindages",
+        "Plateaux des Éclaireurs"
+      ],
+      "terrain": [
+        "roche phosphorescente",
+        "granit blindé",
+        "quartz cyan",
+        "schiste irradié",
+        "dalles de plomb",
+        "basalte dense"
+      ]
+    },
+    {
+      "id": "prismara",
+      "name": "Prismara",
+      "subtitle": "Plaques sur les cristaux lilas",
+      "description": "De grandes plaques géométriques bordent un désert de cristaux lilas. Des détroits serrés relient leurs longues façades voisines.",
+      "surfaceKind": "crystal",
+      "surfaceName": "Cristaux lilas",
+      "regionNames": [
+        "Plaques des Reflets",
+        "Terrasses des Facettes",
+        "Arches des Prismes",
+        "Marches du Spectre",
+        "Dalles des Géodes",
+        "Crêtes des Iris"
+      ],
+      "terrain": [
+        "granit nacré",
+        "prismes usés",
+        "roche lilas",
+        "arêtes de quartz",
+        "terrasses irisées",
+        "cristal opaque"
+      ]
+    },
+    {
+      "id": "sporion",
+      "name": "Sporion",
+      "subtitle": "Ceintures vivantes et pollen doré",
+      "description": "Des rubans de terres vivantes coupent un océan de pollen doré. Les régions s'enchaînent par des traversées courtes entre les côtes.",
+      "surfaceKind": "spores",
+      "surfaceName": "Pollen doré",
+      "regionNames": [
+        "Ceinture des Corolles",
+        "Ruban des Pollens",
+        "Terres des Racines",
+        "Marches des Ombelles",
+        "Dorsale des Spores",
+        "Rives des Lucioles"
+      ],
+      "terrain": [
+        "racines épaisses",
+        "humus ferme",
+        "mousses dorées",
+        "écorce minéralisée",
+        "canopée rampante",
+        "sol de mycélium"
+      ]
+    },
+    {
+      "id": "aerune",
+      "name": "Aérune",
+      "subtitle": "Dorsales au-dessus des brumes roses",
+      "description": "Des dorsales de pierre s'étirent dans une brume rose. Le dessin des côtes rapproche les zones de départ et les fronts adverses.",
+      "surfaceKind": "mist",
+      "surfaceName": "Brumes roses",
+      "regionNames": [
+        "Dorsale des Nuages Roses",
+        "Crêtes des Hauts Vents",
+        "Arêtes des Vigies",
+        "Terres du Lever Pourpre",
+        "Éperons des Voiles",
+        "Marches des Alizés"
+      ],
+      "terrain": [
+        "ardoise mauve",
+        "calcaire aérien",
+        "roche humide",
+        "mousses pâles",
+        "dalles balayées",
+        "crêtes nues"
+      ]
+    },
+    {
+      "id": "azurielle",
+      "name": "Azurielle",
+      "subtitle": "Archipels aux mers laiteuses",
+      "description": "De larges terres dentelées encerclent une eau bleu clair presque laiteuse. Les petites mers intérieures offrent des liaisons courtes.",
+      "surfaceKind": "water",
+      "surfaceName": "Eau bleu clair",
+      "regionNames": [
+        "Archipel du Lait Bleu",
+        "Caps des Nacres Claires",
+        "Terres des Lagunes",
+        "Massif du Corail Blanc",
+        "Plateaux des Voiles Pâles",
+        "Rives des Étoiles"
+      ],
+      "terrain": [
+        "calcaire bleu",
+        "corail pâle",
+        "roche nacrée",
+        "terrasses marines",
+        "granit clair",
+        "caps crayeux"
+      ]
+    },
+    {
+      "id": "venefra",
+      "name": "Vénéfra",
+      "subtitle": "Plaques minérales et acide magenta",
+      "description": "Les plateaux minéraux sont sertis dans des lacs d'acide magenta. Des rives voisines et des frontières serrées dessinent des fronts compacts.",
+      "surfaceKind": "acid",
+      "surfaceName": "Acide magenta",
+      "regionNames": [
+        "Plaques des Masques Violets",
+        "Arches des Cuves Roses",
+        "Terres des Filtres Noirs",
+        "Crêtes des Vapeurs",
+        "Dalles des Alambics",
+        "Marches du Vitriol"
+      ],
+      "terrain": [
+        "roche étanche",
+        "basalte magenta",
+        "quartz délavé",
+        "schiste sulfureux",
+        "terrasses minérales",
+        "granit corrodé"
+      ]
+    },
+    {
+      "id": "boralis",
+      "name": "Boralis",
+      "subtitle": "Ceintures de roche et givre violet",
+      "description": "Des ceintures rocheuses bordent une glace violette craquelée. Les six régions occupent les deux hémisphères et se font face à courte distance.",
+      "surfaceKind": "ice",
+      "surfaceName": "Givre violet",
+      "regionNames": [
+        "Ceinture de l'Aurore Violette",
+        "Ruban des Refuges Blancs",
+        "Terres des Séracs Mauves",
+        "Marches du Vent Froid",
+        "Dorsale des Neiges",
+        "Rives des Fjords Noirs"
+      ],
+      "terrain": [
+        "quartz givré",
+        "granit mauve",
+        "moraine violette",
+        "roche polie",
+        "toundra gelée",
+        "terrasses enneigées"
+      ]
+    },
+    {
+      "id": "dunara",
+      "name": "Dunara",
+      "subtitle": "Dorsales rouges dans les dunes bleues",
+      "description": "Des dorsales de grès rouge coupent des mers de dunes bleues. Les couloirs de sable sont courts et chaque terre conserve plusieurs accès.",
+      "surfaceKind": "sand",
+      "surfaceName": "Dunes bleues",
+      "regionNames": [
+        "Dorsale des Grès Rouges",
+        "Crêtes du Sable Bleu",
+        "Éperons des Mirages Froids",
+        "Arêtes des Ombres Longues",
+        "Tables du Couchant",
+        "Caps des Dunes Lentes"
+      ],
+      "terrain": [
+        "grès rouge",
+        "pierre ferrugineuse",
+        "mesa carmin",
+        "quartz enfoui",
+        "ravins secs",
+        "dalles rouillées"
+      ]
+    },
+    {
+      "id": "ignara",
+      "name": "Ignara",
+      "subtitle": "Bassins de lave violette",
+      "description": "Des masses basaltiques compactes sont séparées par de courts bras de lave violette. Des péninsules se répondent et concentrent les fronts de conquête.",
+      "surfaceKind": "lava",
+      "surfaceName": "Lave violette",
+      "regionNames": [
+        "Bassins du Feu Pourpre",
+        "Caps des Cendres Claires",
+        "Massif des Scories Noires",
+        "Terres des Fournaises Violettes",
+        "Arches du Basalte",
+        "Plateaux des Braises"
+      ],
+      "terrain": [
+        "basalte veiné",
+        "scories violettes",
+        "cendres froides",
+        "obsidienne fendue",
+        "cratères éteints",
+        "lave solidifiée"
+      ]
+    },
+    {
+      "id": "rosalith",
+      "name": "Rosalith",
+      "subtitle": "Plaques sombres et saumures corail",
+      "description": "Six plaques sombres s'imbriquent autour de saumures corail. Les chenaux resserrés multiplient les rencontres entre régions voisines.",
+      "surfaceKind": "brine",
+      "surfaceName": "Saumures corail",
+      "regionNames": [
+        "Plaques des Marais Salins",
+        "Terrasses du Corail Rouge",
+        "Crêtes des Dépôts Roses",
+        "Arches des Vasques Claires",
+        "Terres des Sauniers Noirs",
+        "Marches des Salines Hautes"
+      ],
+      "terrain": [
+        "schiste sombre",
+        "croûte corail",
+        "sel rouge",
+        "granit brun",
+        "dalles salines",
+        "quartz rose"
+      ]
+    },
+    {
+      "id": "viridia",
+      "name": "Viridia",
+      "subtitle": "Anneaux sous la lueur radioactive",
+      "description": "Des anneaux de terres vert sombre entourent des nappes radioactives jaune électrique. Les bandes rapprochées offrent de nombreux passages courts.",
+      "surfaceKind": "radioactive",
+      "surfaceName": "Nappes jaune électrique",
+      "regionNames": [
+        "Anneau des Lumières Jaunes",
+        "Ceinture des Sondes Longues",
+        "Ruban des Écrans Noirs",
+        "Terres des Dalles Vertes",
+        "Marches des Capteurs",
+        "Dorsale des Blindages"
+      ],
+      "terrain": [
+        "roche plombifère",
+        "schiste vert",
+        "quartz fluorescent",
+        "cuirasse minérale",
+        "dalles blindées",
+        "basalte jaune"
+      ]
+    },
+    {
+      "id": "iolexia",
+      "name": "Iolexia",
+      "subtitle": "Dorsales au-dessus des prismes azur",
+      "description": "Des dorsales sinueuses traversent une étendue de prismes bleu clair. Les continents voisins s'emboîtent sans laisser un hémisphère désert.",
+      "surfaceKind": "crystal",
+      "surfaceName": "Prismes bleu clair",
+      "regionNames": [
+        "Dorsale des Prismes Bleus",
+        "Arêtes des Facettes Claires",
+        "Crêtes du Spectre Froid",
+        "Terres des Géodes Azur",
+        "Éperons des Reflets",
+        "Marches du Cristal Mat"
+      ],
+      "terrain": [
+        "quartz azur",
+        "cristaux mats",
+        "granit bleu",
+        "prismes usés",
+        "roche nacrée",
+        "schiste irisé"
+      ]
+    },
+    {
+      "id": "nyctera",
+      "name": "Nyctéra",
+      "subtitle": "Bassins nocturnes aux spores violettes",
+      "description": "Des terres nocturnes s'emboîtent autour de nappes de spores violettes. Les goulets resserrés et les côtes imbriquées donnent des fronts proches sur toute la planète.",
+      "surfaceKind": "spores",
+      "surfaceName": "Spores violettes",
+      "regionNames": [
+        "Bassins des Lanternes Violettes",
+        "Caps des Corolles Noires",
+        "Terres des Racines Lentes",
+        "Canopée du Crépuscule",
+        "Plateaux des Hyphes Clairs",
+        "Rives des Lucioles Bleues"
+      ],
+      "terrain": [
+        "racines noires",
+        "humus violet",
+        "roche moussue",
+        "mycélium ferme",
+        "écorce fossile",
+        "terrasses fongiques"
+      ]
+    }
+  ],
+  "raw_designs": "const designs: PlanetDesign[] = [\n  { id: \"korthas\", name: \"Korthas\", subtitle: \"Les six dorsales de la chasse\", description: \"Six terres proches, des détroits courts et les routes historiques de Korthas. Les mers de cobalt restent hors des zones de conquête.\", surface: surface(\"water\", \"Mers de cobalt\", \"#164e6d\", \"#071c35\", \"#4f9cac\", \"#b1d9d8\"), layout: \"meridians\", columns: 1, regionNames: [], terrain: [] },\n  { id: \"thalassa\", name: \"Thalassa\", subtitle: \"Archipels aux lagons turquoise\", description: \"De larges archipels emboîtés entourent des chenaux peu étendus. Les lagons turquoise séparent des côtes faciles à rejoindre.\", surface: surface(\"water\", \"Lagons turquoise\", \"#177e8b\", \"#063957\", \"#61dfd1\", \"#cbfff0\"), layout: \"basins\", columns: 3, regionNames: [\"Couronne des Marées\", \"Îles des Nacres\", \"Caps du Ressac\", \"Estuaire des Voiles\", \"Récifs des Veilleurs\", \"Plateaux de l'Écume\"], terrain: [\"falaises coralliennes\", \"terrasses de nacre\", \"jungle littorale\", \"caps calcaires\", \"mangrove haute\", \"roche battue par les embruns\"] },\n  { id: \"vitriol\", name: \"Vitriol\", subtitle: \"Plaques au-dessus de l'acide\", description: \"Six plateaux crénelés émergent de cuves d'acide vert. Les passages traversent uniquement les détroits balisés entre deux rives proches.\", surface: surface(\"acid\", \"Acide émeraude\", \"#628d25\", \"#173620\", \"#c6ef43\", \"#edff9b\"), layout: \"plates\", columns: 2, regionNames: [\"Plateaux des Filtres\", \"Crêtes des Cuves\", \"Dalles des Soupapes\", \"Arches du Soufre\", \"Corniches des Masques\", \"Remparts des Alambics\"], terrain: [\"basalte vitrifié\", \"crêtes sulfurées\", \"terrasses filtrantes\", \"dalles étanches\", \"ravins de soufre\", \"roche délavée\"] },\n  { id: \"nivalis\", name: \"Nivalis\", subtitle: \"Ceintures sous les aurores\", description: \"Des continents en rubans se suivent entre des banquises crevassées. Les côtes rapprochées forment une chaîne de fronts courts.\", surface: surface(\"ice\", \"Banquise azurée\", \"#73aabd\", \"#204a70\", \"#bceaf3\", \"#f1ffff\"), layout: \"belts\", columns: 6, regionNames: [\"Ruban des Aurores\", \"Dorsale des Balises\", \"Ceinture des Fjords\", \"Marches du Givre\", \"Terres des Refuges\", \"Front des Cristaux\"], terrain: [\"schiste givré\", \"toundra pierreuse\", \"falaise de glace\", \"moraine compacte\", \"plateau enneigé\", \"roche sous les aurores\"] },\n  { id: \"serak\", name: \"Serak\", subtitle: \"Dunes aux mers de sable\", description: \"Six dorsales de pierre coupent les mers de dunes ocre. Les couloirs sableux non jouables restent assez étroits pour relier les régions voisines.\", surface: surface(\"sand\", \"Mers de dunes ocre\", \"#ad773f\", \"#68472e\", \"#e6b66b\", \"#ffe0a0\"), layout: \"meridians\", columns: 2, regionNames: [\"Dorsale des Ombres\", \"Éperons de l'Aube\", \"Falaises du Zénith\", \"Tables des Caravanes\", \"Rochers du Couchant\", \"Crêtes de la Veille\"], terrain: [\"grès en terrasses\", \"pierre brûlée\", \"buttes de quartz\", \"mesa ocre\", \"canyon sec\", \"dalles sablonneuses\"] },\n  { id: \"pyroclaste\", name: \"Pyroclaste\", subtitle: \"Bassins de lave et côtes noires\", description: \"Des blocs volcaniques massifs s'emboîtent autour de fleuves de lave. Les goulets entre les continents rendent chaque front immédiatement accessible.\", surface: surface(\"lava\", \"Lave incandescente\", \"#8a3021\", \"#2b1320\", \"#ff8d39\", \"#ffe28d\"), layout: \"basins\", columns: 2, regionNames: [\"Couronne des Cendres\", \"Massif des Fumerolles\", \"Plateaux du Brasier\", \"Crêtes du Creuset\", \"Terres des Scories\", \"Caps du Magma\"], terrain: [\"basalte noir\", \"scories refroidies\", \"cratères éteints\", \"cendres compactes\", \"obsidienne\", \"coulée solidifiée\"] },\n  { id: \"halycon\", name: \"Halycon\", subtitle: \"Salines roses et dalles blanches\", description: \"De grands plateaux salins se répondent de part et d'autre de saumures roses. Les golfes découpent les côtes sans isoler les fronts.\", surface: surface(\"brine\", \"Saumure rose\", \"#a65883\", \"#4d285f\", \"#ef9cc1\", \"#ffe1ef\"), layout: \"plates\", columns: 3, regionNames: [\"Tables des Sauniers\", \"Arches des Salines\", \"Plaques des Mirages\", \"Îlots du Cristal Blanc\", \"Rives des Vasques\", \"Terrasses de la Rose\"], terrain: [\"croûte saline\", \"calcaire blanc\", \"cristaux de sel\", \"plateau rose\", \"roche poreuse\", \"dalles calcifiées\"] },\n  { id: \"uranth\", name: \"Uranth\", subtitle: \"Anneaux de roche et lumière radioactive\", description: \"Des ceintures rocheuses encerclent des nappes radioactives lumineuses. Des passages courts unissent les terres, tandis que les zones vert acide demeurent impraticables.\", surface: surface(\"radioactive\", \"Nappes radioactives\", \"#467b2b\", \"#132d30\", \"#a7ff38\", \"#e8ff9d\"), layout: \"belts\", columns: 6, regionNames: [\"Anneau des Dosimètres\", \"Ceinture des Boucliers\", \"Terres du Signal Vert\", \"Marches des Sondes\", \"Ruban des Blindages\", \"Dorsale des Réacteurs\"], terrain: [\"roche plombifère\", \"béton minéral\", \"schiste fluorescent\", \"cuirasse sombre\", \"crêtes blindées\", \"quartz irradié\"] },\n  { id: \"amethys\", name: \"Améthys\", subtitle: \"Dorsales sur l'océan violet\", description: \"Des dorsales taillées en aiguilles entourent un océan de cristaux violets. Les détroits sont resserrés et les frontières terrestres très découpées.\", surface: surface(\"crystal\", \"Océan de cristaux violets\", \"#6e438d\", \"#261d50\", \"#be90ec\", \"#ecd6ff\"), layout: \"meridians\", columns: 1, regionNames: [\"Dorsale des Géodes\", \"Crêtes des Prismes\", \"Aiguilles de l'Iris\", \"Failles des Échos\", \"Arêtes de l'Améthyste\", \"Lames du Crépuscule\"], terrain: [\"quartz violet\", \"géodes ouvertes\", \"arêtes cristallines\", \"schiste irisé\", \"granit mauve\", \"prismes émoussés\"] },\n  { id: \"mycelia\", name: \"Mycélia\", subtitle: \"Bassins de spores phosphorescentes\", description: \"Des terres fongiques forment des masses compactes autour de nappes de spores. Les chenaux brillants créent de petits goulets entre les régions.\", surface: surface(\"spores\", \"Nappes de spores\", \"#4e6176\", \"#222847\", \"#b9d788\", \"#e2ffbc\"), layout: \"basins\", columns: 3, regionNames: [\"Canopée des Sporées\", \"Plateaux des Hyphes\", \"Caps des Lanternes\", \"Forêt des Corolles\", \"Roches du Mycélium\", \"Vallées des Veilleuses\"], terrain: [\"sol fongique ferme\", \"racines minéralisées\", \"canopée basse\", \"roches couvertes de mousses\", \"terrasses d'hyphes\", \"corolles géantes\"] },\n  { id: \"nebulis\", name: \"Nébulis\", subtitle: \"Terres hautes sur les brumes cyan\", description: \"Des plateaux étagés émergent d'une brume cyan. Les masses terrestres se font face à courte distance au-dessus des bassins non jouables.\", surface: surface(\"mist\", \"Brume cyan\", \"#548398\", \"#26365e\", \"#a3dfe6\", \"#e5ffff\"), layout: \"plates\", columns: 2, regionNames: [\"Terrasses des Vigies\", \"Dalles des Nuées\", \"Crêtes des Horizons\", \"Arches des Siffleurs\", \"Plateaux des Voiles\", \"Marches de la Brume\"], terrain: [\"roche humide\", \"terrasses de schiste\", \"crêtes balayées\", \"dalles grises\", \"mousses bleues\", \"falaises brumeuses\"] },\n  { id: \"abyssia\", name: \"Abyssia\", subtitle: \"Longs continents et fosses indigo\", description: \"Des continents en ceintures étroites bordent des fosses indigo. Les zones jouables occupent les deux hémisphères et se rejoignent par de courts détroits.\", surface: surface(\"water\", \"Fosses indigo\", \"#293f83\", \"#101a42\", \"#6a80da\", \"#b4d7ff\"), layout: \"belts\", columns: 6, regionNames: [\"Ceinture des Abysses\", \"Rives des Profondeurs\", \"Caps des Balises Bleues\", \"Marches des Courants\", \"Ruban des Naufrages\", \"Terres du Dernier Phare\"], terrain: [\"falaises sombres\", \"roches humides\", \"granit marin\", \"corail noir\", \"terrasses d'ardoise\", \"caps basaltiques\"] },\n  { id: \"chloris\", name: \"Chloris\", subtitle: \"Dorsales au-dessus des lacs de chlore\", description: \"Des dorsales sinueuses découpent des lacs jaune citron. Les côtes voisines gardent des routes courtes au milieu de cette surface corrosive.\", surface: surface(\"acid\", \"Lacs de chlore citron\", \"#9d9d30\", \"#45442d\", \"#e8ef66\", \"#ffffbb\"), layout: \"meridians\", columns: 2, regionNames: [\"Crêtes des Masques\", \"Dorsale des Filtres\", \"Corniches Citron\", \"Terres des Cuves Jaunes\", \"Arches du Chlore\", \"Roches des Purges\"], terrain: [\"roche soufrée\", \"grès jauni\", \"basalte protégé\", \"calcaire corrodé\", \"terrasses étanches\", \"schiste cuivré\"] },\n  { id: \"cryovant\", name: \"Cryovant\", subtitle: \"Banquises noires et glace électrique\", description: \"Six bassins rapprochés entourent de la glace bleue électrique. Le relief forme des péninsules emboîtées, sans continent perdu à l'autre bout du globe.\", surface: surface(\"ice\", \"Glace électrique\", \"#3671b5\", \"#182c57\", \"#76c8ff\", \"#dcf6ff\"), layout: \"basins\", columns: 2, regionNames: [\"Bassins du Tonnerre\", \"Caps du Bleu Froid\", \"Terres des Séracs\", \"Mâchoires du Glacier\", \"Plateaux du Givre Noir\", \"Rives des Aiguilles\"], terrain: [\"basalte sous glace\", \"moraine noire\", \"terrasses gelées\", \"crêtes de givre\", \"roche polie\", \"névé compact\"] },\n  { id: \"ochria\", name: \"Ochria\", subtitle: \"Tables de pierre et poussière mauve\", description: \"Les plateaux rocheux s'imbriquent dans un désert de poussière mauve. De courts couloirs désertiques séparent six régions proches.\", surface: surface(\"sand\", \"Poussière mauve\", \"#946485\", \"#50354f\", \"#d7a0bc\", \"#f7cfdd\"), layout: \"plates\", columns: 3, regionNames: [\"Tables des Mauves\", \"Marches des Mirages\", \"Dalles de l'Ocre\", \"Crêtes des Poussières\", \"Arches du Soleil Bas\", \"Terrasses des Ombres Roses\"], terrain: [\"grès violacé\", \"pierre ocre\", \"mesa pourpre\", \"dalles striées\", \"argile durcie\", \"quartz rose\"] },\n  { id: \"obsidra\", name: \"Obsidra\", subtitle: \"Ceintures de basalte et lave bleue\", description: \"Des ceintures de basalte noir divisent une lave bleue extraterrestre. Les détroits et passages sont rapprochés autour de tout le globe.\", surface: surface(\"lava\", \"Lave bleue\", \"#255b9f\", \"#152344\", \"#50baff\", \"#bcf3ff\"), layout: \"belts\", columns: 6, regionNames: [\"Ruban de l'Obsidienne\", \"Ceinture du Brasier Bleu\", \"Marches des Éclats\", \"Terres des Fournaises\", \"Dorsale des Verres\", \"Caps du Feu Froid\"], terrain: [\"obsidienne noire\", \"coulée vitrifiée\", \"scories bleues\", \"basalte nervuré\", \"roche fendue\", \"cendres compactes\"] },\n  { id: \"salarka\", name: \"Salarka\", subtitle: \"Dorsales de sel et saumures ambrées\", description: \"Six longues terres salines se suivent autour de saumures ambrées. Le relief dessine des éperons et des goulets courts.\", surface: surface(\"brine\", \"Saumure ambrée\", \"#9f6d35\", \"#583426\", \"#e9b75b\", \"#ffe8a9\"), layout: \"meridians\", columns: 1, regionNames: [\"Dorsale du Sel Noir\", \"Éperons de l'Ambre\", \"Crêtes des Dépôts\", \"Terres des Vasques Sèches\", \"Arêtes des Sauniers\", \"Caps des Croûtes\"], terrain: [\"sel noir\", \"calcaire ambré\", \"grès salin\", \"cristaux brunis\", \"croûte compacte\", \"schiste saumâtre\"] },\n  { id: \"radixa\", name: \"Radixa\", subtitle: \"Bassins irradiés sous les aurores\", description: \"Des continents compacts entourent des bassins cyan radioactifs. Les failles et les côtes découpées laissent de nombreux fronts voisins.\", surface: surface(\"radioactive\", \"Bassins cyan irradiés\", \"#287e84\", \"#143d51\", \"#63ffe1\", \"#c9fff0\"), layout: \"basins\", columns: 3, regionNames: [\"Bassins des Balises\", \"Caps de l'Aurore Verte\", \"Crêtes des Écrans\", \"Terres des Capteurs\", \"Arches des Blindages\", \"Plateaux des Éclaireurs\"], terrain: [\"roche phosphorescente\", \"granit blindé\", \"quartz cyan\", \"schiste irradié\", \"dalles de plomb\", \"basalte dense\"] },\n  { id: \"prismara\", name: \"Prismara\", subtitle: \"Plaques sur les cristaux lilas\", description: \"De grandes plaques géométriques bordent un désert de cristaux lilas. Des détroits serrés relient leurs longues façades voisines.\", surface: surface(\"crystal\", \"Cristaux lilas\", \"#9a75b0\", \"#46335c\", \"#d7b2ef\", \"#f7e3ff\"), layout: \"plates\", columns: 2, regionNames: [\"Plaques des Reflets\", \"Terrasses des Facettes\", \"Arches des Prismes\", \"Marches du Spectre\", \"Dalles des Géodes\", \"Crêtes des Iris\"], terrain: [\"granit nacré\", \"prismes usés\", \"roche lilas\", \"arêtes de quartz\", \"terrasses irisées\", \"cristal opaque\"] },\n  { id: \"sporion\", name: \"Sporion\", subtitle: \"Ceintures vivantes et pollen doré\", description: \"Des rubans de terres vivantes coupent un océan de pollen doré. Les régions s'enchaînent par des traversées courtes entre les côtes.\", surface: surface(\"spores\", \"Pollen doré\", \"#9a8350\", \"#4d4a35\", \"#d9d77b\", \"#fbf6b4\"), layout: \"belts\", columns: 6, regionNames: [\"Ceinture des Corolles\", \"Ruban des Pollens\", \"Terres des Racines\", \"Marches des Ombelles\", \"Dorsale des Spores\", \"Rives des Lucioles\"], terrain: [\"racines épaisses\", \"humus ferme\", \"mousses dorées\", \"écorce minéralisée\", \"canopée rampante\", \"sol de mycélium\"] },\n  { id: \"aerune\", name: \"Aérune\", subtitle: \"Dorsales au-dessus des brumes roses\", description: \"Des dorsales de pierre s'étirent dans une brume rose. Le dessin des côtes rapproche les zones de départ et les fronts adverses.\", surface: surface(\"mist\", \"Brumes roses\", \"#9d749a\", \"#4c3c64\", \"#e0aecf\", \"#ffe6f5\"), layout: \"meridians\", columns: 2, regionNames: [\"Dorsale des Nuages Roses\", \"Crêtes des Hauts Vents\", \"Arêtes des Vigies\", \"Terres du Lever Pourpre\", \"Éperons des Voiles\", \"Marches des Alizés\"], terrain: [\"ardoise mauve\", \"calcaire aérien\", \"roche humide\", \"mousses pâles\", \"dalles balayées\", \"crêtes nues\"] },\n  { id: \"azurielle\", name: \"Azurielle\", subtitle: \"Archipels aux mers laiteuses\", description: \"De larges terres dentelées encerclent une eau bleu clair presque laiteuse. Les petites mers intérieures offrent des liaisons courtes.\", surface: surface(\"water\", \"Eau bleu clair\", \"#6aaebd\", \"#316b91\", \"#a6e9eb\", \"#efffff\"), layout: \"basins\", columns: 2, regionNames: [\"Archipel du Lait Bleu\", \"Caps des Nacres Claires\", \"Terres des Lagunes\", \"Massif du Corail Blanc\", \"Plateaux des Voiles Pâles\", \"Rives des Étoiles\"], terrain: [\"calcaire bleu\", \"corail pâle\", \"roche nacrée\", \"terrasses marines\", \"granit clair\", \"caps crayeux\"] },\n  { id: \"venefra\", name: \"Vénéfra\", subtitle: \"Plaques minérales et acide magenta\", description: \"Les plateaux minéraux sont sertis dans des lacs d'acide magenta. Des rives voisines et des frontières serrées dessinent des fronts compacts.\", surface: surface(\"acid\", \"Acide magenta\", \"#a14485\", \"#48244c\", \"#f28dc7\", \"#ffd0ed\"), layout: \"plates\", columns: 3, regionNames: [\"Plaques des Masques Violets\", \"Arches des Cuves Roses\", \"Terres des Filtres Noirs\", \"Crêtes des Vapeurs\", \"Dalles des Alambics\", \"Marches du Vitriol\"], terrain: [\"roche étanche\", \"basalte magenta\", \"quartz délavé\", \"schiste sulfureux\", \"terrasses minérales\", \"granit corrodé\"] },\n  { id: \"boralis\", name: \"Boralis\", subtitle: \"Ceintures de roche et givre violet\", description: \"Des ceintures rocheuses bordent une glace violette craquelée. Les six régions occupent les deux hémisphères et se font face à courte distance.\", surface: surface(\"ice\", \"Givre violet\", \"#7a78ba\", \"#34375d\", \"#bebff0\", \"#eeeeff\"), layout: \"belts\", columns: 6, regionNames: [\"Ceinture de l'Aurore Violette\", \"Ruban des Refuges Blancs\", \"Terres des Séracs Mauves\", \"Marches du Vent Froid\", \"Dorsale des Neiges\", \"Rives des Fjords Noirs\"], terrain: [\"quartz givré\", \"granit mauve\", \"moraine violette\", \"roche polie\", \"toundra gelée\", \"terrasses enneigées\"] },\n  { id: \"dunara\", name: \"Dunara\", subtitle: \"Dorsales rouges dans les dunes bleues\", description: \"Des dorsales de grès rouge coupent des mers de dunes bleues. Les couloirs de sable sont courts et chaque terre conserve plusieurs accès.\", surface: surface(\"sand\", \"Dunes bleues\", \"#4c7095\", \"#2b405a\", \"#87b5d2\", \"#d1e5ee\"), layout: \"meridians\", columns: 1, regionNames: [\"Dorsale des Grès Rouges\", \"Crêtes du Sable Bleu\", \"Éperons des Mirages Froids\", \"Arêtes des Ombres Longues\", \"Tables du Couchant\", \"Caps des Dunes Lentes\"], terrain: [\"grès rouge\", \"pierre ferrugineuse\", \"mesa carmin\", \"quartz enfoui\", \"ravins secs\", \"dalles rouillées\"] },\n  { id: \"ignara\", name: \"Ignara\", subtitle: \"Bassins de lave violette\", description: \"Des masses basaltiques compactes sont séparées par de courts bras de lave violette. Des péninsules se répondent et concentrent les fronts de conquête.\", surface: surface(\"lava\", \"Lave violette\", \"#673f91\", \"#281e43\", \"#b785ed\", \"#edd1ff\"), layout: \"basins\", columns: 3, regionNames: [\"Bassins du Feu Pourpre\", \"Caps des Cendres Claires\", \"Massif des Scories Noires\", \"Terres des Fournaises Violettes\", \"Arches du Basalte\", \"Plateaux des Braises\"], terrain: [\"basalte veiné\", \"scories violettes\", \"cendres froides\", \"obsidienne fendue\", \"cratères éteints\", \"lave solidifiée\"] },\n  { id: \"rosalith\", name: \"Rosalith\", subtitle: \"Plaques sombres et saumures corail\", description: \"Six plaques sombres s'imbriquent autour de saumures corail. Les chenaux resserrés multiplient les rencontres entre régions voisines.\", surface: surface(\"brine\", \"Saumures corail\", \"#b2706c\", \"#613c4b\", \"#f0b095\", \"#ffe0ca\"), layout: \"plates\", columns: 2, regionNames: [\"Plaques des Marais Salins\", \"Terrasses du Corail Rouge\", \"Crêtes des Dépôts Roses\", \"Arches des Vasques Claires\", \"Terres des Sauniers Noirs\", \"Marches des Salines Hautes\"], terrain: [\"schiste sombre\", \"croûte corail\", \"sel rouge\", \"granit brun\", \"dalles salines\", \"quartz rose\"] },\n  { id: \"viridia\", name: \"Viridia\", subtitle: \"Anneaux sous la lueur radioactive\", description: \"Des anneaux de terres vert sombre entourent des nappes radioactives jaune électrique. Les bandes rapprochées offrent de nombreux passages courts.\", surface: surface(\"radioactive\", \"Nappes jaune électrique\", \"#8c942b\", \"#313f30\", \"#e0ff3d\", \"#f7ffb6\"), layout: \"belts\", columns: 6, regionNames: [\"Anneau des Lumières Jaunes\", \"Ceinture des Sondes Longues\", \"Ruban des Écrans Noirs\", \"Terres des Dalles Vertes\", \"Marches des Capteurs\", \"Dorsale des Blindages\"], terrain: [\"roche plombifère\", \"schiste vert\", \"quartz fluorescent\", \"cuirasse minérale\", \"dalles blindées\", \"basalte jaune\"] , straits: [[10, 17], [28, 23]] },\n  { id: \"iolexia\", name: \"Iolexia\", subtitle: \"Dorsales au-dessus des prismes azur\", description: \"Des dorsales sinueuses traversent une étendue de prismes bleu clair. Les continents voisins s'emboîtent sans laisser un hémisphère désert.\", surface: surface(\"crystal\", \"Prismes bleu clair\", \"#5186b2\", \"#263d67\", \"#9edcf3\", \"#e7fbff\"), layout: \"meridians\", columns: 2, regionNames: [\"Dorsale des Prismes Bleus\", \"Arêtes des Facettes Claires\", \"Crêtes du Spectre Froid\", \"Terres des Géodes Azur\", \"Éperons des Reflets\", \"Marches du Cristal Mat\"], terrain: [\"quartz azur\", \"cristaux mats\", \"granit bleu\", \"prismes usés\", \"roche nacrée\", \"schiste irisé\"] },\n  { id: \"nyctera\", name: \"Nyctéra\", subtitle: \"Bassins nocturnes aux spores violettes\", description: \"Des terres nocturnes s'emboîtent autour de nappes de spores violettes. Les goulets resserrés et les côtes imbriquées donnent des fronts proches sur toute la planète.\", surface: surface(\"spores\", \"Spores violettes\", \"#68517f\", \"#24243e\", \"#b39ed6\", \"#e3d9ff\"), layout: \"basins\", columns: 2, regionNames: [\"Bassins des Lanternes Violettes\", \"Caps des Corolles Noires\", \"Terres des Racines Lentes\", \"Canopée du Crépuscule\", \"Plateaux des Hyphes Clairs\", \"Rives des Lucioles Bleues\"], terrain: [\"racines noires\", \"humus violet\", \"roche moussue\", \"mycélium ferme\", \"écorce fossile\", \"terrasses fongiques\"] },\n];",
+  "policy": "Authored designs only; generated territories and historical Korthas regions not expanded."
+}
