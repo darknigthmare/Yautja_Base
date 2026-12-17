@@ -1,0 +1,111 @@
+{
+  "status": "review_only",
+  "records": [
+    {
+      "historical_id": "EC007",
+      "master_id": "yautja-print-enforcer",
+      "master_name": "Enforcer — individu de Bad Blood",
+      "work_ids": [
+        "work-print-bad-blood",
+        "work-print-neca-bad-blood"
+      ],
+      "continuity": "predator_dark_horse",
+      "decision": "candidate_same_comic"
+    },
+    {
+      "historical_id": "EC027",
+      "master_id": "yautja-print-shorty-war",
+      "master_name": "Shorty — version War",
+      "work_ids": [
+        "work-print-war-comic",
+        "work-print-war-novel"
+      ],
+      "continuity": "avp_dark_horse",
+      "decision": "prefer_comic_over_novel"
+    },
+    {
+      "historical_id": "EC003",
+      "master_id": "yautja-print-broken-tusk",
+      "master_name": "Broken Tusk",
+      "work_ids": [
+        "work-print-avp-original"
+      ],
+      "continuity": "avp_dark_horse",
+      "decision": "comic_incarnation"
+    },
+    {
+      "historical_id": "EC003",
+      "master_id": "yautja-print-dachande",
+      "master_name": "Dachande / Yeyinde",
+      "work_ids": [
+        "work-print-prey-novel"
+      ],
+      "continuity": "avp_novels_machiko",
+      "decision": "novel_incarnation_keep_separate"
+    },
+    {
+      "historical_id": "EC028",
+      "master_id": "yautja-print-tichinde",
+      "master_name": "Tichinde",
+      "work_ids": [
+        "work-print-prey-novel"
+      ],
+      "continuity": "avp_novels_machiko",
+      "decision": "novel_only_binding_review"
+    },
+    {
+      "historical_id": "EC126",
+      "master_id": "yautja-print-predator-archie",
+      "master_name": "Predator-Archie",
+      "work_ids": [
+        "work-print-archie2"
+      ],
+      "continuity": "archie_crossover",
+      "decision": "do_not_merge_first_crossover_with_sequel"
+    },
+    {
+      "historical_id": "EC009",
+      "master_id": "yautja-print-cracked-tusk",
+      "master_name": "Cracked Tusk Predator",
+      "work_ids": [
+        "work-print-neca13"
+      ],
+      "continuity": "licensed_merchandise",
+      "decision": "merchandise_only_binding_review"
+    },
+    {
+      "historical_id": "EC014",
+      "master_id": "yautja-print-hive-wars",
+      "master_name": "Hive Wars Predator",
+      "work_ids": [
+        "work-print-neca10"
+      ],
+      "continuity": "licensed_merchandise",
+      "decision": "merchandise_only_binding_review"
+    },
+    {
+      "historical_id": "EC008",
+      "master_id": "yautja-print-golden-angel",
+      "master_name": "Golden Angel / Elder de Predator: 1718",
+      "work_ids": [
+        "work-print-1718",
+        "work-print-neca-golden"
+      ],
+      "continuity": "predator_1718",
+      "decision": "existing_1718_identity"
+    },
+    {
+      "historical_id": "E6C006",
+      "master_id": "yautja-print-theta",
+      "master_name": "Theta Berwick",
+      "work_ids": [
+        "work-print-theta2022",
+        "work-print-theta2023",
+        "work-print-theta-last"
+      ],
+      "continuity": "marvel_theta",
+      "decision": "human_equipment_association"
+    }
+  ],
+  "policy": "Master work metadata verified against snapshot; proposed decisions not primary-source identity verification."
+}
