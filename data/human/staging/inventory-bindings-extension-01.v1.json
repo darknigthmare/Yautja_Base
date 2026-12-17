@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-inventory-binding-013",
+      "name": "Civil au domicile",
+      "inventory_profile_ref": "human-draft-inventory-profiles-001",
+      "equipment_refs": [
+        "human-draft-portable-items-048",
+        "human-draft-accessories-personal-004",
+        "human-draft-portable-items-049"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-014",
+      "name": "Civil au marché",
+      "inventory_profile_ref": "human-draft-inventory-profiles-002",
+      "equipment_refs": [
+        "human-draft-accessories-bags-010",
+        "human-draft-accessories-personal-005",
+        "human-draft-accessories-personal-004"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-015",
+      "name": "Civil en déplacement",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "equipment_refs": [
+        "human-draft-accessories-personal-004",
+        "human-draft-accessories-personal-005",
+        "human-draft-accessories-personal-006"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-016",
+      "name": "Touriste à la plage",
+      "inventory_profile_ref": "human-draft-inventory-profiles-004",
+      "equipment_refs": [
+        "human-draft-accessories-bags-005",
+        "human-draft-portable-items-017",
+        "human-draft-portable-items-018"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-017",
+      "name": "Éleveur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-009",
+      "equipment_refs": [
+        "human-draft-portable-items-034",
+        "human-draft-portable-items-001",
+        "human-draft-portable-items-004"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-018",
+      "name": "Soudeur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-013",
+      "equipment_refs": [
+        "human-draft-accessories-eyewear-007",
+        "human-draft-accessories-professional-001",
+        "human-draft-portable-items-003"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-019",
+      "name": "Charpentier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-014",
+      "equipment_refs": [
+        "human-draft-portable-items-024",
+        "human-draft-portable-items-028",
+        "human-draft-portable-items-015"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-020",
+      "name": "Mineur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-015",
+      "equipment_refs": [
+        "human-draft-portable-items-005",
+        "human-draft-portable-items-001",
+        "human-draft-accessories-eyewear-007"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-021",
+      "name": "Docker",
+      "inventory_profile_ref": "human-draft-inventory-profiles-016",
+      "equipment_refs": [
+        "human-draft-portable-items-001",
+        "human-draft-accessories-personal-007"
+      ],
+      "unresolved_item_names": [
+        "Gants de service"
+      ],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-022",
+      "name": "Marin",
+      "inventory_profile_ref": "human-draft-inventory-profiles-017",
+      "equipment_refs": [
+        "human-draft-portable-items-022",
+        "human-draft-portable-items-010",
+        "human-draft-portable-items-002"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-023",
+      "name": "Pilote civil",
+      "inventory_profile_ref": "human-draft-inventory-profiles-018",
+      "equipment_refs": [
+        "human-draft-portable-items-006",
+        "human-draft-accessories-personal-007",
+        "human-draft-accessories-personal-001"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-024",
+      "name": "Médecin",
+      "inventory_profile_ref": "human-draft-inventory-profiles-019",
+      "equipment_refs": [
+        "human-draft-accessories-professional-002",
+        "human-draft-accessories-personal-007",
+        "human-draft-portable-items-011"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-025",
+      "name": "Infirmier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-020",
+      "equipment_refs": [
+        "human-draft-accessories-professional-002",
+        "human-draft-accessories-personal-007",
+        "human-draft-accessories-personal-002"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-026",
+      "name": "Sage-femme",
+      "inventory_profile_ref": "human-draft-inventory-profiles-021",
+      "equipment_refs": [
+        "human-draft-accessories-professional-009",
+        "human-draft-accessories-professional-002",
+        "human-draft-accessories-personal-004"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-027",
+      "name": "Ambulancier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-022",
+      "equipment_refs": [
+        "human-draft-accessories-professional-009",
+        "human-draft-portable-items-020",
+        "human-draft-portable-items-010"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-028",
+      "name": "Scientifique de terrain",
+      "inventory_profile_ref": "human-draft-inventory-profiles-023",
+      "equipment_refs": [
+        "human-draft-portable-items-040",
+        "human-draft-portable-items-043",
+        "human-draft-accessories-personal-009"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-029",
+      "name": "Cuisinier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-028",
+      "equipment_refs": [
+        "human-draft-portable-items-003",
+        "human-draft-accessories-personal-002",
+        "human-draft-accessories-personal-007"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-030",
+      "name": "Serveur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-029",
+      "equipment_refs": [
+        "human-draft-accessories-personal-009",
+        "human-draft-portable-items-015",
+        "human-draft-accessories-personal-007"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-031",
+      "name": "Personnel hôtelier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-030",
+      "equipment_refs": [
+        "human-draft-accessories-personal-007",
+        "human-draft-accessories-personal-006",
+        "human-draft-accessories-personal-009"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-032",
+      "name": "Pompier",
+      "inventory_profile_ref": "human-draft-inventory-profiles-032",
+      "equipment_refs": [
+        "human-draft-portable-items-010",
+        "human-draft-portable-items-004",
+        "human-draft-accessories-professional-009"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-033",
+      "name": "Facteur",
+      "inventory_profile_ref": "human-draft-inventory-profiles-033",
+      "equipment_refs": [
+        "human-draft-accessories-professional-006",
+        "human-draft-accessories-personal-004",
+        "human-draft-portable-items-001"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-034",
+      "name": "Agent administratif",
+      "inventory_profile_ref": "human-draft-inventory-profiles-034",
+      "equipment_refs": [
+        "human-draft-portable-items-012",
+        "human-draft-accessories-professional-010",
+        "human-draft-accessories-personal-007"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-035",
+      "name": "Agent d'entretien",
+      "inventory_profile_ref": "human-draft-inventory-profiles-035",
+      "equipment_refs": [
+        "human-draft-portable-items-034",
+        "human-draft-accessories-personal-007"
+      ],
+      "unresolved_item_names": [
+        "Gants de service"
+      ],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-036",
+      "name": "Policier hors service",
+      "inventory_profile_ref": "human-draft-inventory-profiles-036",
+      "equipment_refs": [
+        "human-draft-accessories-personal-004",
+        "human-draft-accessories-personal-005",
+        "human-draft-portable-items-048"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-037",
+      "name": "Policier en service",
+      "inventory_profile_ref": "human-draft-inventory-profiles-037",
+      "equipment_refs": [
+        "human-draft-portable-items-010",
+        "human-draft-accessories-personal-007",
+        "human-draft-portable-items-004"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-038",
+      "name": "Militaire au repos",
+      "inventory_profile_ref": "human-draft-inventory-profiles-038",
+      "equipment_refs": [
+        "human-draft-portable-items-001",
+        "human-draft-portable-items-013",
+        "human-draft-portable-items-049"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-039",
+      "name": "Militaire en service",
+      "inventory_profile_ref": "human-draft-inventory-profiles-039",
+      "equipment_refs": [
+        "human-draft-portable-items-010",
+        "human-draft-portable-items-001",
+        "human-draft-portable-items-020"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-binding-040",
+      "name": "Colon spatial",
+      "inventory_profile_ref": "human-draft-inventory-profiles-040",
+      "equipment_refs": [
+        "human-draft-portable-items-044",
+        "human-draft-accessories-personal-007",
+        "human-draft-portable-items-045"
+      ],
+      "unresolved_item_names": [],
+      "status": "planned",
+      "automatic_hostility": false
+    }
+  ],
+  "corrections": [
+    {
+      "binding_ref": "human-draft-inventory-binding-008",
+      "add_equipment_ref": "human-draft-accessories-personal-009",
+      "resolve_name": "Carnet personnel"
+    }
+  ]
+}
