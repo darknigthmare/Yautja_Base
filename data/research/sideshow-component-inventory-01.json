@@ -1,0 +1,95 @@
+{
+  "notes": "Exclusive rows contain additions only. Manufacturer distinct from retailer. No cross-batch SKU deduplication yet.",
+  "rows": [
+    {
+      "sku": "300159",
+      "subject": "City Hunter",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-2-predator-2-sideshow-collectibles-300159?var=3001591"
+      ],
+      "components": [
+        "patterned skin",
+        "tribal clothing",
+        "armor",
+        "mesh bodysuit",
+        "backpack",
+        "medical kit",
+        "leg net launcher",
+        "wrist gauntlets",
+        "plasma cannon",
+        "masked portrait",
+        "unmasked portrait",
+        "hand with combistick"
+      ],
+      "manufacturer": "Sideshow Collectibles",
+      "verification": "official_text_checked",
+      "runtime_export": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "sku": "3001591",
+      "subject": "City Hunter",
+      "inherits": "300159",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-2-predator-2-sideshow-collectibles-300159?var=3001591"
+      ],
+      "components": [
+        "hand with smart disc",
+        "hand with breathing apparatus"
+      ],
+      "manufacturer": "Sideshow Collectibles",
+      "verification": "official_text_checked",
+      "runtime_export": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "sku": "300158",
+      "subject": "Jungle Hunter",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-jungle-hunter-sideshow-collectibles-300158?var=3001581",
+        "https://www.sideshow.com/blog/new-photos-of-the-predator-jungle-hunter-maquette-are-here/"
+      ],
+      "components": [
+        "traditional armor",
+        "masked portrait",
+        "unmasked portrait"
+      ],
+      "manufacturer": "Sideshow Collectibles",
+      "verification": "official_text_checked",
+      "runtime_export": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "sku": "3001581",
+      "subject": "Jungle Hunter",
+      "inherits": "300158",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-jungle-hunter-sideshow-collectibles-300158?var=3001581",
+        "https://www.sideshow.com/blog/new-photos-of-the-predator-jungle-hunter-maquette-are-here/"
+      ],
+      "components": [
+        "left hand holding skull trophy"
+      ],
+      "manufacturer": "Sideshow Collectibles",
+      "verification": "official_text_checked",
+      "runtime_export": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "sku": "400151",
+      "subject": "Jungle Hunter mask replica",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-mask-sideshow-collectibles-400151/"
+      ],
+      "components": [
+        "life-size mask",
+        "illuminated target designator",
+        "display base"
+      ],
+      "manufacturer": "Sideshow Collectibles",
+      "verification": "official_text_checked",
+      "runtime_export": false,
+      "visual_fidelity_verified": false
+    }
+  ]
+}
