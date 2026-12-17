@@ -75,7 +75,7 @@ Ensemble de chasseurs aux costumes et têtes différenciés.
 
 Organisation associée aux synthétiques et à leur réparation.
 
-**Notes** : Un lien de marque ne fusionne pas automatiquement toutes les chronologies Alien et AVP.
+**Notes** : Un lien de marque ne fusionne pas automatiquement toutes les chronologies Alien et AVP. Pistes : unités synthétiques, Super Power Loader, installation de terrain et barrière sonique de prévisualisation ; conserver cette dernière hors montage final jusqu'à confirmation. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 

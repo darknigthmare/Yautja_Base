@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "5b7f2d65cea9503b6704b4a1a970629bdf2114500ad09d6e7d8008b42a531123",
+  "dataset_sha256": "ea59de895b6ce93064bcf56c850b934fbd10af68f4753e86086584dd07c02c8f",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -302,7 +302,7 @@
       "summary": "Ses projectiles convergent vers la visée laser du masque.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
+      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Appellation candidate du scénario : Crossbolt ; ne pas fusionner avec la variante PHG. Voir data/research/prey-2022-production-script-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -899,7 +899,7 @@
       "summary": "Chasseur associé à un dispositif de reconnaissance volant.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique.",
+      "notes": "Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Audit à réaliser : fixation et déploiement du drone, biomask et distinction des éditions sous licence. Pistes non vérifiées dans cette passe.",
       "visual_fidelity_verified": false
     },
     {
@@ -919,7 +919,7 @@
       "summary": "Dispositif volant de reconnaissance.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Autonomie, capteurs et protocole de commande restent à documenter.",
+      "notes": "Autonomie, capteurs et protocole de commande restent à documenter. Audit à réaliser : état replié, déployé, vol, reconnaissance et interface avec le chasseur ; séparer les fonctions attestées des propositions de gameplay. Pistes non vérifiées dans cette passe.",
       "visual_fidelity_verified": false
     },
     {
@@ -2291,7 +2291,7 @@
       "summary": "Personnage lié à une séquence de réparation chez Weyland-Yutani.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité et rôle narratif complet à recouper avec le film.",
+      "notes": "Identité et rôle narratif complet à recouper avec le film. Pistes à confirmer : synthétique antagoniste, pilote du Super Power Loader (yautja-film-badlands-super-power-loader), conflit avec Abe dans une scène supprimée. Ne pas confondre montage final et suppléments. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -2329,7 +2329,7 @@
       "summary": "Synthétique Weyland-Yutani privée de la partie inférieure du corps.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Pistes de modularité : partie supérieure et inférieure séparées, transport dorsal, reconnexion des jambes ; distinguer accessoires de figurine et équipement filmique. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -2349,7 +2349,7 @@
       "summary": "Dispositif de soin utilisé pour reconnecter les jambes.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Fonction détaillée à relever dans la version finale du film.",
+      "notes": "Fonction détaillée à relever dans la version finale du film. Pistes de documentation : interface de réparation, connexion mécanique, animation de reconnexion et état avant/après ; aucune géométrie certifiée. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -2410,7 +2410,7 @@
       "summary": "Un des chasseurs identifiés dans la documentation secondaire.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Référence d’adaptation biomask La Longue Chasse : film-film-predators-2010-biomask-tracker-silhouette-de-masque. Association au personnage, sans certification géométrique.",
+      "notes": "Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Référence d’adaptation biomask La Longue Chasse : film-film-predators-2010-biomask-tracker-silhouette-de-masque. Association au personnage, sans certification géométrique. Audit à réaliser : relation avec les créatures de chasse, équipement et comportement ; ne pas assimiler les créatures à une variante du chasseur. Pistes non vérifiées dans cette passe.",
       "visual_fidelity_verified": false
     },
     {
@@ -2530,7 +2530,7 @@
       "summary": "Organisation associée aux synthétiques et à leur réparation.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Un lien de marque ne fusionne pas automatiquement toutes les chronologies Alien et AVP.",
+      "notes": "Un lien de marque ne fusionne pas automatiquement toutes les chronologies Alien et AVP. Pistes : unités synthétiques, Super Power Loader, installation de terrain et barrière sonique de prévisualisation ; conserver cette dernière hors montage final jusqu'à confirmation. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -8290,7 +8290,7 @@
       "visual_notes": [
         "Contrôler les accessoires BD et les ajouts propres à la figurine séparément."
       ],
-      "notes": " Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.",
+      "notes": " Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-dachande (adaptation romanesque). Conserver les deux identifiants ; ne pas fusionner les événements.",
       "visual_fidelity_verified": false
     },
     {
@@ -8396,7 +8396,7 @@
       "summary": "Noms romanesques associés au chasseur surnommé Broken Tusk.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.",
+      "notes": "Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-broken-tusk (comic original). Conserver les deux identifiants ; ne pas fusionner les événements.",
       "visual_fidelity_verified": false
     },
     {
@@ -21820,7 +21820,7 @@
       "visual_notes": [
         "Référence filmique individuelle à collecter."
       ],
-      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "notes": "Source générale; vérifier identité et recoupements interœuvres. Audit à réaliser : armure récupérée, camouflage, équipement de survie, refuge et distinction des accessoires de ses adaptations imprimées. Pistes non vérifiées dans cette passe.",
       "visual_fidelity_verified": false
     },
     {
@@ -21864,7 +21864,7 @@
       "visual_notes": [
         "Référence filmique individuelle à collecter."
       ],
-      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "notes": "Source générale; vérifier identité et recoupements interœuvres. Audit à réaliser : silhouette, anatomie, locomotion et distinction entre créature du film et concepts de production. Pistes non vérifiées dans cette passe.",
       "visual_fidelity_verified": false
     },
     {
@@ -22524,7 +22524,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. Appellation candidate du scénario : END sphere ; correspondance fonctionnelle à vérifier. Voir data/research/prey-2022-production-script-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -22568,7 +22568,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. Piste du scénario : alliage liquide de fermeture des plaies ; Cut Clamp à traiter séparément. Voir data/research/prey-2022-production-script-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -22839,7 +22839,11 @@
       "id": "yautja-film-badlands25-dek-father",
       "name": "Dek father — Badlands",
       "kind": "character",
-      "aliases": [],
+      "aliases": [
+        "Njohrr",
+        "Njhorr",
+        "Father Predator"
+      ],
       "continuity": "Predator: Badlands",
       "origin": "licensed",
       "work_ids": [
@@ -22854,7 +22858,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; rapprochement avec les parents existants à vérifier.",
+      "notes": "Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.",
       "visual_fidelity_verified": false
     },
     {
@@ -23119,6 +23123,318 @@
         "Capture originale et contexte à rechercher."
       ],
       "notes": "Source générale; rapprochement avec les parents existants à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-bone-bison",
+      "name": "Bone Bison",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-1"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/bone-bison/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-spray-snake",
+      "name": "Spray Snake",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-squirt",
+      "name": "Squirt",
+      "aliases": [],
+      "kind": "character",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. Individu candidat de l'espèce Spray Snake.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-vulture",
+      "name": "Vulture",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-3"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-explosive-worm",
+      "name": "Explosive Worm",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-4"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/worms/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-razor-grass",
+      "name": "Razor Grass",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-3"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-puffer-plant",
+      "name": "Puffer Plant",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-3"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-vine-creature",
+      "name": "Vine Creature",
+      "aliases": [],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-5"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpcentral.com/badlands-creatures-genna-monsters-guide ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-luna-bug",
+      "name": "Luna Bug",
+      "aliases": [
+        "Pod Creature"
+      ],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-6"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/luna-bug/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-giant-worm",
+      "name": "Giant Worm",
+      "aliases": [
+        "Rock Biter"
+      ],
+      "kind": "species",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-5"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpcentral.com/badlands-creatures-genna-monsters-guide ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-genna-bone-bison-mask",
+      "name": "Bone Bison mask",
+      "aliases": [],
+      "kind": "equipment",
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-genna-secondary-3"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.",
+      "traits": [],
+      "visual_notes": [
+        "Référence visuelle à vérifier."
+      ],
+      "notes": "Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-super-power-loader",
+      "name": "Super Power Loader",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-badlands-trachtenberg-interview-2"
+      ],
+      "verification": "to_verify",
+      "summary": "Mécha Weyland-Yutani associé à Tessa, décrit dans le registre documentaire Badlands comme une évolution du Power Loader.",
+      "traits": [],
+      "visual_notes": [
+        "Distinguer le montage final des prévisualisations alternatives."
+      ],
+      "notes": "Piste documentaire: data/research/badlands-production-and-weyland-review.json. Source candidate https://www.avpgalaxy.net/website/interviews/dan-trachtenberg-2/ ; confirmation indépendante et source structurée requises. Ne pas importer les accessoires de la version étendue comme canoniques.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-four-armed-predator",
+      "name": "Four-Armed Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-predators-preserve"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Chasseur à quatre bras signalé dans le registre documentaire de Preserve the Game (2010).",
+      "traits": [],
+      "visual_notes": [
+        "Gabarit à quatre bras à documenter à partir des planches originales."
+      ],
+      "notes": "Registre data/research/predators-2010-comic-continuity-review.json. Source secondaire candidate https://www.avpcentral.com/four-armed-predator ; la source omnibus établit la bibliographie, pas l'anatomie. Ne pas fusionner avec Heavy Infantry Predator Kenner. Origine biologique non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-cut-clamp",
+      "name": "Cut Clamp — Prey",
+      "kind": "weapon",
+      "aliases": [
+        "Cut Clamp"
+      ],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Dispositif sectionneur candidat identifié dans le registre du scénario de Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Fonction, forme et présence au montage final à confirmer."
+      ],
+      "notes": "Source candidate : data/research/prey-2022-production-script-review.json ; ne pas classer comme outil médical sans preuve. Contrôle nominal uniquement.",
       "visual_fidelity_verified": false
     }
   ],
@@ -27719,6 +28035,69 @@
       "source_type": "secondary",
       "checked_at": "2026-12-17",
       "supports": "Four stages, protagonist, cloak and targeting."
+    },
+    {
+      "id": "src-badlands-genna-secondary-1",
+      "title": "Genna — Bone Bison",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/bone-bison/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-2",
+      "title": "Genna — Spray Snake, Squirt",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-3",
+      "title": "Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask",
+      "url": "https://www.avpgalaxy.net/predator/dek/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-4",
+      "title": "Genna — Explosive Worm",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/worms/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-5",
+      "title": "Genna — Vine Creature, Giant Worm / Rock Biter, Sand Spider",
+      "url": "https://www.avpcentral.com/badlands-creatures-genna-monsters-guide",
+      "publisher": "AVP Central",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-genna-secondary-6",
+      "title": "Genna — Luna Bug / Pod Creature",
+      "url": "https://www.avpgalaxy.net/predator-movies/predator-badlands/luna-bug/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior research register reports textual evidence; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-badlands-trachtenberg-interview-2",
+      "title": "Dan Trachtenberg interview — Badlands",
+      "url": "https://www.avpgalaxy.net/website/interviews/dan-trachtenberg-2/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Prior production review cites interview for Super Power Loader; URL and text not independently rechecked in this pass."
     }
   ],
   "coverage": [
