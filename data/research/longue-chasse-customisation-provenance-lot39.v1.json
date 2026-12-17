@@ -1,0 +1,796 @@
+{
+  "status": "review_only",
+  "source_blob": "b917a11c726f5954a11543020f998e74b4625b90",
+  "counts": {
+    "medium": {
+      "figurine": 207,
+      "jeu": 170,
+      "film": 31
+    },
+    "integration": {
+      "reuse-module": 67,
+      "reference-a-illustrer": 313,
+      "etude-materiau-local": 15,
+      "teinte-interpretee": 13
+    },
+    "visual_certified_1to1": {
+      "false": 408
+    },
+    "needs_new_art": {
+      "false": 95,
+      "true": 313
+    }
+  },
+  "conflict": [
+    {
+      "id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "differences": [
+        {
+          "field": "integration",
+          "values": [
+            "reuse-module",
+            "reference-a-illustrer"
+          ]
+        },
+        {
+          "field": "existing_illustration",
+          "values": [
+            "local-existing",
+            "not-illustrated"
+          ]
+        },
+        {
+          "field": "needs_new_art",
+          "values": [
+            "false",
+            "true"
+          ]
+        },
+        {
+          "field": "material_or_native_id",
+          "values": [
+            "mask-edition-archive-neca-armored-combat-lost-series-11-2013-archive-b",
+            ""
+          ]
+        },
+        {
+          "field": "notes",
+          "values": [
+            "Face illustrée et équipable ; fidélité 1:1 non certifiée. Les sources, les vues reconstituées et les réserves artistiques sont détaillées dans le tiroir Masque.",
+            "Le fabricant confirme un nouveau masque dans la tenue Armored Combat du Lost Predator. Il ne prouve pas une nouvelle anatomie de crâne. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-restocks-of-the-ultimate-jungle-hunter-predator-1",
+      "part_ids": [
+        "biomask-necajungle-jungle-hunter-1987",
+        "armure-piece-necajungle-jungle-hunter-plastron-classique",
+        "visage-necajungle-jungle-hunter-tete-decouverte",
+        "dos-necajungle-jungle-hunter-backpack-amovible",
+        "gauntlet-necajungle-jungle-hunter-gauntlet-ouvrant",
+        "plasmacaster-necajungle-jungle-hunter-canon-articule-blast",
+        "trophee-necajungle-jungle-hunter-crane-et-colonne"
+      ]
+    },
+    {
+      "url": "https://predator.illfonic.com/",
+      "part_ids": [
+        "biomask-phgbase-city-hunter-1990",
+        "biomask-phgbase-scar-avp-2004",
+        "biomask-phgbase-celtic-avp-2004",
+        "biomask-phgbase-chopper-avp-2004",
+        "biomask-phgbase-wolf-avpr-2007",
+        "biomask-phgbase-falconer",
+        "biomask-phgbase-mr-black-berserker",
+        "biomask-phgbase-enforcer-etude",
+        "predlocks-phgbase-wolf-meches-longues",
+        "armure-piece-phgbase-city-hunter-cuirasse-asymetrique",
+        "armure-piece-phgbase-youngblood-avp-armure-lourde",
+        "armure-piece-phgbase-super-predator-plaques-legeres",
+        "armure-piece-phgbase-pirate-cuirasse-maritime",
+        "armure-piece-phgbase-amazon-tenue-de-jungle",
+        "visage-phgbase-wolf-visage-blesse",
+        "dos-phgbase-wolf-harnais-de-chasse-xenomorphe",
+        "gauntlet-phgbase-wolf-gauntlet-de-chasse-xenomorphe",
+        "v182-illfonic-arme-viking-battle-axe",
+        "v182-illfonic-arme-valkyrie-norse-hammer",
+        "v182-illfonic-arme-samurai-katana",
+        "v182-illfonic-arme-secondaire-city-hunter-97-classic-combistick",
+        "v182-illfonic-gauntlet-city-hunter-97-wrist-launcher",
+        "v182-illfonic-arme-exiled-hook",
+        "v182-illfonic-arme-secondaire-cleopatra-skin-de-smart-disc"
+      ]
+    },
+    {
+      "url": "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/",
+      "part_ids": [
+        "biomask-phgsteam-feral-prey",
+        "biomask-phgsteam-fugitive-2018",
+        "predlocks-phgsteam-feral-predlocks-courtes",
+        "armure-piece-phgsteam-feral-cuir-os-et-peau",
+        "armure-piece-phgsteam-viking-bronze-et-fourrure",
+        "armure-piece-phgsteam-cleopatra-plaques-egyptiennes",
+        "armure-piece-phgsteam-exalted-silhouette-rituelle",
+        "armure-piece-phgsteam-bionic-corps-reconstruit",
+        "armure-piece-phgsteam-gladiator-cuirasse",
+        "armure-piece-phgsteam-witch-silhouette-rituelle",
+        "visage-phgsteam-feral-crane-sans-biomask",
+        "prosthetique-phgsteam-bionic-augmentation-et-reparation",
+        "gauntlet-phgsteam-feral-avant-bras-et-mecanisme-de-bouclier",
+        "plasmacaster-phgsteam-falconer-cannon-mount-et-articulations",
+        "arme-phgsteam-feral-equipement-special"
+      ]
+    },
+    {
+      "url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+      "part_ids": [
+        "biomask-necaother-boar-lost-tribe",
+        "biomask-necaother-shaman-lost-tribe",
+        "predlocks-necaother-elder-dreadlocks-vieillies",
+        "predlocks-necaother-shaman-arriere-sous-cape",
+        "armure-piece-necaother-shaman-cape-textile",
+        "armure-piece-necaother-boar-plastron-amovible-neca",
+        "armure-piece-necaother-warrior-lost-tribe-armure-neca",
+        "visage-necaother-boar-tete-decouverte",
+        "visage-necaother-shaman-tete-decouverte",
+        "dos-necaother-shaman-cape-et-collier-osseux",
+        "plasmacaster-necaother-boar-canon-depaule-amovible",
+        "trophee-necaother-boar-collier-de-trophees",
+        "trophee-necaother-shaman-crane-fendu",
+        "trophee-necaother-shaman-collier-dos",
+        "arme-necaother-warrior-fleau-et-hache-neca",
+        "arme-necaother-shaman-baton-rituel"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+      "part_ids": [
+        "biomask-necasnake-snake-lost-tribe",
+        "predlocks-necasnake-snake-dreadlocks-de-clan",
+        "visage-necasnake-snake-tete-decouverte",
+        "dos-necasnake-snake-dos-et-ratelier-de-trophees",
+        "trophee-necasnake-snake-crane-et-colonne",
+        "arme-necasnake-snake-faux-double-lame"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure",
+      "part_ids": [
+        "biomask-necadek-dek-entrainement",
+        "biomask-necadek-dek-bone-bison",
+        "predlocks-necadek-dek-tresses-et-meches",
+        "armure-piece-necadek-dek-armure-bone-bison",
+        "visage-necadek-dek-plaque-dexpression",
+        "dos-necadek-dek-harnais-bone-bison",
+        "arme-necadek-neca-dek-fouet-de-razor-grass",
+        "v182-dek-gauntlet-dek-gauntlet-a-bec-de-vautour",
+        "v182-dek-masque-accessoire-dek-masque-bone-bison-amovible",
+        "v182-dek-faceplates-dek-plaques-d-expression",
+        "v182-dek-arme-secondaire-dek-fouet-razor-grass-enroule",
+        "v182-dek-arme-dek-fouet-razor-grass-deploye",
+        "v182-dek-gadget-dek-squirt"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811",
+      "part_ids": [
+        "biomask-phg10-default-phg",
+        "biomask-phg10-eclipse",
+        "biomask-phg10-immortal",
+        "biomask-phg10-inferno",
+        "biomask-phg10-journeyman",
+        "biomask-phg10-nocturne",
+        "biomask-phg10-phalanx",
+        "biomask-phg10-plague",
+        "biomask-phg10-phoenix",
+        "biomask-phg10-prophet",
+        "peau-motif-phg10-mottle",
+        "peau-motif-phg10-raptor",
+        "peau-teinte-phg10-ivy-default",
+        "peau-teinte-phg10-hydra-raptor",
+        "masque-teinte-phg10-obsidian"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "part_ids": [
+        "biomask-phg14-wretch",
+        "biomask-phg14-haze",
+        "biomask-phg14-rival",
+        "armure-piece-phgvalkyrie-valkyrie-plaques-nordiques",
+        "arme-phgvalkyrie-valkyrie-norse-hammer"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-28/24642",
+      "part_ids": [
+        "biomask-phg28-salamander",
+        "biomask-phg28-mors",
+        "biomask-phg28-foxtrot"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-40/28174",
+      "part_ids": [
+        "biomask-phg40-tank",
+        "dreads-teinte-phg40-tank-surface-etude-v129"
+      ]
+    },
+    {
+      "url": "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/",
+      "part_ids": [
+        "biomask-avp2010-lord-avp-2010",
+        "biomask-avp2010-spartan-avp-2010",
+        "biomask-avp2010-stalker-demi-masque-avp-2010",
+        "biomask-avp2010-serpent-alien-avp-2010-precommande",
+        "biomask-avp2010-claw-avp-2010",
+        "armure-piece-avp2010-claw-protection-legere-avp-2010",
+        "armure-piece-avp2010-stalker-armure-minimaliste-avp-2010",
+        "armure-piece-avp2010-spartan-armure-dancien-avp-2010",
+        "armure-piece-avp2010-lord-plaque-honorifique-avp-2010"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1",
+      "part_ids": [
+        "biomask-necalaser-lasershot-kenner-neca",
+        "predlocks-necalaser-lasershot-cheveux-autour-de-loptique",
+        "armure-piece-necalaser-lasershot-cuirasse-kenner-neca",
+        "prosthetique-necalaser-lasershot-il-de-ciblage-led",
+        "dos-necalaser-lasershot-support-de-canon-dorsal",
+        "gauntlet-necalaser-lasershot-bouclier-de-poignet-detachable",
+        "plasmacaster-necalaser-lasershot-assault-cannon-et-cable-grappin",
+        "trophee-necalaser-lasershot-griffes-amovibles",
+        "arme-necalaser-lasershot-grappin-du-cannon"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure",
+      "part_ids": [
+        "biomask-necasamurai-samurai-phg-neca",
+        "predlocks-necasamurai-samurai-coiffure-derriere-le-casque",
+        "armure-piece-necasamurai-samurai-plaques-laquees",
+        "visage-necasamurai-samurai-tete-decouverte",
+        "dos-necasamurai-samurai-attaches-de-cuirasse-dorsale",
+        "gauntlet-necasamurai-samurai-protections-davant-bras",
+        "plasmacaster-necasamurai-samurai-plasmacaster-articule",
+        "trophee-necasamurai-samurai-sabre-honorifique",
+        "arme-necasamurai-samurai-katana"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/174246983-predators-introducing-the-lost-tribe-from-our-series-6-action-figures",
+      "part_ids": [
+        "biomask-necalost-warrior-lost-tribe",
+        "biomask-necalost-scout-lost-tribe"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649",
+      "part_ids": [
+        "biomask-phgfather-father-njohrr",
+        "armure-piece-phgfather-father-armure-dancien",
+        "visage-phgfather-father-visage-dancien",
+        "dos-phgfather-father-fixations-du-plastron-dancien",
+        "arme-phgfather-father-yautja-sword"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078",
+      "part_ids": [
+        "biomask-phganubis-anubis",
+        "armure-piece-phganubis-anubis-casque-et-plastron",
+        "visage-phganubis-anubis-crane-yeux-et-mandibules",
+        "arme-phganubis-anubis-eye-of-ra"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985",
+      "part_ids": [
+        "biomask-phgoni-oni",
+        "predlocks-phgoni-oni-dreads-de-furtivite",
+        "armure-piece-phgoni-oni-armure-furtive",
+        "gauntlet-phgoni-oni-systeme-de-furtivite",
+        "arme-phgoni-oni-chain-whip"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412",
+      "part_ids": [
+        "biomask-phgjotun-jotun",
+        "predlocks-phgjotun-jotun-dreadlocks-nordiques",
+        "armure-piece-phgjotun-jotun-cuirasse-lourde",
+        "visage-phgjotun-jotun-tete-et-mandibules",
+        "prosthetique-phgjotun-jotun-main-cybernetique-de-remplacement",
+        "gauntlet-phgjotun-jotun-shock-gauntlet",
+        "plasmacaster-phgjotun-jotun-kit-sans-plasma-avance",
+        "arme-phgjotun-jotun-shock-gauntlet"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316",
+      "part_ids": [
+        "predlocks-phg39-tank-meches-massives",
+        "predlocks-phg39-exiled-teinte-de-meches",
+        "dreads-teinte-phg39-exiled-predlocks-teintees",
+        "peau-motif-phg39-aurora",
+        "armure-piece-phg39-exiled-tenue-de-clan",
+        "armure-piece-phg39-emissary-plaques-dinspiration-militaire",
+        "plasmacaster-phg39-emissary-teinte-de-plasmacaster"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524",
+      "part_ids": [
+        "predlocks-phg32-mr-black-implantation-cranienne",
+        "predlocks-phg32-falconer-meches-de-chasse",
+        "peinture-phg32-cicatrices-de-biomask-phg"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+      "part_ids": [
+        "peau-motif-phg08-terror",
+        "peau-motif-phg08-slice",
+        "peau-motif-phg08-virus",
+        "peau-teinte-phg08-mottle-grape",
+        "peau-teinte-phg08-mottle-dread",
+        "peinture-phg08-rise"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+      "part_ids": [
+        "peau-motif-phg05-shatter",
+        "peau-teinte-phg05-mottle-ash",
+        "peau-teinte-phg05-raptor-putrid",
+        "peau-teinte-phg05-shatter-bleak",
+        "peau-teinte-phg05-shatter-tsunami",
+        "peinture-phg05-ire",
+        "peinture-phg05-fury",
+        "armure-teinte-phg05-paroxysm",
+        "armure-teinte-phg05-tyrant",
+        "armure-teinte-phg05-warlord"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "part_ids": [
+        "peau-motif-phg19-waves-gator",
+        "peau-teinte-phg19-waves-gator",
+        "armure-teinte-phg19-requiem",
+        "armure-teinte-phg19-nova",
+        "masque-teinte-phg19-requiem",
+        "masque-teinte-phg19-nova",
+        "masque-teinte-phg19-ogre",
+        "masque-teinte-phg19-instinct",
+        "masque-teinte-phg19-glypic",
+        "masque-teinte-phg19-tyrant",
+        "masque-teinte-phg19-warlord",
+        "masque-teinte-phg19-paroxysm",
+        "trophee-phg19-massacre-machete-phg",
+        "trophee-phg19-russian-pernach-phg",
+        "trophee-phg19-lorenas-amorcito-phg",
+        "official-v181-peinture-warpaint-phg-waves",
+        "official-v181-peinture-warpaint-phg-sun",
+        "official-v181-peinture-warpaint-phg-erode",
+        "official-v181-peinture-warpaint-phg-cortex",
+        "official-v181-peinture-warpaint-phg-retch",
+        "official-v181-peinture-warpaint-phg-attend",
+        "official-v181-biomask-mr-black-forme-exacte-de-masque-phg",
+        "official-v181-biomask-city-hunter-rebreather-phg",
+        "official-v181-biomask-saber-dutch-shoulder-pauldron-biomask-phg"
+      ]
+    },
+    {
+      "url": "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/",
+      "part_ids": [
+        "armure-teinte-phgplaystation-obsidian",
+        "armure-teinte-phgplaystation-platinum",
+        "armure-teinte-phgplaystation-gold",
+        "armure-teinte-phgplaystation-crimson",
+        "armure-teinte-phgplaystation-sage",
+        "masque-teinte-phgplaystation-platinum",
+        "masque-teinte-phgplaystation-gold"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/predator",
+      "part_ids": [
+        "film-predator-1987-visage-jungle-hunter-mandibules-et-arcades",
+        "film-predator-1987-dos-jungle-hunter-backpack-et-epaulieres",
+        "film-predator-1987-plasmacaster-jungle-hunter-ancrages-de-larme",
+        "film-predator-1987-armure-piece-jungle-hunter-filet-et-plaques"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/predators",
+      "part_ids": [
+        "film-predators-2010-biomask-tracker-silhouette-de-masque",
+        "film-predators-2010-dos-falconer-module-associe-au-faucon",
+        "film-predators-2010-armure-piece-berserker-plastron-et-epaules",
+        "film-predators-2010-visage-classic-captive-tete-decouverte"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator",
+      "part_ids": [
+        "film-avp-2004-armure-piece-celtic-plastron-depreuve",
+        "film-avp-2004-armure-piece-chopper-lame-et-protection-de-bras",
+        "film-avp-2004-peinture-scar-marque-de-sang-acide",
+        "film-avp-2004-visage-ancien-visage-sans-biomask"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem",
+      "part_ids": [
+        "film-avpr-2007-visage-wolf-visage-endommage",
+        "film-avpr-2007-biomask-wolf-usure-et-degats-du-casque",
+        "film-avpr-2007-dos-wolf-armure-dorsale-et-support",
+        "film-avpr-2007-gauntlet-wolf-outils-dextermination"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/the-predator",
+      "part_ids": [
+        "film-predator-2018-armure-piece-fugitive-plaques-darmure",
+        "film-predator-2018-visage-assassin-morphologie-augmentee",
+        "film-predator-2018-dos-assassin-carapace-dorsale"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/prey",
+      "part_ids": [
+        "film-prey-2022-biomask-feral-masque-en-materiaux-organiques",
+        "film-prey-2022-visage-feral-tete-et-mandibules",
+        "film-prey-2022-gauntlet-feral-bouclier-de-bras",
+        "film-prey-2022-armure-piece-feral-cuir-et-os"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/predator-killer-of-killers",
+      "part_ids": [
+        "film-kok-2025-biomask-chasseur-viking-masque",
+        "film-kok-2025-biomask-chasseur-feodal-masque",
+        "film-kok-2025-visage-warlord-morphologie-et-crete",
+        "film-kok-2025-armure-piece-gardes-darene-protections"
+      ]
+    },
+    {
+      "url": "https://www.20thcenturystudios.com/movies/predator-badlands/",
+      "part_ids": [
+        "film-badlands-2025-visage-dek-traits-et-plaques-faciales",
+        "film-badlands-2025-armure-piece-dek-armure-et-accessoires",
+        "film-badlands-2025-dos-dek-harnais-et-equipements-dorsaux",
+        "film-badlands-2025-biomask-kwei-casque-et-silhouette"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/exalted-predator-is-here/36265",
+      "part_ids": [
+        "official-v181-arme-exalted-dual-swords",
+        "official-v181-predlocks-exalted-implantation-des-dreadlocks"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/the-witch-predator-has-arrived/36352",
+      "part_ids": [
+        "official-v181-arme-witch-drone"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-kwei-predator-deks-brother-7-inch-scale-action-figure",
+      "part_ids": [
+        "v182-kwei-faceplates-kwei-plaques-d-expression-interchangeables",
+        "v182-kwei-masque-accessoire-kwei-plaque-de-biomask-amovible",
+        "v182-kwei-main-alternative-kwei-mains-alternatives",
+        "v182-kwei-arme-secondaire-kwei-epee-yautja-repliee",
+        "v182-kwei-arme-kwei-epee-yautja-deployee",
+        "v182-kwei-gadget-kwei-jouet-yautja",
+        "v182-kwei-bouclier-kwei-bouclier"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+      "part_ids": [
+        "v182-stone-mandibules-stone-heart-mandibules-interchangeables",
+        "v182-stone-tete-alternative-stone-heart-tete-illuminee-led",
+        "v182-stone-plastron-stone-heart-plastron-lumineux",
+        "v182-stone-armure-dos-stone-heart-module-dorsal-lumineux",
+        "v182-stone-lames-poignet-stone-heart-blades-deployees-a-enficher",
+        "v182-stone-main-alternative-stone-heart-mains-ouvertes-et-fermees",
+        "v182-stone-anatomie-stone-heart-geometrie-de-cyborg-borgia"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+      "part_ids": [
+        "v182-viper-bras-gauche-viper-gauntlet-lame-gauche",
+        "v182-viper-bras-droit-viper-gauntlet-lame-droit",
+        "v182-viper-masque-accessoire-viper-biomask-amovible",
+        "v182-viper-main-alternative-viper-deux-jeux-de-mains",
+        "v182-viper-anatomie-viper-silhouette-serpent-clan"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+      "part_ids": [
+        "v182-clan-epaule-gauche-clan-leader-tentacules-fixables-a-l-epaule-gauche",
+        "v182-clan-epaule-droite-clan-leader-tentacules-fixables-a-l-epaule-droite",
+        "v182-clan-bras-gauche-clan-leader-tentacules-au-poignet-gauche",
+        "v182-clan-bras-droit-clan-leader-tentacules-au-poignet-droit",
+        "v182-clan-masque-accessoire-clan-leader-casque-amovible",
+        "v182-clan-arme-clan-leader-baton-unique",
+        "v182-clan-anatomie-clan-leader-corpulence-geante-kenner"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-video-game-appearance-ultimate-scarface-predator",
+      "part_ids": [
+        "v182-scarface-tete-alternative-scarface-deux-sculptures-de-tete",
+        "v182-scarface-arme-scarface-spear-gun",
+        "v182-scarface-arme-secondaire-scarface-maul"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13",
+      "part_ids": [
+        "v182-kenner13-anatomie-renegade-silhouette-kenner",
+        "v182-kenner13-arme-renegade-armes-kenner-reinventees",
+        "v182-kenner13-anatomie-cracked-tusk-corps-kenner",
+        "v182-kenner13-arme-cracked-tusk-lance",
+        "v182-kenner13-arme-secondaire-cracked-tusk-disque-de-lancer",
+        "v182-kenner13-anatomie-scavage-corps-kenner",
+        "v182-kenner13-masque-accessoire-scavage-biomask-amovible"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "part_ids": [
+        "v182-kenner10-anatomie-lava-planet-corps-de-figurine-kenner",
+        "v182-kenner10-anatomie-hive-wars-corps-de-figurine-kenner",
+        "v182-kenner10-anatomie-nightstorm-corps-de-figurine-kenner",
+        "v185-nightstorm-kenner-masque-accessoire-nightstorm-biomask-series-10",
+        "v185-nightstorm-kenner-armure-piece-nightstorm-armure-kenner-series-10"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+      "part_ids": [
+        "v182-golden-tete-alternative-golden-angel-trois-tetes",
+        "v182-golden-main-alternative-golden-angel-mains-de-ceremonie",
+        "v182-golden-trophee-golden-angel-collier-de-trophees",
+        "v182-golden-arme-secondaire-golden-angel-smart-disc",
+        "v182-golden-plasmacaster-golden-angel-canon-d-epaule",
+        "v182-golden-dos-ornement-golden-angel-fourreau-dorsal",
+        "v182-golden-arme-golden-angel-epee",
+        "v182-golden-gadget-golden-angel-pistolet-a-silex",
+        "v182-badblood-masque-accessoire-bad-blood-nouvelle-tete-casquee",
+        "v182-badblood-tete-alternative-enforcer-nouvelle-tete-demasquee",
+        "v182-badblood-armure-piece-bad-blood-armure-ultimate-revisee",
+        "v182-badblood-armure-piece-enforcer-armure-ultimate-revisee"
+      ]
+    },
+    {
+      "url": "https://www.xzone.cz/download/AVP_360_PREORDER_UK_lr.pdf",
+      "part_ids": [
+        "v182-avp2010-biomask-serpent-predator-masque-exclusif-de-precommande-avp-2010"
+      ]
+    },
+    {
+      "url": "https://flyers.arcade-museum.com/videogames/show/5025",
+      "part_ids": [
+        "v182-arcade1994-anatomie-predator-warrior-silhouette-2d-arcade",
+        "v182-arcade1994-anatomie-predator-hunter-silhouette-2d-arcade"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1",
+      "part_ids": [
+        "v183-ahab-arme-ahab-engineer-gun-tenue-en-main",
+        "v183-ahab-dos-ornement-ahab-support-dorsal-pour-engineer-gun",
+        "v183-ahab-trophee-ahab-crane-d-engineer",
+        "v183-ahab-armure-piece-ahab-pagne-et-jupe-d-armure",
+        "v183-ahab-armure-piece-ahab-genouilleres-ultimate",
+        "v183-ahab-bras-droit-ahab-gauntlet-droit-ultimate",
+        "v183-ahab-lames-poignet-ahab-gauntlet-a-2-lames",
+        "v183-ahab-arme-secondaire-ahab-gauntlet-a-3-lames",
+        "v183-ahab-armure-dos-ahab-cape-textile",
+        "v183-ahab-main-alternative-ahab-mains-alternatives",
+        "v183-ahab-gadget-ahab-spear"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure",
+      "part_ids": [
+        "v183-city-tete-alternative-city-hunter-deux-tetes-interchangeables",
+        "v183-city-main-alternative-city-hunter-cinq-mains-alternatives",
+        "v183-city-trophee-city-hunter-crane-ensanglante-avec-colonne",
+        "v183-city-gauntlet-city-hunter-gauntlet-ouvrant",
+        "v183-city-gadget-city-hunter-lance-filet-amovible",
+        "v183-city-plasmacaster-city-hunter-effet-d-explosion-du-canon",
+        "v183-city-arme-secondaire-city-hunter-lance-repliee",
+        "v183-city-arme-city-hunter-lance-deployee",
+        "v183-city-dos-city-hunter-smart-disc-a-accrocher"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1",
+      "part_ids": [
+        "v183-fugitive-tete-alternative-fugitive-lab-escape-bouche-fermee-sans-masque",
+        "v183-fugitive-masque-accessoire-fugitive-lab-escape-masque-yeux-rouges-led",
+        "v183-fugitive-faceplates-fugitive-lab-escape-biomask-endommage",
+        "v183-fugitive-main-alternative-fugitive-lab-escape-cinq-mains",
+        "v183-fugitive-arme-secondaire-fugitive-lab-escape-shuriken",
+        "v183-fugitive-arme-fugitive-lab-escape-rifle"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure",
+      "part_ids": [
+        "v183-assassin-anatomie-assassin-carapace-blindee-exoskin",
+        "v183-assassin-tete-alternative-assassin-deux-tetes",
+        "v183-assassin-main-alternative-assassin-deux-jeux-de-mains",
+        "v183-assassin-lames-poignet-assassin-wristblade-amovible",
+        "v183-assassin-gauntlet-assassin-wrist-cannon-amovible",
+        "v183-assassin-plastron-assassin-cuirasse-biologique",
+        "v183-assassin-armure-dos-assassin-carapace-dorsale-blindee"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise",
+      "part_ids": [
+        "v183-emissary1-tete-alternative-emissary-1-tetes-masquee-et-demasquee",
+        "v183-emissary1-main-alternative-emissary-1-deux-paires-de-mains",
+        "v183-emissary1-arme-emissary-1-rifle",
+        "v183-emissary1-armure-piece-emissary-1-protections-de-terrain"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3",
+      "part_ids": [
+        "v183-emissary2-tete-alternative-emissary-2-tetes-masquee-et-demasquee",
+        "v183-emissary2-main-alternative-emissary-2-deux-paires-de-mains",
+        "v183-emissary2-arme-emissary-2-rifle",
+        "v183-emissary2-armure-piece-emissary-2-protections-de-terrain"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1",
+      "part_ids": [
+        "v183-sinestro-tete-alternative-sinestro-corps-predator-deux-tetes",
+        "v183-sinestro-dos-ornement-sinestro-corps-predator-backpack-detachable",
+        "v183-sinestro-main-alternative-sinestro-corps-predator-mains-alternatives",
+        "v183-sinestro-arme-sinestro-corps-predator-sword",
+        "v183-sinestro-arme-secondaire-sinestro-corps-predator-spear",
+        "v183-sinestro-gadget-sinestro-corps-predator-anneau-de-pouvoir",
+        "v183-sinestro-armure-piece-sinestro-corps-predator-armure-de-corps"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/three-new-predator-masks-available/16768",
+      "part_ids": [
+        "v184-masks-biomask-abyss-biomask-phg",
+        "v184-masks-biomask-cyclone-biomask-phg",
+        "v184-masks-biomask-vapor-biomask-phg"
+      ]
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+      "part_ids": [
+        "v184-trophies-trophee-prehistoric-mace-trophee-phg",
+        "v184-trophies-trophee-prehistoric-knife-trophee-phg",
+        "v184-trophies-trophee-alien-hunter-s-trophy-trophee-phg"
+      ]
+    },
+    {
+      "url": "https://predator.illfonic.com/news/patch-notes-3-00/",
+      "part_ids": [
+        "v184-feral-arme-feral-crossbolt-gun",
+        "v184-feral-projectile-feral-crossbolt-arrow",
+        "v184-feral-bouclier-feral-bouclier-replie",
+        "v184-feral-bouclier-feral-bouclier-deploye",
+        "v184-feral-bras-gauche-feral-support-du-bouclier-sur-bras-gauche",
+        "v184-feral-arme-secondaire-feral-feral-spear"
+      ]
+    },
+    {
+      "url": "https://www.oafe.net/yo/necapredkenst.php",
+      "part_ids": [
+        "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+        "v185-spiked-tail-kenner-masque-accessoire-spiked-tail-biomask-orne-de-pointes",
+        "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+        "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+        "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+        "v185-spiked-tail-kenner-armure-piece-spiked-tail-armure-de-jambe-a-pistons",
+        "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+      "part_ids": [
+        "v185-hornhead-life-and-death-tete-alternative-hornhead-tete-demasquee-de-figurine",
+        "v185-hornhead-life-and-death-masque-accessoire-hornhead-biomask-amovible",
+        "v185-hornhead-life-and-death-arme-hornhead-epee-de-champion",
+        "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+        "v185-broken-tusk-dachande-arme-broken-tusk-grande-lame-neca",
+        "v185-broken-tusk-dachande-arme-secondaire-broken-tusk-arme-a-feu-neca"
+      ]
+    },
+    {
+      "url": "https://www.avpgalaxy.net/2020/01/18/neca-officially-announces-the-ultimate-alpha-predator/",
+      "part_ids": [
+        "v185-alpha-neca-founder-masque-accessoire-alpha-biomask-a-silhouette-insectoide",
+        "v185-alpha-neca-founder-plastron-alpha-plastron-organique-amengi",
+        "v185-alpha-neca-founder-lames-poignet-alpha-lames-de-poignet-en-os",
+        "v185-alpha-neca-founder-arme-alpha-staff-de-chasse",
+        "v185-alpha-neca-founder-arme-secondaire-alpha-shuriken-osseux",
+        "v185-alpha-neca-founder-gadget-alpha-hook-osseux",
+        "v185-alpha-neca-founder-main-alternative-alpha-trois-paires-de-mains"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/prey-7-action-figure-ultimate-feral-predator",
+      "part_ids": [
+        "v185-feral-prey-screen-mandibules-feral-neca-mandibules-interchangeables",
+        "v185-feral-prey-screen-arme-feral-neca-spear-gun-distinct-du-plasmacaster",
+        "v185-feral-prey-screen-arme-secondaire-feral-neca-lance-repliee",
+        "v185-feral-prey-screen-masque-accessoire-feral-neca-masque-osseux-detachable",
+        "v185-feral-prey-screen-main-alternative-feral-neca-mains-de-pose"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/prey-ultimate-camo-reveal-feral-predator-scale-action-figure-2024-con-exclusive",
+      "part_ids": [
+        "v185-feral-prey-screen-dos-feral-camo-reveal-backpack-magnetique",
+        "v185-feral-prey-screen-trophee-feral-camo-reveal-tete-de-loup-et-colonne",
+        "v185-feral-prey-screen-peau-teinte-feral-camo-reveal-apparence-translucide",
+        "v185-feral-prey-screen-gadget-feral-camo-reveal-dispositif-medical",
+        "v185-feral-prey-screen-gauntlet-feral-camo-reveal-gauntlet-a-attaches"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute",
+      "part_ids": [
+        "v185-stalker-kenner-glow-peau-teinte-stalker-neca-matiere-phosphorescente",
+        "v185-stalker-kenner-glow-masque-accessoire-stalker-kenner-biomask-amovible",
+        "v185-ghost-kenner-series16-masque-accessoire-ghost-kenner-biomask-amovible",
+        "v185-ghost-kenner-series16-armure-piece-ghost-kenner-armure-sculptee-series-16"
+      ]
+    },
+    {
+      "url": "https://www.oafe.net/yo/necapredkenstalk.php",
+      "part_ids": [
+        "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "part_ids": [
+        "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+        "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+        "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+        "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+        "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+        "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+        "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser"
+      ]
+    },
+    {
+      "url": "https://www.sideshow.com/collectibles/predator-predator-2-plasmacaster-hollywood-collectibles-group-913348",
+      "part_ids": [
+        "city-plasma-caster-reference"
+      ]
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-7-scale-action-figure-ultimate-city-hunter",
+      "part_ids": [
+        "city-neca-short-mount-study-v261-reference"
+      ]
+    }
+  ]
+}
