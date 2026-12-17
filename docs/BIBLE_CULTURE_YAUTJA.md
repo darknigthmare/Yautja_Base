@@ -311,3 +311,81 @@ Le lot184 recense 51 perks candidats (26 Predator, 25 Fireteam) et 31 spécialis
 
 ## 65. Documentation visuelle et recoupement systématique
 Prioriser œuvres primaires, IllFonic, AVP Central, AVP Galaxy, Xenopedia/Fandom, galeries Yautja Clan, fabricants NECA, éditeurs Marvel et Dark Horse. Distinguer annonce officielle, article illustré, capture en jeu, fan art et suggestion de forum. Pour chaque entité viser plusieurs références indépendantes : URL de page, URL image si vérifiée, provenance, version, angle, détail, variante, date, droits et état de validation. Personnages : face, dos, profils, trois-quarts, sans masque, pièces séparées. Objets : vues orthogonales, détails, échelle, états ouverts/fermés. Cartes : plans et captures par zone. Capacités : icône et capture d'interface. Ne jamais inventer d'URL image ou déclarer une fidélité 1:1 sans comparaison. Les références manquantes restent explicitement manquantes.
+
+## 66. Audit de couverture visuelle — lot192
+{
+  "total": 1190,
+  "by_kind": {
+    "culture": {
+      "total": 25,
+      "notes": 0,
+      "verified": 0
+    },
+    "species": {
+      "total": 29,
+      "notes": 0,
+      "verified": 0
+    },
+    "character": {
+      "total": 380,
+      "notes": 11,
+      "verified": 0
+    },
+    "biology": {
+      "total": 19,
+      "notes": 0,
+      "verified": 0
+    },
+    "equipment": {
+      "total": 141,
+      "notes": 35,
+      "verified": 0
+    },
+    "weapon": {
+      "total": 121,
+      "notes": 0,
+      "verified": 0
+    },
+    "location": {
+      "total": 138,
+      "notes": 0,
+      "verified": 0
+    },
+    "animation": {
+      "total": 8,
+      "notes": 0,
+      "verified": 0
+    },
+    "faction": {
+      "total": 28,
+      "notes": 0,
+      "verified": 0
+    },
+    "effect": {
+      "total": 6,
+      "notes": 0,
+      "verified": 0
+    },
+    "vehicle": {
+      "total": 26,
+      "notes": 0,
+      "verified": 0
+    },
+    "gameplay": {
+      "total": 170,
+      "notes": 46,
+      "verified": 0
+    },
+    "cosmetic": {
+      "total": 99,
+      "notes": 4,
+      "verified": 0
+    }
+  },
+  "phg": {
+    "total": 377,
+    "with_visual_notes": 57,
+    "visual_fidelity_verified": 0
+  }
+}
+Les notes visuelles ne prouvent ni la présence d'une image ni sa fidélité. Priorité : personnages nommés, biomasks, équipements signatures, puis variantes et environnements. Pour les rites, relever les scènes et leur contexte avant toute généralisation culturelle. Les galeries précédemment indexées restent à inspecter image par image.
