@@ -1,0 +1,22 @@
+{
+  "status": "preflight_only",
+  "base": {
+    "entities": "57ba139459f0a3896d813dbb2b80a38c5ccd8776",
+    "sources": "5bb6759f5c1b45102d3b7e976b12a6f54e98cf2d",
+    "works": "69cc7464a765e2061c4e5cc25110906afd39518c"
+  },
+  "counts": {
+    "entities": 828,
+    "sources": 220,
+    "works": 183,
+    "candidates": 8
+  },
+  "checks": {
+    "entity_collisions": 0,
+    "source_collisions": 0,
+    "missing_work_refs": [],
+    "invalid_trait_status": 6
+  },
+  "decision": "Importer normalizes trait status; source evidence must be rechecked before promotion. Full validator and build not executed.",
+  "notes": "No central data changed."
+}
