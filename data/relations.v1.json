@@ -12719,6 +12719,85 @@
         "src-film-yard-badlands"
       ],
       "note": "Association narrative, technique ou de production; identité et compatibilité non certifiées."
+    },
+    {
+      "id": "rel-lot266-bleeder-spears-stalker",
+      "from_id": "yautja-game-extinction-bleeder-spears",
+      "to_id": "yautja-game-extinction-stalker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units",
+        "src-game-avp-extinction-creator"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
+    },
+    {
+      "id": "rel-lot266-nanovibronic-disc-master",
+      "from_id": "yautja-game-extinction-nanovibronic",
+      "to_id": "yautja-game-extinction-disc-master",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
+    },
+    {
+      "id": "rel-lot266-omni-caster-hunter",
+      "from_id": "yautja-game-extinction-omni-caster",
+      "to_id": "yautja-game-extinction-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units",
+        "src-game-avp-extinction-creator"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
+    },
+    {
+      "id": "rel-lot266-phoenix-armor-spear-master",
+      "from_id": "yautja-game-extinction-phoenix-armor",
+      "to_id": "yautja-game-extinction-spear-master",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
+    },
+    {
+      "id": "rel-lot266-plasma-glaive-spear-master",
+      "from_id": "yautja-game-extinction-plasma-glaive",
+      "to_id": "yautja-game-extinction-spear-master",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
+    },
+    {
+      "id": "rel-lot266-vydrach-phoenix-armor",
+      "from_id": "yautja-game-extinction-vydrach",
+      "to_id": "yautja-game-extinction-phoenix-armor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
+    },
+    {
+      "id": "rel-lot266-honor-economy-shrine",
+      "from_id": "yautja-game-extinction-honor-economy",
+      "to_id": "yautja-game-extinction-shrine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "note": "Association issue des descriptions existantes du RTS; statistiques et conditions à confirmer."
     }
   ]
 }
