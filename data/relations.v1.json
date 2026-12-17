@@ -805,6 +805,122 @@
         "src-print-eyes-demon"
       ],
       "note": "Association documentaire historique EI0407 ; ne prouve ni propriété permanente ni identité de modèle. Source primaire à contrôler."
+    },
+    {
+      "id": "relation-v6-lore-fl003",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-culture-jungle-final-duel",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Association historique FL003 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-fl006",
+      "from_id": "yautja-film-city-hunter",
+      "to_id": "yautja-culture-city-leona",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "note": "Association historique FL006 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-fl020",
+      "from_id": "yautja-film-falconer",
+      "to_id": "yautja-culture-falconer-duel",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-predators-wiki"
+      ],
+      "note": "Association historique FL020 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-gl010",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-culture-scarface-exile",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "note": "Association historique GL010 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-fl011",
+      "from_id": "yautja-film-scar",
+      "to_id": "yautja-culture-scar-marking",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-wiki"
+      ],
+      "note": "Association historique FL011 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-fl033",
+      "from_id": "yautja-film-kwei",
+      "to_id": "yautja-culture-kwei-protection",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-yard-project",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association historique FL033 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-gl008",
+      "from_id": "yautja-game-phg-class-father",
+      "to_id": "yautja-culture-father-code",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-father",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association historique GL008 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-cl005",
+      "from_id": "yautja-print-big-mama",
+      "to_id": "yautja-culture-big-mama-mentor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-deadliest",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association historique CL005 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-cl007",
+      "from_id": "yautja-print-ahab",
+      "to_id": "yautja-culture-ahab-galgo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-neca-ahab-origin",
+        "src-print-neca-ahab",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association historique CL007 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-v6-lore-cl011",
+      "from_id": "yautja-print-skinner",
+      "to_id": "yautja-culture-skinner-code",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-spider-man",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association historique CL011 ; ne constitue pas une règle universelle ni une preuve primaire."
     }
   ]
 }
