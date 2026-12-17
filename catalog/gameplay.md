@@ -1,4 +1,4 @@
-# gameplay — 103 références
+# gameplay — 119 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1802,4 +1802,276 @@ Groupe ou archétype candidat; identité et rôle à confirmer.
 **Notes** : Appellation descriptive, preuve individuelle non établie.
 
 **Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Infrared targeting — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-infrared-targeting`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Big Mode — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-big-mode`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Guerrillas — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-guerrillas`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Rolling rocks — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-rolling-rocks`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Hostage rescue — Predator 2 — Mega Drive / Genesis
+
+- **ID** : `yautja-game-retro-genesis-hostage-rescue`
+- **Œuvres** : Predator 2 — Mega Drive / Genesis
+- **Provenance** : licensed · predator2-megadrive
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Gang members — Predator 2 — Mega Drive / Genesis
+
+- **ID** : `yautja-game-retro-genesis-gang-members`
+- **Œuvres** : Predator 2 — Mega Drive / Genesis
+- **Provenance** : licensed · predator2-megadrive
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Hostage rescue — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-hostage-rescue`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Gang members — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-gang-members`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Pickup targeting — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-pickup-targeting`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Cloaked Predator — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-cloaked-predator`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Piège au tronc de Dutch — Predator 1987
+
+- **ID** : `yautja-film-p87-log-trap`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Vision thermique — Predator 1987
+
+- **ID** : `yautja-film-p87-thermal-vision`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Tree traversal — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-tree-traversal`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Trophy collection — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-trophy-collection`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Wound treatment — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-wound-treatment`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Unmasked duel — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-unmasked-duel`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
 

@@ -1,4 +1,4 @@
-# vehicle — 28 références
+# vehicle — 30 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -391,4 +391,38 @@ Candidat de localisation ou véhicule propre à cette adaptation.
 **Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
 
 **Sources de la fiche** : [Alien vs Predator — Atari Jaguar manual](https://atariage.com/manual_html_page.php?SoftwareID=2538)
+
+## Hélicoptère de transport — Predator 1987
+
+- **ID** : `yautja-film-p87-helicopter`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Guerrilla truck — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-guerrilla-truck`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
 
