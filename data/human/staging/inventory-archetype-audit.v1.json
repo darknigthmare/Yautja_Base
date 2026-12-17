@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "status": "staging",
+  "scope": "five archetype registers, two inventory registers, two outfit registers",
+  "counts": {
+    "archetypes": 501,
+    "unique_archetype_ids": 501,
+    "inventory_profiles": 100,
+    "outfits": 50,
+    "broken_outfit_archetype_refs": 0
+  },
+  "entries": [
+    {
+      "id": "human-draft-inventory-audit-001",
+      "inventory_profile_ref": "human-draft-inventory-profiles-001",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-habitant-urbain",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-002",
+      "inventory_profile_ref": "human-draft-inventory-profiles-002",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-habitant-urbain",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-003",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-habitant-urbain",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-004",
+      "inventory_profile_ref": "human-draft-inventory-profiles-004",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-touriste",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-005",
+      "inventory_profile_ref": "human-draft-inventory-profiles-005",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-touriste",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-006",
+      "inventory_profile_ref": "human-draft-inventory-profiles-006",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-pecheur",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-007",
+      "inventory_profile_ref": "human-draft-inventory-profiles-007",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-pecheur",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-008",
+      "inventory_profile_ref": "human-draft-inventory-profiles-008",
+      "archetype_ref": "human-draft-agriculteur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-009",
+      "inventory_profile_ref": "human-draft-inventory-profiles-009",
+      "archetype_ref": "human-draft-eleveur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-010",
+      "inventory_profile_ref": "human-draft-inventory-profiles-010",
+      "archetype_ref": null,
+      "candidate_archetype_ref": null,
+      "status": "unresolved"
+    },
+    {
+      "id": "human-draft-inventory-audit-011",
+      "inventory_profile_ref": "human-draft-inventory-profiles-011",
+      "archetype_ref": "human-draft-mecanicien",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-012",
+      "inventory_profile_ref": "human-draft-inventory-profiles-012",
+      "archetype_ref": "human-draft-electricien",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-013",
+      "inventory_profile_ref": "human-draft-inventory-profiles-013",
+      "archetype_ref": "human-draft-soudeur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-014",
+      "inventory_profile_ref": "human-draft-inventory-profiles-014",
+      "archetype_ref": "human-draft-charpentier",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-015",
+      "inventory_profile_ref": "human-draft-inventory-profiles-015",
+      "archetype_ref": "human-draft-mineur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-016",
+      "inventory_profile_ref": "human-draft-inventory-profiles-016",
+      "archetype_ref": "human-draft-docker",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-017",
+      "inventory_profile_ref": "human-draft-inventory-profiles-017",
+      "archetype_ref": "human-draft-marin",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-018",
+      "inventory_profile_ref": "human-draft-inventory-profiles-018",
+      "archetype_ref": "human-draft-pilote-civil",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-019",
+      "inventory_profile_ref": "human-draft-inventory-profiles-019",
+      "archetype_ref": "human-draft-medecin",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-020",
+      "inventory_profile_ref": "human-draft-inventory-profiles-020",
+      "archetype_ref": "human-draft-infirmier",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-021",
+      "inventory_profile_ref": "human-draft-inventory-profiles-021",
+      "archetype_ref": "human-draft-sage-femme",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-022",
+      "inventory_profile_ref": "human-draft-inventory-profiles-022",
+      "archetype_ref": "human-draft-ambulancier",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-023",
+      "inventory_profile_ref": "human-draft-inventory-profiles-023",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-biologiste",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-024",
+      "inventory_profile_ref": "human-draft-inventory-profiles-024",
+      "archetype_ref": "human-draft-archeologue",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-025",
+      "inventory_profile_ref": "human-draft-inventory-profiles-025",
+      "archetype_ref": "human-draft-geologue",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-026",
+      "inventory_profile_ref": "human-draft-inventory-profiles-026",
+      "archetype_ref": "human-draft-photographe",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-027",
+      "inventory_profile_ref": "human-draft-inventory-profiles-027",
+      "archetype_ref": "human-draft-journaliste",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-028",
+      "inventory_profile_ref": "human-draft-inventory-profiles-028",
+      "archetype_ref": "human-draft-cuisinier",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-029",
+      "inventory_profile_ref": "human-draft-inventory-profiles-029",
+      "archetype_ref": "human-draft-serveur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-030",
+      "inventory_profile_ref": "human-draft-inventory-profiles-030",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-receptionniste",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-031",
+      "inventory_profile_ref": "human-draft-inventory-profiles-031",
+      "archetype_ref": "human-draft-sauveteur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-032",
+      "inventory_profile_ref": "human-draft-inventory-profiles-032",
+      "archetype_ref": "human-draft-pompier",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-033",
+      "inventory_profile_ref": "human-draft-inventory-profiles-033",
+      "archetype_ref": "human-draft-facteur",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-034",
+      "inventory_profile_ref": "human-draft-inventory-profiles-034",
+      "archetype_ref": null,
+      "candidate_archetype_ref": null,
+      "status": "unresolved"
+    },
+    {
+      "id": "human-draft-inventory-audit-035",
+      "inventory_profile_ref": "human-draft-inventory-profiles-035",
+      "archetype_ref": null,
+      "candidate_archetype_ref": null,
+      "status": "unresolved"
+    },
+    {
+      "id": "human-draft-inventory-audit-036",
+      "inventory_profile_ref": "human-draft-inventory-profiles-036",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-policier",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-037",
+      "inventory_profile_ref": "human-draft-inventory-profiles-037",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-policier",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-038",
+      "inventory_profile_ref": "human-draft-inventory-profiles-038",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-fantassin",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-039",
+      "inventory_profile_ref": "human-draft-inventory-profiles-039",
+      "archetype_ref": null,
+      "candidate_archetype_ref": "human-draft-fantassin",
+      "status": "candidate_review"
+    },
+    {
+      "id": "human-draft-inventory-audit-040",
+      "inventory_profile_ref": "human-draft-inventory-profiles-040",
+      "archetype_ref": "human-draft-colon-spatial",
+      "candidate_archetype_ref": null,
+      "status": "exact_name_match"
+    },
+    {
+      "id": "human-draft-inventory-audit-041",
+      "inventory_profile_ref": "human-draft-inventory-profiles-041",
+      "archetype_ref": "human-draft-boulanger",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-042",
+      "inventory_profile_ref": "human-draft-inventory-profiles-042",
+      "archetype_ref": "human-draft-libraire",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-043",
+      "inventory_profile_ref": "human-draft-inventory-profiles-043",
+      "archetype_ref": "human-draft-coiffeur",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-044",
+      "inventory_profile_ref": "human-draft-inventory-profiles-044",
+      "archetype_ref": "human-draft-livreur",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-045",
+      "inventory_profile_ref": "human-draft-inventory-profiles-045",
+      "archetype_ref": "human-draft-comptable",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-046",
+      "inventory_profile_ref": "human-draft-inventory-profiles-046",
+      "archetype_ref": "human-draft-fleuriste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-047",
+      "inventory_profile_ref": "human-draft-inventory-profiles-047",
+      "archetype_ref": "human-draft-peintre-en-batiment",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-048",
+      "inventory_profile_ref": "human-draft-inventory-profiles-048",
+      "archetype_ref": "human-draft-plombier",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-049",
+      "inventory_profile_ref": "human-draft-inventory-profiles-049",
+      "archetype_ref": "human-draft-menuisier",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-050",
+      "inventory_profile_ref": "human-draft-inventory-profiles-050",
+      "archetype_ref": "human-draft-guide-touristique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-051",
+      "inventory_profile_ref": "human-draft-inventory-profiles-051",
+      "archetype_ref": "human-draft-aquaculteur",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-052",
+      "inventory_profile_ref": "human-draft-inventory-profiles-052",
+      "archetype_ref": "human-draft-ostreiculteur",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-053",
+      "inventory_profile_ref": "human-draft-inventory-profiles-053",
+      "archetype_ref": "human-draft-pisciculteur",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-054",
+      "inventory_profile_ref": "human-draft-inventory-profiles-054",
+      "archetype_ref": "human-draft-gardien-de-phare",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-055",
+      "inventory_profile_ref": "human-draft-inventory-profiles-055",
+      "archetype_ref": "human-draft-hydrographe",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-056",
+      "inventory_profile_ref": "human-draft-inventory-profiles-056",
+      "archetype_ref": "human-draft-skipper",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-057",
+      "inventory_profile_ref": "human-draft-inventory-profiles-057",
+      "archetype_ref": "human-draft-matelot",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-058",
+      "inventory_profile_ref": "human-draft-inventory-profiles-058",
+      "archetype_ref": "human-draft-greeur",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-059",
+      "inventory_profile_ref": "human-draft-inventory-profiles-059",
+      "archetype_ref": "human-draft-inspecteur-maritime",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-060",
+      "inventory_profile_ref": "human-draft-inventory-profiles-060",
+      "archetype_ref": "human-draft-capitaine-de-ferry",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-061",
+      "inventory_profile_ref": "human-draft-inventory-profiles-061",
+      "archetype_ref": "human-draft-dentiste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-062",
+      "inventory_profile_ref": "human-draft-inventory-profiles-062",
+      "archetype_ref": "human-draft-pharmacien",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-063",
+      "inventory_profile_ref": "human-draft-inventory-profiles-063",
+      "archetype_ref": "human-draft-ergotherapeute",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-064",
+      "inventory_profile_ref": "human-draft-inventory-profiles-064",
+      "archetype_ref": "human-draft-psychologue",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-065",
+      "inventory_profile_ref": "human-draft-inventory-profiles-065",
+      "archetype_ref": "human-draft-aide-soignant",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-066",
+      "inventory_profile_ref": "human-draft-inventory-profiles-066",
+      "archetype_ref": "human-draft-botaniste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-067",
+      "inventory_profile_ref": "human-draft-inventory-profiles-067",
+      "archetype_ref": "human-draft-zoologiste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-068",
+      "inventory_profile_ref": "human-draft-inventory-profiles-068",
+      "archetype_ref": "human-draft-physicien",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-069",
+      "inventory_profile_ref": "human-draft-inventory-profiles-069",
+      "archetype_ref": "human-draft-chimiste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-070",
+      "inventory_profile_ref": "human-draft-inventory-profiles-070",
+      "archetype_ref": "human-draft-climatologue",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-071",
+      "inventory_profile_ref": "human-draft-inventory-profiles-071",
+      "archetype_ref": "human-draft-scribe-antique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-072",
+      "inventory_profile_ref": "human-draft-inventory-profiles-072",
+      "archetype_ref": "human-draft-potier-antique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-073",
+      "inventory_profile_ref": "human-draft-inventory-profiles-073",
+      "archetype_ref": "human-draft-forgeron-medieval",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-074",
+      "inventory_profile_ref": "human-draft-inventory-profiles-074",
+      "archetype_ref": "human-draft-moine-copiste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-075",
+      "inventory_profile_ref": "human-draft-inventory-profiles-075",
+      "archetype_ref": "human-draft-pecheur-nordique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-076",
+      "inventory_profile_ref": "human-draft-inventory-profiles-076",
+      "archetype_ref": "human-draft-artisan-nordique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-077",
+      "inventory_profile_ref": "human-draft-inventory-profiles-077",
+      "archetype_ref": "human-draft-samourai",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-078",
+      "inventory_profile_ref": "human-draft-inventory-profiles-078",
+      "archetype_ref": "human-draft-marchand-japonais-historique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-079",
+      "inventory_profile_ref": "human-draft-inventory-profiles-079",
+      "archetype_ref": "human-draft-cartographe-maritime-historique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-080",
+      "inventory_profile_ref": "human-draft-inventory-profiles-080",
+      "archetype_ref": "human-draft-telegraphiste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-081",
+      "inventory_profile_ref": "human-draft-inventory-profiles-081",
+      "archetype_ref": "human-draft-technicien-orbital",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-082",
+      "inventory_profile_ref": "human-draft-inventory-profiles-082",
+      "archetype_ref": "human-draft-pilote-de-navette",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-083",
+      "inventory_profile_ref": "human-draft-inventory-profiles-083",
+      "archetype_ref": "human-draft-mineur-extraterrestre",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-084",
+      "inventory_profile_ref": "human-draft-inventory-profiles-084",
+      "archetype_ref": "human-draft-agriculteur-hydroponique",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-085",
+      "inventory_profile_ref": "human-draft-inventory-profiles-085",
+      "archetype_ref": "human-draft-medecin-colonial",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-086",
+      "inventory_profile_ref": "human-draft-inventory-profiles-086",
+      "archetype_ref": "human-draft-technicien-d-implants",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-087",
+      "inventory_profile_ref": "human-draft-inventory-profiles-087",
+      "archetype_ref": "human-draft-cartographe-planetaire",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-088",
+      "inventory_profile_ref": "human-draft-inventory-profiles-088",
+      "archetype_ref": "human-draft-astrobiologiste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-089",
+      "inventory_profile_ref": "human-draft-inventory-profiles-089",
+      "archetype_ref": "human-draft-gestionnaire-de-fret-spatial",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-090",
+      "inventory_profile_ref": "human-draft-inventory-profiles-090",
+      "archetype_ref": "human-draft-journaliste-colonial",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-091",
+      "inventory_profile_ref": "human-draft-inventory-profiles-091",
+      "archetype_ref": "human-draft-gendarme",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-092",
+      "inventory_profile_ref": "human-draft-inventory-profiles-092",
+      "archetype_ref": "human-draft-policier-maritime",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-093",
+      "inventory_profile_ref": "human-draft-inventory-profiles-093",
+      "archetype_ref": "human-draft-secouriste-militaire",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-094",
+      "inventory_profile_ref": "human-draft-inventory-profiles-094",
+      "archetype_ref": "human-draft-officier-de-liaison",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-095",
+      "inventory_profile_ref": "human-draft-inventory-profiles-095",
+      "archetype_ref": "human-draft-reserviste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-096",
+      "inventory_profile_ref": "human-draft-inventory-profiles-096",
+      "archetype_ref": "human-draft-speleologue",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-097",
+      "inventory_profile_ref": "human-draft-inventory-profiles-097",
+      "archetype_ref": "human-draft-alpiniste",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-098",
+      "inventory_profile_ref": "human-draft-inventory-profiles-098",
+      "archetype_ref": "human-draft-explorateur-polaire",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-099",
+      "inventory_profile_ref": "human-draft-inventory-profiles-099",
+      "archetype_ref": "human-draft-navigateur-solitaire",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    },
+    {
+      "id": "human-draft-inventory-audit-100",
+      "inventory_profile_ref": "human-draft-inventory-profiles-100",
+      "archetype_ref": "human-draft-pelerin-contemporain",
+      "candidate_archetype_ref": null,
+      "status": "verified"
+    }
+  ]
+}
