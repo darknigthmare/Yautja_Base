@@ -14645,6 +14645,101 @@
         "src-game-phg-about"
       ],
       "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot280-alien-dead-end",
+      "from_id": "yautja-film-alien-dead-end",
+      "to_id": "yautja-film-batman-dead-end",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-dead-end-wiki"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-hunters-dead-end",
+      "from_id": "yautja-film-hunters-dead-end",
+      "to_id": "yautja-film-batman-dead-end",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-dead-end-host",
+        "src-film-dead-end-wiki"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-dead-end-direction",
+      "from_id": "yautja-film-dead-end-direction",
+      "to_id": "yautja-film-batman-dead-end",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-dead-end-interview",
+        "src-film-dead-end-wiki"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-p2-mechanical-head",
+      "from_id": "yautja-film-p2-mechanical-head",
+      "to_id": "yautja-film-city-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-trophy-alien-skull",
+      "from_id": "yautja-film-trophy-alien-skull",
+      "to_id": "yautja-film-elder",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-yautja-language-badlands",
+      "from_id": "yautja-film-yautja-language-badlands",
+      "to_id": "yautja-film-dek",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-language",
+        "src-avpg-badlands-weta",
+        "src-film-badlands-disney",
+        "src-avpg-badlands-farzad"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-kok-air-battle",
+      "from_id": "yautja-film-kok-air-battle",
+      "to_id": "yautja-film-killer-pilot",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok",
+        "src-avpg-kok-farzad"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
+    },
+    {
+      "id": "rel-lot280-reference-archives",
+      "from_id": "yautja-film-reference-archives",
+      "to_id": "yautja-film-dek-digital-face",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-archives",
+        "src-film-yard-badlands"
+      ],
+      "note": "Contexte narratif ou de production commun; ne prouve pas la propriété d'un accessoire ni l'utilisation directe d'une archive."
     }
   ]
 }
