@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-collective-activity-001",
+      "name": "File de caisse",
+      "room_ref": "human-draft-professional-room-set-025",
+      "mode": "queue",
+      "participant_limit_candidate": 8,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-008",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-008"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": "fifo_with_contextual_priority_review",
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-002",
+      "name": "File administrative",
+      "room_ref": "human-draft-professional-room-set-022",
+      "mode": "queue",
+      "participant_limit_candidate": 6,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-022",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-022"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": "fifo_with_contextual_priority_review",
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-003",
+      "name": "Attente médicale",
+      "room_ref": "human-draft-professional-room-set-001",
+      "mode": "waiting",
+      "participant_limit_candidate": 8,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": null,
+      "partner_animation_candidate_refs": [],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-004",
+      "name": "Classe scolaire",
+      "room_ref": "human-draft-professional-room-set-007",
+      "mode": "group",
+      "participant_limit_candidate": 24,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-005",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-005"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-005",
+      "name": "Atelier pédagogique",
+      "room_ref": "human-draft-professional-room-set-006",
+      "mode": "group",
+      "participant_limit_candidate": 8,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-006",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-006"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-006",
+      "name": "Repas collectif",
+      "room_ref": "human-draft-professional-room-set-009",
+      "mode": "group",
+      "participant_limit_candidate": 12,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-011",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-011"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-007",
+      "name": "Équipe de cuisine",
+      "room_ref": "human-draft-professional-room-set-010",
+      "mode": "team",
+      "participant_limit_candidate": 4,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-014",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-014"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-008",
+      "name": "Accueil hôtelier collectif",
+      "room_ref": "human-draft-professional-room-set-026",
+      "mode": "queue",
+      "participant_limit_candidate": 6,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-012",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-012"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": "fifo_with_contextual_priority_review",
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-009",
+      "name": "Équipe mécanique",
+      "room_ref": "human-draft-professional-room-set-013",
+      "mode": "team",
+      "participant_limit_candidate": 4,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-015",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-015"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-010",
+      "name": "Équipe de production",
+      "room_ref": "human-draft-professional-room-set-027",
+      "mode": "team",
+      "participant_limit_candidate": 8,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-017",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-017"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-011",
+      "name": "Équipe de pêche",
+      "room_ref": "human-draft-professional-room-set-017",
+      "mode": "team",
+      "participant_limit_candidate": 6,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-018",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-018"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-012",
+      "name": "Équipe portuaire",
+      "room_ref": "human-draft-professional-room-set-028",
+      "mode": "team",
+      "participant_limit_candidate": 8,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-019",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-019"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-013",
+      "name": "Équipe scientifique",
+      "room_ref": "human-draft-professional-room-set-020",
+      "mode": "team",
+      "participant_limit_candidate": 4,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-021",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-021"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-014",
+      "name": "Réunion communautaire",
+      "room_ref": "human-draft-professional-room-set-023",
+      "mode": "group",
+      "participant_limit_candidate": 16,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": null,
+      "partner_animation_candidate_refs": [],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-015",
+      "name": "Relève de sécurité",
+      "room_ref": "human-draft-professional-room-set-019",
+      "mode": "team",
+      "participant_limit_candidate": 4,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": null,
+      "partner_animation_candidate_refs": [],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": null,
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-activity-016",
+      "name": "Accueil de visiteurs",
+      "room_ref": "human-draft-professional-room-set-029",
+      "mode": "queue",
+      "participant_limit_candidate": 6,
+      "capacity_verified": false,
+      "paired_task_candidate_ref": "human-draft-professional-paired-task-024",
+      "partner_animation_candidate_refs": [
+        "human-draft-professional-partner-animation-024"
+      ],
+      "reservation_policy": "atomic_group_candidate",
+      "queue_policy": "fifo_with_contextual_priority_review",
+      "interrupt_policy": "release_departing_participant_and_reassess_group",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Illustrative game population limits, not verified room capacities. Pair animations are candidate subactivities, not complete group choreography."
+}
