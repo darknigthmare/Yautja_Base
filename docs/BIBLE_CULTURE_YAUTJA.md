@@ -267,3 +267,6 @@ Distinguer propriété, droit d'usage, prêt, don, héritage, achat et récompen
 
 ## 51. Inventaire médical cinématographique
 Les fiches yautja-film-medical-kit-1987 et yautja-film-medical-kit-1990 constituent des références provisoires. Relever séparément contenant, instruments, substances, gestes observés et résultat apparent, avec scène et source. Ne pas déduire une composition chimique, une physiologie universelle ou une fidélité visuelle de la seule notice bibliographique. Les modèles des jeux restent distincts tant que leur équivalence n'est pas établie.
+
+## 52. Anatomie individuelle et modifications corporelles
+Les fiches yautja-biology-city-hunter-forearm-loss, yautja-biology-wolf-facial-injury et yautja-biology-bionic-augmentation sont des pistes individuelles. Distinguer lésion, cicatrice, absence de membre, implant, prothèse amovible, armure et modification génétique. Pour les jeux, chaque modification possède un identifiant, un côté anatomique, un gabarit compatible, des points d'attache et des variantes par vue. Une lésion ne prouve pas une augmentation ; une classe commerciale ne prouve pas une espèce. Les sources primaires et la fidélité visuelle restent à contrôler.
