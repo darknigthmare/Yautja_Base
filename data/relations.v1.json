@@ -14067,6 +14067,39 @@
         "src-project-apex-catalog-index-20261216"
       ],
       "note": "Appartenance documentaire au catalogue original; comportement et disponibilité à vérifier."
+    },
+    {
+      "id": "rel-lot276-yautja-project-longue-chasse-enforcer-command",
+      "from_id": "yautja-project-longue-chasse-enforcer-command",
+      "to_id": "yautja-project-longue-chasse-matriarch-council",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-project-long-chasse-bible-md"
+      ],
+      "note": "Mandat confié par le conseil selon la bible originale."
+    },
+    {
+      "id": "rel-lot276-yautja-project-hive-kher",
+      "from_id": "yautja-project-hive-kher",
+      "to_id": "yautja-project-hive-clan-basalt-blades",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "note": "Affiliation déclarée dans la fiche originale."
+    },
+    {
+      "id": "rel-lot276-yautja-project-hive-vorrek",
+      "from_id": "yautja-project-hive-vorrek",
+      "to_id": "yautja-project-hive-clan-hollow-rocks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "note": "Affiliation déclarée dans la fiche originale."
     }
   ]
 }
