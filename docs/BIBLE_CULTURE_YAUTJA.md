@@ -246,3 +246,9 @@ Distinguer traitement des dépouilles, récupération de matériel, destruction 
 
 ## 44. Captivité, dette et parenté — conception originale
 La captivité est un état physique indépendant du rang et de l'honneur. Distinguer capture, reddition, libération, sauvetage et retour volontaire. Une capture ne déclenche pas automatiquement un bannissement. La parenté biologique, l'adoption, le mentorat et l'affiliation clanique sont des relations distinctes ; les obligations familiales peuvent entrer en conflit avec un ordre clanique. Tests proposés : sauvetage d'un rival, retour d'un captif, héritage contesté, apprenti adopté par un autre clan. Ces mécanismes ne sont pas présentés comme des coutumes attestées.
+
+## 45. Cycle de vie et transmission — conception originale
+Distinguer âge biologique, expérience, qualification de chasse et autorité sociale. Aucun âge numérique universel n'est établi ici. Les étapes jouables proposées sont enfance protégée, formation, apprentissage supervisé, autonomie, mentorat et retrait progressif. Les transitions dépendent de compétences et de décisions sociales, non d'un âge arbitraire. Kwei et Dek (FL033) constituent une piste documentaire sur la parenté, non une preuve du système entier.
+
+## 46. Apprentissage et artisanat — conception originale
+Un mentor peut enseigner observation, entretien du matériel, orientation, communication et arbitrage culturel. Le registre d'apprentissage conserve compétence, enseignant, exercice, résultat et reconnaissance locale. Distinguer artisan, propriétaire, utilisateur et réparateur d'un équipement. Une pièce héritée conserve son historique sans dupliquer son modèle maître. Tests proposés : changement de mentor, échec sans exclusion automatique, réparation par un tiers, héritage contesté, reconnaissance de compétence entre clans. Big Mama (CL005) reste une piste documentaire de mentorat interespèces à vérifier.
