@@ -412,3 +412,9 @@ Le dossier Scarface constitue un exemple narratif de sanction et de retour à la
 Prévoir une réputation distincte de l'alignement, des sanctions graduées, une procédure de réintégration propre au clan, des missions de réparation et un traitement spécifique des chasseurs sous contrainte. Ne pas attribuer automatiquement une culpabilité à un personnage modifié contre son gré. Les règles et seuils sont des choix de gameplay à valider.
 
 Sources existantes : `src-game-concrete-index`, `src-game-concrete-neca`, `src-game-concrete-xenopedia`. Aucun nouveau contrôle primaire dans ce lot.
+
+## 70. Concrete Jungle : défis rituels et progression ludique
+
+Le relevé du guide `src-game-concrete-walkthrough2` signale huit défis rituels et des récompenses de progression. Leur intitulé, leurs conditions et leur contenu doivent être vérifiés individuellement. Un défi bonus appelé rituel ne démontre pas à lui seul une cérémonie sociale canonique. Séparer le déblocage par objectif facultatif, la récompense mécanique et le rite narratif attesté. Les divergences signalées dans les récompenses des missions 15 et 17 restent ouvertes.
+
+Applications originales : défis de maîtrise, épreuves de clan, récompenses cosmétiques et progression statistique peuvent partager une interface mais doivent conserver des identifiants et des règles distinctes. Ne pas imposer les huit défis comme tradition universelle Yautja. Aucun nouveau contrôle externe dans ce lot.
