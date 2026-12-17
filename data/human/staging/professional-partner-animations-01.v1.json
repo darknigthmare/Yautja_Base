@@ -1,0 +1,655 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-partner-animation-001",
+      "name": "Patient participant à une consultation",
+      "paired_task_ref": "human-draft-professional-paired-task-001",
+      "participant_slot": "patient",
+      "object_ref": "human-draft-professional-object-medical-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-002",
+      "name": "Assistant accompagnant un chariot médical",
+      "paired_task_ref": "human-draft-professional-paired-task-002",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-medical-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-003",
+      "name": "Assistant préparant une salle de soins",
+      "paired_task_ref": "human-draft-professional-paired-task-003",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-medical-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-004",
+      "name": "Patient accueilli en consultation",
+      "paired_task_ref": "human-draft-professional-paired-task-004",
+      "participant_slot": "visitor",
+      "object_ref": "human-draft-professional-object-medical-008",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-005",
+      "name": "Élève suivant un cours au tableau",
+      "paired_task_ref": "human-draft-professional-paired-task-005",
+      "participant_slot": "learner",
+      "object_ref": "human-draft-professional-object-education-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-006",
+      "name": "Élève présentant son cahier",
+      "paired_task_ref": "human-draft-professional-paired-task-006",
+      "participant_slot": "learner",
+      "object_ref": "human-draft-professional-object-education-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-007",
+      "name": "Assistant rangeant du matériel pédagogique",
+      "paired_task_ref": "human-draft-professional-paired-task-007",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-education-007",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-008",
+      "name": "Client présentant ses achats",
+      "paired_task_ref": "human-draft-professional-paired-task-008",
+      "participant_slot": "customer",
+      "object_ref": "human-draft-professional-object-retail-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-009",
+      "name": "Client effectuant un paiement",
+      "paired_task_ref": "human-draft-professional-paired-task-009",
+      "participant_slot": "customer",
+      "object_ref": "human-draft-professional-object-retail-002",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-010",
+      "name": "Collègue participant au réapprovisionnement",
+      "paired_task_ref": "human-draft-professional-paired-task-010",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-retail-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-011",
+      "name": "Client recevant une commande au comptoir",
+      "paired_task_ref": "human-draft-professional-paired-task-011",
+      "participant_slot": "customer",
+      "object_ref": "human-draft-professional-object-retail-005",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-012",
+      "name": "Visiteur se présentant à la réception",
+      "paired_task_ref": "human-draft-professional-paired-task-012",
+      "participant_slot": "visitor",
+      "object_ref": "human-draft-professional-object-hospitality-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-013",
+      "name": "Assistant accompagnant un chariot de service",
+      "paired_task_ref": "human-draft-professional-paired-task-013",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-hospitality-008",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-014",
+      "name": "Collègue préparant un poste de cuisine",
+      "paired_task_ref": "human-draft-professional-paired-task-014",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-hospitality-005",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-015",
+      "name": "Collègue observant une pièce mécanique",
+      "paired_task_ref": "human-draft-professional-paired-task-015",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-industrial-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-016",
+      "name": "Assistant réceptionnant un outil",
+      "paired_task_ref": "human-draft-professional-paired-task-016",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-industrial-003",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-017",
+      "name": "Collègue coordonnant une manutention",
+      "paired_task_ref": "human-draft-professional-paired-task-017",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-industrial-007",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-018",
+      "name": "Collègue participant au tri du poisson",
+      "paired_task_ref": "human-draft-professional-paired-task-018",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-maritime-006",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-019",
+      "name": "Collègue réceptionnant une caisse maritime",
+      "paired_task_ref": "human-draft-professional-paired-task-019",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-maritime-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-020",
+      "name": "Observateur accompagnant une analyse microscopique",
+      "paired_task_ref": "human-draft-professional-paired-task-020",
+      "participant_slot": "observer",
+      "object_ref": "human-draft-professional-object-science-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-021",
+      "name": "Assistant réceptionnant un échantillon",
+      "paired_task_ref": "human-draft-professional-paired-task-021",
+      "participant_slot": "assistant",
+      "object_ref": "human-draft-professional-object-science-006",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-022",
+      "name": "Visiteur présentant un dossier au guichet",
+      "paired_task_ref": "human-draft-professional-paired-task-022",
+      "participant_slot": "visitor",
+      "object_ref": "human-draft-professional-object-administration-001",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-023",
+      "name": "Visiteur recevant un dossier administratif",
+      "paired_task_ref": "human-draft-professional-paired-task-023",
+      "participant_slot": "visitor",
+      "object_ref": "human-draft-professional-object-administration-005",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    },
+    {
+      "id": "human-draft-professional-partner-animation-024",
+      "name": "Visiteur accueilli au poste de contrôle",
+      "paired_task_ref": "human-draft-professional-paired-task-024",
+      "participant_slot": "visitor",
+      "object_ref": "human-draft-professional-object-security-004",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "duration_ms": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "noncombat": true,
+      "requires_rig_review": true
+    }
+  ],
+  "policy": "Reverse links to partner slots; original task records preserved. Timing, consent/context, age-appropriate rigs and runtime synchronization pending."
+}
