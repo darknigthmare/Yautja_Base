@@ -3194,6 +3194,73 @@
         "src-game-phg-feral310"
       ],
       "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg-equipment-class-feral-crossbolt-gun",
+      "from_id": "yautja-game-phg-class-feral",
+      "to_id": "yautja-game-phg-crossbolt-gun",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
+    },
+    {
+      "id": "relation-phg-equipment-class-feral-feral-shield",
+      "from_id": "yautja-game-phg-class-feral",
+      "to_id": "yautja-game-phg-feral-shield",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
+    },
+    {
+      "id": "relation-phg-equipment-class-feral-feral-spear",
+      "from_id": "yautja-game-phg-class-feral",
+      "to_id": "yautja-game-phg-feral-spear",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
+    },
+    {
+      "id": "relation-phg-equipment-class-alpha-alpha-sickle",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-alpha-sickle",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
+    },
+    {
+      "id": "relation-phg-equipment-class-city-hunter-97-wrist-launcher",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-wrist-launcher",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
+    },
+    {
+      "id": "relation-phg-equipment-class-anubis-eye-of-ra",
+      "from_id": "yautja-game-phg-class-anubis",
+      "to_id": "yautja-game-phg-eye-of-ra",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-anubis"
+      ],
+      "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
     }
   ]
 }
