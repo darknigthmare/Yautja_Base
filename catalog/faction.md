@@ -1,4 +1,4 @@
-# faction — 25 références
+# faction — 26 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -311,4 +311,21 @@ Groupe ou archétype candidat; identité et rôle à confirmer.
 **Notes** : Appellation descriptive, preuve individuelle non établie.
 
 **Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## French trappers — Prey 2022
+
+- **ID** : `yautja-film-prey22-french-trappers`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 

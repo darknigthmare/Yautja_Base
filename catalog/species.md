@@ -1,4 +1,4 @@
-# species — 44 références
+# species — 56 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -694,4 +694,208 @@ Candidat de bestiaire ou apparence xénomorphe propre au jeu.
 **Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
 
 **Sources de la fiche** : [Aliens Versus Predator 2: Primal Hunt (2002)](https://www.mobygames.com/game/8449/aliens-versus-predator-2-primal-hunt/)
+
+## Scorpions — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-scorpions`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Scorpion — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-scorpion`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Snake — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-snake`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Alien Queen — AVP 2004
+
+- **ID** : `yautja-film-avp04-alien-queen`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Facehugger — AVP 2004
+
+- **ID** : `yautja-film-avp04-facehugger`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Xenomorph egg — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-xenomorph-egg`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Chestburster — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-chestburster`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Predator hounds — Predators 2010
+
+- **ID** : `yautja-film-predators10-predator-hounds`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## River Ghost — Predators 2010
+
+- **ID** : `yautja-film-predators10-river-ghost`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Bear — Prey 2022
+
+- **ID** : `yautja-film-prey22-bear`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Wolf — Prey 2022
+
+- **ID** : `yautja-film-prey22-wolf`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Snake — Prey 2022
+
+- **ID** : `yautja-film-prey22-snake`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 

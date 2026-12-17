@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "f7068fc5443c8b4c12d16ede4d9b27ee6e5d5462fc5ff2a1c5b837b57f4339bc",
+  "dataset_sha256": "2abea302173cecc61b27a8a933c6f6a42f09cea142c27b6d7e1a0406c0eae193",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -18485,6 +18485,4113 @@
       ],
       "notes": "Appellation descriptive, preuve individuelle non établie.",
       "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-dutch",
+      "name": "Dutch — Predator — ordinateurs 8/16 bits",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-predator",
+      "name": "Predator — Predator — ordinateurs 8/16 bits",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-rifle",
+      "name": "Rifle — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-grenades",
+      "name": "Grenades — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-blain-minigun",
+      "name": "Blain minigun — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-poncho-grenade-launcher",
+      "name": "Poncho grenade launcher — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-infrared-targeting",
+      "name": "Infrared targeting — Predator — ordinateurs 8/16 bits",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-dutch",
+      "name": "Dutch — Predator — NES",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-predator",
+      "name": "Predator — Predator — NES",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-machinegun",
+      "name": "Machinegun — Predator — NES",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-laser-rifle",
+      "name": "Laser Rifle — Predator — NES",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-grenades",
+      "name": "Grenades — Predator — NES",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-big-mode",
+      "name": "Big Mode — Predator — NES",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-ethereal-zone",
+      "name": "Ethereal Zone — Predator — NES",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-skull-shield",
+      "name": "Skull shield — Predator — NES",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-guerrillas",
+      "name": "Guerrillas — Predator — NES",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-scorpions",
+      "name": "Scorpions — Predator — NES",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-rolling-rocks",
+      "name": "Rolling rocks — Predator — NES",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 — Mega Drive / Genesis",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-predator",
+      "name": "Predator — Predator 2 — Mega Drive / Genesis",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-hostage-rescue",
+      "name": "Hostage rescue — Predator 2 — Mega Drive / Genesis",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-gang-members",
+      "name": "Gang members — Predator 2 — Mega Drive / Genesis",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 — Master System / Game Gear",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-predator",
+      "name": "Predator — Predator 2 — Master System / Game Gear",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-hostage-rescue",
+      "name": "Hostage rescue — Predator 2 — Master System / Game Gear",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-gang-members",
+      "name": "Gang members — Predator 2 — Master System / Game Gear",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-pistol",
+      "name": "Pistol — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-grenades",
+      "name": "Grenades — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-shotgun",
+      "name": "Shotgun — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-machine-gun",
+      "name": "Machine gun — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-rifle",
+      "name": "Rifle — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-body-armor",
+      "name": "Body armor — Predator 2 — Master System / Game Gear",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-medkit",
+      "name": "Medkit — Predator 2 — Master System / Game Gear",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-m-203-launcher",
+      "name": "M-203 launcher — Predator 2 computers",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-assault-shotgun-mk1",
+      "name": "Assault Shotgun MK1 — Predator 2 computers",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-shotgun-mk2",
+      "name": "Shotgun MK2 — Predator 2 computers",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-rifle-mk3",
+      "name": "Rifle MK3 — Predator 2 computers",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-44-magnum-automatic",
+      "name": ".44 Magnum Automatic — Predator 2 computers",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-body-armour",
+      "name": "Body armour — Predator 2 computers",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-ammo-clips",
+      "name": "Ammo clips — Predator 2 computers",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-pickup-targeting",
+      "name": "Pickup targeting — Predator 2 computers",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Amiga manual; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 computers",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-predator",
+      "name": "Predator — Predator 2 computers",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-colombian-street-fight",
+      "name": "Colombian street fight — Predator 2 computers",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-vega-penthouse",
+      "name": "Vega penthouse — Predator 2 computers",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-subway",
+      "name": "Subway — Predator 2 computers",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-predator-ship",
+      "name": "Predator ship — Predator 2 computers",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-cloaked-predator",
+      "name": "Cloaked Predator — Predator 2 computers",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-p2pc-targeting-laser",
+      "name": "Targeting laser — Predator 2 computers",
+      "kind": "effect",
+      "aliases": [],
+      "continuity": "predator2-computers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "verification": "partial",
+      "summary": "Contenu documenté dans Computer adaptation; détails par portage à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale par plateforme à collecter."
+      ],
+      "notes": "Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-jim-hopper",
+      "name": "Jim Hopper — Predator 1987",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-general-phillips",
+      "name": "General Phillips — Predator 1987",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-guerrilla-camp",
+      "name": "Camp de guérilleros — Predator 1987",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-helicopter",
+      "name": "Hélicoptère de transport — Predator 1987",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-log-trap",
+      "name": "Piège au tronc de Dutch — Predator 1987",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-skull-spine-trophy",
+      "name": "Trophée crâne et colonne — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-wrist-computer",
+      "name": "Ordinateur de poignet — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-thermal-vision",
+      "name": "Vision thermique — Predator 1987",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-unmasked-head",
+      "name": "Visage sans masque du Jungle Hunter — Predator 1987",
+      "kind": "biology",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-net-bodysuit",
+      "name": "Combinaison en filet — Predator 1987",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-shoulder-armor",
+      "name": "Protection d’épaule — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Élément candidat du film Predator (1987), à documenter individuellement.",
+      "traits": [],
+      "visual_notes": [
+        "Capture du film et références de production à rechercher."
+      ],
+      "notes": "Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-military-radio",
+      "name": "Military radio — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-binoculars",
+      "name": "Binoculars — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-dog-tags",
+      "name": "Dog tags — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-combat-backpack",
+      "name": "Combat backpack — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-ammunition-belt",
+      "name": "Ammunition belt — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-military-camouflage-clothing",
+      "name": "Military camouflage clothing — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-combat-knife",
+      "name": "Combat knife — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-rope",
+      "name": "Rope — Predator 1987",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-briefing-base",
+      "name": "Briefing base — Predator 1987",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-landing-zone",
+      "name": "Landing zone — Predator 1987",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-river-crossing",
+      "name": "River crossing — Predator 1987",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-waterfall",
+      "name": "Waterfall — Predator 1987",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-final-duel-clearing",
+      "name": "Final duel clearing — Predator 1987",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-guerrilla-truck",
+      "name": "Guerrilla truck — Predator 1987",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-tree-traversal",
+      "name": "Tree traversal — Predator 1987",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-trophy-collection",
+      "name": "Trophy collection — Predator 1987",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-wound-treatment",
+      "name": "Wound treatment — Predator 1987",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-unmasked-duel",
+      "name": "Unmasked duel — Predator 1987",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-scorpion",
+      "name": "Scorpion — Predator 1987",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p87-detail-snake",
+      "name": "Snake — Predator 1987",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Predator (1987)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film; présence et identité exactes à contrôler.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique et contexte à rechercher."
+      ],
+      "notes": "Source générale; ne présuppose pas un équipement distinct ni une espèce précise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-danny-archuleta",
+      "name": "Danny Archuleta — Predator 2",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-peter-keyes",
+      "name": "Peter Keyes — Predator 2",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-garber",
+      "name": "Garber — Predator 2",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-king-willie",
+      "name": "King Willie — Predator 2",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-el-scorpio",
+      "name": "El Scorpio — Predator 2",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-subway",
+      "name": "Subway — Predator 2",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-slaughterhouse",
+      "name": "Slaughterhouse — Predator 2",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-trophy-room",
+      "name": "Trophy room — Predator 2",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-wrist-computer",
+      "name": "Wrist computer — Predator 2",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-medicomp",
+      "name": "Medicomp — Predator 2",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-breathing-apparatus",
+      "name": "Breathing apparatus — Predator 2",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-wristblades",
+      "name": "Wristblades — Predator 2",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-plasmacaster",
+      "name": "Plasmacaster — Predator 2",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-recognition-of-harrigan",
+      "name": "Recognition of Harrigan — Predator 2",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2-detail-recovery-of-fallen-hunter",
+      "name": "Recovery of fallen hunter — Predator 2",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predator 2.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; attribution et éventuelles correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-maxwell-stafford",
+      "name": "Maxwell Stafford — AVP 2004",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-graeme-miller",
+      "name": "Graeme Miller — AVP 2004",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-mark-verheiden",
+      "name": "Mark Verheiden — AVP 2004",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-adele-rousseau",
+      "name": "Adele Rousseau — AVP 2004",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-grid",
+      "name": "Grid — AVP 2004",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-alien-queen",
+      "name": "Alien Queen — AVP 2004",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-facehugger",
+      "name": "Facehugger — AVP 2004",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-whaling-station",
+      "name": "Whaling station — AVP 2004",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-ice-tunnel",
+      "name": "Ice tunnel — AVP 2004",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-sacrificial-chamber",
+      "name": "Sacrificial chamber — AVP 2004",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-chopper-trophy-spikes",
+      "name": "Chopper trophy spikes — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-wrist-computer",
+      "name": "Wrist computer — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-lex-improvised-shield",
+      "name": "Lex improvised shield — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-plasmacaster",
+      "name": "Plasmacaster — AVP 2004",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-shuriken",
+      "name": "Shuriken — AVP 2004",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-combistick",
+      "name": "Combistick — AVP 2004",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-wristblades",
+      "name": "Wristblades — AVP 2004",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-lex-improvised-spear",
+      "name": "Lex improvised spear — AVP 2004",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film AVP 2004.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; rapprochement interœuvres et identification exacte à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-queen-chamber",
+      "name": "Queen chamber — AVP 2004",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-plasmacaster-chamber",
+      "name": "Plasmacaster chamber — AVP 2004",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-pyramid-corridors",
+      "name": "Pyramid corridors — AVP 2004",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-ancient-yautja-statues",
+      "name": "Ancient Yautja statues — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-pyramid-inscriptions",
+      "name": "Pyramid inscriptions — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-weapon-sarcophagus",
+      "name": "Weapon sarcophagus — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-queen-restraints",
+      "name": "Queen restraints — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-queen-refrigeration-system",
+      "name": "Queen refrigeration system — AVP 2004",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-moving-pyramid-walls",
+      "name": "Moving pyramid walls — AVP 2004",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-timed-architectural-reconfiguration",
+      "name": "Timed architectural reconfiguration — AVP 2004",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-ancient-human-worship",
+      "name": "Ancient human worship — AVP 2004",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-ritual-sacrifice",
+      "name": "Ritual sacrifice — AVP 2004",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-ritual-marking",
+      "name": "Ritual marking — AVP 2004",
+      "kind": "culture",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-xenomorph-egg",
+      "name": "Xenomorph egg — AVP 2004",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avp04-pyramid-chestburster",
+      "name": "Chestburster — AVP 2004",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Alien vs. Predator (2004)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire liée à la pyramide et à son histoire.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-sheriff-morales",
+      "name": "Sheriff Morales — AVP Requiem",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-jesse",
+      "name": "Jesse — AVP Requiem",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-dale",
+      "name": "Dale — AVP Requiem",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-colonel-stevens",
+      "name": "Colonel Stevens — AVP Requiem",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-ms-yutani",
+      "name": "Ms Yutani — AVP Requiem",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-hospital",
+      "name": "Hospital — AVP Requiem",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-power-station",
+      "name": "Power station — AVP Requiem",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-sporting-goods-store",
+      "name": "Sporting goods store — AVP Requiem",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-wolf-homeworld-chamber",
+      "name": "Wolf homeworld chamber — AVP Requiem",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-wristblades",
+      "name": "Wristblades — AVP Requiem",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-handheld-plasma-cannon",
+      "name": "Handheld plasma cannon — AVP Requiem",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-laser-mines",
+      "name": "Laser mines — AVP Requiem",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-medicomp",
+      "name": "Medicomp — AVP Requiem",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-wrist-computer",
+      "name": "Wrist computer — AVP Requiem",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-avpr-detail-evidence-cleanup",
+      "name": "Evidence cleanup — AVP Requiem",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Piste documentaire du film Requiem.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements avec les fiches existantes.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-isabelle",
+      "name": "Isabelle — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-nikolai",
+      "name": "Nikolai — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-hanzo",
+      "name": "Hanzo — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-mombasa",
+      "name": "Mombasa — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-stans",
+      "name": "Stans — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-edwin",
+      "name": "Edwin — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-cuchillo",
+      "name": "Cuchillo — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-noland",
+      "name": "Noland — Predators 2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-predator-hounds",
+      "name": "Predator hounds — Predators 2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-river-ghost",
+      "name": "River Ghost — Predators 2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-super-predator-hunting-camp",
+      "name": "Super Predator hunting camp — Predators 2010",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-abandoned-drilling-structure",
+      "name": "Abandoned drilling structure — Predators 2010",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-captive-restraints",
+      "name": "Captive restraints — Predators 2010",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-classic-predator-biomask",
+      "name": "Classic Predator biomask — Predators 2010",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-classic-predator-wrist-computer",
+      "name": "Classic Predator wrist computer — Predators 2010",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-predators10-classic-predator-wristblades",
+      "name": "Classic Predator wristblades — Predators 2010",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predators (2010)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Predators.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-sean-keyes",
+      "name": "Sean Keyes — The Predator 2018",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-sapir",
+      "name": "Sapir — The Predator 2018",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-predator-killer-suit",
+      "name": "Predator Killer suit — The Predator 2018",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-upgrade-armor",
+      "name": "Upgrade armor — The Predator 2018",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-tracking-device",
+      "name": "Tracking device — The Predator 2018",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-stargazer-laboratory",
+      "name": "Stargazer laboratory — The Predator 2018",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-school",
+      "name": "School — The Predator 2018",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-suburban-neighborhood",
+      "name": "Suburban neighborhood — The Predator 2018",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-upgrade-predator-ship",
+      "name": "Upgrade Predator ship — The Predator 2018",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-fugitive-wristblades",
+      "name": "Fugitive wristblades — The Predator 2018",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-upgrade-wristblades",
+      "name": "Upgrade wristblades — The Predator 2018",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-p2018-fugitive-plasmacaster",
+      "name": "Fugitive plasmacaster — The Predator 2018",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "The Predator (2018)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film The Predator.",
+      "traits": [],
+      "visual_notes": [
+        "Référence filmique individuelle à collecter."
+      ],
+      "notes": "Source générale; vérifier identité, présence et recoupements interœuvres.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-sarii",
+      "name": "Sarii — Prey 2022",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-raphael-adolini",
+      "name": "Raphael Adolini — Prey 2022",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-french-trappers",
+      "name": "French trappers — Prey 2022",
+      "kind": "faction",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-bear",
+      "name": "Bear — Prey 2022",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-wolf",
+      "name": "Wolf — Prey 2022",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-snake",
+      "name": "Snake — Prey 2022",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-trapper-camp",
+      "name": "Trapper camp — Prey 2022",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-river",
+      "name": "River — Prey 2022",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-burnt-forest",
+      "name": "Burnt forest — Prey 2022",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-feral-wristblades",
+      "name": "Feral wristblades — Prey 2022",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-feral-combistick",
+      "name": "Feral combistick — Prey 2022",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-feral-net-projectile",
+      "name": "Feral net projectile — Prey 2022",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-feral-explosive-devices",
+      "name": "Feral explosive devices — Prey 2022",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-feral-medical-tools",
+      "name": "Feral medical tools — Prey 2022",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-feral-trophy-skulls",
+      "name": "Feral trophy skulls — Prey 2022",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de documentation du film Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Capture originale et contexte à rechercher."
+      ],
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "visual_fidelity_verified": false
     }
   ],
   "works": [
@@ -23066,6 +27173,24 @@
       "source_type": "secondary",
       "checked_at": "2026-12-17",
       "supports": "Eight Predator skins and screenshot links; Stalker rank 9 conflicts with multiple other guides reporting 7."
+    },
+    {
+      "id": "src-game-predator2-amiga-manual",
+      "title": "Predator 2 Amiga manual transcription",
+      "url": "https://www.lemonamiga.com/doc/predator-2/1279",
+      "publisher": "Lemon Amiga",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Arsenal, pickups, four level tips."
+    },
+    {
+      "id": "src-game-predator2-avpcentral",
+      "title": "Predator 2 video game adaptations",
+      "url": "https://www.avpcentral.com/predator-2",
+      "publisher": "AVP Central",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Four stages, protagonist, cloak and targeting."
     }
   ],
   "coverage": [

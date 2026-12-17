@@ -1,4 +1,4 @@
-# weapon — 125 références
+# weapon — 160 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1786,4 +1786,599 @@ Candidat de crossover, distinct de la continuité principale.
 **Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
 
 **Sources de la fiche** : [Call of Duty: Ghosts — Devastation](https://store.steampowered.com/app/259251/Call_of_Duty_Ghosts_Devastation/)
+
+## Rifle — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-rifle`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Grenades — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-grenades`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Blain minigun — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-blain-minigun`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Poncho grenade launcher — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-poncho-grenade-launcher`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Machinegun — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-machinegun`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Laser Rifle — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-laser-rifle`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Grenades — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-grenades`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Pistol — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-pistol`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Grenades — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-grenades`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Shotgun — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-shotgun`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Machine gun — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-machine-gun`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Rifle — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-rifle`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## M-203 launcher — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-m-203-launcher`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Assault Shotgun MK1 — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-assault-shotgun-mk1`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Shotgun MK2 — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-shotgun-mk2`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Rifle MK3 — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-rifle-mk3`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## .44 Magnum Automatic — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-44-magnum-automatic`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Wristblades — Predator 2
+
+- **ID** : `yautja-film-p2-detail-wristblades`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Plasmacaster — Predator 2
+
+- **ID** : `yautja-film-p2-detail-plasmacaster`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Plasmacaster — AVP 2004
+
+- **ID** : `yautja-film-avp04-plasmacaster`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Shuriken — AVP 2004
+
+- **ID** : `yautja-film-avp04-shuriken`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Combistick — AVP 2004
+
+- **ID** : `yautja-film-avp04-combistick`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Wristblades — AVP 2004
+
+- **ID** : `yautja-film-avp04-wristblades`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Lex improvised spear — AVP 2004
+
+- **ID** : `yautja-film-avp04-lex-improvised-spear`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Wristblades — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-wristblades`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Handheld plasma cannon — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-handheld-plasma-cannon`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Laser mines — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-laser-mines`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Classic Predator wristblades — Predators 2010
+
+- **ID** : `yautja-film-predators10-classic-predator-wristblades`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Fugitive wristblades — The Predator 2018
+
+- **ID** : `yautja-film-p2018-fugitive-wristblades`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Upgrade wristblades — The Predator 2018
+
+- **ID** : `yautja-film-p2018-upgrade-wristblades`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Fugitive plasmacaster — The Predator 2018
+
+- **ID** : `yautja-film-p2018-fugitive-plasmacaster`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Feral wristblades — Prey 2022
+
+- **ID** : `yautja-film-prey22-feral-wristblades`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Feral combistick — Prey 2022
+
+- **ID** : `yautja-film-prey22-feral-combistick`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Feral net projectile — Prey 2022
+
+- **ID** : `yautja-film-prey22-feral-net-projectile`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Feral explosive devices — Prey 2022
+
+- **ID** : `yautja-film-prey22-feral-explosive-devices`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 
