@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "status": "audit",
+  "scope": [
+    "anatomy",
+    "prosthetics",
+    "medical-states",
+    "hairstyles",
+    "facial-hair",
+    "face-shapes",
+    "skin-palettes",
+    "face-components",
+    "hair-colors",
+    "eye-colors",
+    "expressions",
+    "appearance-overlays",
+    "appearance-placements",
+    "attachment-points"
+  ],
+  "counts": {
+    "entries": 553,
+    "unique_ids": 553,
+    "empty_asset_fields": 335,
+    "empty_visual_reference_arrays": 310
+  },
+  "duplicates": [],
+  "normalized_names_within_family": [],
+  "invalidColors": [],
+  "registers": [
+    {
+      "name": "anatomy",
+      "count": 20
+    },
+    {
+      "name": "prosthetics",
+      "count": 20
+    },
+    {
+      "name": "medical-states",
+      "count": 80
+    },
+    {
+      "name": "hairstyles",
+      "count": 60
+    },
+    {
+      "name": "facial-hair",
+      "count": 20
+    },
+    {
+      "name": "face-shapes",
+      "count": 12
+    },
+    {
+      "name": "skin-palettes",
+      "count": 64
+    },
+    {
+      "name": "face-components",
+      "count": 92
+    },
+    {
+      "name": "hair-colors",
+      "count": 16
+    },
+    {
+      "name": "eye-colors",
+      "count": 10
+    },
+    {
+      "name": "expressions",
+      "count": 30
+    },
+    {
+      "name": "appearance-overlays",
+      "count": 70
+    },
+    {
+      "name": "appearance-placements",
+      "count": 34
+    },
+    {
+      "name": "attachment-points",
+      "count": 25
+    }
+  ],
+  "limitations": "No geometry, fit, clinical or semantic validation; color syntax only."
+}
