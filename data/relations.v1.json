@@ -1918,6 +1918,886 @@
         "src-game-phg-alpha114"
       ],
       "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg-human-assault-fireteam-specialization-unleashed",
+      "from_id": "yautja-game-phg-human-assault",
+      "to_id": "yautja-game-phg-fireteam-specialization-unleashed",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-assault-fireteam-specialization-reckless",
+      "from_id": "yautja-game-phg-human-assault",
+      "to_id": "yautja-game-phg-fireteam-specialization-reckless",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-assault-fireteam-specialization-fanatic",
+      "from_id": "yautja-game-phg-human-assault",
+      "to_id": "yautja-game-phg-fireteam-specialization-fanatic",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-assault-fireteam-specialization-deadly",
+      "from_id": "yautja-game-phg-human-assault",
+      "to_id": "yautja-game-phg-fireteam-specialization-deadly",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-scout-fireteam-specialization-duelist",
+      "from_id": "yautja-game-phg-human-scout",
+      "to_id": "yautja-game-phg-fireteam-specialization-duelist",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-scout-fireteam-specialization-liberator",
+      "from_id": "yautja-game-phg-human-scout",
+      "to_id": "yautja-game-phg-fireteam-specialization-liberator",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-scout-fireteam-specialization-rushdown",
+      "from_id": "yautja-game-phg-human-scout",
+      "to_id": "yautja-game-phg-fireteam-specialization-rushdown",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-scout-fireteam-specialization-scavenger",
+      "from_id": "yautja-game-phg-human-scout",
+      "to_id": "yautja-game-phg-fireteam-specialization-scavenger",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-support-fireteam-specialization-leader",
+      "from_id": "yautja-game-phg-human-support",
+      "to_id": "yautja-game-phg-fireteam-specialization-leader",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-support-fireteam-specialization-comms",
+      "from_id": "yautja-game-phg-human-support",
+      "to_id": "yautja-game-phg-fireteam-specialization-comms",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-support-fireteam-specialization-overseer",
+      "from_id": "yautja-game-phg-human-support",
+      "to_id": "yautja-game-phg-fireteam-specialization-overseer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-support-fireteam-specialization-field-medic",
+      "from_id": "yautja-game-phg-human-support",
+      "to_id": "yautja-game-phg-fireteam-specialization-field-medic",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-recon-fireteam-specialization-overwatch",
+      "from_id": "yautja-game-phg-human-recon",
+      "to_id": "yautja-game-phg-fireteam-specialization-overwatch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-recon-fireteam-specialization-amphibious",
+      "from_id": "yautja-game-phg-human-recon",
+      "to_id": "yautja-game-phg-fireteam-specialization-amphibious",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-recon-fireteam-specialization-sniper",
+      "from_id": "yautja-game-phg-human-recon",
+      "to_id": "yautja-game-phg-fireteam-specialization-sniper",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-recon-fireteam-specialization-spotter",
+      "from_id": "yautja-game-phg-human-recon",
+      "to_id": "yautja-game-phg-fireteam-specialization-spotter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch1987-fireteam-specialization-leader",
+      "from_id": "yautja-game-phg-human-dutch1987",
+      "to_id": "yautja-game-phg-fireteam-specialization-leader",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch1987-fireteam-specialization-amphibious",
+      "from_id": "yautja-game-phg-human-dutch1987",
+      "to_id": "yautja-game-phg-fireteam-specialization-amphibious",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch1987-fireteam-specialization-fanatic",
+      "from_id": "yautja-game-phg-human-dutch1987",
+      "to_id": "yautja-game-phg-fireteam-specialization-fanatic",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch1987-fireteam-specialization-reckless",
+      "from_id": "yautja-game-phg-human-dutch1987",
+      "to_id": "yautja-game-phg-fireteam-specialization-reckless",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch2025-fireteam-specialization-deadly",
+      "from_id": "yautja-game-phg-human-dutch2025",
+      "to_id": "yautja-game-phg-fireteam-specialization-deadly",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch2025-fireteam-specialization-leader",
+      "from_id": "yautja-game-phg-human-dutch2025",
+      "to_id": "yautja-game-phg-fireteam-specialization-leader",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch2025-fireteam-specialization-overseer",
+      "from_id": "yautja-game-phg-human-dutch2025",
+      "to_id": "yautja-game-phg-fireteam-specialization-overseer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch2025-fireteam-specialization-overwatch",
+      "from_id": "yautja-game-phg-human-dutch2025",
+      "to_id": "yautja-game-phg-fireteam-specialization-overwatch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-cosmetic-skin-cell",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-cosmetic-skin-cell",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-blood",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-blood",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-smash",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-smash",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-swamp",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-swamp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-buried",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-buried",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-nuke",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-nuke",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-menace",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-menace",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-cosmetic-skin-cell",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-cosmetic-skin-cell",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-blood",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-blood",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-smash",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-smash",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-swamp",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-swamp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-buried",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-buried",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-nuke",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-nuke",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-menace",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-menace",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-cosmetic-skin-cell",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-cosmetic-skin-cell",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-blood",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-blood",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-smash",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-smash",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-swamp",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-swamp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-buried",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-buried",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-nuke",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-nuke",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-menace",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-menace",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-alpha-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-alpha-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-alpha-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-alpha-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-elder-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-elder-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-elder-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-elder-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-samurai-cosmetic-skin-terror",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-cosmetic-skin-terror",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-samurai-cosmetic-skin-slice",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-cosmetic-skin-slice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-samurai-cosmetic-skin-virus",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-cosmetic-skin-virus",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-samurai-skin-tint-mottle-grape",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-skin-tint-mottle-grape",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-skin-tint-mottle-dread",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-skin-tint-mottle-dread",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-skin-tint-mottle-dread",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-skin-tint-mottle-dread",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-skin-tint-mottle-dread",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-skin-tint-mottle-dread",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
     }
   ]
 }
