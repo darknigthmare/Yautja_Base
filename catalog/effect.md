@@ -1,4 +1,4 @@
-# effect — 6 références
+# effect — 7 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -71,4 +71,21 @@ Kevin Peter Hall interprète le chasseur en costume.
 **Notes** : Fiche de production ; ce n’est pas une propriété biologique.
 
 **Sources de la fiche** : [Predator (film)](https://en.wikipedia.org/wiki/Predator_(film))
+
+## Stasis field — avp2-primal-hunt
+
+- **ID** : `yautja-game-primal-stasis-field`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens Versus Predator 2: Primal Hunt (2002)](https://www.mobygames.com/game/8449/aliens-versus-predator-2-primal-hunt/)
 
