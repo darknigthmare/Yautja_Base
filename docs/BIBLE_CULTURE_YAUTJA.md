@@ -237,3 +237,6 @@ Le terme Black God est une piste à vérifier sur les textes originaux, avec ort
 
 ## 41. Chasse souterraine et adaptation culturelle
 Le groupe descriptif E5C003 (yautja-print-candidate-pellucidar-hunters) est une piste du crossover Tarzan versus Predator: At the Earth's Core. Son organisation et ses pratiques restent à vérifier dans les fascicules. Pour les jeux, les adaptations originales peuvent inclure orientation sans ciel visible, cartographie de cavernes, gestion des ressources, campements et traditions locales ; aucune n'est attribuée au groupe officiel sans preuve.
+
+## 42. Exil, réintégration et appartenance — conception originale
+Le cas historique GL010 (Scarface, Concrete Jungle) sert de piste documentaire, sans généralisation. Pour les jeux : distinguer départ volontaire, bannissement, rupture familiale, perte de rang, statut Bad Blood et mandat judiciaire. Un exilé n'est pas automatiquement Bad Blood. Enregistrer autorité, motif, preuves, durée, territoire, droits suspendus et conditions de retour. La réintégration peut dépendre d'un jugement, d'une réparation ou d'une reconnaissance par un autre clan ; ces mécanismes sont originaux. Prévoir des états indépendants pour réputation, affiliation et mandat, afin de ne pas confondre réhabilitation sociale et annulation judiciaire.
