@@ -1,0 +1,63 @@
+{
+  "lot": 308,
+  "entries": [
+    {
+      "id": "yautja-project-hive-raan",
+      "name": "Raan",
+      "summary": "Commandante du siège de la Citadelle.",
+      "notes": "Référence locale BOS-27. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.",
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "required_evidence": [
+        "Local scenario identifier and source revision",
+        "Explicit faction assignment",
+        "Mission or location identifier",
+        "Implementation status"
+      ],
+      "decision": "Keep isolated pending explicit matching scenario or faction record."
+    },
+    {
+      "id": "yautja-project-hive-sel",
+      "name": "Sel",
+      "summary": "Porte-parole armée du clan rival, négociatrice.",
+      "notes": "Référence locale BOS-28. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.",
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "required_evidence": [
+        "Local scenario identifier and source revision",
+        "Explicit faction assignment",
+        "Mission or location identifier",
+        "Implementation status"
+      ],
+      "decision": "Keep isolated pending explicit matching scenario or faction record."
+    },
+    {
+      "id": "yautja-project-hive-narek",
+      "name": "Narek",
+      "summary": "Gardien rival d’un site de captivité, scénario inspiré de The Last Hunt.",
+      "notes": "Référence locale BOS-38. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.",
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "required_evidence": [
+        "Local scenario identifier and source revision",
+        "Explicit faction assignment",
+        "Mission or location identifier",
+        "Implementation status"
+      ],
+      "decision": "Keep isolated pending explicit matching scenario or faction record."
+    }
+  ],
+  "policy": "No inferred clan, anatomy, equipment or mission relationship."
+}
