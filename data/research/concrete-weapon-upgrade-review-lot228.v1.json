@@ -1,0 +1,53 @@
+{
+  "work_id": "work-game-concrete-jungle",
+  "status": "to_verify",
+  "reference": {
+    "url": "https://www.youtube.com/watch?v=GCyB2OnbY_w",
+    "title": "Predator: Concrete Jungle — All Hunting Gear",
+    "inspected_this_lot": false
+  },
+  "candidate_families": [
+    {
+      "entity_id": "yautja-game-concrete-wristblades",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    },
+    {
+      "entity_id": "yautja-game-concrete-combistick",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    },
+    {
+      "entity_id": "yautja-game-concrete-glaive",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    },
+    {
+      "entity_id": "yautja-game-concrete-maul",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    },
+    {
+      "entity_id": "yautja-game-concrete-plasmacaster",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    },
+    {
+      "entity_id": "yautja-game-concrete-smart-disc",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    },
+    {
+      "entity_id": "yautja-game-concrete-speargun",
+      "expected_upgrade_slots": 2,
+      "verified": false
+    }
+  ],
+  "checks": [
+    "Confirm each weapon has two upgrades",
+    "Record exact names and visual differences",
+    "Distinguish statistical upgrades from distinct physical models",
+    "Record video timestamps after inspection"
+  ],
+  "decision": "Do not add fourteen master entities before individual verification."
+}
