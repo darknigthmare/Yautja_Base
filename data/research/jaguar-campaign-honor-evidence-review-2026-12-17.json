@@ -1,0 +1,147 @@
+{
+  "status": "existing_evidence_review",
+  "base_blob": "57ba139459f0a3896d813dbb2b80a38c5ccd8776",
+  "work_id": "work-game-avp-jaguar-1994",
+  "existing": [
+    {
+      "id": "yautja-game-jaguar-audio-analyzer",
+      "summary": "Indicateur sonore du bio-casque.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-camp-golgotha",
+      "summary": "Base d’entraînement coloniale du scénario.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-combistick",
+      "summary": "Arme débloquée par honneur.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-health-pak",
+      "summary": "Réserve de soins utilisable pendant l’épreuve.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-honor",
+      "summary": "Les éliminations sous camouflage font perdre des points dans cette version.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-shoulder-cannon",
+      "summary": "Arme énergétique débloquée par honneur.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-smart-disk",
+      "summary": "Disques spéciaux fournis pour l’épreuve.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-spectrum",
+      "summary": "Filtres visuels liés au camouflage dans ce jeu.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-wrist-blade",
+      "summary": "Arme de départ.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-jaguar-young-warrior",
+      "summary": "Predator anonyme accomplissant une épreuve pour les anciens.",
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "verification": "verified"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-game-avp-jaguar-manual",
+      "title": "Alien vs Predator — Atari Jaguar manual",
+      "url": "https://atariage.com/manual_html_page.php?SoftwareID=2538",
+      "publisher": "Atari / Rebellion, manuel original archivé sur AtariAge",
+      "source_type": "official",
+      "checked_at": "2026-11-06",
+      "supports": "Scénario Camp Golgotha; arsenal, rites et système de points propres à la version Jaguar."
+    }
+  ],
+  "campaigns": [
+    {
+      "faction": "Predator",
+      "objective": "Queen trophy",
+      "status": "to_verify"
+    },
+    {
+      "faction": "Colonial Marine",
+      "objective": "Escape",
+      "status": "to_verify"
+    },
+    {
+      "faction": "Alien",
+      "objective": "Rescue Queen",
+      "status": "to_verify"
+    }
+  ],
+  "location_candidates": [
+    {
+      "name": "Camp Golgotha sublevels 1–5",
+      "status": "to_verify"
+    },
+    {
+      "name": "Alien ship",
+      "status": "to_verify"
+    },
+    {
+      "name": "Predator ship",
+      "status": "to_verify"
+    }
+  ],
+  "capture_targets": [
+    "HUD",
+    "vision modes",
+    "weapon sprites",
+    "enemy rotations",
+    "doors",
+    "elevators",
+    "air ducts",
+    "pickups",
+    "cocoon mechanics",
+    "ending"
+  ],
+  "open_questions": [
+    "Exact honor thresholds and weapon unlock order",
+    "Map connectivity and access by faction",
+    "Original sprite production references versus game frames"
+  ],
+  "notes": "Repository evidence only; external manual not reopened. No central changes."
+}
