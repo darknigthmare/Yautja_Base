@@ -17,9 +17,9 @@ Version **0.1.0**, état documentaire au **6 novembre 2026**. Base de référenc
 
 | Mesure | Nombre |
 |---|---:|
-| Fiches documentaires | 1275 |
+| Fiches documentaires | 1289 |
 | Œuvres / éditions indexées | 183 |
-| Sources consultées et référencées | 224 |
+| Sources consultées et référencées | 233 |
 | Correspondances avec les IDs des jeux | 130 |
 | Liens vers des IDs Alien_base déjà publics | 33 |
 | Entrées existantes placées en recherche | 196 |
@@ -33,7 +33,7 @@ Ces nombres décrivent des notices et des liens; ils ne représentent pas des pe
 | Statut | Fiches |
 |---|---:|
 | partial | 258 |
-| to_verify | 504 |
+| to_verify | 518 |
 | verified | 513 |
 
 `verified` borne les assertions de la fiche aux sources citées; il ne certifie ni la totalité d’une œuvre ni la fidélité de ses adaptations dans les projets. `partial` et `to_verify` restent visibles dans les exports.
@@ -44,17 +44,17 @@ Ces nombres décrivent des notices et des liens; ils ne représentent pas des pe
 |---|---:|
 | [animation](catalog/animation.md) | 8 |
 | [biology](catalog/biology.md) | 3 |
-| [character](catalog/character.md) | 403 |
+| [character](catalog/character.md) | 405 |
 | [cosmetic](catalog/cosmetic.md) | 74 |
 | [culture](catalog/culture.md) | 16 |
 | [effect](catalog/effect.md) | 8 |
-| [equipment](catalog/equipment.md) | 150 |
+| [equipment](catalog/equipment.md) | 151 |
 | [faction](catalog/faction.md) | 26 |
 | [gameplay](catalog/gameplay.md) | 122 |
 | [location](catalog/location.md) | 213 |
-| [species](catalog/species.md) | 56 |
-| [vehicle](catalog/vehicle.md) | 34 |
-| [weapon](catalog/weapon.md) | 162 |
+| [species](catalog/species.md) | 65 |
+| [vehicle](catalog/vehicle.md) | 35 |
+| [weapon](catalog/weapon.md) | 163 |
 
 ## Projets consommateurs
 
