@@ -179,3 +179,18 @@ Table 33_Lore : 75 notices distinctes, 39 films, 18 jeux, 11 comics, 7 univers �
 | CL011 | Skinner présenté sans clan ni code | Spider-Man |
 
 Ces 16 exemples sont transcrits du registre historique, non validés à nouveau. Ne pas convertir une observation individuelle en loi universelle. Les 59 autres notices couvrent aussi technologie, écologie, continuité et éditions commerciales ; leur rattachement culturel doit être évalué individuellement.
+
+## 34. Index thématique intégral des 75 notices V6
+
+Affectation principale de recherche (non exclusive), d'après le fichier historique lot152. Les identifiants sont conservés sans nouvelle certification.
+
+| Thème | Identifiants historiques |
+|---|---|
+| Honneur, duel, sélection et reconnaissance | FL005, FL003, FL006, FL008, FL007, FL013, FL020, FL024, GL008, CL001, CL002, CL011 |
+| Initiation, parenté, alliances, apprentissage | FL010, FL011, FL012, FL019, FL034, FL033, FL037, GL016, GL010, CL005, CL007, CL009 |
+| Traque, équipement, communication et opérations | FL002, FL004, FL001, FL009, FL016, FL014, FL015, FL018, FL022, FL025, FL032, FL038, FL031, GL015, GL011, GL012, GL006, GL005, GL007, GL004, CL003, CL006, CL010 |
+| Biologie, écologie et réserves | FL017, FL021, FL026, FL035, FL036, FL028, FL029, GL014, GL013, R6L001 |
+| Chronologie, éditions, continuités et gameplay | FL023, FL027, FL030, GL017, GL003, GL002, GL009, GL001, GL018, CL004, CL008, CL012, CL013, CL017, CL018, CL016, CL014, CL015 |
+
+## 35. Applications comportementales ciblées
+FL007 et FL006 : réévaluation d'une cible selon les indices disponibles ; ne pas coder une immunité universelle. FL012 et FL034 : coopération et partage d'équipement possibles. FL014 et CL003 : distinguer consultation d'enregistrements et communication par assemblage vocal. FL019 et FL029 : distinguer rivalité, captivité et autorité d'arène. GL010 : exil et retour dans la continuité Concrete Jungle. CL004 : hypothèse formulée par un personnage, non origine établie. CL013 : culture Hish à traiter séparément. GL001 et GL009 : classes et équilibrage de jeu, non castes ou constantes physiques.
