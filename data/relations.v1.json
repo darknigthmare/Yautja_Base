@@ -15550,6 +15550,74 @@
         "src-project-hive-ascension-index"
       ],
       "note": "Regroupement documentaire original Ascension par identifiant régional commun; ne présume ni appartenance à la même espèce ni interaction écologique."
+    },
+    {
+      "id": "rel-lot309-candidate-e4c020-lucky-boy",
+      "from_id": "yautja-print-candidate-e4c020",
+      "to_id": "yautja-print-lucky-boy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-bw-blood",
+        "src-avpc-marvel-hunters"
+      ],
+      "note": "Le libellé historique désigne Millie comme apprentie de Lucky Boy; attribution à confirmer."
+    },
+    {
+      "id": "rel-lot309-candidate-e4c016-lucky-boy",
+      "from_id": "yautja-print-candidate-e4c016",
+      "to_id": "yautja-print-lucky-boy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-bw-blood",
+        "src-avpc-marvel-hunters"
+      ],
+      "note": "Références documentaires de Bloodwood, sans relation personnelle inférée."
+    },
+    {
+      "id": "rel-lot309-candidate-e4c018-candidate-e4c019",
+      "from_id": "yautja-print-candidate-e4c018",
+      "to_id": "yautja-print-candidate-e4c019",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "note": "Désignations candidates d'émissaires de Bloodwood, identité distincte non confirmée."
+    },
+    {
+      "id": "rel-lot309-candidate-e4c018-candidate-e4c017",
+      "from_id": "yautja-print-candidate-e4c018",
+      "to_id": "yautja-print-candidate-e4c017",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "note": "Désignations candidates d'émissaires de Bloodwood, identité distincte non confirmée."
+    },
+    {
+      "id": "rel-lot309-candidate-e4c010-candidate-e4c011",
+      "from_id": "yautja-print-candidate-e4c010",
+      "to_id": "yautja-print-candidate-e4c011",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "note": "Références du même récit Make It Red, interaction précise non confirmée."
+    },
+    {
+      "id": "rel-lot309-candidate-e4c013-candidate-e4c014",
+      "from_id": "yautja-print-candidate-e4c013",
+      "to_id": "yautja-print-candidate-e4c014",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "note": "Références du même récit Blood Runners, appartenance au groupe non confirmée."
     }
   ]
 }
