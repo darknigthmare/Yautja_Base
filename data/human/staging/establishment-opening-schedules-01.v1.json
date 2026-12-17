@@ -1,0 +1,2779 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-establishment-schedule-001",
+      "establishment_ref": "human-draft-establishment-001",
+      "display_name": "Boulangerie",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 5,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-002",
+      "establishment_ref": "human-draft-establishment-002",
+      "display_name": "Boucherie",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-003",
+      "establishment_ref": "human-draft-establishment-003",
+      "display_name": "Poissonnerie",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-004",
+      "establishment_ref": "human-draft-establishment-004",
+      "display_name": "Épicerie",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-005",
+      "establishment_ref": "human-draft-establishment-005",
+      "display_name": "Supermarché",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-006",
+      "establishment_ref": "human-draft-establishment-006",
+      "display_name": "Restaurant",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 11,
+          "end_hour": 23,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-007",
+      "establishment_ref": "human-draft-establishment-007",
+      "display_name": "Café",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-008",
+      "establishment_ref": "human-draft-establishment-008",
+      "display_name": "Bar",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 17,
+          "end_hour": 2,
+          "end_day_offset": 1,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-009",
+      "establishment_ref": "human-draft-establishment-009",
+      "display_name": "Marché",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 13,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-010",
+      "establishment_ref": "human-draft-establishment-010",
+      "display_name": "Conserverie",
+      "family": "food",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-011",
+      "establishment_ref": "human-draft-establishment-011",
+      "display_name": "Ferme",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-012",
+      "establishment_ref": "human-draft-establishment-012",
+      "display_name": "Élevage",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-013",
+      "establishment_ref": "human-draft-establishment-013",
+      "display_name": "Plantation",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-014",
+      "establishment_ref": "human-draft-establishment-014",
+      "display_name": "Verger",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-015",
+      "establishment_ref": "human-draft-establishment-015",
+      "display_name": "Serre",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-016",
+      "establishment_ref": "human-draft-establishment-016",
+      "display_name": "Coopérative",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-017",
+      "establishment_ref": "human-draft-establishment-017",
+      "display_name": "Exploitation forestière",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-018",
+      "establishment_ref": "human-draft-establishment-018",
+      "display_name": "Ferme hydroponique",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-019",
+      "establishment_ref": "human-draft-establishment-019",
+      "display_name": "Laiterie",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-020",
+      "establishment_ref": "human-draft-establishment-020",
+      "display_name": "Moulin",
+      "family": "agriculture",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-021",
+      "establishment_ref": "human-draft-establishment-021",
+      "display_name": "Port",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-022",
+      "establishment_ref": "human-draft-establishment-022",
+      "display_name": "Pêcherie",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 5,
+          "end_hour": 14,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-023",
+      "establishment_ref": "human-draft-establishment-023",
+      "display_name": "Chantier naval",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-024",
+      "establishment_ref": "human-draft-establishment-024",
+      "display_name": "Marina",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-025",
+      "establishment_ref": "human-draft-establishment-025",
+      "display_name": "Compagnie maritime",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-026",
+      "establishment_ref": "human-draft-establishment-026",
+      "display_name": "Centre de plongée",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-027",
+      "establishment_ref": "human-draft-establishment-027",
+      "display_name": "Ferry",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-028",
+      "establishment_ref": "human-draft-establishment-028",
+      "display_name": "Entrepôt",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-029",
+      "establishment_ref": "human-draft-establishment-029",
+      "display_name": "Criée",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 4,
+          "end_hour": 10,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-030",
+      "establishment_ref": "human-draft-establishment-030",
+      "display_name": "Atelier naval",
+      "family": "maritime",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 20,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-031",
+      "establishment_ref": "human-draft-establishment-031",
+      "display_name": "Usine",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-032",
+      "establishment_ref": "human-draft-establishment-032",
+      "display_name": "Mine",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-033",
+      "establishment_ref": "human-draft-establishment-033",
+      "display_name": "Raffinerie",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-034",
+      "establishment_ref": "human-draft-establishment-034",
+      "display_name": "Carrière",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-035",
+      "establishment_ref": "human-draft-establishment-035",
+      "display_name": "Aciérie",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-036",
+      "establishment_ref": "human-draft-establishment-036",
+      "display_name": "Scierie",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-037",
+      "establishment_ref": "human-draft-establishment-037",
+      "display_name": "Centrale",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-038",
+      "establishment_ref": "human-draft-establishment-038",
+      "display_name": "Usine robotique",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-039",
+      "establishment_ref": "human-draft-establishment-039",
+      "display_name": "Recyclage",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-040",
+      "establishment_ref": "human-draft-establishment-040",
+      "display_name": "Manufacture",
+      "family": "industry",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-041",
+      "establishment_ref": "human-draft-establishment-041",
+      "display_name": "Hôtel",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-042",
+      "establishment_ref": "human-draft-establishment-042",
+      "display_name": "Resort",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-043",
+      "establishment_ref": "human-draft-establishment-043",
+      "display_name": "Camping",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-044",
+      "establishment_ref": "human-draft-establishment-044",
+      "display_name": "Auberge",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-045",
+      "establishment_ref": "human-draft-establishment-045",
+      "display_name": "Agence touristique",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-046",
+      "establishment_ref": "human-draft-establishment-046",
+      "display_name": "Centre nautique",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-047",
+      "establishment_ref": "human-draft-establishment-047",
+      "display_name": "Spa",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-048",
+      "establishment_ref": "human-draft-establishment-048",
+      "display_name": "Parc",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-049",
+      "establishment_ref": "human-draft-establishment-049",
+      "display_name": "Club sportif",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-050",
+      "establishment_ref": "human-draft-establishment-050",
+      "display_name": "Centre culturel",
+      "family": "tourism",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 19,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-051",
+      "establishment_ref": "human-draft-establishment-051",
+      "display_name": "Hôpital",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-052",
+      "establishment_ref": "human-draft-establishment-052",
+      "display_name": "Clinique",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-053",
+      "establishment_ref": "human-draft-establishment-053",
+      "display_name": "Pharmacie",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-054",
+      "establishment_ref": "human-draft-establishment-054",
+      "display_name": "Maternité",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-055",
+      "establishment_ref": "human-draft-establishment-055",
+      "display_name": "Cabinet médical",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-056",
+      "establishment_ref": "human-draft-establishment-056",
+      "display_name": "Dentiste",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-057",
+      "establishment_ref": "human-draft-establishment-057",
+      "display_name": "Laboratoire médical",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-058",
+      "establishment_ref": "human-draft-establishment-058",
+      "display_name": "Centre de rééducation",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-059",
+      "establishment_ref": "human-draft-establishment-059",
+      "display_name": "Service ambulancier",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-060",
+      "establishment_ref": "human-draft-establishment-060",
+      "display_name": "Maison de retraite",
+      "family": "health",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-061",
+      "establishment_ref": "human-draft-establishment-061",
+      "display_name": "Banque",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-062",
+      "establishment_ref": "human-draft-establishment-062",
+      "display_name": "Assurance",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-063",
+      "establishment_ref": "human-draft-establishment-063",
+      "display_name": "Poste",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-064",
+      "establishment_ref": "human-draft-establishment-064",
+      "display_name": "Coiffeur",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-065",
+      "establishment_ref": "human-draft-establishment-065",
+      "display_name": "Pressing",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-066",
+      "establishment_ref": "human-draft-establishment-066",
+      "display_name": "Garage",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-067",
+      "establishment_ref": "human-draft-establishment-067",
+      "display_name": "Station-service",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-068",
+      "establishment_ref": "human-draft-establishment-068",
+      "display_name": "Réparateur",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-069",
+      "establishment_ref": "human-draft-establishment-069",
+      "display_name": "Agence immobilière",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-070",
+      "establishment_ref": "human-draft-establishment-070",
+      "display_name": "Entreprise de nettoyage",
+      "family": "services",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-071",
+      "establishment_ref": "human-draft-establishment-071",
+      "display_name": "École",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 16,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-072",
+      "establishment_ref": "human-draft-establishment-072",
+      "display_name": "Collège",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-073",
+      "establishment_ref": "human-draft-establishment-073",
+      "display_name": "Lycée",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 17,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-074",
+      "establishment_ref": "human-draft-establishment-074",
+      "display_name": "Université",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-075",
+      "establishment_ref": "human-draft-establishment-075",
+      "display_name": "Bibliothèque",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-076",
+      "establishment_ref": "human-draft-establishment-076",
+      "display_name": "Musée",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-077",
+      "establishment_ref": "human-draft-establishment-077",
+      "display_name": "Cinéma",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 13,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-078",
+      "establishment_ref": "human-draft-establishment-078",
+      "display_name": "Théâtre",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-079",
+      "establishment_ref": "human-draft-establishment-079",
+      "display_name": "Salle d'arcade",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 10,
+          "end_hour": 23,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-080",
+      "establishment_ref": "human-draft-establishment-080",
+      "display_name": "Centre communautaire",
+      "family": "culture",
+      "windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-081",
+      "establishment_ref": "human-draft-establishment-081",
+      "display_name": "Commissariat",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-082",
+      "establishment_ref": "human-draft-establishment-082",
+      "display_name": "Caserne",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-083",
+      "establishment_ref": "human-draft-establishment-083",
+      "display_name": "Prison",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-084",
+      "establishment_ref": "human-draft-establishment-084",
+      "display_name": "Centre de secours",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-085",
+      "establishment_ref": "human-draft-establishment-085",
+      "display_name": "Laboratoire",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-086",
+      "establishment_ref": "human-draft-establishment-086",
+      "display_name": "Observatoire",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 18,
+          "end_hour": 6,
+          "end_day_offset": 1,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-087",
+      "establishment_ref": "human-draft-establishment-087",
+      "display_name": "Station météo",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-088",
+      "establishment_ref": "human-draft-establishment-088",
+      "display_name": "Centre de quarantaine",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-089",
+      "establishment_ref": "human-draft-establishment-089",
+      "display_name": "Centre d'entraînement",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-090",
+      "establishment_ref": "human-draft-establishment-090",
+      "display_name": "Agence de sécurité",
+      "family": "security_research",
+      "windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-091",
+      "establishment_ref": "human-draft-establishment-091",
+      "display_name": "Chantier spatial",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-092",
+      "establishment_ref": "human-draft-establishment-092",
+      "display_name": "Centre de stase",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": true,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-093",
+      "establishment_ref": "human-draft-establishment-093",
+      "display_name": "Clinique cybernétique",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-094",
+      "establishment_ref": "human-draft-establishment-094",
+      "display_name": "Usine de synthétiques",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-095",
+      "establishment_ref": "human-draft-establishment-095",
+      "display_name": "Centre de terraformation",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-096",
+      "establishment_ref": "human-draft-establishment-096",
+      "display_name": "Raffinerie extraterrestre",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-097",
+      "establishment_ref": "human-draft-establishment-097",
+      "display_name": "Laboratoire xénobiologique",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-098",
+      "establishment_ref": "human-draft-establishment-098",
+      "display_name": "Comptoir orbital",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-099",
+      "establishment_ref": "human-draft-establishment-099",
+      "display_name": "Atelier technologique Yautja",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-schedule-100",
+      "establishment_ref": "human-draft-establishment-100",
+      "display_name": "Centre interespèces",
+      "family": "future",
+      "windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "end_day_offset": 0,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "continuous_coverage_candidate": false,
+      "schedule_scope": "activity_access_candidate_not_staff_roster",
+      "calendar_override_required": true,
+      "staffing_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional opening/activity windows; continuous operation does not imply public access or individual worker shifts. Local era, staffing, seasons and collective schedule conflicts require review."
+}
