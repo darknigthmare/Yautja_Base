@@ -2375,12 +2375,14 @@
       "work_ids": [
         "work-film-predator-1987"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Interaction à documenter par observation de séquence.",
+      "source_ids": [
+        "src-film-1987-asc-mud"
+      ],
+      "verification": "partial",
+      "summary": "Effet narratif confirmé par ASC ; aucune généralisation physique.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Ne pas transformer ce cas en immunité permanente ou en règle valable pour tous les capteurs.",
+      "notes": "Ne pas transformer ce cas en immunité permanente ou en règle valable pour tous les capteurs. Effet narratif confirmé par ASC ; aucune généralisation physique.",
       "visual_fidelity_verified": false
     },
     {
@@ -27516,14 +27518,18 @@
       "work_ids": [
         "work-film-prey-2022"
       ],
-      "source_ids": [],
-      "verification": "to_verify",
-      "summary": "Dispositif sectionneur candidat identifié dans le registre du scénario de Prey.",
+      "source_ids": [
+        "src-film-prey-script-cut-clamp",
+        "src-film-prey-production-notes-equipment",
+        "src-film-prey-director-cut-clamp"
+      ],
+      "verification": "partial",
+      "summary": "Nom et fonction narrative confirmés par scénario et production ; présence exacte au montage final et apparence non contrôlées.",
       "traits": [],
       "visual_notes": [
         "Fonction, forme et présence au montage final à confirmer."
       ],
-      "notes": "Source candidate : data/research/prey-2022-production-script-review.json ; ne pas classer comme outil médical sans preuve. Contrôle nominal uniquement.",
+      "notes": "Source candidate : data/research/prey-2022-production-script-review.json ; ne pas classer comme outil médical sans preuve. Contrôle nominal uniquement. Nom et fonction narrative confirmés par scénario et production ; présence exacte au montage final et apparence non contrôlées.",
       "visual_fidelity_verified": false
     },
     {
