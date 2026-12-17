@@ -1,0 +1,2012 @@
+{
+  "repository": "darknigthmare/Yautja-hive-warriors",
+  "status": "research_only",
+  "sources": [
+    {
+      "path": "js/data/BossRegistry.js",
+      "blob": "a17df7aec54b2baa524745bc3e73232ae9b755d5"
+    },
+    {
+      "path": "js/data/AscensionWorlds.js",
+      "blob": "9a7c9fa111c22e248e80c21aca1cf34105a16cf7"
+    },
+    {
+      "path": "js/data/hunterArsenal.js",
+      "blob": "cfa9cebac4665d10c3ca88a80cc3221b30c6b4cf"
+    }
+  ],
+  "bosses": [
+    {
+      "local_id": "xenomorph_queen",
+      "species": "xenomorph",
+      "declared_source": "Aliens (1986) / Alien vs. Predator (2004)",
+      "local_hp": 7500,
+      "local_height": 6.2
+    },
+    {
+      "local_id": "praetorian",
+      "species": "xenomorph",
+      "declared_source": "Praetorian game caste; encounter adaptation",
+      "local_hp": 3000,
+      "local_height": 5.2
+    },
+    {
+      "local_id": "predalien",
+      "species": "xenomorph",
+      "declared_source": "Alien vs. Predator game hybrid",
+      "local_hp": 3000,
+      "local_height": 5.4
+    },
+    {
+      "local_id": "predalien_queen",
+      "species": "xenomorph",
+      "declared_source": "AVP: Requiem (2007), gameplay adaptation of the Predalien; queen title is not a film caste",
+      "local_hp": 5000,
+      "local_height": 5.8
+    },
+    {
+      "local_id": "imperial_queen",
+      "species": "xenomorph",
+      "declared_source": "AVP: Extinction game encounter adaptation",
+      "local_hp": 8000,
+      "local_height": 8.2
+    },
+    {
+      "local_id": "empress_matriarch",
+      "species": "xenomorph",
+      "declared_source": "AVP game/comic encounter adaptation; flight is a project mechanic",
+      "local_hp": 6000,
+      "local_height": 7.5
+    },
+    {
+      "local_id": "the_offspring",
+      "species": "hybrid",
+      "declared_source": "Alien: Romulus (2024)",
+      "local_hp": 4500,
+      "local_height": 6
+    },
+    {
+      "local_id": "predalien_abomination",
+      "species": "xenomorph",
+      "declared_source": "AVP: Requiem-inspired project encounter",
+      "local_hp": 6500,
+      "local_height": 6.2
+    },
+    {
+      "local_id": "predalien_matriarch_titan",
+      "species": "xenomorph",
+      "declared_source": "Original project titan inspired by AVP game roles",
+      "local_hp": 10000,
+      "local_height": 8
+    },
+    {
+      "local_id": "rogue_king_prime",
+      "species": "xenomorph",
+      "declared_source": "Aliens: Rogue (1993), game adaptation of the King",
+      "local_hp": 9500,
+      "local_height": 7.5
+    },
+    {
+      "local_id": "fiorina_runner",
+      "species": "xenomorph",
+      "declared_source": "Alien 3 (1992), the Runner of Fiorina 161; boss scale and hit-and-run rhythm are gameplay adaptations",
+      "local_hp": 7800,
+      "local_height": 4.4
+    },
+    {
+      "local_id": "nostromo_drone",
+      "species": "xenomorph",
+      "declared_source": "Alien (1979), the creature aboard the Nostromo; boss scale and vent-ambush rhythm are gameplay adaptations",
+      "local_hp": 6800,
+      "local_height": 4.8
+    },
+    {
+      "local_id": "paradise_neomorph",
+      "species": "neomorph",
+      "declared_source": "Alien: Covenant (2017), a neomorph of Planet 4; enlarged boss scale and spore clouds are gameplay adaptations",
+      "local_hp": 7200,
+      "local_height": 4.6
+    },
+    {
+      "local_id": "hold_predalien",
+      "species": "xenomorph",
+      "declared_source": "Hive Warriors creation: a predalien born in an infested Yautja clan ship, after the AVP hybrid; its deck-splitting lanes are a gameplay creation",
+      "local_hp": 8200,
+      "local_height": 5.3
+    },
+    {
+      "local_id": "awakened_engineer",
+      "species": "engineer",
+      "declared_source": "Prometheus (2012), original shield/vortex encounter mechanics",
+      "local_hp": 8500,
+      "local_height": 5.8
+    },
+    {
+      "local_id": "trilobite_prime",
+      "species": "organism",
+      "declared_source": "Prometheus (2012), enlarged project encounter",
+      "local_hp": 7000,
+      "local_height": 4.7
+    },
+    {
+      "local_id": "berserker_super_predator",
+      "species": "yautja",
+      "declared_source": "Predators (2010), Berserker / Mr. Black",
+      "local_hp": 8800,
+      "local_height": 5.2
+    },
+    {
+      "local_id": "ultimate_upgrade_predator",
+      "species": "yautja",
+      "declared_source": "The Predator (2018), Upgrade Predator",
+      "local_hp": 9200,
+      "local_height": 6.2
+    },
+    {
+      "local_id": "feral_predator_boss",
+      "species": "yautja",
+      "declared_source": "Prey (2022), Feral",
+      "local_hp": 8600,
+      "local_height": 4.6
+    },
+    {
+      "local_id": "apex_gladiator_predator",
+      "species": "yautja",
+      "declared_source": "Predator: Killer of Killers (2025), project gladiator encounter",
+      "local_hp": 9000,
+      "local_height": 5.8
+    },
+    {
+      "local_id": "jungle_hunter_boss",
+      "species": "yautja",
+      "declared_source": "Predator (1987), Jungle Hunter",
+      "local_hp": 7500,
+      "local_height": 4.6
+    },
+    {
+      "local_id": "city_hunter_boss",
+      "species": "yautja",
+      "declared_source": "Predator 2 (1990), City Hunter",
+      "local_hp": 7600,
+      "local_height": 4.6
+    },
+    {
+      "local_id": "grendel_king_boss",
+      "species": "yautja",
+      "declared_source": "Predator: Killer of Killers (2025), Grendel King warlord; arena stats and shockwave slam are gameplay adaptations",
+      "local_hp": 9600,
+      "local_height": 6
+    },
+    {
+      "local_id": "kalisk_apex_boss",
+      "species": "organism",
+      "declared_source": "Predator: Badlands (2025), Kalisk apex predator of Genna; scale and regenerative pounce are gameplay adaptations",
+      "local_hp": 8400,
+      "local_height": 5.4
+    },
+    {
+      "local_id": "mad_predator_boss",
+      "species": "yautja",
+      "declared_source": "Alien vs. Predator (Capcom Arcade 1994), Mad Predator berserk encounter; twin-flurry rush is a gameplay adaptation",
+      "local_hp": 8600,
+      "local_height": 5.4
+    },
+    {
+      "local_id": "hybrid_king_boss",
+      "species": "hybrid",
+      "declared_source": "AVP: Deadliest of the Species (Dark Horse), Hybrid King sovereign encounter; acid charge shockwave is a gameplay adaptation",
+      "local_hp": 9400,
+      "local_height": 6.4
+    },
+    {
+      "local_id": "stone_heart_boss",
+      "species": "yautja",
+      "declared_source": "Predator: Concrete Jungle (2005), Stone Heart cyber-augmented Yautja juggernaut; cyber shockwave slam is a gameplay adaptation",
+      "local_hp": 9600,
+      "local_height": 5.8
+    },
+    {
+      "local_id": "predator_king_boss",
+      "species": "yautja",
+      "declared_source": "Marvel Crossover Invasion, Predator King sovereign warlord; vibranium plasma cleave shockwave is a gameplay adaptation",
+      "local_hp": 9800,
+      "local_height": 6.2
+    },
+    {
+      "local_id": "super_last_hunt_boss",
+      "species": "yautja",
+      "declared_source": "Marvel Predator: The Last Hunt, Super Predator apex nemesis; crimson overload charge is a gameplay adaptation",
+      "local_hp": 9700,
+      "local_height": 6
+    },
+    {
+      "local_id": "razor_claws_boss",
+      "species": "xenomorph",
+      "declared_source": "Alien vs. Predator (Capcom Arcade 1994), Razor Claws boss; scythe rending charge is a gameplay adaptation",
+      "local_hp": 8900,
+      "local_height": 5.4
+    },
+    {
+      "local_id": "chrysalis_boss",
+      "species": "xenomorph",
+      "declared_source": "Alien vs. Predator (Capcom Arcade 1994), Chrysalis armored-shell boss; seismic shell-roll charge is a gameplay adaptation",
+      "local_hp": 9300,
+      "local_height": 5.8
+    },
+    {
+      "local_id": "hunter_borgia_boss",
+      "species": "hybrid",
+      "declared_source": "Predator: Concrete Jungle (2005), Hunter Borgia Yautja-DNA hybrid antagonist; cyber-plasma overload charge is a gameplay adaptation",
+      "local_hp": 9900,
+      "local_height": 6
+    },
+    {
+      "local_id": "arachnoid_boss",
+      "species": "xenomorph",
+      "declared_source": "Alien vs. Predator (Capcom Arcade 1994), Arachnoid agile spider-caste boss; acid web pounce shockwave is a gameplay adaptation",
+      "local_hp": 8700,
+      "local_height": 5.2
+    },
+    {
+      "local_id": "vydrach_boss",
+      "species": "organism",
+      "declared_source": "AvP: Extinction (2003), LV-742 native Vy’drach apex predator; rift trampling charge is a gameplay adaptation",
+      "local_hp": 9100,
+      "local_height": 5.6
+    },
+    {
+      "local_id": "vara_kesh_reaper",
+      "species": "fauna",
+      "declared_source": "Bible V6 FAU-21 (Yautja : La Longue Chasse)",
+      "local_hp": 2500,
+      "local_height": 3.4
+    },
+    {
+      "local_id": "eshra_hydra",
+      "species": "fauna",
+      "declared_source": "Création Hive Warriors (Eshra)",
+      "local_hp": 3000,
+      "local_height": 3.6
+    },
+    {
+      "local_id": "kharuun_sand_maw",
+      "species": "fauna",
+      "declared_source": "Création Hive Warriors (Kharuun)",
+      "local_hp": 3400,
+      "local_height": 3.8
+    },
+    {
+      "local_id": "terek_va_hive_mind",
+      "species": "fauna",
+      "declared_source": "Création Hive Warriors (Terek-Va)",
+      "local_hp": 3800,
+      "local_height": 4
+    },
+    {
+      "local_id": "nereth_jaw",
+      "species": "fauna",
+      "declared_source": "Bible V6 FAU-22 (Yautja : La Longue Chasse)",
+      "local_hp": 4200,
+      "local_height": 3.8
+    },
+    {
+      "local_id": "oshara_swimmer",
+      "species": "fauna",
+      "declared_source": "Bible V6 FAU-23 (Yautja : La Longue Chasse)",
+      "local_hp": 4800,
+      "local_height": 3.6
+    },
+    {
+      "local_id": "rukh_tal_spur",
+      "species": "fauna",
+      "declared_source": "Bible V6 FAU-24 (Yautja : La Longue Chasse)",
+      "local_hp": 5400,
+      "local_height": 4
+    },
+    {
+      "local_id": "dharos_watcher",
+      "species": "fauna",
+      "declared_source": "Bible V6 FAU-26 (Yautja : La Longue Chasse)",
+      "local_hp": 6000,
+      "local_height": 4.2
+    }
+  ],
+  "worlds": [
+    {
+      "id": "vara_kesh",
+      "order": 1,
+      "title": "VARA-KESH",
+      "herd": {
+        "name": "Coureur de lianes",
+        "hp": 90,
+        "speed": 13,
+        "bite": 10,
+        "radius": 0.9,
+        "color": 5991215,
+        "size": 0.9
+      },
+      "leader": {
+        "name": "Mâle dominant",
+        "hp": 700,
+        "speed": 11,
+        "bite": 45,
+        "charge": 120,
+        "radius": 1.6,
+        "color": 4147742,
+        "size": 1.7
+      },
+      "herdSizes": [
+        10,
+        12,
+        14
+      ],
+      "lines": [
+        "SAAR : « Approche. » La première harde broute sous les racines.",
+        "SAAR : « Vers le filet ! » Une harde plus nerveuse, dans la ravine.",
+        "SAAR : « Regarde ses pattes. » Le mâle de cette harde charge avant de mordre."
+      ],
+      "preyLine": "Le Faucheur de Vara-Kesh descend des branches fortes : attirez-le sur un passage dégagé.",
+      "reward": {
+        "ability": "netgun",
+        "label": "Lance-filet"
+      },
+      "victory": "Le Faucheur de Vara-Kesh est tombé. Saar vous remet un lance-filet.",
+      "prey": {
+        "bossId": "vara_kesh_reaper",
+        "name": "Faucheur de Vara-Kesh",
+        "bibleId": "FAU-21",
+        "hp": 2500
+      }
+    },
+    {
+      "id": "eshra",
+      "order": 2,
+      "title": "ESHRA",
+      "herd": {
+        "name": "Rampeur de vase",
+        "hp": 110,
+        "speed": 9,
+        "bite": 12,
+        "radius": 1,
+        "color": 4868666,
+        "size": 1
+      },
+      "leader": {
+        "name": "Matrone de vase",
+        "hp": 900,
+        "speed": 5,
+        "bite": 40,
+        "radius": 2,
+        "color": 3027750,
+        "size": 2,
+        "spawns": 6
+      },
+      "herdSizes": [
+        10,
+        12,
+        14
+      ],
+      "lines": [
+        "SAAR : « Elle pond tant qu'elle vit. » Tuez la matrone d'abord.",
+        "SAAR : « Les chenaux ralentissent. Restez sur les îlots. »",
+        "SAAR : « Trois matrones ont nourri ce marais. Celle-ci est la dernière. »"
+      ],
+      "preyLine": "L'Hydre sort de la brume : chaque tête abattue l'affaiblit.",
+      "reward": {
+        "ability": "bear_trap",
+        "label": "Piège à mâchoires"
+      },
+      "victory": "L'Hydre d'Eshra est tombée. Saar vous confie des pièges à mâchoires.",
+      "prey": {
+        "bossId": "eshra_hydra",
+        "name": "Hydre d’Eshra",
+        "bibleId": null,
+        "hp": 3000
+      }
+    },
+    {
+      "id": "kharuun",
+      "order": 3,
+      "title": "KHARUUN",
+      "herd": {
+        "name": "Coureur des canyons",
+        "hp": 100,
+        "speed": 16,
+        "bite": 12,
+        "radius": 0.9,
+        "color": 9071173,
+        "size": 0.95
+      },
+      "leader": {
+        "name": "Fouisseur géant",
+        "hp": 1000,
+        "speed": 10,
+        "bite": 55,
+        "radius": 1.8,
+        "color": 7033398,
+        "size": 1.9,
+        "burrows": true
+      },
+      "herdSizes": [
+        12,
+        14,
+        16
+      ],
+      "lines": [
+        "SAAR : « Lisez le sol. » Le fouisseur laisse des sillons.",
+        "SAAR : « Restez sur la roche quand il plonge. »",
+        "SAAR : « Le vent efface les pistes. Pas celle-ci. »"
+      ],
+      "preyLine": "La Gueule des sables ne se touche que lorsqu'elle émerge : la bête qui efface sa piste dans le vent.",
+      "reward": {
+        "ability": "voice_lure",
+        "label": "Leurre sonore"
+      },
+      "victory": "La Gueule des sables est tombée. Saar vous apprend le leurre sonore.",
+      "prey": {
+        "bossId": "kharuun_sand_maw",
+        "name": "Gueule des sables",
+        "bibleId": null,
+        "hp": 3400
+      }
+    },
+    {
+      "id": "terek_va",
+      "order": 4,
+      "title": "TEREK-VA",
+      "herd": {
+        "name": "Nuée des puits",
+        "hp": 50,
+        "speed": 15,
+        "bite": 8,
+        "radius": 0.7,
+        "color": 7224123,
+        "size": 0.7
+      },
+      "leader": {
+        "name": "Nœud de nuée",
+        "hp": 1100,
+        "speed": 0,
+        "bite": 0,
+        "radius": 2.2,
+        "color": 4923178,
+        "size": 2.2,
+        "spawns": 4,
+        "stationary": true
+      },
+      "herdSizes": [
+        24,
+        28,
+        32
+      ],
+      "lines": [
+        "SAAR : « Une seule voix commande la nuée. Trouvez le nœud. »",
+        "SAAR : « Tenez la galerie. Ils viendront par dizaines. »",
+        "SAAR : « Retenez ce que vous ressentez. Vous le reverrez. »"
+      ],
+      "preyLine": "L'Esprit de ruche des profondeurs : traversez sa nuée pour l'atteindre.",
+      "reward": {
+        "ability": "tripwire_mine",
+        "label": "Mines"
+      },
+      "victory": "L'Esprit de ruche est tombé. Saar vous confie des mines.",
+      "prey": {
+        "bossId": "terek_va_hive_mind",
+        "name": "Esprit de ruche des profondeurs",
+        "bibleId": null,
+        "hp": 3800
+      }
+    },
+    {
+      "id": "nereth",
+      "order": 5,
+      "title": "NERETH",
+      "herd": {
+        "name": "Rôdeur blanc",
+        "hp": 120,
+        "speed": 14,
+        "bite": 16,
+        "radius": 1,
+        "color": 14674158,
+        "size": 1,
+        "faint": true
+      },
+      "leader": {
+        "name": "Femelle alpha",
+        "hp": 1200,
+        "speed": 13,
+        "bite": 55,
+        "charge": 140,
+        "radius": 1.8,
+        "color": 12766420,
+        "size": 1.8
+      },
+      "herdSizes": [
+        12,
+        14,
+        16
+      ],
+      "lines": [
+        "SAAR : « Ils sont blancs sur blanc. Changez de vision [V]. »",
+        "SAAR : « Elle fait encercler. Ne restez pas seul. »",
+        "Une mue de Xénomorphe est prise dans la glace. Saar ne la commente pas."
+      ],
+      "preyLine": "La Mâchoire de Nereth attaque depuis un couloir gelé.",
+      "reward": {
+        "ability": "smart_disc",
+        "label": "Disque"
+      },
+      "victory": "La Mâchoire de Nereth est tombée. Saar vous remet un disque.",
+      "prey": {
+        "bossId": "nereth_jaw",
+        "name": "Mâchoire de Nereth",
+        "bibleId": "FAU-22",
+        "hp": 4200
+      }
+    },
+    {
+      "id": "oshara",
+      "order": 6,
+      "title": "OSHARA",
+      "herd": {
+        "name": "Pince de récif",
+        "hp": 170,
+        "speed": 7,
+        "bite": 20,
+        "radius": 1.1,
+        "color": 9059115,
+        "size": 1.1
+      },
+      "leader": {
+        "name": "Vieux mâle cuirassé",
+        "hp": 1400,
+        "speed": 6,
+        "bite": 70,
+        "radius": 2.1,
+        "color": 6171168,
+        "size": 2.1
+      },
+      "herdSizes": [
+        10,
+        12,
+        14
+      ],
+      "lines": [
+        "SAAR : « La marée monte. Ne traînez pas. »",
+        "SAAR : « Frappez-les de loin, ou par-dessous. »",
+        "De la résine noire couvre la paroi d'une grotte côtière."
+      ],
+      "preyLine": "Le Nageur d'Oshara change de rive après chaque immersion.",
+      "reward": {
+        "ability": "flechettes",
+        "label": "Fléchettes"
+      },
+      "victory": "Le Nageur d'Oshara est tombé. Saar vous apprend les fléchettes.",
+      "prey": {
+        "bossId": "oshara_swimmer",
+        "name": "Nageur d’Oshara",
+        "bibleId": "FAU-23",
+        "hp": 4800
+      }
+    },
+    {
+      "id": "rukh_tal",
+      "order": 7,
+      "title": "RUKH TAL",
+      "herd": {
+        "name": "Lézard de cendre",
+        "hp": 140,
+        "speed": 12,
+        "bite": 18,
+        "radius": 1,
+        "color": 3814192,
+        "size": 1
+      },
+      "leader": {
+        "name": "Lézard cuirassé",
+        "hp": 1500,
+        "speed": 10,
+        "bite": 65,
+        "charge": 160,
+        "radius": 2,
+        "color": 2367261,
+        "size": 2
+      },
+      "herdSizes": [
+        12,
+        14,
+        16
+      ],
+      "lines": [
+        "KAEDH : « Pas encore. » Un Bad Blood rôde : l'Elite quitte son poste. Personne ne vous relèvera.",
+        "Une carcasse ouverte de l'intérieur gît au bord d'une coulée.",
+        "SAAR : « Comptez les cycles de vapeur. »"
+      ],
+      "preyLine": "L'Éperon de Rukh Tal charge à la fin d'un cycle de vapeur.",
+      "reward": {
+        "ability": "cloak",
+        "label": "Camouflage"
+      },
+      "victory": "L'Éperon de Rukh Tal est tombé. Kaedh revient : il vous apprend le camouflage.",
+      "prey": {
+        "bossId": "rukh_tal_spur",
+        "name": "Éperon de Rukh Tal",
+        "bibleId": "FAU-24",
+        "hp": 5400
+      }
+    },
+    {
+      "id": "dharos",
+      "order": 8,
+      "title": "DHAROS",
+      "herd": {
+        "name": "Charognard des rues",
+        "hp": 150,
+        "speed": 15,
+        "bite": 20,
+        "radius": 1,
+        "color": 5591626,
+        "size": 1
+      },
+      "leader": {
+        "name": "Sentinelle",
+        "hp": 1600,
+        "speed": 8,
+        "bite": 70,
+        "radius": 2,
+        "color": 3815475,
+        "size": 2,
+        "spawns": 8
+      },
+      "herdSizes": [
+        14,
+        16,
+        18
+      ],
+      "lines": [
+        "SAAR : « Tout le kit, maintenant. »",
+        "SAAR : « Elles réveillent le quartier. Faites vite. »",
+        "Un œuf éclos, vide, au fond d'un sous-sol. Saar dit seulement que la prochaine chasse sera différente."
+      ],
+      "preyLine": "Le Guetteur de Dharos observe depuis une fenêtre avant de descendre.",
+      "reward": {
+        "ability": "shuriken",
+        "label": "Shuriken"
+      },
+      "victory": "Le Guetteur de Dharos est tombé. Saar vous remet un shuriken. Le rite vous attend.",
+      "prey": {
+        "bossId": "dharos_watcher",
+        "name": "Guetteur de Dharos",
+        "bibleId": "FAU-26",
+        "hp": 6000
+      }
+    }
+  ],
+  "kits": [
+    {
+      "local_id": "jungle_hunter",
+      "continuity": "Predator (1987)",
+      "weapons": [
+        "wristblades",
+        "plasma_caster",
+        "audio_lure"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "city_hunter",
+      "continuity": "Predator 2 — Los Angeles 1997",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "netgun",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "wolf_predator",
+      "continuity": "AVP: Requiem (2007)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "plasma_whip",
+        "plasma_caster",
+        "dual_caster",
+        "plasma_pistol"
+      ],
+      "gadgets": [
+        "medicomp",
+        "acid_solvent",
+        "mines"
+      ],
+      "ranged": "'dual_caster'"
+    },
+    {
+      "local_id": "feral_predator",
+      "continuity": "Prey — Northern Great Plains 1719",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "crossbow",
+        "feral_shield"
+      ],
+      "gadgets": [
+        "medicomp",
+        "feral_shield"
+      ],
+      "ranged": "'crossbow'"
+    },
+    {
+      "local_id": "alpha_predator",
+      "continuity": "Predator: Hunting Grounds — game adaptation",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "compound_bow",
+        "plasma_caster",
+        "smart_disc",
+        "combistick"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "samurai_predator",
+      "continuity": "Predator: Hunting Grounds — game adaptation",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "smart_disc",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "viking_predator",
+      "continuity": "Predator: Hunting Grounds — game adaptation",
+      "weapons": [
+        "wristblades",
+        "viking_axe",
+        "smart_disc",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "scar_predator",
+      "continuity": "Alien vs. Predator (2004) / Hunting Grounds",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "celtic_predator",
+      "continuity": "Alien vs. Predator (2004) / Hunting Grounds",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "netgun",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "chopper_predator",
+      "continuity": "Alien vs. Predator (2004) / Hunting Grounds",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "shuriken",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "berserker_predator",
+      "continuity": "Predators (2010) / Hunting Grounds",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "tracker_predator",
+      "continuity": "Predators (2010) — adaptation de chasse",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "plasma_whip",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "bear_trap",
+        "mines",
+        "medicomp"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "falconer_predator",
+      "continuity": "Predators (2010) / Hunting Grounds",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "ahab_predator",
+      "continuity": "Fire and Stone — Dark Horse / NECA",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "compound_bow",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "scarface_predator",
+      "continuity": "Predator: Concrete Jungle (2005) — adaptation",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "shuriken",
+        "plasma_whip",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "dek_predator",
+      "continuity": "Predator: Badlands (2025) — adaptation",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "compound_bow",
+        "crossbow",
+        "feral_shield"
+      ],
+      "gadgets": [
+        "medicomp",
+        "feral_shield",
+        "bear_trap"
+      ],
+      "ranged": "'crossbow'"
+    },
+    {
+      "local_id": "classic_predator",
+      "continuity": "Predators (2010) — Classic Predator",
+      "weapons": [
+        "wristblades",
+        "plasma_caster",
+        "audio_lure"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "fugitive_predator",
+      "continuity": "The Predator (2018) — Fugitive Predator",
+      "weapons": [
+        "wristblades",
+        "shuriken",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "greyback_elder_predator",
+      "continuity": "Predator 2 (1990) / Predator: 1718 — Elder Greyback",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "elder_avp_predator",
+      "continuity": "Alien vs. Predator (2004) — Antarctic Elder",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "dark_predator",
+      "continuity": "Aliens vs. Predator (2010) — Dark",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "kok_pilot_predator",
+      "continuity": "Predator: Killer of Killers (2025) — segment aérien",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "netgun",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "broken_tusk_predator",
+      "continuity": "Aliens vs. Predator (Dark Horse 1989) — Broken Tusk / Dachande",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "enforcer_predator",
+      "continuity": "Predator: Bad Blood (Dark Horse / NECA) — Enforcer",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "bad_blood_predator",
+      "continuity": "Predator: Bad Blood (Dark Horse / NECA) — Bad Blood",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "prince_predator",
+      "continuity": "Aliens versus Predator 2 (2001) — Prince",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "netgun",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "upgrade_predator",
+      "continuity": "The Predator (2018) — Upgrade Predator (adaptation jouable)",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "kok_viking_hunter",
+      "continuity": "Predator: Killer of Killers (2025) — segment viking (841)",
+      "weapons": [
+        "wristblades",
+        "viking_axe",
+        "combistick",
+        "crossbow",
+        "feral_shield"
+      ],
+      "gadgets": [
+        "medicomp",
+        "feral_shield",
+        "bear_trap"
+      ],
+      "ranged": "'crossbow'"
+    },
+    {
+      "local_id": "kok_samurai_hunter",
+      "continuity": "Predator: Killer of Killers (2025) — segment japonais (1609)",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "shuriken",
+        "compound_bow",
+        "crossbow"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'crossbow'"
+    },
+    {
+      "local_id": "stalker_kenner_predator",
+      "continuity": "Kenner Tribute / NECA Series 16 — Stalker Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "compound_bow",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "cleopatra_predator",
+      "continuity": "Predator: Hunting Grounds — Cleopatra Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "anubis_predator",
+      "continuity": "Predator: Hunting Grounds — Anubis Predator",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "valkyrie_predator",
+      "continuity": "Predator: Hunting Grounds — Valkyrie Predator",
+      "weapons": [
+        "wristblades",
+        "viking_axe",
+        "compound_bow",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "pirate_predator",
+      "continuity": "Predator: Hunting Grounds — Pirate Predator",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "netgun",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "lord_predator",
+      "continuity": "Aliens vs. Predator (2010) — Lord (BG-386)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "big_mama_predator",
+      "continuity": "AVP: Deadliest of the Species (Dark Horse) — Big Mama",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "bionic_predator",
+      "continuity": "Predator: Hunting Grounds — Bionic Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "emissary_predator",
+      "continuity": "Predator: Hunting Grounds — Emissary Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "oni_predator",
+      "continuity": "Predator: Hunting Grounds — Oni Predator",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "shuriken",
+        "compound_bow",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "hornhead_predator",
+      "continuity": "AVP: Life and Death (Dark Horse) — Hornhead",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "lasershot_predator",
+      "continuity": "Kenner Tribute / NECA — Lasershot Clan Leader",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "capcom_warrior_predator",
+      "continuity": "Alien vs. Predator (Capcom Arcade 1994) — Predator Warrior",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "ancient_primal_predator",
+      "continuity": "AvP2: Primal Hunt (2002) — Ancient Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "netgun",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "vanguard_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Predator Vanguard",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "blazer_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Military Blazer",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "plasma_caster",
+        "dual_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'dual_caster'"
+    },
+    {
+      "local_id": "hydra_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Military Hydra",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "amazon_predator",
+      "continuity": "Predator: Hunting Grounds — Amazon Predator",
+      "weapons": [
+        "wristblades",
+        "compound_bow",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "witch_predator",
+      "continuity": "Predator: Hunting Grounds — Witch Predator",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "alpha_sickle",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "spartan_predator",
+      "continuity": "Aliens vs. Predator (2010) — Spartan (Ancien de BG-386)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "smiley_predator",
+      "continuity": "AVP: Civilized Beasts (Dark Horse) — Smiley",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "top_knot_predator",
+      "continuity": "AVP: War / Cycle Machiko (Dark Horse) — Top-Knot",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "exiled_predator",
+      "continuity": "Predator: Hunting Grounds — Exiled Predator",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "compound_bow",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "jotun_predator",
+      "continuity": "Predator: Hunting Grounds — Jotun Predator",
+      "weapons": [
+        "wristblades",
+        "viking_axe",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "hive_wars_predator",
+      "continuity": "Kenner Tribute / NECA — Hive Wars Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "long_spear_predator",
+      "continuity": "Predator: Concrete Jungle (2005) — Long Spear",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "swift_knife_predator",
+      "continuity": "Predator: Concrete Jungle (2005) — Swift Knife",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "gladiator_phg_predator",
+      "continuity": "Predator: Hunting Grounds — Gladiator Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "viking_axe",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "feral_shield",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "capcom_hunter_predator",
+      "continuity": "Alien vs. Predator (Capcom Arcade 1994) — Predator Hunter",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "nightstorm_predator",
+      "continuity": "Kenner Tribute / NECA — Nightstorm Predator",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "spear_master_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Spear Master",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "brawler_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Brawler",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "disc_master_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Disc Master",
+      "weapons": [
+        "wristblades",
+        "smart_disc",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "stalker_extinction_predator",
+      "continuity": "AvP: Extinction (2003) — Stalker",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "compound_bow",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "exalted_phg_predator",
+      "continuity": "Predator: Hunting Grounds — Exalted Predator",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "captured_phg_predator",
+      "continuity": "Predator: Hunting Grounds — Captured Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "father_phg_predator",
+      "continuity": "Predator: Hunting Grounds — Father Predator (Elder)",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "last_clan_gb_predator",
+      "continuity": "Alien vs Predator: The Last of His Clan (Game Boy 1993)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "jaguar_warrior_predator",
+      "continuity": "Alien vs Predator (Atari Jaguar 1994) — Young Warrior",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "mkx_predator",
+      "continuity": "Mortal Kombat X (2015) — Guest Predator (Hish-Qu-Ten / Warrior / Hunter)",
+      "weapons": [
+        "wristblades",
+        "smart_disc",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "kwei_predator",
+      "continuity": "Predator: Badlands (2025) — Kwei (Frère et mentor de Dek)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "lava_planet_predator",
+      "continuity": "Kenner Tribute / NECA — Lava Planet Predator",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "viper_predator",
+      "continuity": "Kenner Tribute / NECA — Viper Predator",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "cracked_tusk_predator",
+      "continuity": "Kenner Tribute / NECA — Cracked Tusk Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "ghost_predator",
+      "continuity": "Kenner Tribute / NECA — Ghost Predator",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "scavage_predator",
+      "continuity": "Kenner Tribute / NECA — Scavage Predator",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "viking_axe",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "spiked_tail_predator",
+      "continuity": "Kenner Tribute / NECA — Spiked Tail Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "plasma_caster",
+        "dual_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'dual_caster'"
+    },
+    {
+      "local_id": "extinction_hunter_predator",
+      "continuity": "AvP: Extinction (2003) — Predator Hunter (Ranged & Vision)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "compound_bow",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "hashori_predator",
+      "continuity": "The Rage War Trilogy — Hashori (Widow Clan)",
+      "weapons": [
+        "wristblades",
+        "katana",
+        "combistick",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "renegade_predator",
+      "continuity": "Kenner Tribute / NECA — Renegade Predator",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "mines",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "shesh_kuk_predator",
+      "continuity": "Predator: Forever Midnight — Shesh-Kuk (Hish-Qu-Ten)",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "combistick",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "shorty_predator",
+      "continuity": "AVP: War / Hunter’s Planet (Dark Horse) — Shorty (Lar’nix’va)",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "shuriken",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "skinner_predator",
+      "continuity": "Marvel Crossover (Predator vs. Spider-Man) — Skinner (Bad Blood)",
+      "weapons": [
+        "wristblades",
+        "alpha_sickle",
+        "viking_axe",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "bear_trap"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "tichinde_predator",
+      "continuity": "AVP: Prey (Cycle Machiko) — Tichinde",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    },
+    {
+      "local_id": "predator_archie_crossover",
+      "continuity": "Archie vs. Predator (Dark Horse Crossover) — Riverdale Hunter",
+      "weapons": [
+        "wristblades",
+        "combistick",
+        "smart_disc",
+        "plasma_caster"
+      ],
+      "gadgets": [
+        "medicomp",
+        "nuke"
+      ],
+      "ranged": "'plasma_caster'"
+    }
+  ],
+  "policy": "Local stats are game-specific. Declared sources and Bible IDs require reconciliation."
+}
