@@ -3536,6 +3536,94 @@
         "src-phg-perks-community"
       ],
       "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-prey-feral-prey-spear",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-prey-spear",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-prey-netgun",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-prey-netgun",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-prey-medicomp",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-prey-medicomp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-prey-cut-clamp",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-prey-cut-clamp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-prey-armor",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-prey-armor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-boltgun-prey",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-boltgun-prey",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-shield-prey",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-shield-prey",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-prey-feral-biomask-feral",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-film-biomask-feral",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
     }
   ]
 }
