@@ -1,4 +1,4 @@
-# equipment — 104 références
+# equipment — 139 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1444,4 +1444,599 @@ Archétype candidat; appellation descriptive et présence à confirmer.
 **Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
 
 **Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Skull shield — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-skull-shield`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Body armor — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-body-armor`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Medkit — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-medkit`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Body armour — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-body-armour`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Ammo clips — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-ammo-clips`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Trophée crâne et colonne — Predator 1987
+
+- **ID** : `yautja-film-p87-skull-spine-trophy`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Ordinateur de poignet — Predator 1987
+
+- **ID** : `yautja-film-p87-wrist-computer`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Protection d’épaule — Predator 1987
+
+- **ID** : `yautja-film-p87-shoulder-armor`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Military radio — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-military-radio`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Binoculars — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-binoculars`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Dog tags — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-dog-tags`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Combat backpack — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-combat-backpack`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Ammunition belt — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-ammunition-belt`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Military camouflage clothing — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-military-camouflage-clothing`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Combat knife — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-combat-knife`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Rope — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-rope`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Wrist computer — Predator 2
+
+- **ID** : `yautja-film-p2-detail-wrist-computer`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Medicomp — Predator 2
+
+- **ID** : `yautja-film-p2-detail-medicomp`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Breathing apparatus — Predator 2
+
+- **ID** : `yautja-film-p2-detail-breathing-apparatus`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Chopper trophy spikes — AVP 2004
+
+- **ID** : `yautja-film-avp04-chopper-trophy-spikes`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Wrist computer — AVP 2004
+
+- **ID** : `yautja-film-avp04-wrist-computer`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Lex improvised shield — AVP 2004
+
+- **ID** : `yautja-film-avp04-lex-improvised-shield`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Ancient Yautja statues — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-ancient-yautja-statues`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Pyramid inscriptions — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-pyramid-inscriptions`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Weapon sarcophagus — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-weapon-sarcophagus`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Queen restraints — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-queen-restraints`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Queen refrigeration system — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-queen-refrigeration-system`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Medicomp — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-medicomp`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Wrist computer — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-wrist-computer`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Captive restraints — Predators 2010
+
+- **ID** : `yautja-film-predators10-captive-restraints`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Classic Predator biomask — Predators 2010
+
+- **ID** : `yautja-film-predators10-classic-predator-biomask`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Classic Predator wrist computer — Predators 2010
+
+- **ID** : `yautja-film-predators10-classic-predator-wrist-computer`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Predator Killer suit — The Predator 2018
+
+- **ID** : `yautja-film-p2018-predator-killer-suit`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Upgrade armor — The Predator 2018
+
+- **ID** : `yautja-film-p2018-upgrade-armor`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Tracking device — The Predator 2018
+
+- **ID** : `yautja-film-p2018-tracking-device`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
 
