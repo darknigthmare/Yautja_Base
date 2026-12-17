@@ -1,0 +1,787 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-central-location-link-001",
+      "canonical_ref": "yautja-film-gunnison",
+      "name": "Gunnison dans Requiem",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-002",
+      "canonical_ref": "yautja-film-los-angeles-1997",
+      "name": "Los Angeles en 1997",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2-wiki"
+      ],
+      "continuity": "Predator 2",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-003",
+      "canonical_ref": "yautja-film-sewers-avpr",
+      "name": "Égouts de Requiem",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-004",
+      "canonical_ref": "yautja-film-p87-guerrilla-camp",
+      "name": "Camp de guérilleros — Predator 1987",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-005",
+      "canonical_ref": "yautja-film-p87-detail-briefing-base",
+      "name": "Briefing base — Predator 1987",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-006",
+      "canonical_ref": "yautja-film-p87-detail-landing-zone",
+      "name": "Landing zone — Predator 1987",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-007",
+      "canonical_ref": "yautja-film-p2-detail-subway",
+      "name": "Subway — Predator 2",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "continuity": "Predator 2",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-008",
+      "canonical_ref": "yautja-film-p2-detail-slaughterhouse",
+      "name": "Slaughterhouse — Predator 2",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "continuity": "Predator 2",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-009",
+      "canonical_ref": "yautja-film-avp04-whaling-station",
+      "name": "Whaling station — AVP 2004",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "continuity": "Alien vs. Predator (2004)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-010",
+      "canonical_ref": "yautja-film-avpr-detail-hospital",
+      "name": "Hospital — AVP Requiem",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-011",
+      "canonical_ref": "yautja-film-avpr-detail-power-station",
+      "name": "Power station — AVP Requiem",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-012",
+      "canonical_ref": "yautja-film-avpr-detail-sporting-goods-store",
+      "name": "Sporting goods store — AVP Requiem",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-013",
+      "canonical_ref": "yautja-film-p2018-stargazer-laboratory",
+      "name": "Stargazer laboratory — The Predator 2018",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "continuity": "The Predator (2018)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-014",
+      "canonical_ref": "yautja-film-p2018-school",
+      "name": "School — The Predator 2018",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "continuity": "The Predator (2018)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-015",
+      "canonical_ref": "yautja-film-p2018-suburban-neighborhood",
+      "name": "Suburban neighborhood — The Predator 2018",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "continuity": "The Predator (2018)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-016",
+      "canonical_ref": "yautja-film-prey22-trapper-camp",
+      "name": "Trapper camp — Prey 2022",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "continuity": "Prey (2022)",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-017",
+      "canonical_ref": "yautja-film-kok25-viking-settlement",
+      "name": "Viking settlement — Killer of Killers",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok-wiki"
+      ],
+      "continuity": "Predator: Killer of Killers",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-018",
+      "canonical_ref": "yautja-film-kok25-japanese-castle",
+      "name": "Japanese castle — Killer of Killers",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok-wiki"
+      ],
+      "continuity": "Predator: Killer of Killers",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-019",
+      "canonical_ref": "yautja-game-2010-freyas-prospect",
+      "name": "Freya’s Prospect — AvP 2010",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-store"
+      ],
+      "continuity": "avp2010",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-020",
+      "canonical_ref": "yautja-game-concrete-neonopolis",
+      "name": "Neonopolis — Concrete Jungle",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "continuity": "concrete-jungle",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-021",
+      "canonical_ref": "yautja-game-concrete-new-way-city",
+      "name": "New Way City — Concrete Jungle",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-index"
+      ],
+      "continuity": "concrete-jungle",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-022",
+      "canonical_ref": "yautja-game-jaguar-camp-golgotha",
+      "name": "Camp Golgotha — Jaguar",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "continuity": "avp-jaguar-1994",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-023",
+      "canonical_ref": "yautja-game-phg-map-airstrip",
+      "name": "Airstrip — PHG",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-airstrip"
+      ],
+      "continuity": "phg",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-024",
+      "canonical_ref": "yautja-game-phg-map-backwater",
+      "name": "Backwater — PHG",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "continuity": "phg",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-025",
+      "canonical_ref": "yautja-game-phg-map-derailed",
+      "name": "Derailed — PHG",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-maps-index"
+      ],
+      "continuity": "phg",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-026",
+      "canonical_ref": "yautja-game-phg-map-excavation",
+      "name": "Excavation — PHG",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-excavation"
+      ],
+      "continuity": "phg",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-027",
+      "canonical_ref": "yautja-game-phg-map-headquarters",
+      "name": "Headquarters — PHG",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ],
+      "continuity": "phg",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-028",
+      "canonical_ref": "yautja-game-phg-map-overgrowth",
+      "name": "Overgrowth — PHG",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "continuity": "phg",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-029",
+      "canonical_ref": "yautja-game-location-concrete-jungle-south-point-docks",
+      "name": "South Point Docks — concrete-jungle",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "continuity": "concrete-jungle",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-030",
+      "canonical_ref": "yautja-game-location-concrete-jungle-borgia-depot",
+      "name": "Borgia Depot — concrete-jungle",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "continuity": "concrete-jungle",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-031",
+      "canonical_ref": "yautja-game-location-avp-snes-spaceport",
+      "name": "Spaceport — avp-snes-1993",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "continuity": "avp-snes-1993",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-032",
+      "canonical_ref": "yautja-game-location-avp-evolution-facility",
+      "name": "Facility — avp-evolution",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "continuity": "avp-evolution",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-033",
+      "canonical_ref": "yautja-game-location-avp-evolution-hangars",
+      "name": "Hangars — avp-evolution",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "continuity": "avp-evolution",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-034",
+      "canonical_ref": "yautja-game-location-avp-evolution-medbays",
+      "name": "MedBays — avp-evolution",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "continuity": "avp-evolution",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-035",
+      "canonical_ref": "yautja-game-location-avp-requiem-psp-cemetery",
+      "name": "Cemetery — avp-requiem-psp",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "continuity": "avp-requiem-psp",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-036",
+      "canonical_ref": "yautja-game-location-avp-requiem-psp-exterior-hospital",
+      "name": "Exterior Hospital — avp-requiem-psp",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "continuity": "avp-requiem-psp",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-037",
+      "canonical_ref": "yautja-game-location-avp-classic-area-52",
+      "name": "Area 52 — avp-gold-2000",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "continuity": "avp-gold-2000",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-038",
+      "canonical_ref": "yautja-game-location-avp-classic-fury-161",
+      "name": "Fury 161 — avp-gold-2000",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "continuity": "avp-gold-2000",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-039",
+      "canonical_ref": "yautja-game-location-avp-capcom-san-drad",
+      "name": "San Drad — avp-capcom-1994",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "continuity": "avp-capcom-1994",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-040",
+      "canonical_ref": "yautja-print-ryushi",
+      "name": "Ryushi",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-prey-novel"
+      ],
+      "source_ids": [
+        "src-print-titan-avp-omni"
+      ],
+      "continuity": "avp_novels_machiko",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-041",
+      "canonical_ref": "yautja-print-human-sphere",
+      "name": "Human Sphere",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-invasion",
+        "work-print-armageddon"
+      ],
+      "source_ids": [
+        "src-print-invasion",
+        "src-print-armageddon"
+      ],
+      "continuity": "rage_war",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-042",
+      "canonical_ref": "yautja-print-prosperity",
+      "name": "Prosperity Wells",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-prey-novel"
+      ],
+      "source_ids": [
+        "src-print-titan-avp-omni"
+      ],
+      "continuity": "avp_novels_machiko",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-location-link-043",
+      "canonical_ref": "yautja-print-bloodshed-arena",
+      "name": "Arène clandestine de Bloodshed",
+      "kind": "location",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-bloodshed"
+      ],
+      "source_ids": [
+        "src-print-bloodshed"
+      ],
+      "continuity": "marvel_bloodshed",
+      "association": "human_infrastructure_or_setting_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    }
+  ],
+  "classification_note": "Human-associated settings and infrastructure; ownership and continuity not inferred."
+}
