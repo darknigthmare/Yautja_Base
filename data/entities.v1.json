@@ -14966,12 +14966,15 @@
         "src-film-badlands",
         "src-film-badlands-disney",
         "src-film-badlands-stream",
-        "src-project-apex-catalog-index-20261216"
+        "src-project-apex-catalog-index-20261216",
+        "src-avpg-badlands-ship-art"
       ],
       "verification": "to_verify",
       "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
       "traits": [],
-      "visual_notes": [],
+      "visual_notes": [
+        "Concepts Sean Hargreaves : https://www.avpgalaxy.net/2025/12/04/sean-hargreaves-shares-predator-badlands-ship-concept-art/ ; variantes abandonnées à distinguer."
+      ],
       "notes": "Référence locale vehicle_badlands_clan_craft. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
       "visual_fidelity_verified": false
     },
@@ -24847,6 +24850,138 @@
         "Article de concept art Farzad Varahramyan déjà indexé : src-avpg-prey-farzad ; image individuelle non inspectée."
       ],
       "notes": "Ne pas assimiler concept abandonné au canon film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-njohrr",
+      "name": "Njohrr (Father Predator)",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-avpg-badlands-father-weta"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément documenté dans la publication consultée.",
+      "traits": [],
+      "visual_notes": [
+        "Page illustrée : https://www.avpgalaxy.net/2026/03/29/weta-workshop-shares-behind-the-scenes-pictures-of-predator-badlands-njohrr-father-predator/ ; image individuelle non inspectée."
+      ],
+      "notes": "Vérification documentaire secondaire ; comparaison au film requise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-plasma-sword",
+      "name": "Épée plasma repliable",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-avpg-badlands-weta"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément documenté dans la publication consultée.",
+      "traits": [],
+      "visual_notes": [
+        "Page illustrée : https://www.avpgalaxy.net/2026/03/27/weta-workshop-shares-trophy-room-load-of-predator-badlands-behind-the-scenes-images/ ; image individuelle non inspectée."
+      ],
+      "notes": "Vérification documentaire secondaire ; comparaison au film requise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-ice-grenade",
+      "name": "Grenade cryogénique sphérique",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-avpg-weapons-guide"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément documenté dans la publication consultée.",
+      "traits": [],
+      "visual_notes": [
+        "Page illustrée : https://www.avpgalaxy.net/predator/weapons/ ; image individuelle non inspectée."
+      ],
+      "notes": "Vérification documentaire secondaire ; comparaison au film requise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-restraint",
+      "name": "Dispositif de contention énergétique",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-avpg-weapons-guide"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément documenté dans la publication consultée.",
+      "traits": [],
+      "visual_notes": [
+        "Page illustrée : https://www.avpgalaxy.net/predator/weapons/ ; image individuelle non inspectée."
+      ],
+      "notes": "Vérification documentaire secondaire ; comparaison au film requise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-kwei-energy-shield",
+      "name": "Bouclier énergétique de Kwei",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-avpg-weapons-guide"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément documenté dans la publication consultée.",
+      "traits": [],
+      "visual_notes": [
+        "Page illustrée : https://www.avpgalaxy.net/predator/weapons/ ; image individuelle non inspectée."
+      ],
+      "notes": "Vérification documentaire secondaire ; comparaison au film requise.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-badlands-njohrr-armor",
+      "name": "Armure de Njohrr",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-avpg-badlands-father-weta"
+      ],
+      "verification": "verified_metadata",
+      "summary": "Élément documenté dans la publication consultée.",
+      "traits": [],
+      "visual_notes": [
+        "Page illustrée : https://www.avpgalaxy.net/2026/03/29/weta-workshop-shares-behind-the-scenes-pictures-of-predator-badlands-njohrr-father-predator/ ; image individuelle non inspectée."
+      ],
+      "notes": "Vérification documentaire secondaire ; comparaison au film requise.",
       "visual_fidelity_verified": false
     }
   ]
