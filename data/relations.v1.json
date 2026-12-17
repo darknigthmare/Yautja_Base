@@ -15338,6 +15338,42 @@
         "src-film-kok"
       ],
       "note": "Rapprochement de la séquence aérienne et du pilote de la Seconde Guerre mondiale; attribution précise à confirmer. Fondé sur les résumés existants; source primaire non relue."
+    },
+    {
+      "id": "rel-lot304-yautja-print-sandpiper",
+      "from_id": "yautja-print-sandpiper",
+      "to_id": "yautja-print-theta",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-theta2023",
+        "src-print-theta2022",
+        "src-print-theta-saga"
+      ],
+      "note": "Contexte commun de The Preserve; propriété du vaisseau non déduite."
+    },
+    {
+      "id": "rel-lot304-yautja-print-wendigo",
+      "from_id": "yautja-print-wendigo",
+      "to_id": "yautja-print-shamana",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-secondary-avpc-incursion"
+      ],
+      "note": "Les résumés identifient deux chasseurs rencontrés à Love Grove; affiliation non déduite."
+    },
+    {
+      "id": "rel-lot304-yautja-print-mask-reference-gotham-blood-ties-fils",
+      "from_id": "yautja-print-mask-reference-gotham-blood-ties-fils",
+      "to_id": "yautja-print-candidate-blood-ties-son",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Références candidates au jeune chasseur de Blood Ties; identité du masque non confirmée."
     }
   ]
 }
