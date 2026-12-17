@@ -10818,6 +10818,230 @@
         "src-game-phg-dutch"
       ],
       "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-human-dante-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-human-dante",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-dante",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-human-isabelle-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-human-isabelle",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-isabelle",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-human-owlf-operative-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-human-owlf-operative",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-dante",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-system-fireteam-bots-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-system-fireteam-bots",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-fireteam-night-vision-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-fireteam-night-vision",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-exiled228",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-system-perk-fireteam-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-system-perk-fireteam",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-system-owlf-tapes2-yautja-game-phg-faction-stargazer",
+      "from_id": "yautja-game-phg-system-owlf-tapes2",
+      "to_id": "yautja-game-phg-faction-stargazer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-isabelle",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-print-stargazer-yautja-game-phg-faction-stargazer",
+      "from_id": "yautja-print-stargazer",
+      "to_id": "yautja-game-phg-faction-stargazer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-hunters-hunted",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-field-syrette-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-field-syrette",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-medical-kit-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-medical-kit",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-ammo-bag-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-ammo-bag",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-frag-grenade-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-frag-grenade",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-smoke-grenade-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-smoke-grenade",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-thermal-decoy-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-thermal-decoy",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-noise-maker-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-noise-maker",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-anti-cloaking-grenade-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-anti-cloaking-grenade",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-self-revive-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-self-revive",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-fireteam",
+        "src-phg-gear-xenopedia",
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
+    },
+    {
+      "id": "rel-lot256-yautja-game-phg-gear-fireteam-spotter-drone-yautja-game-phg-faction-fireteam",
+      "from_id": "yautja-game-phg-gear-fireteam-spotter-drone",
+      "to_id": "yautja-game-phg-faction-fireteam",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "note": "Association documentaire de contenu Fireteam ou Stargazer; affiliation narrative et compatibilité exacte non certifiées."
     }
   ]
 }
