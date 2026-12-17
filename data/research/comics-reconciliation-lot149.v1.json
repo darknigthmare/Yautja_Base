@@ -1,9 +1,9 @@
 {
   "counts": {
     "total": 94,
-    "unique": 80,
+    "unique": 81,
     "multiple": 2,
-    "unresolved": 12
+    "unresolved": 11
   },
   "records": [
     {
@@ -476,7 +476,10 @@
     {
       "historical_id": "E5C005",
       "name": "Colonie Yautja des Andes — groupe",
-      "candidates": []
+      "candidates": [
+        "yautja-print-candidate-andes-colony"
+      ],
+      "method": "explicit_provisional_import"
     },
     {
       "historical_id": "EC038",
