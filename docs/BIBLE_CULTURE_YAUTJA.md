@@ -258,3 +258,9 @@ Distinguer habitat familial, atelier, espace collectif, réserve de chasse, infr
 
 ## 48. Médecine, handicap et prothèses — conception originale
 Séparer blessure, capacité fonctionnelle, douleur, traitement, récupération et équipement compensatoire. Un handicap ne détermine ni honneur ni rang. Le dossier médical de jeu conserve intervention, praticien, matériel, compatibilité anatomique et suivi. Les medicomps observés à l'écran constituent des pistes documentaires, non une validation de mécanismes physiologiques. Tests proposés : réparation de prothèse, changement de gabarit, récupération partielle, refus d'intervention et continuité des équipements entre vues. Ne pas inventer de constantes biologiques canoniques.
+
+## 49. Parures, emblèmes et identité visuelle
+Distinguer marque individuelle, emblème collectif, marque rituelle, décoration, trophée et motif commercial de figurine. Le marquage de Scar et Lex (FL011) reste une piste documentaire précise, non une règle universelle. Chaque motif doit conserver support, porteur, œuvre, localisation visuelle, interprétation et preuve. Pour les jeux, les emblèmes originaux, pigments, bijoux et parures sont des extensions séparées ; une recoloration ne crée pas une nouvelle identité canonique. Prévoir compatibilité anatomique et synchronisation entre vues.
+
+## 50. Économie civile et échanges — conception originale
+Distinguer propriété, droit d'usage, prêt, don, héritage, achat et récompense de mérite. Un atelier possède un inventaire de ressources, des compétences et des commandes ; une transaction conserve les parties, l'objet, la contrepartie et les restrictions claniques. Ne pas présenter une monnaie universelle yautja comme attestée. Tests proposés : prêt puis restitution, objet interdit dans un territoire, récompense non transférable, héritage et réparation sans duplication du modèle maître.
