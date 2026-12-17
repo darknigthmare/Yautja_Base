@@ -1,0 +1,59 @@
+{
+  "status": "review_only",
+  "source": "Yautja_Catalogue_Detaille_V6_2026-12-10.xlsx",
+  "source_sha256": "fc95c4ba20545763e3baa7ba2d34576bd985ad5362c99333cef422f8defacd6b",
+  "table": "01_Yautja",
+  "records": [
+    {
+      "name": "Ca'toll",
+      "historical_id": "EC111",
+      "row": 271,
+      "aliases": [
+        "Mei-Jadhi Kaail",
+        "Sister Rage"
+      ],
+      "equipment": [
+        "EI0487",
+        "EI0481",
+        "EI0486",
+        "EI0482",
+        "EI0485",
+        "EI0483",
+        "EI0484"
+      ],
+      "decision": "historical_match_candidate"
+    },
+    {
+      "name": "Ny'ytap",
+      "historical_id": "EC110",
+      "row": 272,
+      "equipment": [
+        "EI0480",
+        "EI0478",
+        "EI0479"
+      ],
+      "decision": "historical_match_candidate"
+    },
+    {
+      "name": "Luna",
+      "historical_id": "EC098",
+      "row": 292,
+      "equipment": [
+        "EI0406",
+        "EI0408",
+        "EI0407",
+        "EI0409"
+      ],
+      "decision": "historical_match_candidate"
+    },
+    {
+      "name": "Ar'Wen",
+      "decision": "not_found_in_v6_character_name_scan"
+    },
+    {
+      "name": "T'U'Sa",
+      "decision": "not_found_in_v6_character_name_scan"
+    }
+  ],
+  "policy": "Historical secondary-source claims remain unverified; absence in scan is not proof of franchise absence."
+}
