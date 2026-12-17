@@ -3968,6 +3968,50 @@
         "src-game-concrete-xenopedia"
       ],
       "note": "Personnage Yautja distinct dans Concrete Jungle ; relation narrative à vérifier, jamais classé comme arme."
+    },
+    {
+      "id": "relation-lot207-bruno-borgia",
+      "from_id": "yautja-game-concrete-borgia-industries",
+      "to_id": "yautja-game-concrete-bruno-borgia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-index"
+      ],
+      "note": "Association narrative au dossier Borgia ; fonction, période et lien juridique exact à vérifier."
+    },
+    {
+      "id": "relation-lot207-hunter-borgia",
+      "from_id": "yautja-game-concrete-borgia-industries",
+      "to_id": "yautja-game-concrete-hunter-borgia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-index"
+      ],
+      "note": "Association narrative au dossier Borgia ; fonction, période et lien juridique exact à vérifier."
+    },
+    {
+      "id": "relation-lot207-isabella-borgia",
+      "from_id": "yautja-game-concrete-borgia-industries",
+      "to_id": "yautja-game-concrete-isabella-borgia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-index"
+      ],
+      "note": "Association narrative au dossier Borgia ; fonction, période et lien juridique exact à vérifier."
+    },
+    {
+      "id": "relation-lot207-lucretia-borgia",
+      "from_id": "yautja-game-concrete-borgia-industries",
+      "to_id": "yautja-game-concrete-lucretia-borgia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-index"
+      ],
+      "note": "Association narrative au dossier Borgia ; fonction, période et lien juridique exact à vérifier."
     }
   ]
 }
