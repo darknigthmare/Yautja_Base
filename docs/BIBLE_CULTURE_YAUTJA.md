@@ -113,3 +113,15 @@ Quartiers résidentiels, ateliers, infirmeries, espaces d'entraînement, archive
 
 ## 20. Économie et diplomatie (design original)
 Flux : collecte, transformation, fabrication, entretien, transport, échange, héritage. Distinguer propriété, prêt, don, trophée et bien collectif. Accords claniques : accès aux réserves, passage territorial, assistance, arbitrage, trêve, échange de savoir. Chaque accord a parties, durée, obligations, exceptions et procédure de rupture. La guerre n'est pas l'état par défaut. Tests : artisan sans rang guerrier, traduction ambiguë, rupture d'approvisionnement, prêt restitué, trêve respectée malgré rivalité.
+
+## 21. Anatomie et cycle biologique
+Documenter séparément les morphologies observées, les différences individuelles, les blessures, les prothèses et les représentations Hish. Ne pas déduire une durée de vie, un régime alimentaire ou une biologie reproductive universelle à partir d'une figurine ou d'un seul récit. Design original : états de croissance, fatigue, récupération, vieillissement et adaptation environnementale configurables par profil.
+
+## 22. Psychologie et relations (design original)
+Émotions et motivations indépendantes : peur, colère, curiosité, attachement, honte, fierté, deuil, confiance. Un individu peut modifier ses habitudes après une défaite, une rencontre ou une perte. La loyauté ne supprime pas le désaccord. Mémoire sociale : événement, participant, perception, intensité, date, possibilité de réconciliation. Aucun trait n'est obligatoire pour toute l'espèce.
+
+## 23. Arts, trophées et mémoire
+Les trophées observés dans Predator 2 et la reconnaissance de Lex dans AVP sont des pistes propres aux œuvres. Design original : collection documentée, provenance, transmission, exposition, conservation, restitution, trophées collectifs et commémoratifs. Architecture et arts : motifs claniques, gravure, sculpture, textiles, archives et récits oraux. Les styles visuels inventés doivent être étiquetés comme originaux.
+
+## 24. Éducation et traditions de chasse (design original)
+Formation progressive : orientation, observation, maîtrise des outils, sécurité, connaissance des proies, coopération, jugement éthique, autonomie. Un mentor évalue les compétences séparément du prestige. Spécialités : pisteur, explorateur, chasseur de réserve, spécialiste aquatique, pilote, diplomate de terrain. Chaque tradition possède un environnement, des règles, des outils, une méthode d'évaluation et des exceptions. Tests : apprenti refusant un défi, mentor remplacé, trophée contesté, souvenir contradictoire, blessure permanente et reconversion.
