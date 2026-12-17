@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-collective-schedule-001",
+      "activity_ref": "human-draft-collective-activity-001",
+      "room_ref": "human-draft-professional-room-set-025",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 20,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 8,
+          "end_hour": 20
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-002",
+      "activity_ref": "human-draft-collective-activity-002",
+      "room_ref": "human-draft-professional-room-set-022",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 17,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 9,
+          "end_hour": 17
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-003",
+      "activity_ref": "human-draft-collective-activity-003",
+      "room_ref": "human-draft-professional-room-set-001",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 18,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 8,
+          "end_hour": 18
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-004",
+      "activity_ref": "human-draft-collective-activity-004",
+      "room_ref": "human-draft-professional-room-set-007",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 16,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 8,
+          "end_hour": 16
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-005",
+      "activity_ref": "human-draft-collective-activity-005",
+      "room_ref": "human-draft-professional-room-set-006",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 17,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 8,
+          "end_hour": 17
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-006",
+      "activity_ref": "human-draft-collective-activity-006",
+      "room_ref": "human-draft-professional-room-set-009",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 11,
+          "end_hour": 22,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 11,
+          "end_hour": 22
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-007",
+      "activity_ref": "human-draft-collective-activity-007",
+      "room_ref": "human-draft-professional-room-set-010",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 9,
+          "end_hour": 23,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 9,
+          "end_hour": 23
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-008",
+      "activity_ref": "human-draft-collective-activity-008",
+      "room_ref": "human-draft-professional-room-set-026",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 0,
+          "end_hour": 8
+        },
+        {
+          "start_hour": 8,
+          "end_hour": 16
+        },
+        {
+          "start_hour": 16,
+          "end_hour": 24
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-009",
+      "activity_ref": "human-draft-collective-activity-009",
+      "room_ref": "human-draft-professional-room-set-013",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 7,
+          "end_hour": 17,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 7,
+          "end_hour": 17
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-010",
+      "activity_ref": "human-draft-collective-activity-010",
+      "room_ref": "human-draft-professional-room-set-027",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 6,
+          "end_hour": 14
+        },
+        {
+          "start_hour": 14,
+          "end_hour": 22
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-011",
+      "activity_ref": "human-draft-collective-activity-011",
+      "room_ref": "human-draft-professional-room-set-017",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 5,
+          "end_hour": 14,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 5,
+          "end_hour": 14
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-012",
+      "activity_ref": "human-draft-collective-activity-012",
+      "room_ref": "human-draft-professional-room-set-028",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 6,
+          "end_hour": 22,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 6,
+          "end_hour": 14
+        },
+        {
+          "start_hour": 14,
+          "end_hour": 22
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-013",
+      "activity_ref": "human-draft-collective-activity-013",
+      "room_ref": "human-draft-professional-room-set-020",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 8,
+          "end_hour": 19,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 8,
+          "end_hour": 19
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-014",
+      "activity_ref": "human-draft-collective-activity-014",
+      "room_ref": "human-draft-professional-room-set-023",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 17,
+          "end_hour": 21,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 17,
+          "end_hour": 21
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-015",
+      "activity_ref": "human-draft-collective-activity-015",
+      "room_ref": "human-draft-professional-room-set-019",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 0,
+          "end_hour": 8
+        },
+        {
+          "start_hour": 8,
+          "end_hour": 16
+        },
+        {
+          "start_hour": 16,
+          "end_hour": 24
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-schedule-016",
+      "activity_ref": "human-draft-collective-activity-016",
+      "room_ref": "human-draft-professional-room-set-029",
+      "local_time_basis": "fictional_island_clock",
+      "opening_windows": [
+        {
+          "start_hour": 0,
+          "end_hour": 24,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "shift_candidates": [
+        {
+          "start_hour": 0,
+          "end_hour": 8
+        },
+        {
+          "start_hour": 8,
+          "end_hour": 16
+        },
+        {
+          "start_hour": 16,
+          "end_hour": 24
+        }
+      ],
+      "break_policy": "task_and_staffing_review",
+      "holiday_policy": "local_calendar_override_candidate",
+      "closing_policy": "stop_new_admissions_then_finish_or_reschedule",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Illustrative fictional game schedules, not actual employment shifts or opening hours. Shift candidates describe coverage windows, not individual worker assignments; staffing, breaks and calendar exceptions pending."
+}
