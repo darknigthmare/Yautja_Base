@@ -12209,6 +12209,158 @@
         "src-film-avp-plot"
       ],
       "note": "Association géographique dans la fiction."
+    },
+    {
+      "id": "rel-lot263-anders-ursa",
+      "from_id": "yautja-film-anders",
+      "to_id": "yautja-film-ursa",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok-wiki",
+        "src-avpg-kok-farzad"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-bud-kalisk",
+      "from_id": "yautja-film-bud",
+      "to_id": "yautja-film-kalisk",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-es",
+        "src-film-badlands-disney",
+        "src-avpg-badlands-farzad"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-dek-dek-clan",
+      "from_id": "yautja-film-dek",
+      "to_id": "yautja-film-dek-clan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-avpg-badlands-farzad",
+        "src-avpg-badlands-weta",
+        "src-film-badlands"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-dek-digital-face-dek",
+      "from_id": "yautja-film-dek-digital-face",
+      "to_id": "yautja-film-dek",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-yard-badlands",
+        "src-film-badlands-disney",
+        "src-avpg-badlands-farzad",
+        "src-avpg-badlands-weta"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-dek-mandibles-dek",
+      "from_id": "yautja-film-dek-mandibles",
+      "to_id": "yautja-film-dek",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-yard-badlands",
+        "src-film-badlands-disney",
+        "src-avpg-badlands-farzad",
+        "src-avpg-badlands-weta"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-kalisk-dek",
+      "from_id": "yautja-film-kalisk",
+      "to_id": "yautja-film-dek",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-avpg-badlands-farzad",
+        "src-avpg-badlands-weta"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-thia-repair-thia",
+      "from_id": "yautja-film-thia-repair",
+      "to_id": "yautja-film-thia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-yard-badlands"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-thia-rig-thia",
+      "from_id": "yautja-film-thia-rig",
+      "to_id": "yautja-film-thia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-yard-badlands"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-biomask-kwei-kwei",
+      "from_id": "yautja-film-biomask-kwei",
+      "to_id": "yautja-film-kwei",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-yard-project",
+        "src-project-long-biomask-editions-index",
+        "src-avpg-badlands-farzad",
+        "src-avpg-badlands-weta"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-biomask-dek-dek",
+      "from_id": "yautja-film-biomask-dek",
+      "to_id": "yautja-film-dek",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-project-apex-catalog-index-20261216",
+        "src-avpg-badlands-farzad",
+        "src-avpg-badlands-weta"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-royce-human-prey-2010",
+      "from_id": "yautja-film-royce",
+      "to_id": "yautja-film-human-prey-2010",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot263-kok-stasis-kok-arena",
+      "from_id": "yautja-film-kok-stasis",
+      "to_id": "yautja-film-kok-arena",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok-ending"
+      ],
+      "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
     }
   ]
 }
