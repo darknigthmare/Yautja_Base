@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "source_entry_count": 1311,
+  "entries": [
+    {
+      "id": "human-draft-central-character-link-001",
+      "canonical_ref": "yautja-film-dutch",
+      "name": "Dutch",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-002",
+      "canonical_ref": "yautja-film-harrigan",
+      "name": "Mike Harrigan",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "continuity": "Predator 2",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-003",
+      "canonical_ref": "yautja-film-naru",
+      "name": "Naru",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "continuity": "Prey",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-004",
+      "canonical_ref": "yautja-game-capcom-dutch",
+      "name": "Major Dutch Schaefer — Capcom arcade",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-arcade"
+      ],
+      "continuity": "avp-capcom-1994",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-005",
+      "canonical_ref": "yautja-game-phg-human-dutch1987",
+      "name": "Dutch 87 — PHG",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch87"
+      ],
+      "continuity": "phg",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-006",
+      "canonical_ref": "yautja-game-phg-human-dutch2025",
+      "name": "Dutch 2025 — PHG",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "continuity": "phg",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-007",
+      "canonical_ref": "yautja-game-phg-human-isabelle",
+      "name": "Isabelle — PHG",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ],
+      "continuity": "phg",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-008",
+      "canonical_ref": "yautja-print-machiko",
+      "name": "Machiko Noguchi",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-avp-original",
+        "work-print-war-comic",
+        "work-print-three-world"
+      ],
+      "source_ids": [
+        "src-print-avp-essential",
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
+      ],
+      "continuity": "avp_dark_horse",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-009",
+      "canonical_ref": "yautja-game-retro-computer-dutch",
+      "name": "Dutch — Predator — ordinateurs 8/16 bits",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "continuity": "predator-1987",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-010",
+      "canonical_ref": "yautja-game-retro-nes-dutch",
+      "name": "Dutch — Predator — NES",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "continuity": "predator-nes-1988",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-011",
+      "canonical_ref": "yautja-game-retro-genesis-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 — Mega Drive / Genesis",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "continuity": "predator2-megadrive",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-012",
+      "canonical_ref": "yautja-game-retro-sms-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 — Master System / Game Gear",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "continuity": "predator2-ms-gg",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-013",
+      "canonical_ref": "yautja-game-retro-p2pc-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 computers",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-avpcentral"
+      ],
+      "continuity": "predator2-computers",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-014",
+      "canonical_ref": "yautja-film-p2-detail-peter-keyes",
+      "name": "Peter Keyes — Predator 2",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "continuity": "Predator 2",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-015",
+      "canonical_ref": "yautja-film-predators10-isabelle",
+      "name": "Isabelle — Predators 2010",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "continuity": "Predators (2010)",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-character-link-016",
+      "canonical_ref": "yautja-film-p2018-sean-keyes",
+      "name": "Sean Keyes — The Predator 2018",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "continuity": "The Predator (2018)",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    }
+  ]
+}
