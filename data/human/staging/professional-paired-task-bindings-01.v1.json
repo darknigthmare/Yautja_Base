@@ -1,0 +1,801 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-paired-task-001",
+      "name": "Consultation accompagnée",
+      "object_ref": "human-draft-professional-object-medical-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-004",
+      "state_ref": "human-draft-professional-state-004",
+      "role_binding_ref": "human-draft-professional-role-link-004",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-medecin",
+            "human-draft-infirmier",
+            "human-draft-sage-femme"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-004"
+        },
+        {
+          "slot": "patient",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-002",
+      "name": "Assistance au déplacement du chariot",
+      "object_ref": "human-draft-professional-object-medical-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-003",
+      "state_ref": "human-draft-professional-state-003",
+      "role_binding_ref": "human-draft-professional-role-link-003",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-medecin",
+            "human-draft-infirmier",
+            "human-draft-sage-femme"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-003"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-003",
+      "name": "Préparation collective de salle",
+      "object_ref": "human-draft-professional-object-medical-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-001",
+      "state_ref": "human-draft-professional-state-001",
+      "role_binding_ref": "human-draft-professional-role-link-001",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-medecin",
+            "human-draft-infirmier",
+            "human-draft-sage-femme"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-001"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-004",
+      "name": "Accueil en consultation",
+      "object_ref": "human-draft-professional-object-medical-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-043",
+      "state_ref": "human-draft-professional-state-008",
+      "role_binding_ref": "human-draft-professional-role-link-008",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-medecin",
+            "human-draft-infirmier",
+            "human-draft-sage-femme"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-043"
+        },
+        {
+          "slot": "visitor",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-005",
+      "name": "Cours collectif",
+      "object_ref": "human-draft-professional-object-education-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-006",
+      "state_ref": "human-draft-professional-state-011",
+      "role_binding_ref": "human-draft-professional-role-link-011",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-enseignant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-006"
+        },
+        {
+          "slot": "learner",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-006",
+      "name": "Accompagnement pédagogique",
+      "object_ref": "human-draft-professional-object-education-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-007",
+      "state_ref": "human-draft-professional-state-012",
+      "role_binding_ref": "human-draft-professional-role-link-012",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-enseignant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-007"
+        },
+        {
+          "slot": "learner",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-007",
+      "name": "Rangement pédagogique partagé",
+      "object_ref": "human-draft-professional-object-education-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-049",
+      "state_ref": "human-draft-professional-state-017",
+      "role_binding_ref": "human-draft-professional-role-link-017",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-enseignant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-049"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-008",
+      "name": "Transaction commerciale",
+      "object_ref": "human-draft-professional-object-retail-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-010",
+      "state_ref": "human-draft-professional-state-019",
+      "role_binding_ref": "human-draft-professional-role-link-019",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-commercant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-010"
+        },
+        {
+          "slot": "customer",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-009",
+      "name": "Paiement client",
+      "object_ref": "human-draft-professional-object-retail-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-011",
+      "state_ref": "human-draft-professional-state-020",
+      "role_binding_ref": "human-draft-professional-role-link-020",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-commercant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-011"
+        },
+        {
+          "slot": "customer",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-010",
+      "name": "Réapprovisionnement en équipe",
+      "object_ref": "human-draft-professional-object-retail-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-012",
+      "state_ref": "human-draft-professional-state-021",
+      "role_binding_ref": "human-draft-professional-role-link-021",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-commercant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-012"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-011",
+      "name": "Service au comptoir",
+      "object_ref": "human-draft-professional-object-retail-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-051",
+      "state_ref": "human-draft-professional-state-023",
+      "role_binding_ref": "human-draft-professional-role-link-023",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-commercant"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-051"
+        },
+        {
+          "slot": "customer",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-012",
+      "name": "Accueil hôtelier",
+      "object_ref": "human-draft-professional-object-hospitality-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-015",
+      "state_ref": "human-draft-professional-state-027",
+      "role_binding_ref": "human-draft-professional-role-link-027",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-cuisinier",
+            "human-draft-serveur"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-015"
+        },
+        {
+          "slot": "visitor",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-013",
+      "name": "Service coordonné",
+      "object_ref": "human-draft-professional-object-hospitality-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-055",
+      "state_ref": "human-draft-professional-state-034",
+      "role_binding_ref": "human-draft-professional-role-link-034",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-cuisinier",
+            "human-draft-serveur"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-055"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-014",
+      "name": "Préparation collective du poste cuisine",
+      "object_ref": "human-draft-professional-object-hospitality-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-053",
+      "state_ref": "human-draft-professional-state-031",
+      "role_binding_ref": "human-draft-professional-role-link-031",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-cuisinier",
+            "human-draft-serveur"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-053"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-015",
+      "name": "Inspection technique en binôme",
+      "object_ref": "human-draft-professional-object-industrial-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-020",
+      "state_ref": "human-draft-professional-state-035",
+      "role_binding_ref": "human-draft-professional-role-link-035",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-mecanicien",
+            "human-draft-soudeur",
+            "human-draft-charpentier"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-020"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-016",
+      "name": "Rangement collectif des outils",
+      "object_ref": "human-draft-professional-object-industrial-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-021",
+      "state_ref": "human-draft-professional-state-037",
+      "role_binding_ref": "human-draft-professional-role-link-037",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-mecanicien",
+            "human-draft-soudeur",
+            "human-draft-charpentier"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-021"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-017",
+      "name": "Manutention coordonnée",
+      "object_ref": "human-draft-professional-object-industrial-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-024",
+      "state_ref": "human-draft-professional-state-041",
+      "role_binding_ref": "human-draft-professional-role-link-041",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-mecanicien",
+            "human-draft-soudeur",
+            "human-draft-charpentier"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-024"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-018",
+      "name": "Tri collectif du poisson",
+      "object_ref": "human-draft-professional-object-maritime-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-027",
+      "state_ref": "human-draft-professional-state-048",
+      "role_binding_ref": "human-draft-professional-role-link-048",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-docker",
+            "human-draft-pecheur",
+            "human-draft-marin"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-027"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-019",
+      "name": "Réception de caisse maritime",
+      "object_ref": "human-draft-professional-object-maritime-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-025",
+      "state_ref": "human-draft-professional-state-046",
+      "role_binding_ref": "human-draft-professional-role-link-046",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-docker",
+            "human-draft-pecheur",
+            "human-draft-marin"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-025"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-020",
+      "name": "Observation scientifique partagée",
+      "object_ref": "human-draft-professional-object-science-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-030",
+      "state_ref": "human-draft-professional-state-052",
+      "role_binding_ref": "human-draft-professional-role-link-052",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-biologiste",
+            "human-draft-xenobiologiste",
+            "human-draft-geologue"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-030"
+        },
+        {
+          "slot": "observer",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-021",
+      "name": "Classement scientifique en équipe",
+      "object_ref": "human-draft-professional-object-science-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-031",
+      "state_ref": "human-draft-professional-state-054",
+      "role_binding_ref": "human-draft-professional-role-link-054",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-biologiste",
+            "human-draft-xenobiologiste",
+            "human-draft-geologue"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-031"
+        },
+        {
+          "slot": "assistant",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-022",
+      "name": "Accueil administratif",
+      "object_ref": "human-draft-professional-object-administration-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-033",
+      "state_ref": "human-draft-professional-state-057",
+      "role_binding_ref": "human-draft-professional-role-link-057",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-agent-administratif"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-033"
+        },
+        {
+          "slot": "visitor",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-023",
+      "name": "Transmission de dossier",
+      "object_ref": "human-draft-professional-object-administration-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-036",
+      "state_ref": "human-draft-professional-state-061",
+      "role_binding_ref": "human-draft-professional-role-link-061",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-agent-administratif"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-036"
+        },
+        {
+          "slot": "visitor",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-paired-task-024",
+      "name": "Accueil au poste de contrôle",
+      "object_ref": "human-draft-professional-object-security-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-040",
+      "state_ref": "human-draft-professional-state-066",
+      "role_binding_ref": "human-draft-professional-role-link-066",
+      "participants": [
+        {
+          "slot": "lead",
+          "archetype_candidate_refs": [
+            "human-draft-agent-de-securite",
+            "human-draft-policier"
+          ],
+          "animation_cycle_ref": "human-draft-professional-animation-cycle-040"
+        },
+        {
+          "slot": "visitor",
+          "archetype_candidate_refs": [],
+          "animation_cycle_ref": null
+        }
+      ],
+      "reservation_mode": "shared_task_candidate",
+      "sync_events": [
+        "participants_ready",
+        "activity_start",
+        "activity_complete",
+        "release"
+      ],
+      "interrupt_policy": "cancel_task_and_release_all_reservations",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional paired task candidates; partner roles, consent/context, animations, capacity and atomic reservation behavior require review. No runtime implementation."
+}
