@@ -1,4 +1,4 @@
-# equipment — 150 références
+# equipment — 151 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -2226,4 +2226,21 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 **Notes** : Source générale; rapprochement avec les parents existants à vérifier.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Bone Bison mask
+
+- **ID** : `yautja-film-genna-bone-bison-mask`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
+
+**Sources de la fiche** : [Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask](https://www.avpgalaxy.net/predator/dek/)
 
