@@ -1,0 +1,24 @@
+{
+  "entity_count": 1281,
+  "groups": [
+    {
+      "key": "character|brokentusk",
+      "entries": [
+        {
+          "id": "yautja-print-broken-tusk",
+          "name": "Broken Tusk",
+          "continuity": "avp_dark_horse",
+          "origin": "licensed"
+        },
+        {
+          "id": "yautja-print-dachande",
+          "name": "Dachande / Yeyinde",
+          "continuity": "avp_novels_machiko",
+          "origin": "licensed"
+        }
+      ],
+      "same_continuity": false
+    }
+  ],
+  "policy": "Candidate collisions only; preserve adaptations and distinct slots, require evidence before merging."
+}
