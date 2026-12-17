@@ -1,0 +1,147 @@
+{
+  "source_path": "data/research/hiya-component-crosswalk-02.json",
+  "source_blob": "98df62d4a90fe4662200514d3c850587f9632f50",
+  "notes": "Research only. Unspecified assortments require itemization. No new canonical IDs.",
+  "rows": [
+    {
+      "edition": "Jungle Hunter Battle Damage",
+      "component": "stand",
+      "component_index": 0,
+      "source_url": "https://www.1999.co.jp/eng/10669891",
+      "scope": "licensed_product",
+      "category": "display_accessory",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Jungle Hunter Battle Damage:0",
+      "asset_slot": "display",
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Jungle Hunter Battle Damage",
+      "component": "skull",
+      "component_index": 1,
+      "source_url": "https://www.1999.co.jp/eng/10669891",
+      "scope": "licensed_product",
+      "category": "trophy",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Jungle Hunter Battle Damage:1",
+      "asset_slot": "trophy_mount",
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Jungle Hunter Battle Damage",
+      "component": "two hand parts",
+      "component_index": 2,
+      "source_url": "https://www.1999.co.jp/eng/10669891",
+      "scope": "licensed_product",
+      "category": "pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Jungle Hunter Battle Damage:2",
+      "asset_slot": "hands",
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Chopper",
+      "component": "display base",
+      "component_index": 0,
+      "source_url": "https://www.youtube.com/watch?v=ScHTXa3sUgo",
+      "scope": "licensed_product",
+      "category": "display_accessory",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Chopper:0",
+      "asset_slot": "display",
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Chopper",
+      "component": "unspecified accessories",
+      "component_index": 1,
+      "source_url": "https://www.youtube.com/watch?v=ScHTXa3sUgo",
+      "scope": "licensed_product",
+      "category": "unspecified_assortment",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Chopper:1",
+      "asset_slot": null,
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Scar",
+      "component": "display base",
+      "component_index": 0,
+      "source_url": "https://www.youtube.com/watch?v=QZzxe6-gn7k",
+      "scope": "licensed_product",
+      "category": "display_accessory",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Scar:0",
+      "asset_slot": "display",
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Scar",
+      "component": "unspecified accessories",
+      "component_index": 1,
+      "source_url": "https://www.youtube.com/watch?v=QZzxe6-gn7k",
+      "scope": "licensed_product",
+      "category": "unspecified_assortment",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Scar:1",
+      "asset_slot": null,
+      "required_evidence": [
+        "edition-specific accessory inventory",
+        "component photograph",
+        "existing entity and variant search"
+      ],
+      "status": "pending_evidence"
+    }
+  ]
+}
