@@ -48,3 +48,38 @@ Chaque règle ou rite : ID stable, intitulé, catégorie, œuvre, continuité, o
 ## 9. Backlog
 
 Dépouiller les scènes et planches ; indexer les 75 notices historiques de lore V6 ; rapprocher les sources ; documenter les exceptions ; ajouter les relations maîtres après validation ; créer des profils de comportement par clan et individu ; tester les adaptateurs de jeux. Aucun nouveau canon n’est certifié par ce document.
+
+## 10. Matrice comportementale et arbitrage (design original)
+
+| Situation | Réponse possible | Exception / contexte |
+|---|---|---|
+| Proie non combattante | Observer ou renoncer | Menace immédiate, règles du clan |
+| Adversaire désarmé | Suspendre le défi | Danger persistant, guerre déclarée |
+| Adversaire blessé | Évaluer la poursuite | Duel accepté, secours nécessaire |
+| Allié blessé | Secourir ou évacuer | Mission, risque collectif |
+| Trophée contesté | Médiation et preuve | Attribution collective |
+| Trahison présumée | Enquête et témoignages | Erreur, manipulation, juridiction |
+| Défaite | Retrait, apprentissage | Sacrifice volontaire, obligation locale |
+
+Le système conserve les faits observables, les intentions présumées, les témoins et la version du code applicable. Aucun jugement automatique ne repose uniquement sur le résultat. Les règles ci-dessus sont des options de simulation, non des interdits canoniques établis.
+
+## 11. Fiches de rites (design original)
+
+| Rite | Officiant | Validation | Échec |
+|---|---|---|---|
+| Admission apprenti | Mentor | Aptitudes et engagement | Formation complémentaire |
+| Première chasse | Mentor ou ancien | Objectif et respect du code local | Nouvelle tentative |
+| Reconnaissance Blooded | Conseil local | Preuves et témoignages | Ajournement |
+| Transmission du biomask | Artisan ou mentor | Compatibilité et mérite | Réparation ou adaptation |
+| Admission au clan | Chef ou conseil | Serment et acceptation | Statut invité |
+| Réconciliation | Médiateur | Réparation acceptée | Litige maintenu |
+| Succession | Conseil | Légitimité et aptitude | Intérim |
+| Commémoration | Proches et clan | Mémoire et transmission | Aucun échec compétitif |
+
+Chaque rite peut avoir des variantes claniques, des conditions d'accessibilité et des conséquences narratives. Le rite de la pyramide AVP reste une référence distincte, non un modèle obligatoire.
+
+## 12. Profils individuels et culture matérielle (design original)
+
+Axes indépendants : patience, prudence, loyauté, ambition, curiosité, attachement aux traditions, tolérance aux étrangers, goût du duel, coopération. Les profils ne sont pas déterminés par le sexe ou la morphologie. Les artisans, soigneurs, pilotes, archivistes, éducateurs et diplomates disposent de routines propres, sans obligation de comportement guerrier permanent.
+
+Habitat : espaces privés, ateliers, lieux de mémoire, salles communes, zones de formation. Économie : entretien, transmission, réparation, échange et provenance des objets. Langue : registre formel, gestes, signes de clan, vocalisations et traduction contextuelle ; aucun lexique inventé n'est présenté comme attesté.
