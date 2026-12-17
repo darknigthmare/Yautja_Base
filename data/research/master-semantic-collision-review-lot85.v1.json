@@ -1,0 +1,29 @@
+{
+  "status": "review_only",
+  "records": [
+    {
+      "key": "character:brokentusk",
+      "entities": [
+        {
+          "id": "yautja-print-broken-tusk",
+          "name": "Broken Tusk",
+          "origin": "licensed",
+          "continuity": "avp_dark_horse",
+          "work_ids": [
+            "work-print-avp-original"
+          ]
+        },
+        {
+          "id": "yautja-print-dachande",
+          "name": "Dachande / Yeyinde",
+          "origin": "licensed",
+          "continuity": "avp_novels_machiko",
+          "work_ids": [
+            "work-print-prey-novel"
+          ]
+        }
+      ]
+    }
+  ],
+  "policy": "Shared normalized labels within category are not proof of duplicate identity; preserve continuity and provenance."
+}
