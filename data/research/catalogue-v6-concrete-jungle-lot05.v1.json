@@ -1,0 +1,77 @@
+{
+  "source": "Yautja_Catalogue_Detaille_V6_2026-12-10.xlsx",
+  "sheet": "01_Yautja",
+  "work": "Predator: Concrete Jungle",
+  "status": "research_only",
+  "records": [
+    {
+      "historical_id": "GC053",
+      "name": "Scarface",
+      "source_ids": [
+        "GS043",
+        "GS048",
+        "GS040",
+        "G4S010",
+        "G4S011"
+      ],
+      "target_id": "yautja-game-concrete-scarface",
+      "status": "identity_match_candidate",
+      "kind": "character"
+    },
+    {
+      "historical_id": "GC054",
+      "name": "Stone Heart",
+      "source_ids": [
+        "GS045",
+        "GS044"
+      ],
+      "target_id": "yautja-game-concrete-stone-heart",
+      "status": "identity_match_candidate",
+      "kind": "character"
+    },
+    {
+      "historical_id": "GC055",
+      "name": "Long Spear",
+      "source_ids": [
+        "GS046",
+        "GS044"
+      ],
+      "target_id": "yautja-game-concrete-long-spear",
+      "status": "identity_match_candidate",
+      "kind": "character"
+    },
+    {
+      "historical_id": "GC056",
+      "name": "Swift Knife",
+      "source_ids": [
+        "GS047",
+        "GS044"
+      ],
+      "target_id": "yautja-game-concrete-swift-knife",
+      "status": "identity_match_candidate",
+      "kind": "character"
+    },
+    {
+      "historical_id": "GC057",
+      "name": "Elder du Dark Blade Clan",
+      "source_ids": [
+        "GS043",
+        "GS044"
+      ],
+      "target_id": null,
+      "status": "review_gap",
+      "kind": "character"
+    },
+    {
+      "historical_id": "GC058",
+      "name": "Captifs libérés du Dark Blade Clan",
+      "source_ids": [
+        "GS043",
+        "GS044"
+      ],
+      "target_id": null,
+      "status": "review_gap",
+      "kind": "collective"
+    }
+  ]
+}
