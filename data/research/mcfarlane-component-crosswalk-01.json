@@ -1,0 +1,107 @@
+{
+  "source_path": "data/research/mcfarlane-component-classification-01.json",
+  "source_blob": "f7789edb7e1b604767573e23f66ab33c7723e92c",
+  "notes": "Five candidate links checked against catalogue headings; masked head links only its mask aspect; knife is family comparison. No exact geometry or external source validation.",
+  "rows": [
+    {
+      "research_key": "mcfarlane:Celtic Predator:0",
+      "edition": "Celtic Predator",
+      "component": "display base with foot pegs",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "display",
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:1",
+      "edition": "Celtic Predator",
+      "component": "posable shoulder cannon",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "weapon",
+      "candidate_entity_id": "yautja-film-avp04-plasmacaster",
+      "runtime_export": false,
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:2",
+      "edition": "Celtic Predator",
+      "component": "removable gun",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "ambiguous_weapon",
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:3",
+      "edition": "Celtic Predator",
+      "component": "masked head",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "anatomy_mask",
+      "candidate_entity_id": "yautja-film-biomask-celtic",
+      "runtime_export": false,
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:4",
+      "edition": "Celtic Predator",
+      "component": "arm blades",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "weapon",
+      "candidate_entity_id": "yautja-film-avp04-wristblades",
+      "runtime_export": false,
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:5",
+      "edition": "Celtic Predator",
+      "component": "separate throwing star",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "weapon",
+      "candidate_entity_id": "yautja-film-avp04-shuriken",
+      "runtime_export": false,
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:6",
+      "edition": "Celtic Predator",
+      "component": "shin holster",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "equipment",
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:7",
+      "edition": "Celtic Predator",
+      "component": "removable knife",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "weapon",
+      "candidate_entity_id": "yautja-reference-arsenal-daggers",
+      "runtime_export": false,
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "mcfarlane:Celtic Predator:8",
+      "edition": "Celtic Predator",
+      "component": "removable trophy necklace",
+      "source_url": "https://mcfarlane.com/toys/celtic-predator/",
+      "category": "cosmetic",
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "mcfarlane:Alien Queen with Base:0",
+      "edition": "Alien Queen with Base",
+      "component": "connectable diorama base",
+      "source_url": "https://mcfarlane.com/toys/alien-queen-with-base/",
+      "category": "display",
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "commercial_display_only"
+    }
+  ]
+}
