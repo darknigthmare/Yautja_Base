@@ -1,4 +1,4 @@
-# equipment — 104 références
+# equipment — 109 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1444,4 +1444,89 @@ Archétype candidat; appellation descriptive et présence à confirmer.
 **Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
 
 **Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Skull shield — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-skull-shield`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Body armor — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-body-armor`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Medkit — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-medkit`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Body armour — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-body-armour`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
+
+## Ammo clips — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-ammo-clips`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Amiga manual; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 Amiga manual transcription](https://www.lemonamiga.com/doc/predator-2/1279)
 
