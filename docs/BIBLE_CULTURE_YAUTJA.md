@@ -194,3 +194,23 @@ Affectation principale de recherche (non exclusive), d'après le fichier histori
 
 ## 35. Applications comportementales ciblées
 FL007 et FL006 : réévaluation d'une cible selon les indices disponibles ; ne pas coder une immunité universelle. FL012 et FL034 : coopération et partage d'équipement possibles. FL014 et CL003 : distinguer consultation d'enregistrements et communication par assemblage vocal. FL019 et FL029 : distinguer rivalité, captivité et autorité d'arène. GL010 : exil et retour dans la continuité Concrete Jungle. CL004 : hypothèse formulée par un personnage, non origine établie. CL013 : culture Hish à traiter séparément. GL001 et GL009 : classes et équilibrage de jeu, non castes ou constantes physiques.
+
+## 36. Registre des clans et groupes déjà présents
+
+| Groupe | Identifiant maître | Portée documentaire |
+|---|---|---|
+| Lost Tribe | yautja-film-lost-tribe | Groupe du vaisseau Predator 2 ; ne pas déduire une constitution politique |
+| Clan de Dek | yautja-film-dek-clan | Badlands ; parenté et autorité à documenter |
+| Jungle Hunter Clan | yautja-game-evolution-jungle-clan | Evolution ; ne pas assimiler au Jungle Hunter de 1987 |
+| Super Predators | yautja-game-evolution-super-predators | Evolution ; distinguer groupe, morphologie et représentation filmique |
+| Young Blood Pack | yautja-game-2010-young-blood-pack | AvP 2010 ; distinguer groupe et rang |
+| Hunters | yautja-print-hunters-tww | Three World War |
+| Killers | yautja-print-killers | Three World War ; usage des xénomorphes à documenter (CL006) |
+| Widow Clan | yautja-print-widow-clan | Rage War ; continuité littéraire |
+| Meta-Predators | yautja-print-meta-predators | Crossover JLA ; groupe distinct d'un clan traditionnel |
+| Chasseurs de la réserve | yautja-print-candidate-e6c004 | The Preserve ; candidat |
+| Jeunes de Kejime | yautja-print-candidate-e4c009 | Black, White & Blood ; candidat |
+| Chasseurs des arbres | yautja-print-candidate-e4c014 | Blood Runners ; candidat |
+
+## 37. Profil culturel de groupe
+Champs à renseigner : nature du groupe (clan, équipe, faction, coalition, groupe descriptif), continuité, membres attestés, autorité, territoire, règles de chasse, rites, alliances, rivalités, symboles, équipement collectif, sources et exceptions. Une valeur inconnue reste inconnue. Les affiliations nécessitent une preuve individuelle ; partager une œuvre ne suffit pas. Les profils originaux des jeux sont des extensions séparées.
