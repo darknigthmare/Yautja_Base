@@ -1,0 +1,1825 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-alien-base-equipment-link-001",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.357-magnum-revolver"
+      },
+      "name": ".357 Magnum Revolver",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-021-357-magnum-revolver"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-002",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ak-4047-pulse-rifle"
+      },
+      "name": "AK-4047 Pulse Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-019-ak-4047-pulse-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-003",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.am-16-gruppa"
+      },
+      "name": "AM-16 Gruppa",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-153-am-16-gruppa"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-004",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ammo-satchel"
+      },
+      "name": "Ammo Satchel",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-021-ammo-satchel"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-005",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ape-suit"
+      },
+      "name": "APE Suit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-010-ape-suit"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-006",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.atarax-control-rig"
+      },
+      "name": "ATARAX Control Rig",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-018-atarax-control-rig"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-007",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.bolt-gun"
+      },
+      "name": "Bolt Gun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-022-bolt-gun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-008",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.catch-pole"
+      },
+      "name": "Catch Pole",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-027-catch-pole"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-009",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.combat-knife"
+      },
+      "name": "Combat Knife",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-032-combat-knife"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-010",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.compound-bow"
+      },
+      "name": "Compound Bow",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-023-compound-bow"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-011",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.cryo-lance"
+      },
+      "name": "Cryo Lance",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-039-cryo-lance"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-012",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.cryo-mine"
+      },
+      "name": "Cryo Mine",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-024-cryo-mine"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-013",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.dkt-59-misha"
+      },
+      "name": "DKT-59 Misha",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-167-dkt-59-misha"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-014",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.drone-controller"
+      },
+      "name": "Drone Controller",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-022-drone-controller"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-015",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.eds-93-zadak-plasma-discharger"
+      },
+      "name": "EDS-93 Zadak Plasma Discharger",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-160-eds-93-zadak"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-016",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.electroshock-trap"
+      },
+      "name": "Electroshock Trap",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-026-electroshock-trap"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-017",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.es-4-electroshock-pistol"
+      },
+      "name": "ES-4 Electroshock Pistol",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-020-es-4-electroshock-pistol"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-018",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.evi-87-zvezda-plasma-rifle"
+      },
+      "name": "EVI-87 Zvezda Plasma Rifle",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-168-evi-87-zvezda"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-019",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.f44aa-pulse-rifle"
+      },
+      "name": "F44AA Pulse Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-017-f44aa-pulse-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-020",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.fire-axe"
+      },
+      "name": "Fire Axe",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-031-fire-axe"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-021",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.flashlight"
+      },
+      "name": "Flashlight",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-005-flashlight"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-022",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.foundry-nailgun"
+      },
+      "name": "Foundry Nailgun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-038-foundry-nailgun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-023",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.frontier-revolver"
+      },
+      "name": "Frontier Revolver",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-170-frontier-revolver"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-024",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.harpoon-gun"
+      },
+      "name": "Harpoon Gun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-024-harpoon-gun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-025",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.heavy-pulse-rifle"
+      },
+      "name": "Heavy Pulse Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-016-heavy-pulse-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-026",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.heckler-koch-vp70"
+      },
+      "name": "Heckler & Koch VP70",
+      "category": "equipment",
+      "source_classification": "world-hive-wars-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "vp70"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-027",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.incinerator-fuel-pack"
+      },
+      "name": "Incinerator Fuel Pack",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-025-incinerator-fuel-pack"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-028",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ithaca-model-37"
+      },
+      "name": "Ithaca Model 37",
+      "category": "equipment",
+      "source_classification": "world-hive-wars-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "ithaca37"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-029",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.kit-de-confinement-biologique"
+      },
+      "name": "Kit de confinement biologique",
+      "category": "equipment",
+      "source_classification": "world-hive-wars-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "containment"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-030",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.kramer-short-barrel"
+      },
+      "name": "Kramer Short-Barrel",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-157-kramer-short-barrel"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-031",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.l33-pike"
+      },
+      "name": "L33 Pike",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-159-l33-pike"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-032",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.l59-minigun"
+      },
+      "name": "L59 Minigun",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-150-l59-minigun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-033",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.lem-mp11-stormsurge"
+      },
+      "name": "LEM MP11 Stormsurge",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-151-lem-mp11-stormsurge"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-034",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m12-rpg"
+      },
+      "name": "M12 RPG",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-149-m12-rpg"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-035",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m240-incinerator-unit"
+      },
+      "name": "M240 Incinerator Unit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-006-m240-incinerator-unit"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "m240"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-036",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m37a2-pump-shotgun"
+      },
+      "name": "M37A2 Pump Shotgun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-007-m37a2-pump-shotgun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-037",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m39-submachine-gun"
+      },
+      "name": "M39 Submachine Gun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-008-m39-submachine-gun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-038",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m40-hedp-grenade"
+      },
+      "name": "M40 HEDP Grenade",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-014-m40-hedp-grenade"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-039",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m41a-pulse-rifle"
+      },
+      "name": "M41A Pulse Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-001-m41a-pulse-rifle"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "m41a"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-040",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m41a2-pulse-rifle"
+      },
+      "name": "M41A2 Pulse Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-002-m41a2-pulse-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-041",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m42a-scope-rifle"
+      },
+      "name": "M42A Scope Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-009-m42a-scope-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-042",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m4a3-service-pistol"
+      },
+      "name": "M4A3 Service Pistol",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-003-m4a3-service-pistol"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-043",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m5-rpg"
+      },
+      "name": "M5 RPG",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-012-m5-rpg"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-044",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m51-breaching-scattergun"
+      },
+      "name": "M51 Breaching Scattergun",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-165-m51-breaching-scattergun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-045",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m56-smartgun"
+      },
+      "name": "M56 Smartgun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-005-m56-smartgun"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "m56"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-046",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m6b-rocket-launcher"
+      },
+      "name": "M6B Rocket Launcher",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-010-m6b-rocket-launcher"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-047",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m83-sadar"
+      },
+      "name": "M83 SADAR",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-011-m83-sadar"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-048",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m94-impact-grenade"
+      },
+      "name": "M94 Impact Grenade",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-013-m94-impact-grenade"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-049",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.mark-7-mod-2-cqb-pistol"
+      },
+      "name": "Mark 7 Mod 2 CQB Pistol",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-164-mark-7-mod2-cqb"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-050",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.microburst"
+      },
+      "name": "Microburst",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-154-microburst"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-051",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.n79-eva-laser"
+      },
+      "name": "N79 EVA Laser",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-158-n79-eva-laser"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-052",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.neuro-link-disruptor"
+      },
+      "name": "Neuro-Link Disruptor",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-035-neuro-link-disruptor"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-053",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.neuro-link-helmet"
+      },
+      "name": "Neuro-Link Helmet",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-017-neuro-link-helmet"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-054",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.p-649-hel"
+      },
+      "name": "P.649 HEL",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-166-p649-hel"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-055",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.pathogen-containment-projector"
+      },
+      "name": "Pathogen Containment Projector",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-040-pathogen-containment-projector"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-056",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.pathogen-scanner"
+      },
+      "name": "Pathogen Scanner",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-016-pathogen-scanner"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-057",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.plasma-rifle"
+      },
+      "name": "Plasma Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-025-plasma-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-058",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.portable-quarantine"
+      },
+      "name": "Portable Quarantine",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-028-portable-quarantine"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-059",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.portable-sentry"
+      },
+      "name": "Portable Sentry",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-020-portable-sentry"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-060",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ppz-49-vol"
+      },
+      "name": "PPZ-49 Vol",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-169-ppz-49-vol"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-061",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.rapid-responder"
+      },
+      "name": "Rapid Responder",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-155-rapid-responder"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-062",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.reef-caster"
+      },
+      "name": "Reef Caster",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-037-reef-caster"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-063",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ripper-acid-projector"
+      },
+      "name": "Ripper Acid Projector",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-036-ripper-acid-projector"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-064",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ripper-xenoarmor"
+      },
+      "name": "Ripper Xenoarmor",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-019-ripper-xenoarmor"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-065",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.seismic-surveyor"
+      },
+      "name": "Seismic Surveyor",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-015-seismic-surveyor"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-066",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.signal-jammer"
+      },
+      "name": "Signal Jammer",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-023-signal-jammer"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-067",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.smith-wesson-model-39"
+      },
+      "name": "Smith & Wesson Model 39",
+      "category": "equipment",
+      "source_classification": "world-hive-wars-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "model39"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-068",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.sonic-harpoon"
+      },
+      "name": "Sonic Harpoon",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-034-sonic-harpoon"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-069",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.stun-baton"
+      },
+      "name": "Stun Baton",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-033-stun-baton"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-070",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.svat-92-sokol"
+      },
+      "name": "SVAT-92 Sokol",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-163-svat-92-sokol"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-071",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.thunderbolt-mk-2-autocannon"
+      },
+      "name": "Thunderbolt Mk.2 Autocannon",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-161-thunderbolt-mk2"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-072",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.type-21-tactical-shotgun"
+      },
+      "name": "Type 21 Tactical Shotgun",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-156-type-21-tactical-shotgun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-073",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.type-76-auto-shotgun"
+      },
+      "name": "Type 76 Auto Shotgun",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-148-type-76-auto-shotgun"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-074",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.type-88-heavy-assault-rifle"
+      },
+      "name": "Type 88 Heavy Assault Rifle",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-018-type-88-heavy-assault-rifle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-075",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.type-99-incinerator"
+      },
+      "name": "Type 99 Incinerator",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-152-type-99-incinerator"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-076",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.ua-571-c-sentry-gun"
+      },
+      "name": "UA 571-C Sentry Gun",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-015-ua-571-c-sentry-gun"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "sentry"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-077",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.vp70-combat-pistol"
+      },
+      "name": "VP70 Combat Pistol",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-004-vp70-combat-pistol"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-equipment-link-078",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.x45-bombard"
+      },
+      "name": "X45 Bombard",
+      "category": "equipment",
+      "source_classification": "licensed-reference-project-adaptation",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/weapon-catalog-additions-v121.js",
+          "blobSha": "62070b31b717dbd4f3eb92ca1dcb17094bb95163",
+          "localId": "weapon-162-x45-bombard"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    }
+  ],
+  "policy": "Non-Yautja equipment namespace candidates only; manufacturer and canon status require review. Existing external IDs excluded."
+}
