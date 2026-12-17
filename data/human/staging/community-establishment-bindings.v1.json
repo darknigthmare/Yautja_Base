@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-community-establishment-001",
+      "community_ref": "human-draft-community-011",
+      "establishment_ref": "human-draft-establishment-022",
+      "archetype_refs": [
+        "human-draft-pecheur",
+        "human-draft-patron-pecheur"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-002",
+      "community_ref": "human-draft-community-011",
+      "establishment_ref": "human-draft-establishment-003",
+      "archetype_refs": [
+        "human-draft-poissonnier"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-003",
+      "community_ref": "human-draft-community-012",
+      "establishment_ref": "human-draft-establishment-029",
+      "archetype_refs": [
+        "human-draft-responsable-de-criee",
+        "human-draft-docker"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-004",
+      "community_ref": "human-draft-community-012",
+      "establishment_ref": "human-draft-establishment-028",
+      "archetype_refs": [
+        "human-draft-magasinier",
+        "human-draft-cariste"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-005",
+      "community_ref": "human-draft-community-013",
+      "establishment_ref": "human-draft-establishment-024",
+      "archetype_refs": [
+        "human-draft-gestionnaire-de-marina",
+        "human-draft-skipper"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-006",
+      "community_ref": "human-draft-community-014",
+      "establishment_ref": "human-draft-establishment-023",
+      "archetype_refs": [
+        "human-draft-charpentier-naval",
+        "human-draft-mecanicien-naval"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-007",
+      "community_ref": "human-draft-community-021",
+      "establishment_ref": "human-draft-establishment-011",
+      "archetype_refs": [
+        "human-draft-agriculteur"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-008",
+      "community_ref": "human-draft-community-023",
+      "establishment_ref": "human-draft-establishment-012",
+      "archetype_refs": [
+        "human-draft-eleveur"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-009",
+      "community_ref": "human-draft-community-025",
+      "establishment_ref": "human-draft-establishment-014",
+      "archetype_refs": [
+        "human-draft-arboriculteur"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-010",
+      "community_ref": "human-draft-community-026",
+      "establishment_ref": "human-draft-establishment-009",
+      "archetype_refs": [
+        "human-draft-maraicher",
+        "human-draft-commercant"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-011",
+      "community_ref": "human-draft-community-028",
+      "establishment_ref": "human-draft-establishment-018",
+      "archetype_refs": [
+        "human-draft-agriculteur-hydroponique"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-012",
+      "community_ref": "human-draft-community-031",
+      "establishment_ref": "human-draft-establishment-032",
+      "archetype_refs": [
+        "human-draft-mineur"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-013",
+      "community_ref": "human-draft-community-033",
+      "establishment_ref": "human-draft-establishment-031",
+      "archetype_refs": [
+        "human-draft-operateur-de-production",
+        "human-draft-controleur-qualite"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-014",
+      "community_ref": "human-draft-community-040",
+      "establishment_ref": "human-draft-establishment-039",
+      "archetype_refs": [
+        "human-draft-agent-de-recyclage"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-015",
+      "community_ref": "human-draft-community-041",
+      "establishment_ref": "human-draft-establishment-041",
+      "archetype_refs": [
+        "human-draft-receptionniste",
+        "human-draft-concierge"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-016",
+      "community_ref": "human-draft-community-045",
+      "establishment_ref": "human-draft-establishment-046",
+      "archetype_refs": [
+        "human-draft-moniteur-de-voile"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-017",
+      "community_ref": "human-draft-community-050",
+      "establishment_ref": "human-draft-establishment-050",
+      "archetype_refs": [
+        "human-draft-animateur-culturel",
+        "human-draft-mediateur-culturel"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-018",
+      "community_ref": "human-draft-community-051",
+      "establishment_ref": "human-draft-establishment-085",
+      "archetype_refs": [
+        "human-draft-biologiste",
+        "human-draft-chimiste"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-019",
+      "community_ref": "human-draft-community-052",
+      "establishment_ref": "human-draft-establishment-086",
+      "archetype_refs": [
+        "human-draft-astronome"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-020",
+      "community_ref": "human-draft-community-057",
+      "establishment_ref": "human-draft-establishment-051",
+      "archetype_refs": [
+        "human-draft-medecin",
+        "human-draft-infirmier"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-021",
+      "community_ref": "human-draft-community-057",
+      "establishment_ref": "human-draft-establishment-054",
+      "archetype_refs": [
+        "human-draft-sage-femme"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-022",
+      "community_ref": "human-draft-community-091",
+      "establishment_ref": "human-draft-establishment-032",
+      "archetype_refs": [
+        "human-draft-mineur-extraterrestre"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-023",
+      "community_ref": "human-draft-community-092",
+      "establishment_ref": "human-draft-establishment-098",
+      "archetype_refs": [
+        "human-draft-marchand-interplanetaire"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-024",
+      "community_ref": "human-draft-community-094",
+      "establishment_ref": "human-draft-establishment-097",
+      "archetype_refs": [
+        "human-draft-xenobiologiste"
+      ],
+      "status": "proposed_review",
+      "required": false
+    },
+    {
+      "id": "human-draft-community-establishment-025",
+      "community_ref": "human-draft-community-100",
+      "establishment_ref": "human-draft-establishment-100",
+      "archetype_refs": [
+        "human-draft-diplomate-interespeces"
+      ],
+      "status": "proposed_review",
+      "required": false
+    }
+  ]
+}
