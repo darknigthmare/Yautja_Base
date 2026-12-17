@@ -14327,6 +14327,221 @@
         "src-game-avp-evolution-story"
       ],
       "note": "Association de campagne ou mécanique de jeu d'après les fiches locales; disponibilité exacte à confirmer."
+    },
+    {
+      "id": "rel-lot278-concrete-neonopolis",
+      "from_id": "yautja-game-concrete-neonopolis",
+      "to_id": "yautja-game-concrete-scarface",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "note": "Association narrative des villes de Concrete Jungle, sans fusion des identités."
+    },
+    {
+      "id": "rel-lot278-concrete-new-way-city",
+      "from_id": "yautja-game-concrete-new-way-city",
+      "to_id": "yautja-game-concrete-neonopolis",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-index",
+        "src-game-concrete-neca"
+      ],
+      "note": "Association narrative des villes de Concrete Jungle, sans fusion des identités."
+    },
+    {
+      "id": "rel-lot278-capcom-alien-stalker",
+      "from_id": "yautja-game-capcom-alien-stalker",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-alien-warrior",
+      "from_id": "yautja-game-capcom-alien-warrior",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-arachnoid",
+      "from_id": "yautja-game-capcom-arachnoid",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-neca-aliens",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-chestburster",
+      "from_id": "yautja-game-capcom-chestburster",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-chrysalis",
+      "from_id": "yautja-game-capcom-chrysalis",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-neca-aliens",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-defender",
+      "from_id": "yautja-game-capcom-defender",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-facehugger",
+      "from_id": "yautja-game-capcom-facehugger",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-infectoid",
+      "from_id": "yautja-game-capcom-infectoid",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-power-loader",
+      "from_id": "yautja-game-capcom-power-loader",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-queen",
+      "from_id": "yautja-game-capcom-queen",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-razor-claws",
+      "from_id": "yautja-game-capcom-razor-claws",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-neca-aliens",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-rogue-marines",
+      "from_id": "yautja-game-capcom-rogue-marines",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-smasher",
+      "from_id": "yautja-game-capcom-smasher",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-mad-predator",
+      "from_id": "yautja-game-capcom-mad-predator",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-pulse-rifle",
+      "from_id": "yautja-game-capcom-pulse-rifle",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot278-capcom-smartgun",
+      "from_id": "yautja-game-capcom-smartgun",
+      "to_id": "yautja-game-capcom-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-capcom-hunter-guide",
+        "src-game-avp-arcade"
+      ],
+      "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
     }
   ]
 }
