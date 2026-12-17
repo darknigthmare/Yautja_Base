@@ -1,4 +1,4 @@
-# vehicle — 34 références
+# vehicle — 35 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -493,4 +493,21 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 **Notes** : Source générale; rapprochement avec les parents existants à vérifier.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Super Power Loader
+
+- **ID** : `yautja-film-badlands-super-power-loader`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Mécha Weyland-Yutani associé à Tessa, décrit dans le registre documentaire Badlands comme une évolution du Power Loader.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Distinguer le montage final des prévisualisations alternatives.
+
+**Notes** : Piste documentaire: data/research/badlands-production-and-weyland-review.json. Source candidate https://www.avpgalaxy.net/website/interviews/dan-trachtenberg-2/ ; confirmation indépendante et source structurée requises. Ne pas importer les accessoires de la version étendue comme canoniques.
+
+**Sources de la fiche** : [Dan Trachtenberg interview — Badlands](https://www.avpgalaxy.net/website/interviews/dan-trachtenberg-2/)
 
