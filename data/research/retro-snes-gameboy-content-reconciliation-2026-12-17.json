@@ -1,0 +1,201 @@
+{
+  "status": "research_only",
+  "snes": {
+    "work_id": "work-game-avp-snes-1993",
+    "existing": [
+      "yautja-game-snes-new-shanghai"
+    ],
+    "video_lead": "https://www.youtube.com/watch?v=CV_cFeq3Vtg",
+    "stages": [
+      {
+        "label": "New Shanghai",
+        "time": "2:57",
+        "status": "uploader_label_to_verify",
+        "existing_id": "yautja-game-snes-new-shanghai"
+      },
+      {
+        "label": "Sewer",
+        "time": "8:13",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      },
+      {
+        "label": "Mountains",
+        "time": "17:33",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      },
+      {
+        "label": "Waterfall Hive",
+        "time": "28:51",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      },
+      {
+        "label": "Spaceport",
+        "time": "46:28",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      },
+      {
+        "label": "Orion Nebula",
+        "time": "53:22",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      },
+      {
+        "label": "Orion Nebula 2",
+        "time": "1:10:10",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      },
+      {
+        "label": "Orion Nebula 3",
+        "time": "1:19:15",
+        "status": "uploader_label_to_verify",
+        "existing_id": null
+      }
+    ],
+    "bosses": [
+      {
+        "label": "Croc Xeno",
+        "time": "14:00",
+        "status": "uploader_label_to_verify"
+      },
+      {
+        "label": "Gorilla Xeno",
+        "time": "27:18",
+        "status": "uploader_label_to_verify"
+      },
+      {
+        "label": "Chestbursters",
+        "time": "44:28",
+        "status": "uploader_label_to_verify"
+      },
+      {
+        "label": "Gargoyle Xeno",
+        "time": "50:18",
+        "status": "uploader_label_to_verify"
+      },
+      {
+        "label": "Snake Xeno",
+        "time": "1:17:32",
+        "status": "uploader_label_to_verify"
+      },
+      {
+        "label": "Queen",
+        "time": "1:29:29",
+        "status": "uploader_label_to_verify"
+      }
+    ],
+    "palette_candidates": {
+      "Stalker": [
+        "yellow",
+        "blue",
+        "orange",
+        "red"
+      ],
+      "Warrior": [
+        "brown",
+        "purple"
+      ]
+    }
+  },
+  "gameboy": {
+    "work_id": "work-game-avp-last-clan-1993",
+    "existing": [
+      "yautja-game-gb-alpha-centauri3",
+      "yautja-game-gb-last-predator"
+    ],
+    "levels": [
+      {
+        "index": 1,
+        "status": "to_verify"
+      },
+      {
+        "index": 2,
+        "status": "to_verify"
+      },
+      {
+        "index": 3,
+        "status": "to_verify"
+      },
+      {
+        "index": 4,
+        "status": "to_verify"
+      },
+      {
+        "index": 5,
+        "status": "to_verify"
+      },
+      {
+        "index": 6,
+        "status": "to_verify"
+      },
+      {
+        "index": 7,
+        "status": "to_verify"
+      }
+    ],
+    "content": [
+      {
+        "name": "Wristblades",
+        "status": "to_verify"
+      },
+      {
+        "name": "Shoulder cannon",
+        "status": "to_verify"
+      },
+      {
+        "name": "Cutting disc",
+        "status": "to_verify"
+      },
+      {
+        "name": "Bombs",
+        "status": "to_verify"
+      },
+      {
+        "name": "Cloak",
+        "status": "to_verify"
+      },
+      {
+        "name": "Energy pickups",
+        "status": "to_verify"
+      },
+      {
+        "name": "Keys",
+        "status": "to_verify"
+      },
+      {
+        "name": "Doors",
+        "status": "to_verify"
+      },
+      {
+        "name": "Radar",
+        "status": "to_verify"
+      },
+      {
+        "name": "Destructible barriers",
+        "status": "to_verify"
+      },
+      {
+        "name": "Facehuggers",
+        "status": "to_verify"
+      },
+      {
+        "name": "Chestbursters",
+        "status": "to_verify"
+      },
+      {
+        "name": "Adult warriors",
+        "status": "to_verify"
+      },
+      {
+        "name": "Queen",
+        "status": "to_verify"
+      }
+    ],
+    "manual_lead": "https://manuals.plus/m/80a8c1e39e08d60c5c7802c97a32ecae6f202c773fbae7ab778c23722198db8a"
+  },
+  "notes": "Reuses prior repository research; external sources not reopened. No official boss names inferred from uploader labels. No central import."
+}
