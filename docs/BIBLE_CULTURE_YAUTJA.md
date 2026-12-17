@@ -155,3 +155,27 @@ Séparer geste de soin observé, dispositif médical, effet apparent et mécanis
 
 ## 32. Registre des preuves et exceptions
 Chaque assertion culturelle doit enregistrer un identifiant, une formulation limitée, une œuvre, une scène ou page à retrouver, une source, un statut, des contre-exemples éventuels et une portée. Statuts : observé, interprétation, secondaire, à vérifier, original. Priorité aux scènes et textes primaires. Les 75 notices V6 constituent un lot d'import à rapprocher, non une preuve déjà validée.
+
+## 33. Import historique V6 — culture et comportements
+Table 33_Lore : 75 notices distinctes, 39 films, 18 jeux, 11 comics, 7 univers étendu. Statuts historiques : 61 Confirmé, 13 À vérifier, 1 Source primaire consultée. Aucun nouveau contrôle primaire effectué.
+
+| ID historique | Observation historique | Portée à conserver |
+|---|---|---|
+| FL005 | Dutch interprète l'épargne d'Anna comme liée à son absence d'arme | Interprétation du personnage |
+| FL003 | Retrait du masque avant le duel final | Jungle Hunter |
+| FL006 | City Hunter relâche Leona après perception de sa grossesse | Scène individuelle |
+| FL008 | Greyback remet un trophée à Harrigan | Reconnaissance individuelle |
+| FL010 | Chasse rituelle dans la pyramide | AVP |
+| FL011 | Scar marque son visage et celui de Lex | AVP |
+| FL013 | Scar juge Weyland malade puis réagit à son attaque | AVP |
+| FL020 | Falconer accepte seul le duel contre Hanzo | Predators |
+| FL033 | Kwei protège Dek face à leur père | Badlands |
+| GL010 | Exil de Scarface | Concrete Jungle |
+| GL008 | Father applique son code avec dureté | Biographie PHG |
+| CL002 | Enforcer poursuit un Bad Blood | BD Bad Blood |
+| CL005 | Big Mama forme une humaine | Deadliest of the Species |
+| CL006 | Clan utilisant des xénomorphes au combat | Three World War |
+| CL007 | Ahab coopère avec Galgo | Fire and Stone |
+| CL011 | Skinner présenté sans clan ni code | Spider-Man |
+
+Ces 16 exemples sont transcrits du registre historique, non validés à nouveau. Ne pas convertir une observation individuelle en loi universelle. Les 59 autres notices couvrent aussi technologie, écologie, continuité et éditions commerciales ; leur rattachement culturel doit être évalué individuellement.
