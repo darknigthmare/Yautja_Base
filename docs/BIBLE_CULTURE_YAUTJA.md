@@ -264,3 +264,6 @@ Distinguer marque individuelle, emblème collectif, marque rituelle, décoration
 
 ## 50. Économie civile et échanges — conception originale
 Distinguer propriété, droit d'usage, prêt, don, héritage, achat et récompense de mérite. Un atelier possède un inventaire de ressources, des compétences et des commandes ; une transaction conserve les parties, l'objet, la contrepartie et les restrictions claniques. Ne pas présenter une monnaie universelle yautja comme attestée. Tests proposés : prêt puis restitution, objet interdit dans un territoire, récompense non transférable, héritage et réparation sans duplication du modèle maître.
+
+## 51. Inventaire médical cinématographique
+Les fiches yautja-film-medical-kit-1987 et yautja-film-medical-kit-1990 constituent des références provisoires. Relever séparément contenant, instruments, substances, gestes observés et résultat apparent, avec scène et source. Ne pas déduire une composition chimique, une physiologie universelle ou une fidélité visuelle de la seule notice bibliographique. Les modèles des jeux restent distincts tant que leur équivalence n'est pas établie.
