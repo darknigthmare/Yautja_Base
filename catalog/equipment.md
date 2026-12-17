@@ -1,4 +1,4 @@
-# equipment — 46 références
+# equipment — 81 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -12,9 +12,9 @@ Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
 Masque retiré avant le corps à corps avec Dutch.
 
-**Notes** : Les modes de vision, interfaces et fonctions respiratoires doivent être documentés séparément ; le retrait seul ne les prouve pas.
+**Notes** : Les modes de vision, interfaces et fonctions respiratoires doivent être documentés séparément ; le retrait seul ne les prouve pas. Références locales rapprochées : Hive thermal_mask ; TCG item.yautja.thermal_mask. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/)
+**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Camouflage du chasseur de 1987
 
@@ -25,9 +25,9 @@ Masque retiré avant le corps à corps avec Dutch.
 
 Dispositif permettant au chasseur de se dissimuler.
 
-**Notes** : Aucune durée, dépense d’énergie ou efficacité universelle n’est déduite du synopsis.
+**Notes** : Aucune durée, dépense d’énergie ou efficacité universelle n’est déduite du synopsis. Références locales rapprochées : Hive cloak ; TCG item.yautja.cloak. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Liquide dissolvant de Wolf
 
@@ -39,9 +39,9 @@ Dispositif permettant au chasseur de se dissimuler.
 
 Liquide utilisé pour supprimer des traces de Xénomorphes.
 
-**Notes** : Composition chimique inconnue ; aucune recette, sélectivité absolue ou vitesse universelle de dissolution déduite.
+**Notes** : Composition chimique inconnue ; aucune recette, sélectivité absolue ou vitesse universelle de dissolution déduite. Correspondance documentaire candidate Hive acid_solvent / TCG item.yautja.acid_solvent (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [Wolf Predator — biography and equipment](https://www.avpgalaxy.net/predator/wolf/)
+**Sources de la fiche** : [Wolf Predator — biography and equipment](https://www.avpgalaxy.net/predator/wolf/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Drone du Falconer
 
@@ -90,9 +90,9 @@ Le masque fournit un point de guidage aux projectiles.
 
 Matériel utilisé pour traiter une blessure à la jambe.
 
-**Notes** : Medicomp est un alias documentaire. Pas de guérison instantanée, quantité de soins ou efficacité universelle déduite.
+**Notes** : Medicomp est un alias documentaire. Pas de guérison instantanée, quantité de soins ou efficacité universelle déduite. Références locales rapprochées : Hive medicomp ; TCG item.yautja.medicomp. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/)
+**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Autodestruction du chasseur de 1987
 
@@ -104,9 +104,9 @@ Matériel utilisé pour traiter une blessure à la jambe.
 
 Dispositif activé après la blessure mortelle du chasseur.
 
-**Notes** : La puissance, le rayon et la nature nucléaire ne sont pas quantifiés ici. L’acte ne certifie pas un code obligatoire pour toute l’espèce.
+**Notes** : La puissance, le rayon et la nature nucléaire ne sont pas quantifiés ici. L’acte ne certifie pas un code obligatoire pour toute l’espèce. Candidat documentaire Hive nuke_gauntlet / TCG item.yautja.nuke_gauntlet ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
 
-**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/)
+**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Bouclier du Feral
 
@@ -117,7 +117,9 @@ Dispositif activé après la blessure mortelle du chasseur.
 
 Protection de bras utilisée pour dévier les flèches de Taabe.
 
-**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/)
+**Notes** :  Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
+
+**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Champ du vaisseau de The Predator
 
@@ -475,9 +477,9 @@ Filtres visuels liés au camouflage dans ce jeu.
 
 Piège déployable attesté par le patch 3.1.0.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive bear_trap / TCG item.yautja.bear_trap (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [Patch Notes 3.1.0 — Feral equipment](https://forum.predator.illfonic.com/t/patch-notes-3-1-0/34699)
+**Sources de la fiche** : [Patch Notes 3.1.0 — Feral equipment](https://forum.predator.illfonic.com/t/patch-notes-3-1-0/34699) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Chain Whip — PHG
 
@@ -589,4 +591,459 @@ Armement propre à l’invasion du crossover Marvel.
 Trophée volé dont la récupération déclenche le conflit du crossover.
 
 **Sources de la fiche** : [Predator Versus Magnus, Robot Fighter — TPB](https://valiant.fandom.com/wiki/Predator_Versus_Magnus%2C_Robot_Fighter_%28TPB%29)
+
+## Biomask de Tracker
+
+- **ID** : `yautja-film-biomask-tracker`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators
+- **Vérification** : partial
+
+Masque associé au personnage Tracker Predator ; référence d’adaptation locale documentée.
+
+**Notes** : Personnage associé : yautja-film-tracker. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.
+
+**Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film)) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask de Feral
+
+- **ID** : `yautja-film-biomask-feral`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey
+- **Vérification** : partial
+
+Masque associé au personnage Feral Predator ; référence d’adaptation locale documentée.
+
+**Notes** : Personnage associé : yautja-film-feral. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.
+
+**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask de Wolf
+
+- **ID** : `yautja-film-biomask-wolf`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : partial
+
+Masque associé au personnage Wolf ; référence d’adaptation locale documentée.
+
+**Notes** : Personnage associé : yautja-film-wolf. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask de Kwei
+
+- **ID** : `yautja-film-biomask-kwei`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : partial
+
+Masque associé au personnage Kwei ; référence d’adaptation locale documentée.
+
+**Notes** : Personnage associé : yautja-film-kwei. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.
+
+**Sources de la fiche** : [Predator: Badlands — projet VFX](https://theyard-vfx.com/title-item/predator-badlands/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask de City Hunter
+
+- **ID** : `yautja-film-biomask-city-hunter`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : partial
+
+Référence de masque du personnage City Hunter adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-city-hunter ; référence locale mask_city_hunter_1990. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask de Berserker
+
+- **ID** : `yautja-film-biomask-berserker`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators
+- **Vérification** : partial
+
+Référence de masque du personnage Berserker Predator adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-berserker ; référence locale mask_berserker_2010. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film)) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask de Falconer
+
+- **ID** : `yautja-film-biomask-falconer`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators
+- **Vérification** : partial
+
+Référence de masque du personnage Falconer Predator adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-falconer ; référence locale mask_falconer_2010. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film)) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask de Scar
+
+- **ID** : `yautja-film-biomask-scar`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator
+- **Vérification** : partial
+
+Référence de masque du personnage Scar adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-scar ; référence locale mask_scar_avp. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [Alien vs. Predator (film)](https://en.wikipedia.org/wiki/Alien_vs._Predator_(film)) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask de Celtic
+
+- **ID** : `yautja-film-biomask-celtic`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator
+- **Vérification** : partial
+
+Référence de masque du personnage Celtic adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-celtic ; référence locale mask_celtic_avp. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [Alien vs. Predator (film)](https://en.wikipedia.org/wiki/Alien_vs._Predator_(film)) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask de Chopper
+
+- **ID** : `yautja-film-biomask-chopper`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator
+- **Vérification** : partial
+
+Référence de masque du personnage Chopper adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-chopper ; référence locale mask_chopper_avp. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [Alien vs. Predator (film)](https://en.wikipedia.org/wiki/Alien_vs._Predator_(film)) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask de Fugitive
+
+- **ID** : `yautja-film-biomask-fugitive`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator
+- **Vérification** : partial
+
+Référence de masque du personnage Fugitive Predator adaptée dans Apex Hunt.
+
+**Notes** : Personnage : yautja-film-fugitive ; référence locale mask_fugitive_2018. Géométrie et caractéristiques cinématographiques non certifiées.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film)) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Chasseur viking
+
+- **ID** : `yautja-film-biomask-killer-viking`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : partial
+
+Référence de masque associée au personnage dans Apex Hunt.
+
+**Notes** : Candidat documentaire : mask_kok_viking ; porteur yautja-film-killer-viking. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.
+
+**Sources de la fiche** : [Predator: Killer of Killers — fiche officielle](https://www.20thcenturystudios.com/movies/predator-killer-of-killers) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Chasseur japonais
+
+- **ID** : `yautja-film-biomask-killer-samurai`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : partial
+
+Référence de masque associée au personnage dans Apex Hunt.
+
+**Notes** : Candidat documentaire : mask_kok_feudal ; porteur yautja-film-killer-samurai. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.
+
+**Sources de la fiche** : [Predator: Killer of Killers — fiche officielle](https://www.20thcenturystudios.com/movies/predator-killer-of-killers) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Chasseur aérien
+
+- **ID** : `yautja-film-biomask-killer-pilot`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : partial
+
+Référence de masque associée au personnage dans Apex Hunt.
+
+**Notes** : Candidat documentaire : mask_kok_wartime ; porteur yautja-film-killer-pilot. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.
+
+**Sources de la fiche** : [Predator: Killer of Killers — fiche officielle](https://www.20thcenturystudios.com/movies/predator-killer-of-killers) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Dek
+
+- **ID** : `yautja-film-biomask-dek`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : partial
+
+Référence de masque associée au personnage dans Apex Hunt.
+
+**Notes** : Candidat documentaire : mask_dek_badlands ; porteur yautja-film-dek. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.
+
+**Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Elder / Grayback
+
+- **ID** : `yautja-film-biomask-elder`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : partial
+
+Référence de masque associée au personnage dans Apex Hunt.
+
+**Notes** : Candidat documentaire : mask_elder_lost_tribe_1990 ; porteur yautja-film-elder. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Boar — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-boar`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_boar_lost_tribe ; porteur candidat yautja-reference-lost-tribe-boar. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Shaman — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-shaman`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_shaman_lost_tribe ; porteur candidat yautja-reference-lost-tribe-shaman. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Snake — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-snake`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_snake_lost_tribe ; porteur candidat yautja-reference-lost-tribe-snake. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Guardian — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-guardian`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_guardian_lost_tribe ; porteur candidat yautja-reference-lost-tribe-guardian. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Stalker — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-stalker`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_stalker_lost_tribe ; porteur candidat yautja-reference-lost-tribe-stalker. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Warrior — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-warrior`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_warrior_lost_tribe ; porteur candidat yautja-reference-lost-tribe-warrior. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Armored Lost — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-armored`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_armored_lost_tribe ; porteur candidat yautja-reference-lost-tribe-armored. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Biomask — Scout — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-mask-scout`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.
+
+**Notes** : Référence locale mask_scout_lost_tribe ; porteur candidat yautja-reference-lost-tribe-scout. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Référence biomask — Big Game
+
+- **ID** : `yautja-print-mask-reference-big-game`
+- **Œuvres** : Predator: Big Game
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.
+
+**Notes** : ID local comics-big-game ; œuvre déclarée Predator: Big Game. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 1](https://prhcomics.com/wp-content/uploads/2022/02/PREVIEWS2021006_MAY_2022_FINAL.pdf) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Référence biomask — Gotham · jeune chasseur
+
+- **ID** : `yautja-print-mask-reference-gotham-blood-ties-fils`
+- **Œuvres** : Batman versus Predator III: Blood Ties
+- **Provenance** : licensed · dc_batman_crossover
+- **Vérification** : to_verify
+
+Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.
+
+**Notes** : ID local comics-gotham-blood-ties-fils ; œuvre déclarée Batman versus Predator III: Blood Ties. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.
+
+**Sources de la fiche** : [DC Comics/Dark Horse Comics: Batman vs. Predator](https://www.dc.com/graphic-novels/dc-comics/dark-horse-comics-batman-vs-predator) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Référence biomask — Gotham · Bloodmatch
+
+- **ID** : `yautja-print-mask-reference-gotham-bloodmatch`
+- **Œuvres** : Batman versus Predator II: Bloodmatch
+- **Provenance** : licensed · dc_batman_crossover
+- **Vérification** : to_verify
+
+Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.
+
+**Notes** : ID local comics-gotham-bloodmatch ; œuvre déclarée Batman versus Predator II: Bloodmatch. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.
+
+**Sources de la fiche** : [DC Comics/Dark Horse Comics: Batman vs. Predator](https://www.dc.com/graphic-novels/dc-comics/dark-horse-comics-batman-vs-predator) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Référence biomask — Gotham · Enforcer du fleuve
+
+- **ID** : `yautja-print-mask-reference-gotham-enforcer-fleuve`
+- **Œuvres** : Batman versus Predator II: Bloodmatch
+- **Provenance** : licensed · dc_batman_crossover
+- **Vérification** : to_verify
+
+Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.
+
+**Notes** : ID local comics-gotham-enforcer-fleuve ; œuvre déclarée Batman versus Predator II: Bloodmatch. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.
+
+**Sources de la fiche** : [DC Comics/Dark Horse Comics: Batman vs. Predator](https://www.dc.com/graphic-novels/dc-comics/dark-horse-comics-batman-vs-predator) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Référence biomask — Traqueur de Logan · couverture
+
+- **ID** : `yautja-print-mask-reference-wolverine-traqueur-couverture`
+- **Œuvres** : Predator vs. Wolverine
+- **Provenance** : licensed · marvel_crossover_wolverine
+- **Vérification** : to_verify
+
+Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.
+
+**Notes** : ID local comics-wolverine-traqueur-couverture ; œuvre déclarée Predator vs. Wolverine, illustration de couverture. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.
+
+**Sources de la fiche** : [Predator vs. Wolverine — recueil](https://www.marvel.com/comics/collection/110482/predator_vs_wolverine_2024_1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Leurre holographique Apex
+
+- **ID** : `yautja-project-apex-tech-apex-decoy`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local tech_apex_decoy. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Conteneur de chasse polyvalent
+
+- **ID** : `yautja-project-apex-support-cache-balanced`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local support_cache_balanced. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Cache Medicomp
+
+- **ID** : `yautja-project-apex-support-cache-medicomp`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local support_cache_medicomp. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Cellule d’énergie de terrain
+
+- **ID** : `yautja-project-apex-support-cache-energy`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local support_cache_energy. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Reliquaire de trophées
+
+- **ID** : `yautja-project-apex-support-cache-trophy`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local support_cache_trophy. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Audio Lure & Voice Mimicry Module
+
+- **ID** : `yautja-reference-arsenal-audio-lure`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : audio_lure ; item.yautja.audio_lure. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 

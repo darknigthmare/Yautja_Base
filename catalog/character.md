@@ -1,4 +1,4 @@
-# character — 178 références
+# character — 344 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -284,9 +284,9 @@ Chasseur associé à un dispositif de reconnaissance volant.
 
 Chasseur opposé à Naru et Taabe.
 
-**Notes** : Feral est un nom de repérage ; il ne suffit pas à certifier une sous-espèce ou un rang.
+**Notes** : Feral est un nom de repérage ; il ne suffit pas à certifier une sous-espèce ou un rang. Référence d’adaptation biomask La Longue Chasse : film-film-prey-2022-biomask-feral-masque-en-materiaux-organiques. Association au personnage, sans certification géométrique.
 
-**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/)
+**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Fugitive Predator
 
@@ -434,9 +434,9 @@ Frère opposé à Kenji.
 
 Chasseur représenté aussi par une doublure numérique.
 
-**Notes** : Lien familial et rôle détaillé non certifiés par cette seule source de fabrication.
+**Notes** : Lien familial et rôle détaillé non certifiés par cette seule source de fabrication. Référence d’adaptation biomask La Longue Chasse : film-film-badlands-2025-biomask-kwei-casque-et-silhouette. Association au personnage, sans certification géométrique.
 
-**Sources de la fiche** : [Predator: Badlands — projet VFX](https://theyard-vfx.com/title-item/predator-badlands/)
+**Sources de la fiche** : [Predator: Badlands — projet VFX](https://theyard-vfx.com/title-item/predator-badlands/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Jerry Lambert
 
@@ -660,9 +660,9 @@ Mécanicien et pilote pendant la Seconde Guerre mondiale.
 
 Un des chasseurs identifiés dans la documentation secondaire.
 
-**Notes** : Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique.
+**Notes** : Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Référence d’adaptation biomask La Longue Chasse : film-film-predators-2010-biomask-tracker-silhouette-de-masque. Association au personnage, sans certification géométrique.
 
-**Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film))
+**Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film)) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Will Traeger
 
@@ -719,9 +719,9 @@ Organisateur de l’expédition vers la pyramide.
 
 Chasseur nettoyeur répondant à un signal de détresse.
 
-**Notes** : Nom attribué au scénario selon une FAQ secondaire ; vérification du document primaire souhaitable.
+**Notes** : Nom attribué au scénario selon une FAQ secondaire ; vérification du document primaire souhaitable. Référence d’adaptation biomask La Longue Chasse : film-film-avpr-2007-biomask-wolf-usure-et-degats-du-casque. Association au personnage, sans certification géométrique.
 
-**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/)
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Dark — AvP 2010
 
@@ -1096,7 +1096,7 @@ Combattant invité proposé comme DLC.
 
 Classe déblocable annoncée dans le patch 1.14.
 
-**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.
+**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Piste d’identité personnelle : Kaail ; à confirmer par la biographie officielle avant ajout comme alias validé.
 
 **Sources de la fiche** : [Patch Notes 1.14 — Alpha, katana and cosmetics](https://forum.predator.illfonic.com/t/patch-notes-1-14/12068)
 
@@ -1122,9 +1122,9 @@ Chasseuse associée aux jungles brésiliennes dans la présentation du DLC.
 
 Chasseur présenté comme prédécesseur de Cleopatra dans ce DLC.
 
-**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.
+**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phganubis-anubis. Correspondance de classe uniquement; géométrie non certifiée.
 
-**Sources de la fiche** : [Patch Notes 3.2.0 — Anubis and Eye of Ra](https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078)
+**Sources de la fiche** : [Patch Notes 3.2.0 — Anubis and Eye of Ra](https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Bionic Predator — PHG
 
@@ -1278,9 +1278,9 @@ Membre du premier ensemble Hunting Party.
 
 Chef Elder de clan présenté comme strict partisan du Codex.
 
-**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.
+**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgfather-father-njohrr. Correspondance de classe uniquement; géométrie non certifiée. Piste d’identité personnelle : Njohrr ; à confirmer par la biographie officielle avant ajout comme alias validé.
 
-**Sources de la fiche** : [The Father Predator joins the hunt! — patch 3.7.0](https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649)
+**Sources de la fiche** : [The Father Predator joins the hunt! — patch 3.7.0](https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Feral Predator — PHG
 
@@ -1317,9 +1317,9 @@ Chasseur inspiré des gladiateurs; DLC annoncé le 10 décembre 2024.
 
 Chasseur brutal doté d’une prothèse remplaçant une main.
 
-**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.
+**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgjotun-jotun. Correspondance de classe uniquement; géométrie non certifiée.
 
-**Sources de la fiche** : [The Jotun Predator has arrived! — patch 3.6.0](https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412)
+**Sources de la fiche** : [The Jotun Predator has arrived! — patch 3.6.0](https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Jungle Hunter 87 — PHG
 
@@ -1356,9 +1356,9 @@ Adaptation de Berserker dans le premier Hunting Party.
 
 Chasseur furtif ayant conçu le Chain Whip.
 
-**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.
+**Notes** : Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgoni-oni. Correspondance de classe uniquement; géométrie non certifiée.
 
-**Sources de la fiche** : [Oni Predator is here!](https://forum.predator.illfonic.com/t/oni-predator-is-here/36985)
+**Sources de la fiche** : [Oni Predator is here!](https://forum.predator.illfonic.com/t/oni-predator-is-here/36985) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Pirate Predator — PHG
 
@@ -1591,9 +1591,9 @@ Predator jouable de Primal Hunt.
 
 Vétéran du cycle Fire and Stone; sa variante Ultimate comporte cape et trophée d’Ingénieur.
 
-**Notes** : Les accessoires et la tenue décrits proviennent de la déclinaison NECA; vérifier les pages BD pour chaque apparition.
+**Notes** : Les accessoires et la tenue décrits proviennent de la déclinaison NECA; vérifier les pages BD pour chaque apparition. Référence de biomask local comics-ahab ; œuvre déclarée Predator : Fire and Stone. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
 
-**Sources de la fiche** : [NECA — Fire and Stone Ahab SDCC 2014](https://store.necaonline.com/blogs/san-diego-comic-con/sdcc-feature-friday-4-exclusive-fire-and-stone-ahab-predator-action-figure) · [NECA — Ultimate Ahab](https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1)
+**Sources de la fiche** : [NECA — Fire and Stone Ahab SDCC 2014](https://store.necaonline.com/blogs/san-diego-comic-con/sdcc-feature-friday-4-exclusive-fire-and-stone-ahab-predator-action-figure) · [NECA — Ultimate Ahab](https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Andar Ciejek
 
@@ -1641,9 +1641,9 @@ Personnage nommé Bad Blood dans la série homonyme et sa figurine.
 
 Yautja féminine liée à Caryn Delacroix dans Deadliest of the Species.
 
-**Notes** : Ce personnage n’établit pas à lui seul une caste universelle de matriarches.
+**Notes** : Ce personnage n’établit pas à lui seul une caste universelle de matriarches. Référence de biomask local comics-big-mama ; œuvre déclarée Aliens/Predator: Deadliest of the Species. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
 
-**Sources de la fiche** : [Aliens vs. Predator: Deadliest of the Species](https://www.avpcentral.com/aliens-vs-predator-deadliest-of-the-species)
+**Sources de la fiche** : [Aliens vs. Predator: Deadliest of the Species](https://www.avpcentral.com/aliens-vs-predator-deadliest-of-the-species) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Broken Tusk
 
@@ -1658,7 +1658,9 @@ Chasseur de la BD AVP originale lié au parcours de Machiko.
 
 - Contrôler les accessoires BD et les ajouts propres à la figurine séparément.
 
-**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1)
+**Notes** :  Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Caryn Delacroix / Ash Parnall
 
@@ -1680,9 +1682,9 @@ Protagoniste humaine à l’identité reconstruite dans Deadliest of the Species
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-cracked-tusk. Rééditions conservées séparément; équivalence NECA non certifiée. Référence locale candidate comics-cracked-tusk (Predator : Life and Death). Association documentaire seulement; identité et continuité non fusionnées.
 
-**Sources de la fiche** : [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13)
+**Sources de la fiche** : [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Dachande / Yeyinde
 
@@ -1694,9 +1696,9 @@ Design Kenner repris dans une série hommage NECA.
 
 Noms romanesques associés au chasseur surnommé Broken Tusk.
 
-**Notes** : Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman.
+**Notes** : Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.
 
-**Sources de la fiche** : [Aliens vs. Predator: Prey — Novel Plot & Lore](https://www.avpcentral.com/aliens-vs-predator-prey)
+**Sources de la fiche** : [Aliens vs. Predator: Prey — Novel Plot & Lore](https://www.avpcentral.com/aliens-vs-predator-prey) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Scott Devlin
 
@@ -1729,9 +1731,9 @@ Synthétique transformé qui pourchasse Francis dans le cycle Fire and Stone.
 
 Adversaire de Bad Blood repris dans le coffret NECA.
 
-**Notes** : Ne suffit pas à définir une police ou une caste universelle des Yautja.
+**Notes** : Ne suffit pas à définir une police ou une caste universelle des Yautja. Référence locale candidate comics-enforcer-bad-blood (Predator : Bad Blood). Association documentaire seulement; identité et continuité non fusionnées.
 
-**Sources de la fiche** : [NECA — Ultimate Bad Blood vs Enforcer](https://store.necaonline.com/blogs/news/shipping-this-week-nightmare-on-elm-street-accessory-set-ultimate-bad-blood-enforcer-predator-2-pack-1)
+**Sources de la fiche** : [NECA — Ultimate Bad Blood vs Enforcer](https://store.necaonline.com/blogs/news/shipping-this-week-nightmare-on-elm-street-accessory-set-ultimate-bad-blood-enforcer-predator-2-pack-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Enoch Nakai
 
@@ -1777,9 +1779,9 @@ Design Kenner repris dans une série hommage NECA.
 
 Représentation du jeune Elder reliée par NECA au récit Predator: 1718.
 
-**Notes** : La version de l’histoire du pistolet doit être conservée par œuvre; pas de réconciliation automatique avec Prey.
+**Notes** : La version de l’histoire du pistolet doit être conservée par œuvre; pas de réconciliation automatique avec Prey. Référence locale candidate comics-golden-angel-cover (Predator : 1718). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-golden-angel-planches-1718 (Predator: 1718 (A Decade of Dark Horse nº 1, 1996)). Association documentaire seulement; identité et continuité non fusionnées.
 
-**Sources de la fiche** : [NECA Toy Fair 2018 — Golden Angel](https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more)
+**Sources de la fiche** : [NECA Toy Fair 2018 — Golden Angel](https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Hashori
 
@@ -1803,9 +1805,9 @@ Yautja féminine associée au Widow Clan dans la trilogie Rage War.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Candidat de famille Kenner Hive Wars Warrior : figure-kenner-hive-wars-warrior. Attribution exacte et différence entre figurine Kenner 1998 et hommage NECA à vérifier.
 
-**Sources de la fiche** : [NECA — Predator Series 10](https://store.necaonline.com/blogs/news/shipping-predators-series-10-action-figures)
+**Sources de la fiche** : [NECA — Predator Series 10](https://store.necaonline.com/blogs/news/shipping-predators-series-10-action-figures) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Hornhead
 
@@ -1816,7 +1818,9 @@ Design Kenner repris dans une série hommage NECA.
 
 Predator de Life and Death représenté par NECA avec masque et épée dorsale.
 
-**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1)
+**Notes** :  Référence de biomask local comics-hornhead ; œuvre déclarée Predator : Life and Death. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Hybrid King
 
@@ -1877,9 +1881,9 @@ Réinterprétation NECA du Lasershot Kenner.
 |---|---|---|---|
 | Accessoires de figurine | Masque amovible, bouclier de poignet et grappin associé au canon. | verified | [NECA — Ultimate Lasershot Predator](https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1) |
 
-**Notes** : L’intitulé Clan Leader vient de la présentation produit; aucune hiérarchie globale n’en est déduite.
+**Notes** : L’intitulé Clan Leader vient de la présentation produit; aucune hiérarchie globale n’en est déduite. Famille Kenner candidate dans le catalogue local : figure-kenner-lasershot. Rééditions conservées séparément; équivalence NECA non certifiée. Ne pas fusionner automatiquement avec la référence générique Kenner Clan Leader (figure-kenner-clan-leader) : identité distincte ou apparentée à vérifier.
 
-**Sources de la fiche** : [NECA — Ultimate Lasershot Predator](https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1)
+**Sources de la fiche** : [NECA — Ultimate Lasershot Predator](https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Lava Planet Predator
 
@@ -1890,9 +1894,9 @@ Réinterprétation NECA du Lasershot Kenner.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-lava-planet. Rééditions conservées séparément; équivalence NECA non certifiée.
 
-**Sources de la fiche** : [NECA — Predator Series 10](https://store.necaonline.com/blogs/news/shipping-predators-series-10-action-figures)
+**Sources de la fiche** : [NECA — Predator Series 10](https://store.necaonline.com/blogs/news/shipping-predators-series-10-action-figures) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Liliya
 
@@ -1914,9 +1918,9 @@ Androïde de la Rage dont le rôle est central au dénouement annoncé.
 
 Humaine au centre du cycle AVP original; elle gagne le respect de Broken Tusk et rejoint son groupe.
 
-**Notes** : Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja.
+**Notes** : Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja. Référence locale candidate comics-machiko-three-world-war (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-machiko-war (Aliens vs. Predator: War). Association documentaire seulement; identité et continuité non fusionnées.
 
-**Sources de la fiche** : [Aliens vs. Predator: The Essential Comics Volume 1](https://digital.darkhorse.com/books/9bb496a44e944fcda26662b44db247be/aliens-vs-predator-the-essential-comics-volume-1) · [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1)
+**Sources de la fiche** : [Aliens vs. Predator: The Essential Comics Volume 1](https://digital.darkhorse.com/books/9bb496a44e944fcda26662b44db247be/aliens-vs-predator-the-essential-comics-volume-1) · [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Mandy Graves
 
@@ -1951,9 +1955,9 @@ Souverain lançant une invasion avec un arsenal de vibranium dans ce crossover.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-nightstorm. Rééditions conservées séparément; équivalence NECA non certifiée.
 
-**Sources de la fiche** : [NECA — Predator Series 10](https://store.necaonline.com/blogs/news/shipping-predators-series-10-action-figures)
+**Sources de la fiche** : [NECA — Predator Series 10](https://store.necaonline.com/blogs/news/shipping-predators-series-10-action-figures) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Predator-Archie
 
@@ -1997,9 +2001,9 @@ Organisateur de la chasse clandestine insulaire de South China Sea.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-renegade-kb-1996, figure-kenner-renegade. Rééditions conservées séparément; équivalence NECA non certifiée.
 
-**Sources de la fiche** : [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13)
+**Sources de la fiche** : [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Roger Elliott
 
@@ -2021,9 +2025,9 @@ Survivant d’une rencontre au Vietnam qui entraîne ensuite les Reapers.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-scavage-kb-1996, figure-kenner-scavage. Rééditions conservées séparément; équivalence NECA non certifiée.
 
-**Sources de la fiche** : [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13)
+**Sources de la fiche** : [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Shesh-Kuk
 
@@ -2046,9 +2050,9 @@ Chef de l’expédition Hish dans Forever Midnight.
 
 Version romanesque de Shorty dans Hunter’s Planet.
 
-**Notes** : Fiche séparée de War afin de préserver les divergences de récit.
+**Notes** : Fiche séparée de War afin de préserver les divergences de récit. Référence de biomask local comics-shorty ; œuvre déclarée Aliens vs. Predator: War. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
 
-**Sources de la fiche** : [Shorty Predator: Profile of Machiko’s Rival](https://www.avpcentral.com/shorty-predator)
+**Sources de la fiche** : [Shorty Predator: Profile of Machiko’s Rival](https://www.avpcentral.com/shorty-predator) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Shorty — version War
 
@@ -2072,7 +2076,9 @@ Rival de Machiko au sein du groupe de Top-Knot.
 
 Predator présenté sans clan ni honneur dans Predator vs. Spider-Man.
 
-**Sources de la fiche** : [Predator vs. Spider-Man (2025) #1](https://www.marvel.com/comics/issue/127369/predator_vs_spider-man_2025_1_variant/variant)
+**Notes** :  Référence de biomask local comics-skinner ; œuvre déclarée Predator vs. Spider-Man. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
+
+**Sources de la fiche** : [Predator vs. Spider-Man (2025) #1](https://www.marvel.com/comics/issue/127369/predator_vs_spider-man_2025_1_variant/variant) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Smiley
 
@@ -2083,7 +2089,9 @@ Predator présenté sans clan ni honneur dans Predator vs. Spider-Man.
 
 Surnom donné par les colons au chef de chasse de Civilized Beasts.
 
-**Sources de la fiche** : [Smiley Predator: Civilized Beasts Clan Leader](https://www.avpcentral.com/smiley-predator)
+**Notes** :  Référence de biomask local comics-smiley ; œuvre déclarée Aliens vs. Predator: Civilized Beasts. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
+
+**Sources de la fiche** : [Smiley Predator: Civilized Beasts Clan Leader](https://www.avpcentral.com/smiley-predator) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Spiked Tail Predator
 
@@ -2094,9 +2102,9 @@ Surnom donné par les colons au chef de chasse de Civilized Beasts.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-spiked-tail-kb-1996, figure-kenner-spiked-tail. Rééditions conservées séparément; équivalence NECA non certifiée.
 
-**Sources de la fiche** : [NECA — Predator Series 16](https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute)
+**Sources de la fiche** : [NECA — Predator Series 16](https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Stalker Predator — Kenner/NECA
 
@@ -2107,9 +2115,9 @@ Design Kenner repris dans une série hommage NECA.
 
 Design Kenner repris dans une série hommage NECA.
 
-**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.
+**Notes** : Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-stalker-kb-1996, figure-kenner-stalker. Rééditions conservées séparément; équivalence NECA non certifiée.
 
-**Sources de la fiche** : [NECA — Predator Series 16](https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute)
+**Sources de la fiche** : [NECA — Predator Series 16](https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Super Predator — The Last Hunt
 
@@ -2144,7 +2152,9 @@ Humaine qui poursuit le Yautja ayant tué sa famille et combat les chasseurs dan
 
 Yautja du roman Prey dont la désobéissance rompt les règles de la chasse.
 
-**Sources de la fiche** : [Aliens vs. Predator: Prey — Novel Plot & Lore](https://www.avpcentral.com/aliens-vs-predator-prey)
+**Notes** :  Référence de biomask local comics-tichinde ; œuvre déclarée Aliens vs. Predator (1990). Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
+
+**Sources de la fiche** : [Aliens vs. Predator: Prey — Novel Plot & Lore](https://www.avpcentral.com/aliens-vs-predator-prey) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Top-Knot
 
@@ -2155,9 +2165,9 @@ Yautja du roman Prey dont la désobéissance rompt les règles de la chasse.
 
 Rival de Broken Tusk puis chef rencontré dans le cycle de Machiko.
 
-**Notes** : Ses scènes et ses équivalents romanesques doivent rester distincts.
+**Notes** : Ses scènes et ses équivalents romanesques doivent rester distincts. Référence de biomask local comics-top-knot ; œuvre déclarée Aliens vs. Predator. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.
 
-**Sources de la fiche** : [Top-Knot: Dachande’s Rival and Shell Leader](https://www.avpcentral.com/top-knot-predator)
+**Sources de la fiche** : [Top-Knot: Dachande’s Rival and Shell Leader](https://www.avpcentral.com/top-knot-predator) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## TOY
 
@@ -2210,4 +2220,2172 @@ Interprétation locale inspirée du fan film Batman: Dead End; ce preset n’est
 **Notes** : Vérification de la déclaration du projet seulement; aucun statut canonique ni modèle 1:1 déduit.
 
 **Sources de la fiche** : [darknigthmare/yautja-apex-hunt — src/data/YautjaLoreDatabase.js](https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js)
+
+## Kharok
+
+- **ID** : `yautja-project-longue-original-companion-01`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Créature cornue brune, grande tête dentée, longues épines dorsales, membres antérieurs griffus dont un levé, arrière-train massif.
+
+**Notes** : Compagnon original nommé; ID local original-companion-01. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Drash
+
+- **ID** : `yautja-project-longue-original-companion-02`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède gris-brun, tête haute à crête, dents pendantes, épaules cuirassées et longue queue.
+
+**Notes** : Compagnon original nommé; ID local original-companion-02. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Threk
+
+- **ID** : `yautja-project-longue-original-companion-03`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède trapu à plaques gris-beige, museau très denté, épines dorsales courtes, queue basse.
+
+**Notes** : Compagnon original nommé; ID local original-companion-03. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Vrashak
+
+- **ID** : `yautja-project-longue-original-companion-04`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède sombre trapu, longues pointes tête/dos, gueule entrouverte, queue relevée.
+
+**Notes** : Compagnon original nommé; ID local original-companion-04. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Skaarn
+
+- **ID** : `yautja-project-longue-original-companion-05`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède gris-noir allongé, long museau denté, crinière dorsale et queue fine.
+
+**Notes** : Compagnon original nommé; ID local original-companion-05. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Neshk
+
+- **ID** : `yautja-project-longue-original-companion-06`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède bas reptilien sombre, long museau fermé, plaques dorsales et queue pointue.
+
+**Notes** : Compagnon original nommé; ID local original-companion-06. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Kreshar
+
+- **ID** : `yautja-project-longue-original-companion-07`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède gris sombre, canines/tusques saillantes, épines fines dorsales, avant-patte levée et queue longue.
+
+**Notes** : Compagnon original nommé; ID local original-companion-07. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Vashrok
+
+- **ID** : `yautja-project-longue-original-companion-08`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède gris-brun élancé, longue tête ouverte, crêtes et longue queue dont le bout forme une boucle.
+
+**Notes** : Compagnon original nommé; ID local original-companion-08. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Rhazhek
+
+- **ID** : `yautja-project-longue-original-companion-09`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède cuirassé sombre, grande tête à lame/crête, gueule ouverte et longue queue cuirassée recourbée en S.
+
+**Notes** : Compagnon original nommé; ID local original-companion-09. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Khaaz
+
+- **ID** : `yautja-project-longue-original-companion-10`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Quadrupède bleu-noir, museau effilé fermé, grandes plaques/pointes dorsales, corps long.
+
+**Notes** : Compagnon original nommé; ID local original-companion-10. Espèce non déterminée; vérification de la déclaration du projet uniquement.
+
+**Sources de la fiche** : [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
+
+## Représentant du clan — ash-marches
+
+- **ID** : `yautja-project-longue-npc-ash-marches-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : ash-marches:service:hall. Clan : maisons-des-braises. Région : ash-marches. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — ash-marches
+
+- **ID** : `yautja-project-longue-npc-ash-marches-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : ash-marches:service:forge. Clan : maisons-des-braises. Région : ash-marches. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — ash-marches
+
+- **ID** : `yautja-project-longue-npc-ash-marches-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : ash-marches:service:clinic. Clan : maisons-des-braises. Région : ash-marches. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — ash-marches
+
+- **ID** : `yautja-project-longue-npc-ash-marches-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : ash-marches:service:archive. Clan : maisons-des-braises. Région : ash-marches. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — glass-desert
+
+- **ID** : `yautja-project-longue-npc-glass-desert-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : glass-desert:service:hall. Clan : peuple-des-citernes. Région : glass-desert. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — glass-desert
+
+- **ID** : `yautja-project-longue-npc-glass-desert-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : glass-desert:service:forge. Clan : peuple-des-citernes. Région : glass-desert. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — glass-desert
+
+- **ID** : `yautja-project-longue-npc-glass-desert-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : glass-desert:service:clinic. Clan : peuple-des-citernes. Région : glass-desert. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — glass-desert
+
+- **ID** : `yautja-project-longue-npc-glass-desert-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : glass-desert:service:archive. Clan : peuple-des-citernes. Région : glass-desert. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — pillar-jungle
+
+- **ID** : `yautja-project-longue-npc-pillar-jungle-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : pillar-jungle:service:hall. Clan : gardiens-des-hautes-branches. Région : pillar-jungle. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — pillar-jungle
+
+- **ID** : `yautja-project-longue-npc-pillar-jungle-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : pillar-jungle:service:forge. Clan : gardiens-des-hautes-branches. Région : pillar-jungle. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — pillar-jungle
+
+- **ID** : `yautja-project-longue-npc-pillar-jungle-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : pillar-jungle:service:clinic. Clan : gardiens-des-hautes-branches. Région : pillar-jungle. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — pillar-jungle
+
+- **ID** : `yautja-project-longue-npc-pillar-jungle-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : pillar-jungle:service:archive. Clan : gardiens-des-hautes-branches. Région : pillar-jungle. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — luminous-marshes
+
+- **ID** : `yautja-project-longue-npc-luminous-marshes-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : luminous-marshes:service:hall. Clan : veilleurs-des-eaux-calmes. Région : luminous-marshes. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — luminous-marshes
+
+- **ID** : `yautja-project-longue-npc-luminous-marshes-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : luminous-marshes:service:forge. Clan : veilleurs-des-eaux-calmes. Région : luminous-marshes. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — luminous-marshes
+
+- **ID** : `yautja-project-longue-npc-luminous-marshes-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : luminous-marshes:service:clinic. Clan : veilleurs-des-eaux-calmes. Région : luminous-marshes. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — luminous-marshes
+
+- **ID** : `yautja-project-longue-npc-luminous-marshes-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : luminous-marshes:service:archive. Clan : veilleurs-des-eaux-calmes. Région : luminous-marshes. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — storm-chain
+
+- **ID** : `yautja-project-longue-npc-storm-chain-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : storm-chain:service:hall. Clan : veilleurs-des-cretes. Région : storm-chain. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — storm-chain
+
+- **ID** : `yautja-project-longue-npc-storm-chain-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : storm-chain:service:forge. Clan : veilleurs-des-cretes. Région : storm-chain. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — storm-chain
+
+- **ID** : `yautja-project-longue-npc-storm-chain-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : storm-chain:service:clinic. Clan : veilleurs-des-cretes. Région : storm-chain. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — storm-chain
+
+- **ID** : `yautja-project-longue-npc-storm-chain-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : storm-chain:service:archive. Clan : veilleurs-des-cretes. Région : storm-chain. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — leviathan-coast
+
+- **ID** : `yautja-project-longue-npc-leviathan-coast-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : leviathan-coast:service:hall. Clan : maisons-du-rivage. Région : leviathan-coast. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — leviathan-coast
+
+- **ID** : `yautja-project-longue-npc-leviathan-coast-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : leviathan-coast:service:forge. Clan : maisons-du-rivage. Région : leviathan-coast. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — leviathan-coast
+
+- **ID** : `yautja-project-longue-npc-leviathan-coast-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : leviathan-coast:service:clinic. Clan : maisons-du-rivage. Région : leviathan-coast. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — leviathan-coast
+
+- **ID** : `yautja-project-longue-npc-leviathan-coast-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : leviathan-coast:service:archive. Clan : maisons-du-rivage. Région : leviathan-coast. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — thermal-caves
+
+- **ID** : `yautja-project-longue-npc-thermal-caves-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : thermal-caves:service:hall. Clan : artisans-de-la-roche-chaude. Région : thermal-caves. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — thermal-caves
+
+- **ID** : `yautja-project-longue-npc-thermal-caves-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : thermal-caves:service:forge. Clan : artisans-de-la-roche-chaude. Région : thermal-caves. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — thermal-caves
+
+- **ID** : `yautja-project-longue-npc-thermal-caves-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : thermal-caves:service:clinic. Clan : artisans-de-la-roche-chaude. Région : thermal-caves. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — thermal-caves
+
+- **ID** : `yautja-project-longue-npc-thermal-caves-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : thermal-caves:service:archive. Clan : artisans-de-la-roche-chaude. Région : thermal-caves. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — cold-crown
+
+- **ID** : `yautja-project-longue-npc-cold-crown-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : cold-crown:service:hall. Clan : maisons-du-givre. Région : cold-crown. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — cold-crown
+
+- **ID** : `yautja-project-longue-npc-cold-crown-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : cold-crown:service:forge. Clan : maisons-du-givre. Région : cold-crown. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — cold-crown
+
+- **ID** : `yautja-project-longue-npc-cold-crown-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : cold-crown:service:clinic. Clan : maisons-du-givre. Région : cold-crown. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — cold-crown
+
+- **ID** : `yautja-project-longue-npc-cold-crown-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : cold-crown:service:archive. Clan : maisons-du-givre. Région : cold-crown. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — first-city-ruins
+
+- **ID** : `yautja-project-longue-npc-first-city-ruins-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : first-city-ruins:service:hall. Clan : conservateurs-des-anciennes-pierres. Région : first-city-ruins. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — first-city-ruins
+
+- **ID** : `yautja-project-longue-npc-first-city-ruins-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : first-city-ruins:service:forge. Clan : conservateurs-des-anciennes-pierres. Région : first-city-ruins. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — first-city-ruins
+
+- **ID** : `yautja-project-longue-npc-first-city-ruins-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : first-city-ruins:service:clinic. Clan : conservateurs-des-anciennes-pierres. Région : first-city-ruins. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — first-city-ruins
+
+- **ID** : `yautja-project-longue-npc-first-city-ruins-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : first-city-ruins:service:archive. Clan : conservateurs-des-anciennes-pierres. Région : first-city-ruins. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Représentant du clan — forbidden-reserve
+
+- **ID** : `yautja-project-longue-npc-forbidden-reserve-service-hall`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : forbidden-reserve:service:hall. Clan : gardiens-du-confinement. Région : forbidden-reserve. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Maître de forge local — forbidden-reserve
+
+- **ID** : `yautja-project-longue-npc-forbidden-reserve-service-forge`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : forbidden-reserve:service:forge. Clan : gardiens-du-confinement. Région : forbidden-reserve. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Soigneur local — forbidden-reserve
+
+- **ID** : `yautja-project-longue-npc-forbidden-reserve-service-clinic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : forbidden-reserve:service:clinic. Clan : gardiens-du-confinement. Région : forbidden-reserve. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Archiviste local — forbidden-reserve
+
+- **ID** : `yautja-project-longue-npc-forbidden-reserve-service-archive`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+PNJ original déclaré dans le catalogue du monde natal V115.
+
+**Notes** : Identifiant local : forbidden-reserve:service:archive. Clan : gardiens-du-confinement. Région : forbidden-reserve. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index des PNJ du monde natal V115](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Boar — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-boar`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local boar_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Shaman — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-shaman`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local shaman_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Snake — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-snake`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local snake_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Guardian — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-guardian`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local guardian_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Stalker — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-stalker`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local stalker_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Warrior — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-warrior`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local warrior_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Armored Lost — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-armored`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local armored_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Scout — Lost Tribe
+
+- **ID** : `yautja-reference-lost-tribe-scout`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.
+
+**Notes** : ID local scout_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.
+
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Djinn
+
+- **ID** : `yautja-print-candidate-djinn`
+- **Œuvres** : Predator: Hunters · Predator: Hunters II
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat de personnage déclaré dans le catalogue local des références comics.
+
+**Notes** : Références locales : comics-djinn-kandahar, comics-djinn-hunters-ii. Attribution individuelle et identité entre apparitions à confirmer dans les publications; sources d’œuvre ne prouvent pas à elles seules le personnage.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Prince yautja (Wakanda)
+
+- **ID** : `yautja-print-candidate-wakanda-prince`
+- **Œuvres** : Predator vs. Black Panther
+- **Provenance** : licensed · marvel_crossover_black_panther
+- **Vérification** : partial
+
+Fils cadet du Predator King et frère de Graveyard ; né avec une seule jambe, dirige une expédition pour obtenir le vibranium.
+
+**Notes** : Références locales : comics-predator-prince. Attribution individuelle et identité entre apparitions à confirmer dans les publications; sources d’œuvre ne prouvent pas à elles seules le personnage.
+
+**Sources de la fiche** : [Predator vs. Black Panther (2024) #1](https://www.marvel.com/comics/issue/120985/predator_vs_black_panther_2024_1_variant/variant) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json) · [Marvel Predators: Yautja Hunters From Marvel Comics](https://www.avpcentral.com/marvel-predators)
+
+## Meta-Predator — Atom
+
+- **ID** : `yautja-print-meta-predator-atom`
+- **Œuvres** : JLA versus Predator
+- **Provenance** : licensed · dc_jla_crossover
+- **Vérification** : to_verify
+
+Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.
+
+**Notes** : Groupe : yautja-print-meta-predators ; référence locale comics-meta-atom. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.
+
+**Sources de la fiche** : [JLA versus Predator — GCD](https://www.comics.org/issue/356506/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Meta-Predator — Flash
+
+- **ID** : `yautja-print-meta-predator-flash`
+- **Œuvres** : JLA versus Predator
+- **Provenance** : licensed · dc_jla_crossover
+- **Vérification** : to_verify
+
+Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.
+
+**Notes** : Groupe : yautja-print-meta-predators ; référence locale comics-meta-flash. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.
+
+**Sources de la fiche** : [JLA versus Predator — GCD](https://www.comics.org/issue/356506/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Meta-Predator — Green Lantern
+
+- **ID** : `yautja-print-meta-predator-green-lantern`
+- **Œuvres** : JLA versus Predator
+- **Provenance** : licensed · dc_jla_crossover
+- **Vérification** : to_verify
+
+Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.
+
+**Notes** : Groupe : yautja-print-meta-predators ; référence locale comics-meta-green-lantern. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.
+
+**Sources de la fiche** : [JLA versus Predator — GCD](https://www.comics.org/issue/356506/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Meta-Predator — Martian Manhunter
+
+- **ID** : `yautja-print-meta-predator-martian-manhunter`
+- **Œuvres** : JLA versus Predator
+- **Provenance** : licensed · dc_jla_crossover
+- **Vérification** : to_verify
+
+Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.
+
+**Notes** : Groupe : yautja-print-meta-predators ; référence locale comics-meta-martian-manhunter. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.
+
+**Sources de la fiche** : [JLA versus Predator — GCD](https://www.comics.org/issue/356506/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Meta-Predator — Wonder Woman
+
+- **ID** : `yautja-print-meta-predator-wonder-woman`
+- **Œuvres** : JLA versus Predator
+- **Provenance** : licensed · dc_jla_crossover
+- **Vérification** : to_verify
+
+Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.
+
+**Notes** : Groupe : yautja-print-meta-predators ; référence locale comics-meta-wonder-woman. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.
+
+**Sources de la fiche** : [JLA versus Predator — GCD](https://www.comics.org/issue/356506/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Mâle dominant — VARA-KESH
+
+- **ID** : `yautja-project-hive-ascension-vara-kesh-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale vara_kesh:leader ; monde vara_kesh. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Matrone de vase — ESHRA
+
+- **ID** : `yautja-project-hive-ascension-eshra-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale eshra:leader ; monde eshra. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Hydre d’Eshra — ESHRA
+
+- **ID** : `yautja-project-hive-ascension-eshra-hydra`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle prey.
+
+**Notes** : Référence locale eshra_hydra ; monde eshra. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Fouisseur géant — KHARUUN
+
+- **ID** : `yautja-project-hive-ascension-kharuun-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale kharuun:leader ; monde kharuun. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Gueule des sables — KHARUUN
+
+- **ID** : `yautja-project-hive-ascension-kharuun-sand-maw`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle prey.
+
+**Notes** : Référence locale kharuun_sand_maw ; monde kharuun. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Nœud de nuée — TEREK-VA
+
+- **ID** : `yautja-project-hive-ascension-terek-va-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale terek_va:leader ; monde terek_va. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Esprit de ruche des profondeurs — TEREK-VA
+
+- **ID** : `yautja-project-hive-ascension-terek-va-hive-mind`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle prey.
+
+**Notes** : Référence locale terek_va_hive_mind ; monde terek_va. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Femelle alpha — NERETH
+
+- **ID** : `yautja-project-hive-ascension-nereth-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale nereth:leader ; monde nereth. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Vieux mâle cuirassé — OSHARA
+
+- **ID** : `yautja-project-hive-ascension-oshara-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale oshara:leader ; monde oshara. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Lézard cuirassé — RUKH TAL
+
+- **ID** : `yautja-project-hive-ascension-rukh-tal-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale rukh_tal:leader ; monde rukh_tal. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Sentinelle — DHAROS
+
+- **ID** : `yautja-project-hive-ascension-dharos-leader`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle leader.
+
+**Notes** : Référence locale dharos:leader ; monde dharos. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Goliath Xeno-Akumo
+
+- **ID** : `yautja-project-apex-enemy-goliath-akumo`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local enemy_goliath_akumo ; alias local candidat goliath (même nom, identité à confirmer).. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Kher
+
+- **ID** : `yautja-project-hive-kher`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Pisteur des Lames de Basalte.
+
+**Notes** : Référence locale BOS-26. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.
+
+**Sources de la fiche** : [Hive Warriors — BattleCatalogData, rivaux nommés](https://github.com/darknigthmare/Yautja-hive-warriors/blob/3a6bcb077b4593002f04d9d6307bddbd06f0cd00/js/data/BattleCatalogData.js)
+
+## Raan
+
+- **ID** : `yautja-project-hive-raan`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Commandante du siège de la Citadelle.
+
+**Notes** : Référence locale BOS-27. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.
+
+**Sources de la fiche** : [Hive Warriors — BattleCatalogData, rivaux nommés](https://github.com/darknigthmare/Yautja-hive-warriors/blob/3a6bcb077b4593002f04d9d6307bddbd06f0cd00/js/data/BattleCatalogData.js)
+
+## Sel
+
+- **ID** : `yautja-project-hive-sel`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Porte-parole armée du clan rival, négociatrice.
+
+**Notes** : Référence locale BOS-28. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.
+
+**Sources de la fiche** : [Hive Warriors — BattleCatalogData, rivaux nommés](https://github.com/darknigthmare/Yautja-hive-warriors/blob/3a6bcb077b4593002f04d9d6307bddbd06f0cd00/js/data/BattleCatalogData.js)
+
+## Vorrek
+
+- **ID** : `yautja-project-hive-vorrek`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Chef de récupération du clan des Roches Creuses, scénario alternatif sur Genna.
+
+**Notes** : Référence locale BOS-37. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.
+
+**Sources de la fiche** : [Hive Warriors — BattleCatalogData, rivaux nommés](https://github.com/darknigthmare/Yautja-hive-warriors/blob/3a6bcb077b4593002f04d9d6307bddbd06f0cd00/js/data/BattleCatalogData.js)
+
+## Narek
+
+- **ID** : `yautja-project-hive-narek`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Gardien rival d’un site de captivité, scénario inspiré de The Last Hunt.
+
+**Notes** : Référence locale BOS-38. Proposition originale documentée, non implémentée. Sexe biologique, anatomie et équipement non établis.
+
+**Sources de la fiche** : [Hive Warriors — BattleCatalogData, rivaux nommés](https://github.com/darknigthmare/Yautja-hive-warriors/blob/3a6bcb077b4593002f04d9d6307bddbd06f0cd00/js/data/BattleCatalogData.js)
+
+## Kalakta
+
+- **ID** : `yautja-print-kalakta`
+- **Œuvres** : Predator: Incursion · Alien: Invasion · Alien vs. Predator: Armageddon
+- **Provenance** : licensed · rage_war
+- **Vérification** : partial
+
+Ancien du 677e clan ; participe à l’alliance avec les humains.
+
+**Notes** : Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Yaquita
+
+- **ID** : `yautja-print-yaquita`
+- **Œuvres** : Alien vs. Predator: Armageddon
+- **Provenance** : licensed · rage_war
+- **Vérification** : partial
+
+Chasseuse du Wounded Clan, amputée des deux jambes et utilisant une plateforme roulante.
+
+**Notes** : Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.
+
+**Sources de la fiche** : [AVP Central — armageddon](https://www.avpcentral.com/alien-vs-predator-armageddon)
+
+## Wendigo
+
+- **ID** : `yautja-print-wendigo`
+- **Œuvres** : Predator: Incursion
+- **Provenance** : licensed · rage_war
+- **Vérification** : partial
+
+Surnom humain d’un chasseur rencontré à Love Grove ; nom personnel inconnu.
+
+**Notes** : Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.
+
+**Sources de la fiche** : [AVP Central — incursion](https://www.avpcentral.com/predator-incursion)
+
+## Shamana
+
+- **ID** : `yautja-print-shamana`
+- **Œuvres** : Predator: Incursion
+- **Provenance** : licensed · rage_war
+- **Vérification** : partial
+
+Surnom humain du second chasseur de Love Grove ; nom personnel inconnu.
+
+**Notes** : Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.
+
+**Sources de la fiche** : [AVP Central — incursion](https://www.avpcentral.com/predator-incursion)
+
+## Ny'ytap
+
+- **ID** : `yautja-print-ny-ytap`
+- **Œuvres** : Aliens vs. Predators: Rift War
+- **Provenance** : licensed · avp_rift_war
+- **Vérification** : partial
+
+Yautja référencé dans Aliens vs. Predators: Rift War — Ancien Battlemaster.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Ca'toll
+
+- **ID** : `yautja-print-ca-toll`
+- **Œuvres** : Aliens vs. Predators: Rift War
+- **Provenance** : licensed · avp_rift_war
+- **Vérification** : partial
+- **Alias** : Sister Rage, Mei-Jadhi Kaail
+
+Yautja référencé dans Aliens vs. Predators: Rift War — Capitaine de chasse.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## T'U'Sa
+
+- **ID** : `yautja-print-t-u-sa`
+- **Œuvres** : Aliens vs. Predators: Rift War
+- **Provenance** : licensed · avp_rift_war
+- **Vérification** : partial
+
+Yautja référencé dans Aliens vs. Predators: Rift War — Membre de l'expédition.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## T'See'Ka
+
+- **ID** : `yautja-print-t-see-ka`
+- **Œuvres** : Aliens vs. Predators: Rift War
+- **Provenance** : licensed · avp_rift_war
+- **Vérification** : partial
+
+Yautja référencé dans Aliens vs. Predators: Rift War — Membre de l'expédition.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Vai'ke
+
+- **ID** : `yautja-print-vai-ke`
+- **Œuvres** : Aliens vs. Predators: Rift War
+- **Provenance** : licensed · avp_rift_war
+- **Vérification** : partial
+
+Yautja référencé dans Aliens vs. Predators: Rift War — Membre de l'expédition.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Ar'Wen
+
+- **ID** : `yautja-print-ar-wen`
+- **Œuvres** : Aliens vs. Predators: Rift War
+- **Provenance** : licensed · avp_rift_war
+- **Vérification** : partial
+
+Yautja référencé dans Aliens vs. Predators: Rift War — Frère de Ca'toll.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Vagouti
+
+- **ID** : `yautja-print-vagouti`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Predator: If It Bleeds — Rematch.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Nakande
+
+- **ID** : `yautja-print-nakande`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Predator: If It Bleeds — Rematch.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## A'kael
+
+- **ID** : `yautja-print-a-kael`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Zan'tih
+
+- **ID** : `yautja-print-zan-tih`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Bachaann
+
+- **ID** : `yautja-print-bachaann`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Thwutha
+
+- **ID** : `yautja-print-thwutha`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Yeh'kull
+
+- **ID** : `yautja-print-yeh-kull`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+
+Yautja référencé dans Aliens vs. Predators: Ultimate Prey — Another Mother.
+
+**Notes** : Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Blood Venom
+
+- **ID** : `yautja-print-blood-venom`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Blood and Honor.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## R'Kyn
+
+- **ID** : `yautja-print-r-kyn`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Little Miss Nightmare.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## La'vindi
+
+- **ID** : `yautja-print-la-vindi`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Cannon Fodder.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Ak'kili
+
+- **ID** : `yautja-print-ak-kili`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Bitter Hunt.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Donatiki
+
+- **ID** : `yautja-print-donatiki`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Field Trip.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Nk'mecci
+
+- **ID** : `yautja-print-nk-mecci`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Recon.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Twakese
+
+- **ID** : `yautja-print-twakese`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Bitter Hunt.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Dakdwade
+
+- **ID** : `yautja-print-dakdwade`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Bitter Hunt.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Hekkati
+
+- **ID** : `yautja-print-hekkati`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Cannon Fodder.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Sula'amini
+
+- **ID** : `yautja-print-sula-amini`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Cannon Fodder.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Zalande
+
+- **ID** : `yautja-print-zalande`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Cannon Fodder.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Old Rhino
+
+- **ID** : `yautja-print-old-rhino`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Blood and Honor.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Nightmare Kid
+
+- **ID** : `yautja-print-nightmare-kid`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Personnage référencé dans la nouvelle Gameworld.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Ta'roga
+
+- **ID** : `yautja-print-ta-roga`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle Skeld's Keep.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Kata'nu
+
+- **ID** : `yautja-print-kata-nu`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle Skeld's Keep.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Tli'uukop
+
+- **ID** : `yautja-print-tli-uukop`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+- **Alias** : One Eye
+
+Yautja identifié dans la nouvelle Skeld's Keep.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## G'kon'dchah
+
+- **ID** : `yautja-print-g-kon-dchah`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle First Hunt.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Bo'kui
+
+- **ID** : `yautja-print-bo-kui`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+- **Alias** : Bloody Spear
+
+Yautja identifié dans la nouvelle First Hunt.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Hin'tui
+
+- **ID** : `yautja-print-hin-tui`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle The Hotel Mariposa.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Kwei Lar'ja
+
+- **ID** : `yautja-print-kwei-lar-ja`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+- **Alias** : Sly Dark
+
+Yautja identifié dans la nouvelle Sly Dark in the Daylight.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Dean
+
+- **ID** : `yautja-print-dean`
+- **Œuvres** : Aliens vs. Predators: Ultimate Prey
+- **Provenance** : licensed · avp_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle Below Top Secret.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Tel
+
+- **ID** : `yautja-print-tel`
+- **Œuvres** : Predator: Eyes of the Demon
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle The Distance In Their Eyes.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Ki'Sei
+
+- **ID** : `yautja-print-ki-sei`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+
+Yautja identifié dans la nouvelle Storm Blood.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Three Sparks
+
+- **ID** : `yautja-print-three-sparks`
+- **Œuvres** : Predator: If It Bleeds
+- **Provenance** : licensed · predator_anthology
+- **Vérification** : partial
+- **Alias** : Oni of Aokigahara
+
+Yautja identifié dans la nouvelle Three Sparks.
+
+**Notes** : Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.
+
+**Sources de la fiche** : [AVP Central — novel hunters](https://www.avpcentral.com/predators-from-novels)
+
+## Vk'leita
+
+- **ID** : `yautja-print-vk-leita`
+- **Œuvres** : Aliens vs. Predator: Prey
+- **Provenance** : licensed · avp_novels_machiko
+- **Vérification** : to_verify
+
+Candidat de personnage Yautja associé à Aliens vs. Predator: Prey.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. 
+
+**Sources de la fiche** : [The Complete Aliens vs. Predator Omnibus](https://titanbooks.com/8792-the-complete-aliens-vs-predator-omnibus/) · [List of Alien vs. Predator novels](https://en.wikipedia.org/wiki/List_of_Alien_vs._Predator_novels)
+
+## Bakuub
+
+- **ID** : `yautja-print-bakuub`
+- **Œuvres** : Aliens vs. Predator: Hunter’s Planet
+- **Provenance** : licensed · avp_novels_machiko
+- **Vérification** : to_verify
+
+Candidat de personnage Yautja associé à Aliens vs. Predator: Hunter’s Planet.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. 
+
+**Sources de la fiche** : [The Complete Aliens vs. Predator Omnibus](https://titanbooks.com/8792-the-complete-aliens-vs-predator-omnibus/) · [List of Alien vs. Predator novels](https://en.wikipedia.org/wiki/List_of_Alien_vs._Predator_novels)
+
+## Nat'ka'pu
+
+- **ID** : `yautja-print-nat-ka-pu`
+- **Œuvres** : Aliens vs. Predator: Hunter’s Planet
+- **Provenance** : licensed · avp_novels_machiko
+- **Vérification** : to_verify
+
+Candidat de personnage Yautja associé à Aliens vs. Predator: Hunter’s Planet.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. 
+
+**Sources de la fiche** : [The Complete Aliens vs. Predator Omnibus](https://titanbooks.com/8792-the-complete-aliens-vs-predator-omnibus/) · [List of Alien vs. Predator novels](https://en.wikipedia.org/wiki/List_of_Alien_vs._Predator_novels)
+
+## Three-Spot
+
+- **ID** : `yautja-print-three-spot`
+- **Œuvres** : Aliens vs. Predator: War — roman
+- **Provenance** : licensed · avp_novels_machiko
+- **Vérification** : to_verify
+
+Candidat de personnage Yautja associé à Aliens vs. Predator: War — roman.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. 
+
+**Sources de la fiche** : [The Complete Aliens vs. Predator Omnibus](https://titanbooks.com/8792-the-complete-aliens-vs-predator-omnibus/) · [List of Alien vs. Predator novels](https://en.wikipedia.org/wiki/List_of_Alien_vs._Predator_novels)
+
+## Adilgashii
+
+- **ID** : `yautja-print-adilgashii`
+- **Œuvres** : Predator: Big Game — roman
+- **Provenance** : licensed · predator_bantam
+- **Vérification** : to_verify
+
+Candidat de personnage Yautja associé à Predator: Big Game — roman.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. 
+
+**Sources de la fiche** : [The Complete Predator Omnibus](https://titanbooks.com/8986-the-complete-predator-omnibus/) · [List of Predator novels](https://en.wikipedia.org/wiki/List_of_Predator_novels)
+
+## Mal-Rek
+
+- **ID** : `yautja-print-mal-rek`
+- **Œuvres** : Predator: Flesh and Blood
+- **Provenance** : licensed · hish_novel_portrayal
+- **Vérification** : to_verify
+
+Candidat de personnage Hish associé à Predator: Flesh and Blood.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.
+
+**Sources de la fiche** : [Dark Horse Backlist 2009](https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2009.pdf) · [Predator: Flesh and Blood](https://avp.fandom.com/wiki/Predator%3A_Flesh_and_Blood)
+
+## Heith-Rek
+
+- **ID** : `yautja-print-heith-rek`
+- **Œuvres** : Predator: Flesh and Blood
+- **Provenance** : licensed · hish_novel_portrayal
+- **Vérification** : to_verify
+
+Candidat de personnage Hish associé à Predator: Flesh and Blood.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.
+
+**Sources de la fiche** : [Dark Horse Backlist 2009](https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2009.pdf) · [Predator: Flesh and Blood](https://avp.fandom.com/wiki/Predator%3A_Flesh_and_Blood)
+
+## Bet-Karh
+
+- **ID** : `yautja-print-bet-karh`
+- **Œuvres** : Predator: Flesh and Blood
+- **Provenance** : licensed · hish_novel_portrayal
+- **Vérification** : to_verify
+
+Candidat de personnage Hish associé à Predator: Flesh and Blood.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.
+
+**Sources de la fiche** : [Dark Horse Backlist 2009](https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2009.pdf) · [Predator: Flesh and Blood](https://avp.fandom.com/wiki/Predator%3A_Flesh_and_Blood)
+
+## Kaleps-Sis
+
+- **ID** : `yautja-print-kaleps-sis`
+- **Œuvres** : Predator: Forever Midnight
+- **Provenance** : licensed · hish_novel_portrayal
+- **Vérification** : to_verify
+
+Candidat de personnage Hish associé à Predator: Forever Midnight.
+
+**Notes** : Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.
+
+**Sources de la fiche** : [Dark Horse Backlist 2009](https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2009.pdf) · [Predator: Forever Midnight — Novel Plot, Characters & Lore](https://www.avpcentral.com/predator-forever-midnight)
+
+## Hook
+
+- **ID** : `yautja-print-candidate-hook`
+- **Œuvres** : Alien vs. Predator: Thicker Than Blood
+- **Provenance** : licensed · avp_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Alien vs. Predator: Thicker Than Blood.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Alien vs. Predator: Thicker Than Blood](https://www.avpcentral.com/aliens-vs-predator-thicker-than-blood)
+
+## Splitter
+
+- **ID** : `yautja-print-candidate-splitter`
+- **Œuvres** : Alien vs. Predator: Thicker Than Blood
+- **Provenance** : licensed · avp_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Alien vs. Predator: Thicker Than Blood.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Alien vs. Predator: Thicker Than Blood](https://www.avpcentral.com/aliens-vs-predator-thicker-than-blood)
+
+## Light-Stepper
+
+- **ID** : `yautja-print-candidate-light-stepper`
+- **Œuvres** : Aliens vs. Predator: Blood Time
+- **Provenance** : licensed · avp_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Aliens vs. Predator: Blood Time.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Aliens vs. Predator (comics)](https://en.wikipedia.org/wiki/Aliens_vs._Predator_(comics))
+
+## Two Stripes
+
+- **ID** : `yautja-print-candidate-two-stripes`
+- **Œuvres** : Aliens vs. Predator: Blood Time
+- **Provenance** : licensed · avp_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Aliens vs. Predator: Blood Time.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Aliens vs. Predator (comics)](https://en.wikipedia.org/wiki/Aliens_vs._Predator_(comics))
+
+## Forest Devil
+
+- **ID** : `yautja-print-candidate-forest-devil`
+- **Œuvres** : Predator: The Pride at Nghasa
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: The Pride at Nghasa.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [List of Predator (franchise) comics](https://en.wikipedia.org/wiki/List_of_Predator_(franchise)_comics)
+
+## Springheeled Jack
+
+- **ID** : `yautja-print-candidate-springheeled-jack`
+- **Œuvres** : Predator: Nemesis
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Nemesis.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Sea Hunter
+
+- **ID** : `yautja-print-candidate-sea-hunter`
+- **Œuvres** : Predator: Hell & Hot Water
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Hell & Hot Water.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Hishinde
+
+- **ID** : `yautja-print-candidate-hishinde`
+- **Œuvres** : Predator: Black, White & Blood
+- **Provenance** : licensed · marvel_anthology
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Black, White & Blood.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator: Black, White & Blood Treasury Edition](https://www.marvel.com/comics/collection/127227/predator_black_white_blood_treasury_edition_trade_paperback)
+
+## Graveyard
+
+- **ID** : `yautja-print-candidate-graveyard`
+- **Œuvres** : Predator Kills the Marvel Universe
+- **Provenance** : licensed · marvel_crossover_invasion
+- **Vérification** : partial
+
+Frère du Predator Prince, membre de la famille royale Yautja du crossover Marvel.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator Kills the Marvel Universe (2025) #1](https://www.marvel.com/comics/issue/130320/predator_kills_the_marvel_universe_2025_1_variant/variant) · [Marvel Predators: Yautja Hunters From Marvel Comics](https://www.avpcentral.com/marvel-predators)
+
+## Predator X
+
+- **ID** : `yautja-print-candidate-predator-x`
+- **Œuvres** : Predator Kills the Marvel Universe
+- **Provenance** : licensed · marvel_crossover_invasion
+- **Vérification** : partial
+
+Yautja capturé et conditionné par Weapon Plus dans le crossover Marvel.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator Kills the Marvel Universe (2025) #1](https://www.marvel.com/comics/issue/130320/predator_kills_the_marvel_universe_2025_1_variant/variant) · [Marvel Predators: Yautja Hunters From Marvel Comics](https://www.avpcentral.com/marvel-predators)
+
+## Captain Hunter
+
+- **ID** : `yautja-print-candidate-captain-hunter`
+- **Œuvres** : Aliens vs. Predator: Three World War
+- **Provenance** : licensed · avp_dark_horse
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Aliens vs. Predator: Three World War.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Aliens vs. Predator: The Essential Comics Volume 1](https://digital.darkhorse.com/books/9bb496a44e944fcda26662b44db247be/aliens-vs-predator-the-essential-comics-volume-1) · [Aliens vs. Predator: Three World War](https://www.avpcentral.com/aliens-vs-predator-three-world-war)
+
+## Mystery Competitor
+
+- **ID** : `yautja-print-candidate-mystery-competitor`
+- **Œuvres** : Predator: Bloodshed
+- **Provenance** : licensed · marvel_bloodshed
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Bloodshed.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator: Bloodshed #1](https://prhcomics.com/book/?isbn=75960621517100111)
+
+## Blade
+
+- **ID** : `yautja-print-candidate-blade`
+- **Œuvres** : Predator vs. Judge Dredd vs. Aliens: Splice and Dice
+- **Provenance** : licensed · judge_dredd_crossover
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator vs. Judge Dredd vs. Aliens](https://digital.darkhorse.com/series/755/predator-vs-judge-dredd-vs-aliens)
+
+## Bosu
+
+- **ID** : `yautja-print-candidate-bosu`
+- **Œuvres** : Predator vs. Judge Dredd vs. Aliens: Splice and Dice
+- **Provenance** : licensed · judge_dredd_crossover
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator vs. Judge Dredd vs. Aliens](https://digital.darkhorse.com/series/755/predator-vs-judge-dredd-vs-aliens)
+
+## Snare
+
+- **ID** : `yautja-print-candidate-snare`
+- **Œuvres** : Predator vs. Judge Dredd vs. Aliens: Splice and Dice
+- **Provenance** : licensed · judge_dredd_crossover
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator vs. Judge Dredd vs. Aliens](https://digital.darkhorse.com/series/755/predator-vs-judge-dredd-vs-aliens)
+
+## Two-Face
+
+- **ID** : `yautja-print-candidate-two-face`
+- **Œuvres** : Predator vs. Judge Dredd vs. Aliens: Splice and Dice
+- **Provenance** : licensed · judge_dredd_crossover
+- **Vérification** : to_verify
+
+Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.
+
+**Notes** : Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.
+
+**Sources de la fiche** : [Predator vs. Judge Dredd vs. Aliens](https://digital.darkhorse.com/series/755/predator-vs-judge-dredd-vs-aliens)
+
+## Sky Devil
+
+- **ID** : `yautja-print-candidate-sky-devil`
+- **Œuvres** : Superman vs. Predator
+- **Provenance** : licensed · dc_superman_crossover
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Superman vs. Predator.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Superman vs. Predator](https://www.dc.com/graphic-novels/superman-vs-predator-2000/superman-vs-predator)
+
+## See-through Slasher
+
+- **ID** : `yautja-print-candidate-see-through-slasher`
+- **Œuvres** : Batman versus Predator
+- **Provenance** : licensed · dc_batman_crossover
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Batman versus Predator.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [DC Comics/Dark Horse Comics: Batman vs. Predator](https://www.dc.com/graphic-novels/dc-comics/dark-horse-comics-batman-vs-predator)
+
+## Three-Mandibled
+
+- **ID** : `yautja-print-candidate-three-mandibled`
+- **Œuvres** : Predator (2022) — Day of the Hunter
+- **Provenance** : licensed · marvel_theta
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator (2022) — Day of the Hunter.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Predator (2022) #1](https://www.marvel.com/comics/issue/89617/predator) · [Predator: The Theta Saga](https://www.penguinrandomhouse.com/books/797775/predator-the-theta-saga-by-ed-brisson/9781302965105/)
+
+## Old Dragon
+
+- **ID** : `yautja-print-candidate-old-dragon`
+- **Œuvres** : Predator: Xenogenesis
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator: Xenogenesis.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Homeworld Elder
+
+- **ID** : `yautja-print-candidate-homeworld-elder`
+- **Œuvres** : Predator: Homeworld
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator: Homeworld.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Primal
+
+- **ID** : `yautja-print-candidate-primal`
+- **Œuvres** : Predator: Primal
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator: Primal.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Chasseur de Red Ridge
+
+- **ID** : `yautja-print-candidate-chasseur-de-red-ridge`
+- **Œuvres** : Predator: Kindred
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator: Kindred.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 1](https://prhcomics.com/wp-content/uploads/2022/02/PREVIEWS2021006_MAY_2022_FINAL.pdf)
+
+## Chasseur des Ozarks
+
+- **ID** : `yautja-print-candidate-chasseur-des-ozarks`
+- **Œuvres** : Predator: Hell Come a-Walkin’
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator: Hell Come a-Walkin’.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Chasseur de North Am
+
+- **ID** : `yautja-print-candidate-chasseur-de-north-am`
+- **Œuvres** : Predator versus Magnus, Robot Fighter
+- **Provenance** : licensed · valiant_crossover
+- **Vérification** : to_verify
+
+Candidat d’individu ou désignation descriptive associé à Predator versus Magnus, Robot Fighter.
+
+**Notes** : Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.
+
+**Sources de la fiche** : [Predator Versus Magnus, Robot Fighter Vol 1](https://valiant.fandom.com/wiki/Predator_Versus_Magnus%2C_Robot_Fighter_Vol_1)
+
+## Clan Leader / Grand Elder
+
+- **ID** : `yautja-print-grand-elder`
+- **Œuvres** : NECA Predator Series 16 — hommages Kenner
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : partial
+- **Alias** : Grand Elder, Clan Leader Predator
+
+Dirigeant suprême de Yautja Prime dans la biographie NECA de 2016, régnant depuis plusieurs siècles.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Casque amovible, appendices mécaniques flexibles, bâton spécifique.
+
+**Notes** : Immortalité et conscience des appendices présentées comme rumeurs dans la biographie. Ne pas fusionner avec Lasershot.
+
+**Sources de la fiche** : [Closer Look: Predator Deluxe Clan Leader!](https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader) · [NECA Clan Leader Predator Bio](https://www.toyark.com/2016/09/28/neca-clan-leader-predator-bio-223075)
+
+## Ambush Predator
+
+- **ID** : `yautja-print-ambush`
+- **Œuvres** : Kenner Predator — Ambush Predator
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : partial
+
+Design de chasseur créé pour la gamme Kenner de 1994.
+
+**Notes** : Lien de design avec Viper rapporté par une source secondaire ; identité commune non établie. Œuvre Kenner dédiée enregistrée.
+
+**Sources de la fiche** : [Ambush Predator](https://collectibles.wiki/characters/ambush-predator/)
+
+## Tartarus Clan Elder
+
+- **ID** : `yautja-print-candidate-tartarus-elder`
+- **Œuvres** : Predator: Life and Death
+- **Provenance** : licensed · life_and_death
+- **Vérification** : to_verify
+
+Candidat d’ancien du clan Tartarus associé au cycle Life and Death.
+
+**Notes** : Piste de recherche antérieure ; la référence bibliographique ne confirme pas à elle seule le personnage ni son apparence.
+
+**Sources de la fiche** : [Aliens Predator Prometheus AVP: The Complete Life and Death](https://digital.darkhorse.com/books/29071bbe51d54a0e915d88c04668669c/aliens-predator-prometheus-avp-the-complete-life-and-death-hc)
+
+## Bear Skull Predator
+
+- **ID** : `yautja-print-bear-skull`
+- **Œuvres** : Predator vs. Wolverine
+- **Provenance** : licensed · marvel_crossover_wolverine
+- **Vérification** : partial
+
+Chasseur anonyme poursuivant Logan sur plusieurs générations ; porte un crâne d’ours.
+
+**Notes** : Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.
+
+**Sources de la fiche** : [Bear Skull Predator](https://www.avpcentral.com/bear-skull-predator)
+
+## Lucky Boy
+
+- **ID** : `yautja-print-lucky-boy`
+- **Œuvres** : Predator: Black, White & Blood
+- **Provenance** : licensed · marvel_anthology
+- **Vérification** : partial
+
+Jeune Yautja amputé d’un bras dans le récit Bloodwood.
+
+**Notes** : Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.
+
+**Sources de la fiche** : [Marvel Predators: Yautja Hunters From Marvel Comics](https://www.avpcentral.com/marvel-predators)
+
+## Punisher Predator
+
+- **ID** : `yautja-print-punisher`
+- **Œuvres** : Predator Kills the Marvel Universe
+- **Provenance** : licensed · marvel_crossover_invasion
+- **Vérification** : partial
+
+Chasseur portant l’emblème du Punisher, associé à la liste de Kraven.
+
+**Notes** : Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.
+
+**Sources de la fiche** : [Marvel Predators: Yautja Hunters From Marvel Comics](https://www.avpcentral.com/marvel-predators)
+
+## Planet of the Apes Predator
+
+- **ID** : `yautja-print-planet-apes`
+- **Œuvres** : Predator vs. the Planet of the Apes
+- **Provenance** : licensed · planet_of_the_apes_crossover
+- **Vérification** : partial
+
+Chasseur blessé soumis à une influence télépathique par le général Ursus.
+
+**Notes** : Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.
+
+**Sources de la fiche** : [Marvel Predators: Yautja Hunters From Marvel Comics](https://www.avpcentral.com/marvel-predators)
+
+## Overkill Predator
+
+- **ID** : `yautja-print-candidate-overkill`
+- **Œuvres** : Overkill: Witchblade / Aliens / The Darkness / Predator
+- **Provenance** : licensed · dark_horse_top_cow_crossover
+- **Vérification** : to_verify
+
+Chasseur associé au crossover Overkill.
+
+**Notes** : Piste documentaire antérieure ; identité, espèce, désignation et présence exacte à vérifier sur les planches. Ne pas considérer comme nom personnel établi.
+
+**Sources de la fiche** : [Predators From Comics](https://www.avpcentral.com/predators-from-the-comics)
+
+## Sister Midnight
+
+- **ID** : `yautja-print-candidate-sister-midnight`
+- **Œuvres** : Witchblade / Aliens / The Darkness / Predator: Mindhunter
+- **Provenance** : licensed · dark_horse_top_cow_crossover
+- **Vérification** : to_verify
+
+Désignation de porteur candidate issue de l’index local de biomasks.
+
+**Notes** : Piste documentaire antérieure ; identité, espèce, désignation et présence exacte à vérifier sur les planches. Ne pas considérer comme nom personnel établi.
+
+**Sources de la fiche** : [Predators From Comics](https://www.avpcentral.com/predators-from-the-comics)
 

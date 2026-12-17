@@ -1,4 +1,4 @@
-# weapon — 75 références
+# weapon — 82 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -12,9 +12,9 @@ Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
 Ses projectiles convergent vers la visée laser du masque.
 
-**Notes** : Décrire le comportement observé ; ne pas inventer portée ou technologie interne.
+**Notes** : Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
 
-**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/)
+**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Combistick de Predator 2
 
@@ -25,9 +25,9 @@ Ses projectiles convergent vers la visée laser du masque.
 
 Arme de mêlée associée au City Hunter.
 
-**Notes** : Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée.
+**Notes** : Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée. Références locales rapprochées : Hive combistick ; TCG item.yautja.combistick. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Every Version of the Predator Throughout History](https://www.gamespot.com/gallery/every-version-of-the-predator-throughout-history/2900-2226/)
+**Sources de la fiche** : [Every Version of the Predator Throughout History](https://www.gamespot.com/gallery/every-version-of-the-predator-throughout-history/2900-2226/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Double canon d’épaule de Wolf
 
@@ -39,9 +39,9 @@ Arme de mêlée associée au City Hunter.
 
 Deux canons figurent parmi les accessoires du produit Wolf.
 
-**Notes** : Le produit confirme sa représentation commerciale ; implantation, emploi simultané et transformation éventuelle doivent être recoupés avec le film.
+**Notes** : Le produit confirme sa représentation commerciale ; implantation, emploi simultané et transformation éventuelle doivent être recoupés avec le film. Candidat documentaire Hive dual_caster / TCG item.yautja.dual_caster ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
 
-**Sources de la fiche** : [New S.H. MonsterArts Wolf Predator (Heavy Armed Version) Figure Images](https://toynewsi.com/136-22190)
+**Sources de la fiche** : [New S.H. MonsterArts Wolf Predator (Heavy Armed Version) Figure Images](https://toynewsi.com/136-22190) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Pistolet à silex remis à Harrigan
 
@@ -78,9 +78,9 @@ Pistolet à silex utilisé dans la confrontation finale.
 
 Arme à filet associée au City Hunter.
 
-**Notes** : Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée.
+**Notes** : Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée. Références locales rapprochées : Hive netgun ; TCG item.yautja.netgun. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Every Version of the Predator Throughout History](https://www.gamespot.com/gallery/every-version-of-the-predator-throughout-history/2900-2226/)
+**Sources de la fiche** : [Every Version of the Predator Throughout History](https://www.gamespot.com/gallery/every-version-of-the-predator-throughout-history/2900-2226/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Canon d’épaule du chasseur de 1987
 
@@ -92,9 +92,9 @@ Arme à filet associée au City Hunter.
 
 Arme utilisée contre l’équipe et pour se libérer d’un piège.
 
-**Notes** : Plasmacaster est un alias de recherche ; portée, énergie et cadence restent non mesurées.
+**Notes** : Plasmacaster est un alias de recherche ; portée, énergie et cadence restent non mesurées. Références locales rapprochées : Hive plasma_caster ; TCG item.yautja.plasma_caster. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/)
+**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Fouet de Wolf
 
@@ -106,9 +106,9 @@ Arme utilisée contre l’équipe et pour se libérer d’un piège.
 
 Fouet employé pour déchirer un Xénomorphe.
 
-**Notes** : Origine des matériaux, résistance à l’acide et mécanisme de stockage non établis. Les aliases ne constituent pas une preuve de fabrication biologique.
+**Notes** : Origine des matériaux, résistance à l’acide et mécanisme de stockage non établis. Les aliases ne constituent pas une preuve de fabrication biologique. Candidat documentaire Hive plasma_whip / TCG item.yautja.plasma_whip ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
 
-**Sources de la fiche** : [Wolf Predator — biography and equipment](https://www.avpgalaxy.net/predator/wolf/)
+**Sources de la fiche** : [Wolf Predator — biography and equipment](https://www.avpgalaxy.net/predator/wolf/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Shuriken associé à Wolf
 
@@ -120,9 +120,9 @@ Fouet employé pour déchirer un Xénomorphe.
 
 Accessoire référencé dans la présentation d’une figurine Wolf.
 
-**Notes** : Attestation produit dérivé : la séquence à l’écran, le déploiement et les propriétés de l’arme restent à vérifier. Ne pas fusionner automatiquement avec le smart disc.
+**Notes** : Attestation produit dérivé : la séquence à l’écran, le déploiement et les propriétés de l’arme restent à vérifier. Ne pas fusionner automatiquement avec le smart disc. Rapprochement candidat Hive shuriken / TCG item.yautja.shuriken ; œuvre déclarée AVP 2004. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.
 
-**Sources de la fiche** : [New S.H. MonsterArts Wolf Predator (Heavy Armed Version) Figure Images](https://toynewsi.com/136-22190)
+**Sources de la fiche** : [New S.H. MonsterArts Wolf Predator (Heavy Armed Version) Figure Images](https://toynewsi.com/136-22190) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Smart disc de Predator 2
 
@@ -133,9 +133,9 @@ Accessoire référencé dans la présentation d’une figurine Wolf.
 
 Arme de jet associée au City Hunter.
 
-**Notes** : Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée.
+**Notes** : Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée. Références locales rapprochées : Hive smart_disc ; TCG item.yautja.smart_disc. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Every Version of the Predator Throughout History](https://www.gamespot.com/gallery/every-version-of-the-predator-throughout-history/2900-2226/)
+**Sources de la fiche** : [Every Version of the Predator Throughout History](https://www.gamespot.com/gallery/every-version-of-the-predator-throughout-history/2900-2226/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Lames de poignet du chasseur de 1987
 
@@ -147,9 +147,9 @@ Arme de jet associée au City Hunter.
 
 Lames utilisées au contact, notamment contre Dillon.
 
-**Notes** : À relever dans le film pour longueur, nombre et déploiement ; aucune valeur de dégâts importée des jeux.
+**Notes** : À relever dans le film pour longueur, nombre et déploiement ; aucune valeur de dégâts importée des jeux. Références locales rapprochées : Hive wristblades ; TCG item.yautja.wristblades. Lien documentaire, caractéristiques locales non fusionnées.
 
-**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/)
+**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Combistick — AvP2
 
@@ -355,9 +355,9 @@ Canon couplé aux modes de vision.
 
 Arme tirant des éclats métalliques.
 
-**Notes** : Comportement décrit par le manuel de Classic; ne pas déduire la même règle pour AvP2 ou PHG.
+**Notes** : Comportement décrit par le manuel de Classic; ne pas déduire la même règle pour AvP2 ou PHG. Rapprochement candidat Hive speargun / TCG item.yautja.speargun ; œuvre déclarée Predator 2 / AVP 1999 PC. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.
 
-**Sources de la fiche** : [Aliens versus Predator (1999) — manual archive](https://www.mogelpower.de/manuals/Aliens_versus_1999_Predator_Handbuch_Englisch.pdf)
+**Sources de la fiche** : [Aliens versus Predator (1999) — manual archive](https://www.mogelpower.de/manuals/Aliens_versus_1999_Predator_Handbuch_Englisch.pdf) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Wristblades — AvP Classic
 
@@ -394,9 +394,9 @@ Lance utilisée notamment face aux Aliens.
 
 Arme récupérable dans la campagne.
 
-**Notes** : Relevé secondaire du jeu; vérifier graphisme, intitulé, animation et conditions dans la version choisie.
+**Notes** : Relevé secondaire du jeu; vérifier graphisme, intitulé, animation et conditions dans la version choisie. Rapprochement candidat Hive glaive / TCG item.yautja.glaive ; œuvre déclarée Concrete Jungle. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.
 
-**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/)
+**Sources de la fiche** : [Concrete Jungle — walkthrough and unlock guide](https://www.avpgalaxy.net/games/predator-concrete-jungle/walkthrough/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Maul — Concrete Jungle
 
@@ -589,9 +589,9 @@ Arme de départ.
 
 Faucille mentionnée dans le rééquilibrage du patch 1.16.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive alpha_sickle / TCG item.yautja.alpha_sickle (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [Patch 1.16 — City Hunter and Wrist Launcher](https://forum.predator.illfonic.com/t/patch-1-16/12536)
+**Sources de la fiche** : [Patch 1.16 — City Hunter and Wrist Launcher](https://forum.predator.illfonic.com/t/patch-1-16/12536) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Battle Axe — PHG
 
@@ -602,9 +602,9 @@ Faucille mentionnée dans le rééquilibrage du patch 1.16.
 
 Hache introduite avec Viking.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive viking_axe / TCG item.yautja.viking_axe (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [Patch Notes 2.08 — Viking and cosmetic patterns](https://forum.predator.illfonic.com/t/patch-notes-2-08/15883)
+**Sources de la fiche** : [Patch Notes 2.08 — Viking and cosmetic patterns](https://forum.predator.illfonic.com/t/patch-notes-2-08/15883) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Classic Combistick — PHG
 
@@ -807,9 +807,9 @@ Fusil automatique utilisant des projectiles énergétiques.
 
 Arme introduite avec le DLC Samurai.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive katana / TCG item.yautja.katana (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [The Samurai Predator arrives in Predator: Hunting Grounds](https://blog.playstation.com/2020/06/30/the-samurai-predator-arrives-in-predator-hunting-grounds/)
+**Sources de la fiche** : [The Samurai Predator arrives in Predator: Hunting Grounds](https://blog.playstation.com/2020/06/30/the-samurai-predator-arrives-in-predator-hunting-grounds/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Net Gun — PHG
 
@@ -898,9 +898,9 @@ Arme introduite avec Gladiator.
 
 Arme de mêlée mentionnée dans le patch 1.16.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive war_club / TCG item.yautja.war_club (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [Patch 1.16 — City Hunter and Wrist Launcher](https://forum.predator.illfonic.com/t/patch-1-16/12536)
+**Sources de la fiche** : [Patch 1.16 — City Hunter and Wrist Launcher](https://forum.predator.illfonic.com/t/patch-1-16/12536) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Wrist Blades — PHG
 
@@ -924,9 +924,9 @@ Lames jumelles de combat rapproché.
 
 Arc compact déployable.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive compound_bow / TCG item.yautja.compound_bow (œuvre et type concordants; modèle exact non certifié).
 
-**Sources de la fiche** : [The Predator — classes, weapons and tech](https://predator.illfonic.com/the-predator/)
+**Sources de la fiche** : [The Predator — classes, weapons and tech](https://predator.illfonic.com/the-predator/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
 ## Yautja Sword — PHG
 
@@ -964,4 +964,95 @@ Accessoire de la figurine Ultimate Ahab, transportable dans le dos.
 **Notes** : Aucune statistique de dégâts ni disponibilité universelle déduite du jouet.
 
 **Sources de la fiche** : [NECA — Ultimate Ahab](https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1)
+
+## Extended Single Scythe Wristblade
+
+- **ID** : `yautja-reference-arsenal-single-scythe`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : single_scythe ; item.yautja.single_scythe. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Super Scythe Arm Cleaver
+
+- **ID** : `yautja-reference-arsenal-super-cleaver`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : super_cleaver ; item.yautja.super_cleaver. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Video Game Appearance Ultimate Scarface Predator](https://store.necaonline.com/blogs/behind-the-scenes/closer-look-video-game-appearance-ultimate-scarface-predator) · [Predator: Concrete Jungle (2005) \| Info & Development](https://www.avpgalaxy.net/games/predator-concrete-jungle/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Ceremonial Yautja Broadsword
+
+- **ID** : `yautja-reference-arsenal-broadsword`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : broadsword ; item.yautja.broadsword. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Aliens versus Predator: Extinction — interview Zono](https://www.avpunknown.com/games/2000/avpextinction) · [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Ceremonial Yautja Daggers
+
+- **ID** : `yautja-reference-arsenal-daggers`
+- **Œuvres** : Predator 2 · Alien vs. Predator
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : daggers ; item.yautja.daggers. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2) · [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Gatling Plasma Heavy Cannon
+
+- **ID** : `yautja-reference-arsenal-gatling-plasma`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : gatling_plasma ; item.yautja.gatling_plasma. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Burner Plasma Rifle
+
+- **ID** : `yautja-reference-arsenal-burner-rifle`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : burner_rifle ; item.yautja.burner_rifle. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Aliens versus Predator: Extinction — interview Zono](https://www.avpunknown.com/games/2000/avpextinction) · [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Plasma Deployable Sentry Turret
+
+- **ID** : `yautja-reference-arsenal-plasma-turret`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.
+
+**Notes** : Identifiants locaux : plasma_turret ; item.yautja.plasma_turret. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.
+
+**Sources de la fiche** : [Aliens versus Predator: Extinction — interview Zono](https://www.avpunknown.com/games/2000/avpextinction) · [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
