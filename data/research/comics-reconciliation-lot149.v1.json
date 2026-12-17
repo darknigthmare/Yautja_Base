@@ -1,9 +1,9 @@
 {
   "counts": {
     "total": 94,
-    "unique": 79,
-    "multiple": 1,
-    "unresolved": 14
+    "unique": 80,
+    "multiple": 2,
+    "unresolved": 12
   },
   "records": [
     {
@@ -532,7 +532,10 @@
     {
       "historical_id": "E4C006",
       "name": "Chasseur de Wolverine — Yautja anonyme",
-      "candidates": []
+      "candidates": [
+        "yautja-print-bear-skull"
+      ],
+      "method": "provisional_same_work_identity_not_confirmed"
     },
     {
       "historical_id": "E4C020",
@@ -642,7 +645,11 @@
     {
       "historical_id": "E4C021",
       "name": "Chasseur de la Planète des singes — anonyme",
-      "candidates": []
+      "candidates": [
+        "yautja-print-arch",
+        "yautja-print-planet-apes"
+      ],
+      "method": "ambiguous_same_work_do_not_merge"
     }
   ],
   "policy": "Exact normalized names and explicit historical note markers; candidate links only."
