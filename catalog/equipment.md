@@ -1,4 +1,4 @@
-# equipment — 95 références
+# equipment — 103 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1284,4 +1284,140 @@ Candidat Armor de la famille Berserker, à confirmer dans le menu original.
 **Notes** : Inventaire préparatoire evolution-modular-source-review-2026-12-17.json; source centrale générale, preuve individuelle non établie. Ne désigne pas un personnage filmique.
 
 **Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Omni-viewer — avp-extinction
+
+- **ID** : `yautja-game-extinction-omni-viewer`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Killscreen Generator — avp-extinction
+
+- **ID** : `yautja-game-extinction-killscreen-generator`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Ancient cloak — avp2-primal-hunt
+
+- **ID** : `yautja-game-primal-ancient-cloak`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens Versus Predator 2: Primal Hunt (2002)](https://www.mobygames.com/game/8449/aliens-versus-predator-2-primal-hunt/)
+
+## Medikit — avp-evolution
+
+- **ID** : `yautja-game-evolution-medikit`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Energy Recharger — avp-evolution
+
+- **ID** : `yautja-game-evolution-energy-recharger`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Falconer drone — avp-evolution
+
+- **ID** : `yautja-game-evolution-falconer-drone`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution](https://www.angrymobgames.com/avp-evolution/)
+
+## Cloak — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-cloak`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Cloaking Device — fortnite-predator
+
+- **ID** : `yautja-game-fortnite-cloaking-device`
+- **Œuvres** : Fortnite — Predator / Jungle Hunter Quests
+- **Provenance** : licensed · fortnite-predator
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Predator Joins the Fortnite Chapter 2 Season 5 Battle Pass](https://www.fortnite.com/news/predator-joins-the-fortnite-chapter-2-season-5-battle-pass)
 
