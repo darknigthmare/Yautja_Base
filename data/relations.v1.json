@@ -2798,6 +2798,193 @@
         "src-game-phg-viking208"
       ],
       "note": "Compatibilité historique reprise du chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-knife-basilisk-knife-shader-sunburst",
+      "from_id": "yautja-game-phg-human-knife-basilisk",
+      "to_id": "yautja-game-phg-knife-shader-sunburst",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-knife-teardrop-knife-shader-sunburst",
+      "from_id": "yautja-game-phg-human-knife-teardrop",
+      "to_id": "yautja-game-phg-knife-shader-sunburst",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-knife-tactical-knife-shader-sunburst",
+      "from_id": "yautja-game-phg-human-knife-tactical",
+      "to_id": "yautja-game-phg-knife-shader-sunburst",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-knife-combat-knife-shader-sunburst",
+      "from_id": "yautja-game-phg-human-knife-combat",
+      "to_id": "yautja-game-phg-knife-shader-sunburst",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-knife-stinger-knife-shader-sunburst",
+      "from_id": "yautja-game-phg-human-knife-stinger",
+      "to_id": "yautja-game-phg-knife-shader-sunburst",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-scout-outfit-tint-hostile-camo",
+      "from_id": "yautja-game-phg-human-scout",
+      "to_id": "yautja-game-phg-outfit-tint-hostile-camo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-recon-outfit-tint-hostile-camo",
+      "from_id": "yautja-game-phg-human-recon",
+      "to_id": "yautja-game-phg-outfit-tint-hostile-camo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-assault-outfit-tint-hostile-camo",
+      "from_id": "yautja-game-phg-human-assault",
+      "to_id": "yautja-game-phg-outfit-tint-hostile-camo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-support-outfit-tint-hostile-camo",
+      "from_id": "yautja-game-phg-human-support",
+      "to_id": "yautja-game-phg-outfit-tint-hostile-camo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-human-dutch2025-outfit-tint-hostile-camo",
+      "from_id": "yautja-game-phg-human-dutch2025",
+      "to_id": "yautja-game-phg-outfit-tint-hostile-camo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-scout-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-hunter-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-berserker-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-elder-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-class-samurai-cosmetic-armor-requiem",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
     }
   ]
 }
