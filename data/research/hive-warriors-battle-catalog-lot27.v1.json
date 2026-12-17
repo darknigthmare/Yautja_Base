@@ -1,0 +1,3261 @@
+{
+  "repository": "darknigthmare/Yautja-hive-warriors",
+  "source": "js/data/BattleCatalogData.js",
+  "source_blob": "11b5ce00c213a6791c6a5143d7b51ef4ff525e74",
+  "status": "research_only",
+  "provenance": {
+    "auditCommit": "0435827e41eae19472179e8116d9eb4105647664",
+    "codeSnapshot": "0f37cc52f9d83a4abecc17b80f7bfc67701677cf",
+    "auditDate": "2026-10-26",
+    "auditSha256": "abda56e986df3d6a8e305d1d6ec190d9f48e336ce1bfd97935bab220b5b4211a",
+    "dimensions": "game units; proposed design envelopes, not measured film geometry",
+    "visualFidelity1to1Verified": false
+  },
+  "records": {
+    "profiles": [
+      {
+        "id": "XEN-001",
+        "name": "Œuf / Ovomorphe",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction",
+        "continuity": "Cycle du jeu Extinction ; les règles d’hôtes restent propres à cette œuvre.",
+        "sourceIds": [
+          "X-S01"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-002",
+        "name": "Facehugger",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Alien: Covenant",
+        "continuity": "Cycle vérifié dans Extinction ; représentation filmique confirmée séparément.",
+        "sourceIds": [
+          "X-S01",
+          "X-S06"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-003",
+        "name": "Chestburster",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Alien: Covenant",
+        "continuity": "Stade distinct du combattant adulte ; temps de maturation à fixer par adaptation.",
+        "sourceIds": [
+          "X-S01",
+          "X-S06"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-004",
+        "name": "Drone — profils Extinction et Fireteam Elite",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Aliens: Fireteam Elite",
+        "continuity": "Deux profils de jeux à séparer ; aucun arbre biologique universel. Le scénario choisit explicitement son profil.",
+        "sourceIds": [
+          "X-S01",
+          "X-S02"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Nominal ou voisin — forme apparentée présente ; identité officielle et profil dédié non établis"
+      },
+      {
+        "id": "XEN-005",
+        "name": "Warrior",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Aliens: Fireteam Elite ; AVP",
+        "continuity": "Profils distincts par œuvre ; ne pas fusionner silhouette et statistiques entre jeux.",
+        "sourceIds": [
+          "X-S01",
+          "X-S02",
+          "X-S11"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-006",
+        "name": "Runner — profils Extinction et Fireteam Elite",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Aliens: Fireteam Elite",
+        "continuity": "Profils distincts selon jeu ; les correspondances entre hôtes et descendants d’Extinction ne sont pas universelles.",
+        "sourceIds": [
+          "X-S01",
+          "X-S02"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-007",
+        "name": "Reine Xénomorphe",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Aliens: Dark Descent ; AVP",
+        "continuity": "Reine confirmée ; pouvoirs et structure de ruche dépendent de l’œuvre sélectionnée.",
+        "sourceIds": [
+          "X-S01",
+          "X-S21"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-008",
+        "name": "Praetorian",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction ; Aliens: Dark Descent",
+        "continuity": "Deux profils à séparer ; les transformations d’Extinction ne s’imposent pas aux autres œuvres.",
+        "sourceIds": [
+          "X-S01",
+          "X-S21"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-009",
+        "name": "Carrier",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction",
+        "continuity": "Unité propre au roster Extinction.",
+        "sourceIds": [
+          "X-S01"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-010",
+        "name": "Ravager",
+        "faction": "Xénomorphes",
+        "work": "Aliens versus Predator: Extinction",
+        "continuity": "Unité propre au roster Extinction.",
+        "sourceIds": [
+          "X-S01"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-011",
+        "name": "Predalien",
+        "faction": "Xénomorphes",
+        "work": "Aliens vs. Predator: Requiem ; Aliens versus Predator: Extinction",
+        "continuity": "Séparer le Predalien de Requiem des unités du RTS et de leurs règles reproductrices.",
+        "sourceIds": [
+          "X-S10",
+          "X-S01"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Nominal ou voisin — forme apparentée présente ; identité officielle et profil dédié non établis"
+      },
+      {
+        "id": "XEN-012",
+        "name": "Spitter de Fireteam Elite",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Profil Fireteam Elite à distinguer du Spitter attribué à Colonial Marines dans les commentaires du projet.",
+        "sourceIds": [
+          "X-S02"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-013",
+        "name": "Burster",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Variante Fireteam Elite ; aucun alias automatique avec Boiler.",
+        "sourceIds": [
+          "X-S02"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-014",
+        "name": "Crusher de Fireteam Elite",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Profil documenté dans Fireteam Elite ; éventuelle autre incarnation à cataloguer séparément.",
+        "sourceIds": [
+          "X-S02"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-015",
+        "name": "Prowler",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Nom et design confirmés par produit officiel du jeu ; détails d’IA à vérifier dans l’œuvre.",
+        "sourceIds": [
+          "X-S05"
+        ],
+        "evidenceStatus": "Confirmé : nom et représentation officiels ; comportement détaillé à vérifier",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-016",
+        "name": "Pathogen Runner",
+        "faction": "Xénomorphes infectés / Pathogène",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Infection Pathogen spécifique à cette campagne.",
+        "sourceIds": [
+          "X-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-017",
+        "name": "Pathogen Blight",
+        "faction": "Pathogène — espèce d’origine non établie",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Le développeur laisse l’espèce d’origine indéterminée.",
+        "sourceIds": [
+          "X-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-018",
+        "name": "Pathogen Brute",
+        "faction": "Xénomorphes infectés / Pathogène",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Le développeur confirme Xénomorphe, sans identifier sa forme antérieure.",
+        "sourceIds": [
+          "X-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-019",
+        "name": "Pathogen Queen",
+        "faction": "Xénomorphes infectés / Pathogène",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Rencontre de campagne Pathogen ; ne remplace pas toutes les reines.",
+        "sourceIds": [
+          "X-S26",
+          "X-S04"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-020",
+        "name": "Pathogen Popper",
+        "faction": "Pathogène — espèce d’origine non établie",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Ennemi confirmé ; origine biologique non fixée par les sources retenues.",
+        "sourceIds": [
+          "X-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-021",
+        "name": "Pathogen Stalker",
+        "faction": "Pathogène — espèce d’origine non établie",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Ennemi du jeu ; aucune équivalence prouvée avec Chameleon Stalker.",
+        "sourceIds": [
+          "X-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-022",
+        "name": "Neomorph",
+        "faction": "Organismes de Covenant — Neomorph",
+        "work": "Alien: Covenant",
+        "continuity": "Créature propre à Covenant, séparée ici du cycle œuf/Facehugger classique.",
+        "sourceIds": [
+          "X-S06"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-023",
+        "name": "Xénomorphe de Covenant",
+        "faction": "Xénomorphes",
+        "work": "Alien: Covenant",
+        "continuity": "NECA le nomme Xenomorph ; le label Praetomorph reste un alias du projet dans ce dossier.",
+        "sourceIds": [
+          "X-S06"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-024",
+        "name": "Deacon",
+        "faction": "Organismes de Prometheus",
+        "work": "Prometheus",
+        "continuity": "Existence et design confirmés ; pas de filiation universelle établie.",
+        "sourceIds": [
+          "X-S07"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Nominal ou voisin — forme apparentée présente ; identité officielle et profil dédié non établis"
+      },
+      {
+        "id": "XEN-025",
+        "name": "Trilobite",
+        "faction": "Organismes de Prometheus",
+        "work": "Prometheus",
+        "continuity": "Créature du film ; Prime n’est pas un stade démontré.",
+        "sourceIds": [
+          "X-S08"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-026",
+        "name": "Newborn",
+        "faction": "Hybrides singuliers",
+        "work": "Alien Resurrection",
+        "continuity": "Individu issu du contexte spécifique de Resurrection.",
+        "sourceIds": [
+          "X-S09"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-027",
+        "name": "Offspring",
+        "faction": "Hybrides et créatures singulières",
+        "work": "Alien: Romulus",
+        "continuity": "Design attesté directement par les créateurs des effets ; pas de caste reproductrice générale.",
+        "sourceIds": [
+          "X-S14"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-028",
+        "name": "Grid",
+        "faction": "Xénomorphes",
+        "work": "Alien vs. Predator",
+        "continuity": "Individu d’AVP 2004, pas une caste répétable.",
+        "sourceIds": [
+          "X-S11"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-029",
+        "name": "Alpha de Marvel",
+        "faction": "Xénomorphes",
+        "work": "Alien (2021) #5",
+        "continuity": "Continuité de la série Marvel concernée ; aucun statut de chef universel de ruche déduit.",
+        "sourceIds": [
+          "X-S15"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-030",
+        "name": "Rogue — création de Kleist",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Rogue ; roman Rogue",
+        "continuity": "Comic et adaptation romanesque conservés comme sources distinctes ; détails non automatiquement interchangeables.",
+        "sourceIds": [
+          "X-S16",
+          "X-S17"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-031",
+        "name": "Warriors rouges de Genocide",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Genocide",
+        "continuity": "Population du récit Genocide ; la couleur seule ne définit pas toutes les allégeances.",
+        "sourceIds": [
+          "X-S12"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre référencée ; adaptation de gameplay distincte",
+        "codeStatus": "Partiel — modèle/spawn et comportement présents dans le code ; exécution non certifiée au SHA audité"
+      },
+      {
+        "id": "XEN-032",
+        "name": "Red Queen Mother de Genocide",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Genocide",
+        "continuity": "Identité confirmée dans la gamme officielle tirée du comic, sans assimilation automatique à Empress.",
+        "sourceIds": [
+          "X-S13"
+        ],
+        "evidenceStatus": "Confirmé : nom et représentation liés au comic ; pouvoirs précis à vérifier",
+        "codeStatus": "Nominal ou voisin — forme apparentée présente ; identité officielle et profil dédié non établis"
+      },
+      {
+        "id": "XEN-033",
+        "name": "Eye Midge / The Eye",
+        "faction": "Autres espèces extraterrestres",
+        "work": "Alien: Earth",
+        "continuity": "Organisme de la série, distinct des Xénomorphes.",
+        "sourceIds": [
+          "X-S18"
+        ],
+        "evidenceStatus": "Confirmé par entretien officiel du créateur ; adaptation de gameplay distincte",
+        "codeStatus": "Absent dans le périmètre audité — modèle/spawn/IA dédiés non trouvés"
+      },
+      {
+        "id": "XEN-034",
+        "name": "Xénomorphe de Sevastopol",
+        "faction": "Xénomorphes",
+        "work": "Alien: Isolation — The Trigger",
+        "continuity": "Alien / Isolation",
+        "sourceIds": [
+          "H-S06"
+        ],
+        "evidenceStatus": "Présence attestée dans l’œuvre ; comportement fin à documenter",
+        "codeStatus": "Profil d’œuvre distinct non établi dans le registre inspecté ; classes génériques déjà présentes."
+      },
+      {
+        "id": "XEN-035",
+        "name": "Xénomorphes des récits Marvel retenus",
+        "faction": "Xénomorphes",
+        "work": "Alien (2021) #3, #10 ; Alien (2022) #3",
+        "continuity": "Profils séparés par arc Marvel ; nomenclature de caste non certifiée",
+        "sourceIds": [
+          "H-S11",
+          "H-S13",
+          "R-S02"
+        ],
+        "evidenceStatus": "Présence attestée dans l’œuvre ; comportement fin à documenter",
+        "codeStatus": "Profil d’œuvre distinct non établi dans le registre inspecté ; classes génériques déjà présentes."
+      },
+      {
+        "id": "XEN-036",
+        "name": "Xénomorphe d’Alien: Earth",
+        "faction": "Xénomorphes",
+        "work": "Alien: Earth, épisode 2",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "R-S01"
+        ],
+        "evidenceStatus": "Présence attestée dans l’œuvre ; comportement fin à documenter",
+        "codeStatus": "Profil d’œuvre distinct non établi dans le registre inspecté ; classes génériques déjà présentes."
+      },
+      {
+        "id": "XEN-037",
+        "name": "Xénomorphes adultes de Dark Descent",
+        "faction": "Xénomorphes",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S04"
+        ],
+        "evidenceStatus": "Présence attestée dans l’œuvre ; comportement fin à documenter",
+        "codeStatus": "Profil d’œuvre distinct non établi dans le registre inspecté ; classes génériques déjà présentes."
+      },
+      {
+        "id": "YAU-001",
+        "name": "Jungle Hunter",
+        "faction": "Yautja",
+        "work": "Predator (1987)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S01",
+          "Y-S02"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — personnage jouable déclaré ; fidélité de l’équipement non certifiée"
+      },
+      {
+        "id": "YAU-002",
+        "name": "City Hunter",
+        "faction": "Yautja",
+        "work": "Predator 2 (1990) ; Hunting Grounds",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S03",
+          "Y-S04"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — jouable, datation et preset à préciser"
+      },
+      {
+        "id": "YAU-003",
+        "name": "Wolf",
+        "faction": "Yautja",
+        "work": "Aliens vs. Predator: Requiem (2007) ; PHG",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — jouable, rôle spécialisé incomplet"
+      },
+      {
+        "id": "YAU-004",
+        "name": "Feral Predator",
+        "faction": "Yautja",
+        "work": "Prey (2022)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S05",
+          "Y-S06"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — jouable et boss déclarés"
+      },
+      {
+        "id": "YAU-005",
+        "name": "Alpha Predator — classe PHG",
+        "faction": "Yautja",
+        "work": "Predator: Hunting Grounds (2020)",
+        "continuity": "Classe confirmée dans Hunting Grounds ; ses règles de gameplay ne constituent pas une caste biologique ni une chronologie universelle.",
+        "sourceIds": [
+          "Y-S07",
+          "Y-S08"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — jouable, récit d’origine insuffisamment sourcé"
+      },
+      {
+        "id": "YAU-006",
+        "name": "Samurai Predator — PHG",
+        "faction": "Yautja",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Classe confirmée dans Hunting Grounds ; ses règles de gameplay ne constituent pas une caste biologique ni une chronologie universelle.",
+        "sourceIds": [
+          "Y-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — jouable déclaré"
+      },
+      {
+        "id": "YAU-007",
+        "name": "Viking Predator — PHG",
+        "faction": "Yautja",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Classe confirmée dans Hunting Grounds ; ses règles de gameplay ne constituent pas une caste biologique ni une chronologie universelle.",
+        "sourceIds": [
+          "Y-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — jouable déclaré"
+      },
+      {
+        "id": "YAU-008",
+        "name": "Scout",
+        "faction": "Yautja",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Classe confirmée dans Hunting Grounds ; ses règles de gameplay ne constituent pas une caste biologique ni une chronologie universelle.",
+        "sourceIds": [
+          "Y-S09"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme rôle distinct ; alliés actuels homogènes"
+      },
+      {
+        "id": "YAU-009",
+        "name": "Hunter",
+        "faction": "Yautja",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Classe confirmée dans Hunting Grounds ; ses règles de gameplay ne constituent pas une caste biologique ni une chronologie universelle.",
+        "sourceIds": [
+          "Y-S09"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme rôle distinct ; alliés actuels homogènes"
+      },
+      {
+        "id": "YAU-010",
+        "name": "Berserker — classe PHG",
+        "faction": "Yautja",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Classe confirmée dans Hunting Grounds ; ses règles de gameplay ne constituent pas une caste biologique ni une chronologie universelle.",
+        "sourceIds": [
+          "Y-S09"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme rôle distinct ; alliés actuels homogènes"
+      },
+      {
+        "id": "YAU-011",
+        "name": "Young Blood — initiation AVP",
+        "faction": "Yautja",
+        "work": "Alien vs. Predator (2004), présentation PHG du trio",
+        "continuity": "Statut du trio AVP confirmé dans le texte IllFonic ; généralisation à tous les clans non démontrée.",
+        "sourceIds": [
+          "Y-S10"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — codex et annonces, sans gestion narrative complète"
+      },
+      {
+        "id": "YAU-012",
+        "name": "Blooded — statut acquis",
+        "faction": "Yautja",
+        "work": "Alien vs. Predator (2004), présentation PHG de Scar",
+        "continuity": "Passage de Scar attesté dans le texte officiel du jeu ; privilèges universels et mécanismes biologiques non attestés.",
+        "sourceIds": [
+          "Y-S10"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — marque, badge et résistance passive codés"
+      },
+      {
+        "id": "YAU-013",
+        "name": "Elder / Greyback de Predator 2",
+        "faction": "Yautja",
+        "work": "Predator 2 (1990)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S11"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — rang textuel, pas individu jouable dédié"
+      },
+      {
+        "id": "YAU-014",
+        "name": "Scar",
+        "faction": "Yautja",
+        "work": "Alien vs. Predator (2004)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S10"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme individu ; rites génériques déjà partiels"
+      },
+      {
+        "id": "YAU-015",
+        "name": "Celtic",
+        "faction": "Yautja",
+        "work": "Alien vs. Predator (2004)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S10"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme individu"
+      },
+      {
+        "id": "YAU-016",
+        "name": "Chopper",
+        "faction": "Yautja",
+        "work": "Alien vs. Predator (2004)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S10"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme individu"
+      },
+      {
+        "id": "YAU-017",
+        "name": "Berserker / Mr. Black — film 2010",
+        "faction": "Yautja",
+        "work": "Predators (2010) ; PHG",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S12",
+          "Y-S13",
+          "Y-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — boss déclaré, pas jouable du registre"
+      },
+      {
+        "id": "YAU-018",
+        "name": "Falconer",
+        "faction": "Yautja",
+        "work": "Predators (2010) ; PHG",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S14",
+          "Y-S03"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — drone présent, personnage absent du registre"
+      },
+      {
+        "id": "YAU-019",
+        "name": "Tracker — dossier de vérification",
+        "faction": "Yautja",
+        "work": "Predators (2010)",
+        "continuity": "À vérifier avant spawn : synopsis du film confirmé, nomenclature Tracker et comportement détaillé non établis par les pages primaires accessibles.",
+        "sourceIds": [
+          "Y-S12",
+          "Y-S25"
+        ],
+        "evidenceStatus": "À vérifier",
+        "codeStatus": "Partiel — chiens, sifflet et mine nommés ; identité non qualifiée"
+      },
+      {
+        "id": "YAU-020",
+        "name": "Fugitive Predator",
+        "faction": "Yautja",
+        "work": "The Predator (2018)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S15"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — objets et effet nommés, pas individu jouable"
+      },
+      {
+        "id": "YAU-021",
+        "name": "Assassin / Upgrade Predator",
+        "faction": "Yautja",
+        "work": "The Predator (2018)",
+        "continuity": "Confirmé dans cette œuvre ; les statistiques, groupes, cartes étendues et missions ajoutés sont des propositions de jeu.",
+        "sourceIds": [
+          "Y-S15"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — boss déclaré"
+      },
+      {
+        "id": "YAU-022",
+        "name": "Dek",
+        "faction": "Yautja",
+        "work": "Predator: Badlands (2025)",
+        "continuity": "Film sorti le 7 novembre 2025 ; futur lointain confirmé, année précise non établie. Personnage et relation locale attestés.",
+        "sourceIds": [
+          "Y-S16",
+          "Y-S17"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer ; absent du registre épinglé"
+      },
+      {
+        "id": "YAU-023",
+        "name": "Chasseurs de Killer of Killers — dossier par épisode",
+        "faction": "Yautja",
+        "work": "Predator: Killer of Killers (2025)",
+        "continuity": "Film sorti le 6 juin 2025, pas série télévisée. Périmètres historiques confirmés ; identités, équipement et hiérarchie à vérifier.",
+        "sourceIds": [
+          "Y-S18"
+        ],
+        "evidenceStatus": "À vérifier",
+        "codeStatus": "À créer après vérification ; aucun profil dédié parmi les sept"
+      },
+      {
+        "id": "YAU-024",
+        "name": "Bad Blood — individu du comic",
+        "faction": "Yautja",
+        "work": "Predator: Bad Blood (Dark Horse)",
+        "continuity": "Confirmé dans cette série de comics uniquement ; les liens vers les films ou autres séries exigent une référence explicite.",
+        "sourceIds": [
+          "Y-S19"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — rencontre générique et codex"
+      },
+      {
+        "id": "YAU-025",
+        "name": "Enforcer — individu du comic",
+        "faction": "Yautja",
+        "work": "Predator: Bad Blood (Dark Horse)",
+        "continuity": "Confirmé dans cette série de comics uniquement ; les liens vers les films ou autres séries exigent une référence explicite.",
+        "sourceIds": [
+          "Y-S20",
+          "Y-S19"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — mention de codex, aucun profil du registre"
+      },
+      {
+        "id": "YAU-026",
+        "name": "Super Predator de The Last Hunt",
+        "faction": "Yautja",
+        "work": "Predator: The Last Hunt (2024)",
+        "continuity": "Confirmé dans cette série de comics uniquement ; les liens vers les films ou autres séries exigent une référence explicite.",
+        "sourceIds": [
+          "Y-S21"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme incarnation distincte"
+      },
+      {
+        "id": "YAU-027",
+        "name": "Scarface",
+        "faction": "Yautja",
+        "work": "Predator: Concrete Jungle (2005)",
+        "continuity": "Confirmé dans la continuité du jeu via le catalogue licencié ; les films ne reprennent pas automatiquement son histoire.",
+        "sourceIds": [
+          "Y-S22"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "Partiel — armes du jeu citées, personnage absent du registre"
+      },
+      {
+        "id": "YAU-028",
+        "name": "Stone Heart",
+        "faction": "Yautja",
+        "work": "Predator: Concrete Jungle (2005)",
+        "continuity": "Augmentation et conditionnement individuels confirmés dans la notice licenciée du jeu ; pas variante naturelle ni synthétique humain.",
+        "sourceIds": [
+          "Y-S23"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre",
+        "codeStatus": "À créer comme individu et état de contrôle"
+      },
+      {
+        "id": "YAU-029",
+        "name": "Brawler",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-030",
+        "name": "Hunter — Extinction",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-031",
+        "name": "Spear Master",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-032",
+        "name": "Stalker — Extinction",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-033",
+        "name": "Disc Master",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-034",
+        "name": "Vanguard",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-035",
+        "name": "Hydra",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-036",
+        "name": "Blazer",
+        "faction": "Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "YAU-037",
+        "name": "Predgun",
+        "faction": "Matériel Yautja",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction ; profil distinct de Hunting Grounds et des films",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Nom attesté dans le manuel officiel ; adaptation musou proposée",
+        "codeStatus": "Profil Extinction dédié absent du registre charactersData inspecté ; contrôle statique au SHA figé."
+      },
+      {
+        "id": "HUM-001",
+        "name": "Infantry — AVP: Extinction",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-002",
+        "name": "Smartgunner — profil humain dédié",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Partiel — type smartgunner présent, sans composition ni doctrine propre complète."
+      },
+      {
+        "id": "HUM-003",
+        "name": "Flamethrower — opérateur lance-flammes",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Partiel — type flametrooper présent ; rôle tactique et ressource à compléter."
+      },
+      {
+        "id": "HUM-004",
+        "name": "Sergent des Colonial Marines",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S04"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-005",
+        "name": "Gunner — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S02"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-006",
+        "name": "Demolisher — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S02"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-007",
+        "name": "Technician — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S02"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-008",
+        "name": "Doc — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S02"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-009",
+        "name": "Recon — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S02"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-010",
+        "name": "Phalanx — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S03"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-011",
+        "name": "Lancer — Fireteam Elite",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S03"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-012",
+        "name": "Commandos humains rebelles",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S04"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-013",
+        "name": "Administration coloniale Weyland-Yutani",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S04"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-014",
+        "name": "Colons et spécialistes rescapés",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S05"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-015",
+        "name": "Synthétiques de combat Weyland-Yutani",
+        "faction": "Synthétiques de fabrication humaine",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Alien / Fireteam Elite",
+        "sourceIds": [
+          "H-S02"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Partiel — weyland_combat générique présent ; sous-profils sourcés à développer."
+      },
+      {
+        "id": "HUM-016",
+        "name": "Working Joe",
+        "faction": "Synthétiques de fabrication humaine",
+        "work": "Alien: Isolation — The Trigger",
+        "continuity": "Alien / Isolation",
+        "sourceIds": [
+          "H-S06"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Partiel — working_joe présent ; identité d’IA et matériel à compléter."
+      },
+      {
+        "id": "HUM-017",
+        "name": "Assault — Hunting Grounds",
+        "faction": "Humains et technologies humaines",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Predator / Hunting Grounds",
+        "sourceIds": [
+          "H-S07"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-018",
+        "name": "Recon — Hunting Grounds",
+        "faction": "Humains et technologies humaines",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Predator / Hunting Grounds",
+        "sourceIds": [
+          "H-S07"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-019",
+        "name": "Scout — Hunting Grounds",
+        "faction": "Humains et technologies humaines",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Predator / Hunting Grounds",
+        "sourceIds": [
+          "H-S07"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-020",
+        "name": "Support — Hunting Grounds",
+        "faction": "Humains et technologies humaines",
+        "work": "Predator: Hunting Grounds",
+        "continuity": "Predator / Hunting Grounds",
+        "sourceIds": [
+          "H-S07"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-021",
+        "name": "Soldats tactiques de Prodigy",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S08"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-022",
+        "name": "Hermit — officier tactique et secouriste",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S08"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-023",
+        "name": "Techniciens de Prodigy",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S08"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-024",
+        "name": "Morrow — sécurité du Maginot",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S08"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-025",
+        "name": "Cyborgs humains",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S10"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-026",
+        "name": "Kirsh — synthétique de Prodigy",
+        "faction": "Synthétiques de fabrication humaine",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S08"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-027",
+        "name": "Wendy et premiers hybrides de Prodigy",
+        "faction": "Hybrides technologiques de Prodigy",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S10"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-028",
+        "name": "Steel Team",
+        "faction": "Synthétiques de fabrication humaine",
+        "work": "Alien (2022) #2–3",
+        "continuity": "Alien / série Marvel 2022",
+        "sourceIds": [
+          "H-S11"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-029",
+        "name": "Survivants humains de Tobler-9",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien (2022) #3",
+        "continuity": "Alien / série Marvel 2022",
+        "sourceIds": [
+          "H-S11"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-030",
+        "name": "Communauté des Spinners",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien (2021) #7",
+        "continuity": "Alien / série Marvel 2021",
+        "sourceIds": [
+          "H-S12"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-031",
+        "name": "Thia — synthétique Weyland-Yutani",
+        "faction": "Synthétiques de fabrication humaine",
+        "work": "Predator: Badlands",
+        "continuity": "Predator / Badlands",
+        "sourceIds": [
+          "H-S14"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-032",
+        "name": "Theta",
+        "faction": "Humains et technologies humaines",
+        "work": "Predator (2022) #1–2",
+        "continuity": "Predator / série Marvel 2022",
+        "sourceIds": [
+          "H-S15"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-033",
+        "name": "Chasseurs comanches — Naru et Taabe",
+        "faction": "Humains et technologies humaines",
+        "work": "Prey",
+        "continuity": "Predator / Prey, 1719",
+        "sourceIds": [
+          "H-S17"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Partiel — accessoires et interactions Naru/Taabe ; pas de profils PNJ complets établis."
+      },
+      {
+        "id": "HUM-034",
+        "name": "Trappeurs de Prey",
+        "faction": "Humains et technologies humaines",
+        "work": "Prey",
+        "continuity": "Predator / Prey, 1719",
+        "sourceIds": [
+          "H-S17"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-035",
+        "name": "Lynch, Dynamic et Threshold",
+        "faction": "Humains et technologies humaines",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S09"
+        ],
+        "evidenceStatus": "Existence des corporations confirmée ; unités non documentées",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-036",
+        "name": "Sniper — Extinction",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-037",
+        "name": "Medic — Extinction",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-038",
+        "name": "CommTech — Extinction",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-039",
+        "name": "Synthetic — Extinction",
+        "faction": "Synthétiques de fabrication humaine",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-040",
+        "name": "Exosuit — Extinction",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      },
+      {
+        "id": "HUM-041",
+        "name": "SADAR — Extinction",
+        "faction": "Humains et technologies humaines",
+        "work": "Aliens Versus Predator: Extinction",
+        "continuity": "AVP / Extinction",
+        "sourceIds": [
+          "H-S01"
+        ],
+        "evidenceStatus": "Attesté dans l’œuvre citée ; portée limitée à sa continuité",
+        "codeStatus": "Absent du registre de combat inspecté au commit figé ; contrôle statique, pas validation en jeu."
+      }
+    ],
+    "maps": [
+      {
+        "id": "LD-01",
+        "continuity": "AVPR, reconstitution de lieux + extension originale identifiée"
+      },
+      {
+        "id": "LD-02",
+        "continuity": "Campagne originale ; continuité exacte du nom à documenter"
+      },
+      {
+        "id": "LD-03",
+        "continuity": "AVP 2004 ; plan complet non déduit du seul film"
+      },
+      {
+        "id": "LD-04",
+        "continuity": "Predator 2 sorti en 1990, intrigue à Los Angeles en 1997 selon NECA ; distinguer les deux dates"
+      },
+      {
+        "id": "LD-05",
+        "continuity": "Predator 1987 ; nom géographique à verrouiller par source"
+      },
+      {
+        "id": "LD-06",
+        "continuity": "Alien: Romulus ; extension Yautja de scénario déclarée"
+      },
+      {
+        "id": "LD-07",
+        "continuity": "Aliens: Rogue, continuité étendue distincte"
+      },
+      {
+        "id": "LD-08",
+        "continuity": "Predators 2010 ; jungle étendue originale autour des scènes"
+      },
+      {
+        "id": "LD-09",
+        "continuity": "The Predator 2018"
+      },
+      {
+        "id": "LD-10",
+        "continuity": "Prey (2022), nation comanche ; contexte filmique confirmé, plan complet et accessoires à vérifier"
+      },
+      {
+        "id": "LD-11",
+        "continuity": "Opération originale inspirée Aliens, nom et date propres"
+      },
+      {
+        "id": "LD-12",
+        "continuity": "Création de guerre Yautja annoncée comme originale"
+      },
+      {
+        "id": "LD-13",
+        "continuity": "Création originale, profils de continuité explicites"
+      },
+      {
+        "id": "LD-14",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle."
+      },
+      {
+        "id": "LD-15",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle."
+      },
+      {
+        "id": "LD-16",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle."
+      },
+      {
+        "id": "LD-17",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle."
+      },
+      {
+        "id": "LD-18",
+        "continuity": "Conflit contemporain original de Yautja contre une force humaine de capture ; ni reconstitution de Predator 2 ni site Stargazer canonique"
+      },
+      {
+        "id": "LD-19",
+        "continuity": "Époque contemporaine fictive ; société et mercenaires originaux, sans armes USCM ni technologie de station spatiale"
+      },
+      {
+        "id": "LD-20",
+        "continuity": "Futur spatial original inspiré du périmètre Alien/Predator ; station, société et plan inventés, distincts de Renaissance et du Nostromo"
+      },
+      {
+        "id": "LD-21",
+        "continuity": "Ville coloniale future originale ; conflit Yautja contre un cordon militaire humain, avec civils neutres et sans alliance automatique"
+      },
+      {
+        "id": "LD-22",
+        "continuity": "Alien: Isolation ; insertion Yautja entièrement originale Lieu sourcé : H-L01 ; X-L05."
+      },
+      {
+        "id": "LD-23",
+        "continuity": "Dark Descent ; opération étendue et présence Yautja originales Lieu sourcé : H-L02 ; X-L04."
+      },
+      {
+        "id": "LD-24",
+        "continuity": "Aliens vs. Predator 2010 ; guerre musou originale dans ce cadre Lieu sourcé : Y-L02."
+      },
+      {
+        "id": "LD-25",
+        "continuity": "Fireteam Elite ; campagne alternative Yautja, preset standard hors Pathogen Lieu sourcé : X-L03."
+      },
+      {
+        "id": "LD-26",
+        "continuity": "Alien: Earth ; variante de guerre et intrusion Yautja originales Lieu sourcé : H-L05 ; X-L08."
+      },
+      {
+        "id": "LD-27",
+        "continuity": "Alien Marvel 2022 ; intervention Yautja et grands effectifs originaux Lieu sourcé : H-L06."
+      },
+      {
+        "id": "LD-28",
+        "continuity": "Alien Marvel 2021 ; récupération Yautja originale Lieu sourcé : H-L07."
+      },
+      {
+        "id": "LD-29",
+        "continuity": "Lieu média Y-L03 ; Concrete Jungle (2005). NECA confirme Neonopolis et la récupération technologique de Scarface : https://store.necaonline.com/blogs/behind-the-scenes/closer-look-video-game-appearance-ultimate-scarface-predator . Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu."
+      },
+      {
+        "id": "LD-30",
+        "continuity": "Lieu média Y-L01 ; Badlands (2025). Disney+ nomme Genna : https://www.disneyplus.com/explore/articles/predator-badlands-movie . Guerre entre deux clans inventés, hors histoire de Dek ; Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu."
+      },
+      {
+        "id": "LD-31",
+        "continuity": "Lieu média Y-L04 ; Predator: The Last Hunt (2024), notice Marvel : https://www.marvel.com/comics/collection/110461/predator_the_last_hunt_trade_paperback . Site exact à vérifier dans les pages ; Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu."
+      },
+      {
+        "id": "LD-32",
+        "continuity": "Lieu média H-L09 ; Predator (2022) #2. Marvel décrit Theta échouée, une marche vers un avant-poste et une traque : https://www.marvel.com/comics/issue/89619/predator . Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu."
+      },
+      {
+        "id": "LD-33",
+        "continuity": "Alien Marvel 2021 ; nom du lieu à confirmer, secours Yautja original Lieu sourcé : H-L08."
+      },
+      {
+        "id": "LD-34",
+        "continuity": "Opération originale située sur LV-742 dans le cadre de Aliens versus Predator: Extinction. Espèces et unités sont celles du jeu ; intrigue, terrain, objectifs, effectifs et formations ci-dessous sont des propositions musou, sans prétendre reproduire une mission ni un plan officiel.",
+        "sourceIds": [
+          "X-S01"
+        ]
+      }
+    ],
+    "operations": [
+      {
+        "id": "AFF-01",
+        "name": "Le registre des routes saisies",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle. Mission indépendante par défaut ; en campagne, conserver l’état de Kher et du registre."
+      },
+      {
+        "id": "AFF-02",
+        "name": "La Citadelle tient ses départs",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle. Réutilise LD-12 avec quatre axes ; toute architecture ou vie de clan supplémentaire reste une création de cette citadelle."
+      },
+      {
+        "id": "AFF-03",
+        "name": "Couper la route du Convoi gris",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle. Les modules et itinéraires sont inventés. Si AFF-01 précède cette mission, réutiliser ses renseignements et l’état de Kher ; les opérations peuvent aussi être jouées séparément."
+      },
+      {
+        "id": "AFF-04",
+        "name": "L’incident des Deux Balises",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle. Les droits de passage, règles de tension et solutions négociées sont propres à ce conflit fictif, sans prétention sur une loi Yautja générale."
+      },
+      {
+        "id": "AFF-05",
+        "name": "Un accord pendant que les fronts reculent",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle. Les conditions du duel sont proposées, acceptées ou refusées à l’écran pour cette opération uniquement. Le statut de Sel et les survivants sont persistants."
+      },
+      {
+        "id": "AFF-06",
+        "name": "Reprendre le matériel capturé au port",
+        "continuity": "Fiction originale. Inspiration générale de chasse et de capture humaine ; ni déroulé canonique de film, ni effectif militaire officiel. Armes, dates et groupes contemporains séparés de l’univers colonial futur."
+      },
+      {
+        "id": "AFF-07",
+        "name": "Interrompre la livraison industrielle",
+        "continuity": "Entreprise, conflit et chef originaux. Technologie humaine contemporaine, équipement Yautja choisi pour les chasseurs originaux. Aucun catalogue de figurines n’est présenté comme preuve du plan ou de l’effectif."
+      },
+      {
+        "id": "AFF-08",
+        "name": "Reprendre une installation de la colonie",
+        "continuity": "Campagne originale future inspirée du périmètre colonial Alien/AVP. LD-11 n’est pas présentée comme le plan exact de LV-426. Aucun roster nommé du film, aucune hostilité universelle et aucune caste biologique injectée par défaut."
+      },
+      {
+        "id": "AFF-09",
+        "name": "Libérer la navette du chantier orbital",
+        "continuity": "Station, société, commandant et conflit originaux du futur. La carte n’est ni Renaissance ni Nostromo ; pas d’Offspring, Rogue ou xénomorphes par défaut. La présence de synthétiques suit un protocole de maintenance séparé."
+      },
+      {
+        "id": "AFF-10",
+        "name": "Extraire le captif de la cité-port",
+        "continuity": "Ville, captif, officiers et conflit originaux dans un futur colonial. Aucun peuple ni groupe civil n’est ennemi par défaut ; coopération éventuelle avec les secours découle d’un événement explicite, sans alliance universelle humain/Yautja."
+      },
+      {
+        "id": "AFF-11",
+        "name": "Convergence sur la colonie",
+        "continuity": "Mission de guerre originale du futur sur la carte de colonie proposée. Noms de clans et chaîne d’événements inventés pour le projet. Aucun effectif de film ni plan de LV-426 certifié."
+      },
+      {
+        "id": "AFF-12",
+        "name": "Citadelle sous double pression",
+        "continuity": "Citadelle, clans et incursion future originaux. La présence de non-combattants et l’accord de cessez-le-feu sont des règles de ce scénario, sans prétendre définir toutes les sociétés Yautja."
+      },
+      {
+        "id": "AFF-13",
+        "name": "Sevastopol — ouvrir une issue sans réveiller toute la station",
+        "continuity": "Isolation ; intrusion Yautja originale. Profil local XEN-034, HUM-016. Le traqueur BOS-34 remplace l’adulte actif du front A. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias."
+      },
+      {
+        "id": "AFF-14",
+        "name": "Lethe — briser la pression sur le corridor d’évacuation",
+        "continuity": "Dark Descent ; mission Yautja alternative. Adultes locaux GRP-62 / XEN-037 ; aucune règle AVP 2010 n’est transférée. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias."
+      },
+      {
+        "id": "AFF-15",
+        "name": "Freya Prospect — trois armées pour un même complexe",
+        "continuity": "Cadre AVP 2010 ; acteurs génériques et bataille originale. Les gardes GRP-49 deviennent du personnel de sécurité original de ce complexe. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias."
+      },
+      {
+        "id": "AFF-16",
+        "name": "LV-895 — prendre le relais entre ruines et complexe",
+        "continuity": "Fireteam Elite ; campagne Yautja originale, XEN-006/012 et HUM-015. BOS-33 remplace un Spitter du GRP-44 déjà actif au front C. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias."
+      },
+      {
+        "id": "AFF-17",
+        "name": "Prodigy City — récupérer, contenir et évacuer",
+        "continuity": "Alien: Earth ; invasion étendue et Yautja totalement originaux, sans prétendre reproduire l’épisode. Profil adulte XEN-036 ; BOS-35 remplace un garde Prodigy au front A. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias."
+      },
+      {
+        "id": "AFF-18",
+        "name": "Tobler-9 — garder le refuge ouvert",
+        "continuity": "Arc Marvel 2022 ; mission Yautja originale, profil local XEN-035. Steel Team est un événement narratif optionnel dont la composition exacte doit être relevée avant ajout. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias. Sélecteur obligatoire XEN-035 : Tobler-9, Marvel2022 ; aucun tirage mélangeant les trois arcs."
+      },
+      {
+        "id": "AFF-19",
+        "name": "Epsilon — ouvrir le quai avant le transfert",
+        "continuity": "Arc Marvel 2021 ; intrusion Yautja et gardes corporatistes originaux, adultes locaux XEN-035. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias. Sélecteur obligatoire XEN-035 : Epsilon, Marvel2021 ; aucun tirage mélangeant les trois arcs."
+      },
+      {
+        "id": "AFF-20",
+        "name": "Neonopolis — la route des technologies dérobées",
+        "continuity": "Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu. Inspiration : Y-L03 / Y-S22 et Y-S23. 768 humains et 32 alliés sont un budget de guerre original, pas un recensement de Neonopolis."
+      },
+      {
+        "id": "AFF-21",
+        "name": "Genna — balise disputée entre deux clans",
+        "continuity": "Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu. Lieu sourcé Y-L01 / Y-S17 ; la présence de ces deux clans sur Genna, leurs armes et ce conflit ne sont pas des faits de Badlands."
+      },
+      {
+        "id": "AFF-22",
+        "name": "The Last Hunt — libération dans une réserve alternative",
+        "continuity": "Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu. Lieu inspiré de Y-L04 / Y-S21 ; les captifs, leur nombre, Narek, le motif de secours et les trois abris sont inventés pour cette variante. Theta et le Super Predator du comic ne sont pas déployés."
+      },
+      {
+        "id": "AFF-23",
+        "name": "Toundra — rencontre alternative avec Theta",
+        "continuity": "Scénario et personnages additionnels originaux, non reconstitution du déroulement de l’œuvre. Effectifs, objectifs, groupes et dimensions sont des propositions de jeu. H-L09 et HUM-032 ; Marvel Predator (2022) #2 établit seulement Theta échouée, l’avant-poste et une traque. La balise, les sept gardes, les quatre alliés et l’issue négociée sont inventés."
+      },
+      {
+        "id": "AFF-24",
+        "name": "Lune des Spinners — secourir l’habitat",
+        "continuity": "Arc Marvel 2021 ; monde nommé prudemment, intervention Yautja et effectifs de guerre originaux. Profil local XEN-035. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias. Sélecteur obligatoire XEN-035 : Spinners / Revival, Marvel2021 ; aucun tirage mélangeant les trois arcs."
+      },
+      {
+        "id": "AFF-25",
+        "name": "Lethe — variante Colonial Marines contre la ruche",
+        "continuity": "Dark Descent ; déroulement et nombres originaux. Adultes locaux GRP-62 / XEN-037, sans règles AVP 2010. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias."
+      },
+      {
+        "id": "AFF-26",
+        "name": "Tobler-9 — variante défense des survivants",
+        "continuity": "Arc Marvel 2022 ; mode humain et composition originaux. Un accord avec Steel Team peut être un événement unique après vérification de ses membres ; aucun clone dans GRP-52. Plan, nombres et enchaînement de bataille originaux ; source du lieu dans Lieux_medias. Sélecteur obligatoire XEN-035 : Tobler-9, Marvel2022 ; aucun tirage mélangeant les trois arcs."
+      },
+      {
+        "id": "AFF-27",
+        "name": "LV-742 : les quatre fronts de la ruche des failles",
+        "continuity": "Opération originale située sur LV-742 dans le cadre de Aliens versus Predator: Extinction. Espèces et unités sont celles du jeu ; intrigue, terrain, objectifs, effectifs et formations ci-dessous sont des propositions musou, sans prétendre reproduire une mission ni un plan officiel. Tous les profils médiatiques sélectionnés sont Extinction ; aucune contamination par Pathogen, Neomorph, Grid, Alpha, Offspring ou héros de films. Les effectifs, le clan et le nom de ruche sont originaux.\nProfils du catalogue : XEN-001 ; XEN-002 ; XEN-004 ; XEN-005 ; XEN-006 ; XEN-007 ; XEN-008 ; HUM-001 ; HUM-002 ; HUM-003 ; HUM-036 ; HUM-037 ; HUM-038 ; HUM-039 ; HUM-040 ; HUM-041 ; YAU-029 ; YAU-030 ; YAU-031 ; YAU-032 ; YAU-033 ; YAU-034 ; YAU-035 ; YAU-036 ; YAU-037\nX-S01 — Aliens versus Predator: Extinction — manuel officiel PS2\nhttps://gamingalexandria.com/ps2/Aliens%20Versus%20Predator%20Extinction/Aliens%20Versus%20Predator%20Extinction%20-%20Manual.pdf",
+        "sourceIds": [
+          "X-S01"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "GRP-01",
+        "faction": "Ruche",
+        "continuity": "Alien / AVP, profil local à sélectionner"
+      },
+      {
+        "id": "GRP-02",
+        "faction": "Ruche",
+        "continuity": "Guerre de ruche originale"
+      },
+      {
+        "id": "GRP-03",
+        "faction": "Ruche",
+        "continuity": "Guerre originale inspirée d’un Runner documenté ; pas preset de reconstitution Alien 3"
+      },
+      {
+        "id": "GRP-04",
+        "faction": "Ruche",
+        "continuity": "Alien / AVP selon références visuelles"
+      },
+      {
+        "id": "GRP-05",
+        "faction": "Ruche",
+        "continuity": "Ruche établie"
+      },
+      {
+        "id": "GRP-06",
+        "faction": "Ruche",
+        "continuity": "Jeux AVP / campagne originale étiquetée"
+      },
+      {
+        "id": "GRP-07",
+        "faction": "Ruche",
+        "continuity": "Jeu licencié précis à documenter"
+      },
+      {
+        "id": "GRP-08",
+        "faction": "Ruche",
+        "continuity": "Jeux licenciés, continuité séparée"
+      },
+      {
+        "id": "GRP-09",
+        "faction": "Ruche",
+        "continuity": "Campagne de guerre originale"
+      },
+      {
+        "id": "GRP-10",
+        "faction": "Yautja alliés",
+        "continuity": "AVP / guerre originale"
+      },
+      {
+        "id": "GRP-11",
+        "faction": "Yautja alliés",
+        "continuity": "Guerre du clan originale"
+      },
+      {
+        "id": "GRP-12",
+        "faction": "Yautja alliés",
+        "continuity": "Guerre du clan originale"
+      },
+      {
+        "id": "GRP-13",
+        "faction": "Yautja alliés",
+        "continuity": "Guerre du clan originale"
+      },
+      {
+        "id": "GRP-14",
+        "faction": "Yautja alliés",
+        "continuity": "Inspiré Wolf / AVPR, opération originale"
+      },
+      {
+        "id": "GRP-15",
+        "faction": "Yautja alliés",
+        "continuity": "Univers étendu précis à documenter"
+      },
+      {
+        "id": "GRP-16",
+        "faction": "Yautja alliés",
+        "continuity": "Guerre du clan originale"
+      },
+      {
+        "id": "GRP-17",
+        "faction": "Yautja hostiles",
+        "continuity": "Continuité étendue / scénario original"
+      },
+      {
+        "id": "GRP-18",
+        "faction": "Super Predators",
+        "continuity": "Predators (2010) ou variation annoncée"
+      },
+      {
+        "id": "GRP-19",
+        "faction": "Humains",
+        "continuity": "Colonial Marines / mission future cohérente"
+      },
+      {
+        "id": "GRP-20",
+        "faction": "Humains",
+        "continuity": "Colonial Marines"
+      },
+      {
+        "id": "GRP-21",
+        "faction": "Humains",
+        "continuity": "Colonie / laboratoire compatible"
+      },
+      {
+        "id": "GRP-22",
+        "faction": "Humains",
+        "continuity": "Aliens / futur compatible"
+      },
+      {
+        "id": "GRP-23",
+        "faction": "Humains",
+        "continuity": "Aliens / futur compatible"
+      },
+      {
+        "id": "GRP-24",
+        "faction": "Humains",
+        "continuity": "The Predator (2018)"
+      },
+      {
+        "id": "GRP-25",
+        "faction": "Humains",
+        "continuity": "Predator 2"
+      },
+      {
+        "id": "GRP-26",
+        "faction": "Synthétiques",
+        "continuity": "Alien: Isolation ou société explicitée"
+      },
+      {
+        "id": "GRP-27",
+        "faction": "Synthétiques",
+        "continuity": "Rogue / AVP, continuité à documenter"
+      },
+      {
+        "id": "GRP-28",
+        "faction": "Civils",
+        "continuity": "Lieu et époque de la mission"
+      },
+      {
+        "id": "GRP-29",
+        "faction": "Humains de 1719",
+        "continuity": "Prey ; effectif et rôle exacts à relever pour reconstitution"
+      },
+      {
+        "id": "GRP-30",
+        "faction": "Humains de 1719",
+        "continuity": "Prey ; reconstitution et mission originale séparées"
+      },
+      {
+        "id": "GRP-31",
+        "faction": "Yautja — modèle de détachement ; allégeance fixée par chaque opération",
+        "continuity": "Rôles de scénario originaux utilisables par le clan du joueur ou un clan rival ; aucun rang, caste ou rite canonique ajouté, aucune hostilité déduite de l’espèce."
+      },
+      {
+        "id": "GRP-32",
+        "faction": "Yautja — modèle de détachement ; allégeance fixée par chaque opération",
+        "continuity": "Rôles de scénario originaux utilisables par le clan du joueur ou un clan rival ; aucun rang, caste ou rite canonique ajouté, aucune hostilité déduite de l’espèce."
+      },
+      {
+        "id": "GRP-33",
+        "faction": "Yautja — modèle de détachement ; allégeance fixée par chaque opération",
+        "continuity": "Rôles de scénario originaux utilisables par le clan du joueur ou un clan rival ; aucun rang, caste ou rite canonique ajouté, aucune hostilité déduite de l’espèce."
+      },
+      {
+        "id": "GRP-34",
+        "faction": "Yautja — modèle de détachement ; allégeance fixée par chaque opération",
+        "continuity": "Rôles de scénario originaux utilisables par le clan du joueur ou un clan rival ; aucun rang, caste ou rite canonique ajouté, aucune hostilité déduite de l’espèce."
+      },
+      {
+        "id": "GRP-35",
+        "faction": "Yautja — modèle de détachement ; allégeance fixée par chaque opération",
+        "continuity": "Rôles de scénario originaux utilisables par le clan du joueur ou un clan rival ; aucun rang, caste ou rite canonique ajouté, aucune hostilité déduite de l’espèce."
+      },
+      {
+        "id": "GRP-36",
+        "faction": "Yautja — modèle de détachement ; allégeance fixée par chaque opération",
+        "continuity": "Rôles de scénario originaux utilisables par le clan du joueur ou un clan rival ; aucun rang, caste ou rite canonique ajouté, aucune hostilité déduite de l’espèce."
+      },
+      {
+        "id": "GRP-37",
+        "faction": "Humains — force de capture contemporaine originale",
+        "continuity": "Présent fictif, organisation originale ; aucun équipement futur importé"
+      },
+      {
+        "id": "GRP-38",
+        "faction": "Humains — mercenaires de sécurité industrielle",
+        "continuity": "Contrat contemporain fictif, société et identité visuelle originales"
+      },
+      {
+        "id": "GRP-39",
+        "faction": "Humains — force coloniale militaire hostile",
+        "continuity": "Futur Alien/AVP compatible, mission originale ; hostilité à ce clan motivée par l’ordre d’opération, pas attribuée à tous les Marines"
+      },
+      {
+        "id": "GRP-40",
+        "faction": "Humains — sûreté orbitale originale",
+        "continuity": "Futur spatial original ; société distincte des entreprises canoniques sauf attribution ultérieure documentée"
+      },
+      {
+        "id": "GRP-41",
+        "faction": "Humains — cordon militaire de cité coloniale",
+        "continuity": "Futur colonial original, équipement et mandat propres à l’opération"
+      },
+      {
+        "id": "GRP-42",
+        "faction": "Humains — cellule de commandement d’opération",
+        "continuity": "Un seul profil sélectionné par mission : contemporain pour AFF-06/07 ; futur pour AFF-08/09/10/11/12. Chaque chef appartient à la faction de cette opération."
+      },
+      {
+        "id": "GRP-43",
+        "faction": "Xénomorphes — incarnation locale",
+        "continuity": "Sélection obligatoire : Isolation, Alien: Earth ou arc Marvel ; aucune aptitude de jeu étranger importée"
+      },
+      {
+        "id": "GRP-44",
+        "faction": "Xénomorphes — Fireteam Elite",
+        "continuity": "Preset Fireteam Elite sur LV-895"
+      },
+      {
+        "id": "GRP-45",
+        "faction": "Xénomorphes — Dark Descent",
+        "continuity": "Preset Dark Descent / Lethe"
+      },
+      {
+        "id": "GRP-46",
+        "faction": "Synthétiques de combat Weyland-Yutani",
+        "continuity": "Preset Fireteam Elite"
+      },
+      {
+        "id": "GRP-47",
+        "faction": "Colonial Marines — Fireteam Elite",
+        "continuity": "Preset Fireteam Elite uniquement"
+      },
+      {
+        "id": "GRP-48",
+        "faction": "Prodigy — équipe tactique",
+        "continuity": "Alien: Earth, cadre 2120 ; guerre élargie originale"
+      },
+      {
+        "id": "GRP-49",
+        "faction": "Sécurité corporatiste originale",
+        "continuity": "Cadre AVP 2010 ou arc Marvel choisi par l’opération ; gardes armés et organisation entièrement originaux."
+      },
+      {
+        "id": "GRP-50",
+        "faction": "Working Joes",
+        "continuity": "Alien: Isolation"
+      },
+      {
+        "id": "GRP-51",
+        "faction": "Clan du joueur — Yautja",
+        "continuity": "Chasseurs originaux compatibles avec le scénario ; pas de personnages de film clonés"
+      },
+      {
+        "id": "GRP-52",
+        "faction": "Survivants de Tobler-9",
+        "continuity": "Arc Marvel 2022 ; composition de guerre originale"
+      },
+      {
+        "id": "GRP-53",
+        "faction": "Colonial Marines — Lethe",
+        "continuity": "Dark Descent ; missions musou originales"
+      },
+      {
+        "id": "GRP-54",
+        "faction": "Xénomorphes — profil AVP",
+        "continuity": "Preset Aliens vs. Predator 2010, incarnation à verrouiller dans le registre"
+      },
+      {
+        "id": "GRP-55",
+        "faction": "Humains — sécurité industrielle de Neonopolis, opération originale",
+        "continuity": "AFF-20 uniquement : variante originale de sécurité dans le cadre de Concrete Jungle. Pas des Colonial Marines et pas une armée Weyland-Yutani. Matériel de l’époque du jeu à documenter."
+      },
+      {
+        "id": "GRP-56",
+        "faction": "Humains — garde originale de l’avant-poste de toundra",
+        "continuity": "AFF-23, fiction alternative autour du lieu de Predator (2022) #2 ; ni présence ni affiliation de ces gardes affirmées par le comic."
+      },
+      {
+        "id": "GRP-57",
+        "faction": "Humaine — Theta Berwick, relation locale de scénario",
+        "continuity": "HUM-032 ; Theta confirmée dans Predator (2022) #2. Son opposition à ce joueur et sa trêve éventuelle sont une adaptation alternative originale."
+      },
+      {
+        "id": "GRP-58",
+        "faction": "Xénomorphes — ruche de LV-742",
+        "continuity": "Profils Extinction uniquement : ne pas utiliser les règles Fireteam Elite des mêmes noms. Formation de huit originale.\nProfil : Extinction",
+        "sourceIds": [
+          "X-S01"
+        ]
+      },
+      {
+        "id": "GRP-59",
+        "faction": "Xénomorphes — garde de la ruche de LV-742",
+        "continuity": "Profils Extinction ; formation et répartition originales. Une seule instance précise comporte la reine de scénario.\nProfil : Extinction",
+        "sourceIds": [
+          "X-S01"
+        ]
+      },
+      {
+        "id": "GRP-60",
+        "faction": "Humains et soutien synthétique — Colonial Marines d’Extinction",
+        "continuity": "Roster Extinction ; deux formations originales de huit, sans transfert de classes Fireteam Elite ou Dark Descent.\nProfil : Extinction",
+        "sourceIds": [
+          "X-S01"
+        ]
+      },
+      {
+        "id": "GRP-61",
+        "faction": "Yautja — clan du joueur dans le cadre Extinction",
+        "continuity": "Unités Extinction ; aucune fonction de ce détachement n’est présentée comme caste sociale universelle. Le clan et son mandat sont originaux.\nProfil : Extinction",
+        "sourceIds": [
+          "X-S01"
+        ]
+      },
+      {
+        "id": "GRP-62",
+        "faction": "Xénomorphes — Dark Descent",
+        "continuity": "Dark Descent ; paramètres et silhouette propres au jeu"
+      }
+    ],
+    "budgets": [
+      {
+        "id": "EFF-01"
+      },
+      {
+        "id": "EFF-02"
+      },
+      {
+        "id": "EFF-03"
+      },
+      {
+        "id": "EFF-04"
+      },
+      {
+        "id": "EFF-05"
+      },
+      {
+        "id": "EFF-06"
+      },
+      {
+        "id": "EFF-07"
+      },
+      {
+        "id": "EFF-08"
+      },
+      {
+        "id": "EFF-09"
+      },
+      {
+        "id": "EFF-10"
+      },
+      {
+        "id": "EFF-11"
+      },
+      {
+        "id": "EFF-12"
+      },
+      {
+        "id": "EFF-13"
+      },
+      {
+        "id": "EFF-14"
+      },
+      {
+        "id": "EFF-15"
+      },
+      {
+        "id": "EFF-16"
+      },
+      {
+        "id": "EFF-17"
+      }
+    ],
+    "fronts": [
+      {
+        "id": "FR-01"
+      },
+      {
+        "id": "FR-02"
+      },
+      {
+        "id": "FR-03"
+      },
+      {
+        "id": "FR-04"
+      },
+      {
+        "id": "FR-05"
+      },
+      {
+        "id": "FR-06"
+      },
+      {
+        "id": "FR-07"
+      },
+      {
+        "id": "FR-08"
+      },
+      {
+        "id": "FR-09"
+      },
+      {
+        "id": "FR-10"
+      },
+      {
+        "id": "FR-11"
+      },
+      {
+        "id": "FR-12"
+      },
+      {
+        "id": "FR-13"
+      },
+      {
+        "id": "FR-14"
+      },
+      {
+        "id": "FR-15"
+      },
+      {
+        "id": "FR-16"
+      },
+      {
+        "id": "FR-17"
+      },
+      {
+        "id": "FR-18"
+      },
+      {
+        "id": "FR-19"
+      },
+      {
+        "id": "FR-20"
+      },
+      {
+        "id": "FR-21"
+      },
+      {
+        "id": "FR-22"
+      },
+      {
+        "id": "FR-23"
+      },
+      {
+        "id": "FR-24"
+      },
+      {
+        "id": "FR-25"
+      },
+      {
+        "id": "FR-26"
+      },
+      {
+        "id": "FR-27"
+      },
+      {
+        "id": "FR-28"
+      },
+      {
+        "id": "FR-29"
+      },
+      {
+        "id": "FR-30"
+      },
+      {
+        "id": "FR-31"
+      },
+      {
+        "id": "FR-32"
+      },
+      {
+        "id": "FR-33"
+      },
+      {
+        "id": "FR-34"
+      },
+      {
+        "id": "FR-35"
+      },
+      {
+        "id": "FR-36"
+      },
+      {
+        "id": "FR-37"
+      },
+      {
+        "id": "FR-38"
+      },
+      {
+        "id": "FR-39"
+      },
+      {
+        "id": "FR-40",
+        "sourceIds": [
+          "X-S01"
+        ]
+      }
+    ],
+    "bosses": [
+      {
+        "id": "BOS-01",
+        "name": "Officier de ruche",
+        "continuity": "Adaptation musou originale à rattacher à un modèle de l’œuvre",
+        "url": ""
+      },
+      {
+        "id": "BOS-02",
+        "name": "Prétorien",
+        "continuity": "Jeu AVP / Fireteam Elite précisément sélectionné",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-03",
+        "name": "Reine xénomorphe",
+        "continuity": "Aliens / AVP : incarnation et morphologie à verrouiller",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-04",
+        "name": "Predalien de Gunnison",
+        "continuity": "AVP Requiem, attribution confirmée ; scènes à vérifier",
+        "url": ""
+      },
+      {
+        "id": "BOS-05",
+        "name": "Matriarche / Empress",
+        "continuity": "Univers étendu à identifier, sinon création originale",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-06",
+        "name": "Imperial Queen",
+        "continuity": "Référence d’œuvre non établie par cet audit",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-07",
+        "name": "Predalien Abomination",
+        "continuity": "Œuvre/version à verrouiller, ne pas fusionner toutes les incarnations",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-08",
+        "name": "Predalien Matriarch Titan",
+        "continuity": "Création originale jusqu’à source vérifiée",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-09",
+        "name": "Rogue / création de Kleist",
+        "continuity": "Aliens: Rogue, roman / BD à distinguer",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-10",
+        "name": "Offspring",
+        "continuity": "Alien: Romulus",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-11",
+        "name": "Ingénieur éveillé",
+        "continuity": "Prometheus / scénario original compatible",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-12",
+        "name": "Trilobite",
+        "continuity": "Prometheus ; suffixe Prime original non certifié",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-13",
+        "name": "Berserker / Mr. Black",
+        "continuity": "Predators 2010",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-14",
+        "name": "Upgrade / Assassin Predator",
+        "continuity": "The Predator 2018",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-15",
+        "name": "Chef Bad Blood original",
+        "continuity": "Univers étendu choisi ou chasseur original",
+        "url": ""
+      },
+      {
+        "id": "BOS-16",
+        "name": "Chef humain de section",
+        "continuity": "Faction et période de la carte",
+        "url": ""
+      },
+      {
+        "id": "BOS-17",
+        "name": "Spécialiste smartgun",
+        "continuity": "Colonial Marines futur cohérent",
+        "url": ""
+      },
+      {
+        "id": "BOS-18",
+        "name": "Responsable sécurité synthétique",
+        "continuity": "Fabricant, modèle et continuité verrouillés",
+        "url": ""
+      },
+      {
+        "id": "BOS-19",
+        "name": "Réseau de sentinelles",
+        "continuity": "Aliens / futur, dispositif original",
+        "url": ""
+      },
+      {
+        "id": "BOS-20",
+        "name": "Lourd de percée licencié",
+        "continuity": "Jeu AVP/Alien précis à vérifier",
+        "url": ""
+      },
+      {
+        "id": "BOS-21",
+        "name": "Tracker et meute",
+        "continuity": "Predators 2010",
+        "url": ""
+      },
+      {
+        "id": "BOS-22",
+        "name": "Falconer et drone",
+        "continuity": "Predators 2010",
+        "url": ""
+      },
+      {
+        "id": "BOS-23",
+        "name": "Duel rituel contre un vétéran",
+        "continuity": "Campagne originale du clan",
+        "url": ""
+      },
+      {
+        "id": "BOS-24",
+        "name": "Commandement final multi-fronts",
+        "continuity": "Adaptation de conception",
+        "url": ""
+      },
+      {
+        "id": "BOS-25",
+        "name": "Feral Predator de Prey",
+        "continuity": "Prey 2022 ; incarnation déjà également sélectionnable dans le registre",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L23-L36\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/0f37cc52f9d83a4abecc17b80f7bfc67701677cf/js/entities/Bosses.js#L773-L799\nhttps://github.com/darknigthmare/Yautja-hive-warriors/blob/1d52d9ff91dbe85c08256f44f8b72086ab65200a/js/entities/Bosses.js#L57-L61"
+      },
+      {
+        "id": "BOS-26",
+        "name": "Kher, pisteur des Lames de Basalte",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle.",
+        "url": ""
+      },
+      {
+        "id": "BOS-27",
+        "name": "Raan, commandante du siège",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle.",
+        "url": ""
+      },
+      {
+        "id": "BOS-28",
+        "name": "Sel, porte-parole armée du clan rival",
+        "continuity": "Scénario original de conflit entre deux clans Yautja inventés ; aucune guerre, coutume, hiérarchie ou règle de duel n’est présentée comme canonique ou universelle.",
+        "url": ""
+      },
+      {
+        "id": "BOS-29",
+        "name": "Commandant de la force de capture",
+        "continuity": "Personnage humain contemporain original, distinct de tout officier nommé de la franchise",
+        "url": ""
+      },
+      {
+        "id": "BOS-30",
+        "name": "Responsable tactique de sécurité",
+        "continuity": "Deux incarnations originales séparées : directeur de sécurité contemporain AFF-07, officier de sûreté orbitale futur AFF-09",
+        "url": ""
+      },
+      {
+        "id": "BOS-31",
+        "name": "Commandant expéditionnaire de la force humaine",
+        "continuity": "Officiers originaux distincts selon l’opération future (AFF-08, AFF-10, AFF-11 et AFF-12). Le profil de rencontre est réutilisable ; un individu mort ou capturé ne réapparaît pas dans une campagne liée.",
+        "url": ""
+      },
+      {
+        "id": "BOS-32",
+        "name": "Praetorian du passage de Lethe",
+        "continuity": "Dark Descent ; rencontre et emplacement originaux",
+        "url": ""
+      },
+      {
+        "id": "BOS-33",
+        "name": "Spitter en position dominante",
+        "continuity": "Fireteam Elite ; rencontre originale LV-895",
+        "url": ""
+      },
+      {
+        "id": "BOS-34",
+        "name": "Adulte traqueur de Sevastopol",
+        "continuity": "Isolation ; scénario Yautja original",
+        "url": ""
+      },
+      {
+        "id": "BOS-35",
+        "name": "Responsable du cordon Prodigy",
+        "continuity": "Alien: Earth ; personne originale de la variante de guerre",
+        "url": ""
+      },
+      {
+        "id": "BOS-36",
+        "name": "Mara Voss, responsable du transfert industriel",
+        "continuity": "Humaine originale d’AFF-20 ; ni personnage du jeu ni officier canonique Borgia revendiqué.",
+        "url": ""
+      },
+      {
+        "id": "BOS-37",
+        "name": "Vorrek, chef de la récupération rivale",
+        "continuity": "Yautja original du clan inventé des Roches Creuses ; sa présence sur Genna est une fiction alternative.",
+        "url": ""
+      },
+      {
+        "id": "BOS-38",
+        "name": "Narek, gardien rival du site de captivité",
+        "continuity": "Yautja et groupe de ravisseurs originaux dans une variante inspirée de The Last Hunt ; ce n’est pas le Super Predator du comic.",
+        "url": ""
+      },
+      {
+        "id": "BOS-39",
+        "name": "Reine de la ruche des failles de LV-742",
+        "continuity": "Opération originale située sur LV-742 dans le cadre de Aliens versus Predator: Extinction. Espèces et unités sont celles du jeu ; intrigue, terrain, objectifs, effectifs et formations ci-dessous sont des propositions musou, sans prétendre reproduire une mission ni un plan officiel.",
+        "sourceIds": [
+          "X-S01"
+        ],
+        "url": ""
+      }
+    ],
+    "fidelityRules": [
+      {
+        "id": "LORE-001",
+        "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator\nhttps://www.20thcenturystudios.com/movies/predators\nhttps://titanbooks.com/8479-the-complete-aliens-omnibus-volume-three-rogue-the-labyrinth/\nhttps://store.necaonline.com/collections/featured-at-comic-con"
+      },
+      {
+        "id": "LORE-002",
+        "url": "https://store.necaonline.com/products/predator-ultimate-jungle-hunter-7-scale-action-figure"
+      },
+      {
+        "id": "LORE-003",
+        "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator"
+      },
+      {
+        "id": "LORE-004",
+        "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator"
+      },
+      {
+        "id": "LORE-005",
+        "url": "https://store.necaonline.com/blogs/san-diego-comic-con/neca-does-sdcc-pt-2-introducing-the-cloaked-city-hunter-predator"
+      },
+      {
+        "id": "LORE-006",
+        "url": "https://store.necaonline.com/products/predator-ultimate-jungle-hunter-7-scale-action-figure"
+      },
+      {
+        "id": "LORE-007",
+        "url": "https://www.aliensfireteamelite.com/en/releasenotes/"
+      },
+      {
+        "id": "LORE-008",
+        "url": ""
+      },
+      {
+        "id": "LORE-009",
+        "url": "https://www.20thcenturystudios.com/movies/predators"
+      },
+      {
+        "id": "LORE-010",
+        "url": "https://www.20thcenturystudios.com/movies/the-predator"
+      },
+      {
+        "id": "LORE-011",
+        "url": "https://necaonline.com/2019/07/alien-3-7-scale-action-figure-ultimate-dog-alien/\nhttps://www.aliensfireteamelite.com/en/releasenotes/"
+      },
+      {
+        "id": "LORE-012",
+        "url": "https://www.aliensfireteamelite.com/en/releasenotes/"
+      },
+      {
+        "id": "LORE-013",
+        "url": "https://www.aliensfireteamelite.com/en/releasenotes/\nhttps://www.20thcenturystudios.com/movies/alien-vs-predator"
+      },
+      {
+        "id": "LORE-014",
+        "url": "https://store.necaonline.com/collections/featured-at-comic-con"
+      },
+      {
+        "id": "LORE-015",
+        "url": "https://titanbooks.com/8479-the-complete-aliens-omnibus-volume-three-rogue-the-labyrinth/"
+      },
+      {
+        "id": "LORE-016",
+        "url": "https://store.necaonline.com/collections/featured-at-comic-con"
+      },
+      {
+        "id": "LORE-017",
+        "url": "https://store.necaonline.com/products/predator-ultimate-jungle-hunter-7-scale-action-figure\nhttps://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure"
+      },
+      {
+        "id": "LORE-018",
+        "url": "https://store.necaonline.com/collections/pre-orders/products/prey-ultramate-feral-predator-7-inch-scale-action-figure"
+      },
+      {
+        "id": "LORE-019",
+        "url": "https://predator.illfonic.com/the-predator/"
+      },
+      {
+        "id": "LORE-020",
+        "url": ""
+      },
+      {
+        "id": "LORE-021",
+        "url": "https://www.20thcenturystudios.com/movies/prey\nhttps://store.necaonline.com/collections/pre-orders/products/prey-ultramate-feral-predator-7-inch-scale-action-figure"
+      },
+      {
+        "id": "LORE-022",
+        "url": "https://www.20thcenturystudios.com/movies/prey\nhttps://store.necaonline.com/collections/pre-orders/products/prey-ultramate-feral-predator-7-inch-scale-action-figure"
+      },
+      {
+        "id": "FID-LD-01",
+        "url": "https://www.aliensfireteamelite.com/en/releasenotes/"
+      },
+      {
+        "id": "FID-LD-02",
+        "url": ""
+      },
+      {
+        "id": "FID-LD-03",
+        "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator"
+      },
+      {
+        "id": "FID-LD-04",
+        "url": "https://store.necaonline.com/blogs/san-diego-comic-con/neca-does-sdcc-pt-2-introducing-the-cloaked-city-hunter-predator"
+      },
+      {
+        "id": "FID-LD-05",
+        "url": "https://store.necaonline.com/products/predator-ultimate-jungle-hunter-7-scale-action-figure"
+      },
+      {
+        "id": "FID-LD-06",
+        "url": "https://store.necaonline.com/collections/featured-at-comic-con"
+      },
+      {
+        "id": "FID-LD-07",
+        "url": "https://titanbooks.com/8479-the-complete-aliens-omnibus-volume-three-rogue-the-labyrinth/"
+      },
+      {
+        "id": "FID-LD-08",
+        "url": "https://www.20thcenturystudios.com/movies/predators"
+      },
+      {
+        "id": "FID-LD-09",
+        "url": "https://www.20thcenturystudios.com/movies/the-predator"
+      },
+      {
+        "id": "FID-LD-10",
+        "url": ""
+      },
+      {
+        "id": "FID-AR-01",
+        "url": "https://store.necaonline.com/products/predator-ultimate-jungle-hunter-7-scale-action-figure"
+      },
+      {
+        "id": "FID-AR-02",
+        "url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure\nhttps://store.necaonline.com/blogs/san-diego-comic-con/neca-does-sdcc-pt-2-introducing-the-cloaked-city-hunter-predator"
+      },
+      {
+        "id": "FID-AR-03",
+        "url": "https://store.necaonline.com/collections/featured-at-comic-con"
+      },
+      {
+        "id": "FID-AR-04",
+        "url": "https://store.necaonline.com/collections/pre-orders/products/prey-ultramate-feral-predator-7-inch-scale-action-figure"
+      },
+      {
+        "id": "FID-AR-05",
+        "url": "https://predator.illfonic.com/the-predator/"
+      },
+      {
+        "id": "FID-DW-01",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-02",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-03",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-04",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-05",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-06",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-07",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-08",
+        "url": ""
+      },
+      {
+        "id": "FID-DW-09",
+        "url": ""
+      },
+      {
+        "id": "FID-EXT-01",
+        "url": "https://db.hfsplay.fr/files/2019/09/19/Aliens_Versus_Predator_-_Extinction_001_kgcGTen.pdf"
+      }
+    ],
+    "mediaPlaces": [
+      {
+        "id": "X-L01",
+        "name": "LV-742 — zones de guerre d’Extinction",
+        "work": "Aliens versus Predator: Extinction",
+        "continuity": "Théâtre du RTS AVP.",
+        "sourceIds": [
+          "X-S01"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L02",
+        "name": "Katanga — secteur industriel",
+        "work": "Aliens: Fireteam Elite",
+        "continuity": "Cadre de la campagne de base Fireteam Elite.",
+        "sourceIds": [
+          "X-S03"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L03",
+        "name": "LV-895 — ruines des Engineers et foyer Pathogen",
+        "work": "Aliens: Fireteam Elite — Pathogen",
+        "continuity": "Campagne Pathogen après les missions initiales.",
+        "sourceIds": [
+          "X-S03",
+          "X-S26"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L04",
+        "name": "Lethe — colonie et liaison Pioneer",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Scénario de Dark Descent ; Pioneer est une station distincte de la surface.",
+        "sourceIds": [
+          "X-S20"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L05",
+        "name": "Sevastopol",
+        "work": "Alien: Isolation",
+        "continuity": "Station du récit d’Amanda Ripley.",
+        "sourceIds": [
+          "X-S19"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L06",
+        "name": "Station abandonnée de Romulus — évacuation et laboratoires",
+        "work": "Alien: Romulus",
+        "continuity": "Cadre filmique ; romulus_station existe nominalement dans le registre au SHA audité.",
+        "sourceIds": [
+          "X-S22"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L07",
+        "name": "Charon — complexe expérimental et ruche souterraine",
+        "work": "Roman Rogue ; Aliens: Rogue comme référence séparée",
+        "continuity": "Les éléments Charon ci-dessous sont attestés dans la notice du roman, pas attribués indistinctement à toutes les éditions.",
+        "sourceIds": [
+          "X-S17",
+          "X-S16"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L08",
+        "name": "USCSS Maginot — confinement des spécimens",
+        "work": "Alien: Earth",
+        "continuity": "Vaisseau et organismes discutés dans le podcast officiel.",
+        "sourceIds": [
+          "X-S18"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L09",
+        "name": "Pyramide antarctique",
+        "work": "Alien vs. Predator",
+        "continuity": "Lieu natif de confrontation des trois camps ; antarctic_pyramid existe dans levelsData.",
+        "sourceIds": [
+          "X-S23"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L10",
+        "name": "Monde exploré par Covenant",
+        "work": "Alien: Covenant",
+        "continuity": "Planète du film ; appellation précise non établie par le synopsis utilisé.",
+        "sourceIds": [
+          "X-S24"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "X-L11",
+        "name": "LV-223 — structures des Engineers",
+        "work": "Prometheus",
+        "continuity": "Cadre Prometheus ; pas un monde-ruche Xénomorphe interchangeable.",
+        "sourceIds": [
+          "X-S25"
+        ],
+        "evidenceStatus": "Lieu confirmé dans la source ; géométrie, dimensions et fronts proposés"
+      },
+      {
+        "id": "Y-L01",
+        "name": "Genna",
+        "work": "Predator: Badlands (2025)",
+        "continuity": "Lieu nommé du film ; topologie et dimensions de la conversion restent des propositions.",
+        "sourceIds": [
+          "Y-S16",
+          "Y-S17"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre"
+      },
+      {
+        "id": "Y-L02",
+        "name": "Freya Prospect et environs",
+        "work": "Aliens vs. Predator (2010)",
+        "continuity": "Lieu confirmé dans le jeu SEGA/Rebellion ; carte tactique étendue originale.",
+        "sourceIds": [
+          "Y-S24"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre"
+      },
+      {
+        "id": "Y-L03",
+        "name": "Neonopolis / secteurs Borgia",
+        "work": "Predator: Concrete Jungle (2005)",
+        "continuity": "Ville et organisation attestées par les notices licenciées ; découpage de guerre proposé.",
+        "sourceIds": [
+          "Y-S22",
+          "Y-S23"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre"
+      },
+      {
+        "id": "Y-L04",
+        "name": "Réserve de captifs — The Last Hunt",
+        "work": "Predator: The Last Hunt (2024)",
+        "continuity": "Périmètre de la série Marvel ; nom planétaire et emplacements exacts à documenter dans les pages.",
+        "sourceIds": [
+          "Y-S21"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre"
+      },
+      {
+        "id": "Y-L05",
+        "name": "Japon féodal — épisode de Killer of Killers",
+        "work": "Predator: Killer of Killers (2025)",
+        "continuity": "Période et conflit fraternel attestés ; lieux précis et chasseur encore à vérifier.",
+        "sourceIds": [
+          "Y-S18"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre"
+      },
+      {
+        "id": "Y-L06",
+        "name": "Théâtre aérien — épisode de la Seconde Guerre mondiale",
+        "work": "Predator: Killer of Killers (2025)",
+        "continuity": "Contexte aérien attesté ; théâtre géographique et matériel exact à relever dans le film.",
+        "sourceIds": [
+          "Y-S18"
+        ],
+        "evidenceStatus": "Confirmé dans l’œuvre"
+      },
+      {
+        "id": "H-L01",
+        "name": "Sevastopol",
+        "work": "Alien: Isolation — The Trigger",
+        "continuity": "Alien / Isolation",
+        "sourceIds": [
+          "H-S06"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L02",
+        "name": "Lethe",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S04"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L03",
+        "name": "Pioneer Station",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S05"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L04",
+        "name": "USS Otago",
+        "work": "Aliens: Dark Descent",
+        "continuity": "Alien / Dark Descent",
+        "sourceIds": [
+          "H-S05"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L05",
+        "name": "Prodigy City et épave de l’USCSS Maginot",
+        "work": "Alien: Earth",
+        "continuity": "Alien / Earth, 2120",
+        "sourceIds": [
+          "H-S09"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L06",
+        "name": "Tobler-9",
+        "work": "Alien (2022) #2–3",
+        "continuity": "Alien / série Marvel 2022",
+        "sourceIds": [
+          "H-S11"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L07",
+        "name": "Station Epsilon",
+        "work": "Alien (2021) #2–3",
+        "continuity": "Alien / série Marvel 2021",
+        "sourceIds": [
+          "H-S13"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L08",
+        "name": "Lune des Spinners — nom à confirmer",
+        "work": "Alien (2021) #7",
+        "continuity": "Alien / série Marvel 2021",
+        "sourceIds": [
+          "H-S12"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L09",
+        "name": "Planète de toundra de Theta — nom non donné",
+        "work": "Predator (2022) #2",
+        "continuity": "Predator / série Marvel 2022",
+        "sourceIds": [
+          "H-S16"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      },
+      {
+        "id": "H-L10",
+        "name": "Grandes Plaines du Nord, territoire de Prey",
+        "work": "Prey",
+        "continuity": "Predator / Prey, 1719",
+        "sourceIds": [
+          "H-S17"
+        ],
+        "evidenceStatus": "Lieu attesté ; topologie et bataille proposées"
+      }
+    ],
+    "sources": [
+      {
+        "id": "X-S01",
+        "name": "Aliens versus Predator: Extinction — manuel officiel PS2",
+        "url": "https://gamingalexandria.com/ps2/Aliens%20Versus%20Predator%20Extinction/Aliens%20Versus%20Predator%20Extinction%20-%20Manual.pdf"
+      },
+      {
+        "id": "X-S02",
+        "name": "Aliens: Fireteam Elite — Release Notes",
+        "url": "https://www.aliensfireteamelite.com/en/releasenotes/"
+      },
+      {
+        "id": "X-S03",
+        "name": "Pathogen Deep Dive: An Exhilarating New Story",
+        "url": "https://www.aliensfireteamelite.com/en/community/pathogen-deep-dive-an-exhilarating-new-story/"
+      },
+      {
+        "id": "X-S04",
+        "name": "Aliens: Fireteam Elite reveals its first ever boss fight",
+        "url": "https://www.focus-entmt.com/fr/news/aliens-fireteam-elite-reveals-its-first-ever-boss-fight"
+      },
+      {
+        "id": "X-S05",
+        "name": "Aliens: Fireteam Elite — Prowler Alien",
+        "url": "https://store.necaonline.com/products/aliens-fireteam-elite-7-scale-action-figure-prowler-alien"
+      },
+      {
+        "id": "X-S06",
+        "name": "Alien: Covenant products revealed",
+        "url": "https://store.necaonline.com/blogs/news/massive-photo-gallery-alien-covenant-products-revealed-1"
+      },
+      {
+        "id": "X-S07",
+        "name": "Prometheus Series 2 — Deacon",
+        "url": "https://store.necaonline.com/blogs/news/174242631-shipping-now-prometheus-series-2-figures-check-out-the-action-shots"
+      },
+      {
+        "id": "X-S08",
+        "name": "Prometheus — Engineer vs. Trilobite",
+        "url": "https://necaonline.com/2012/11/our-toys-r-us-exclusive-action-figures-now-have-shipping-dates/"
+      },
+      {
+        "id": "X-S09",
+        "name": "Alien Resurrection — Deluxe Newborn",
+        "url": "https://necaonline.com/2019/02/alien-resurrection-7-scale-action-figure-deluxe-newborn/"
+      },
+      {
+        "id": "X-S10",
+        "name": "Aliens vs. Predator: Requiem — Predalien Hybrid",
+        "url": "https://store.necaonline.com/blogs/news/two-beasts-packaged"
+      },
+      {
+        "id": "X-S11",
+        "name": "Aliens Series 7 — AVP Warrior Alien et Grid Alien",
+        "url": "https://necaonline.com/2016/02/shipping-this-week-god-of-war-iii-ultimate-kratos-deluxe-bat-gremlin-aliens-series-7-action-figures/"
+      },
+      {
+        "id": "X-S12",
+        "name": "Aliens Series 5 — Genocide Black and Red Xenomorph Warriors",
+        "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-aliens-series-5-action-figures"
+      },
+      {
+        "id": "X-S13",
+        "name": "Aliens: Genocide — Red Queen Mother",
+        "url": "https://store.necaonline.com/blogs/behind-the-scenes/172394311-closer-look-aliens-genocide-red-queen-mother-ultra-deluxe-action-figure"
+      },
+      {
+        "id": "X-S14",
+        "name": "Alien: Romulus — creature production",
+        "url": "https://www.legacyefx.com/alien-romulus"
+      },
+      {
+        "id": "X-S15",
+        "name": "Alien (2021) #5",
+        "url": "https://www.marvel.com/comics/issue/89576/alien_2021_5"
+      },
+      {
+        "id": "X-S16",
+        "name": "Aliens Epic Collection: The Original Years Vol. 3",
+        "url": "https://www.marvel.com/comics/collection/127157/aliens_epic_collection_the_original_years_vol_3_trade_paperback"
+      },
+      {
+        "id": "X-S17",
+        "name": "The Complete Aliens Omnibus Volume Three: Rogue / Labyrinth",
+        "url": "https://www.penguinrandomhouse.com/books/539667/the-complete-aliens-omnibus-volume-three-rogue-labyrinth-by-sandy-schofield/"
+      },
+      {
+        "id": "X-S18",
+        "name": "Alien: Earth — Official Podcast, Episode 5",
+        "url": "https://www.fxnetworks.com/shows/alien-earth/podcast/episode-5"
+      },
+      {
+        "id": "X-S19",
+        "name": "Alien: Isolation — manuel officiel",
+        "url": "https://www.feralinteractive.com/en/manuals/alienisolation/latest/steam/"
+      },
+      {
+        "id": "X-S20",
+        "name": "Aliens: Dark Descent — Frequently Asked Questions",
+        "url": "https://support.focus-entmt.com/hc/en-us/articles/16126166561425-FREQUENTLY-ASKED-QUESTIONS-JUNE-13-2023"
+      },
+      {
+        "id": "X-S21",
+        "name": "Aliens: Dark Descent — page officielle PlayStation",
+        "url": "https://www.playstation.com/en-us/games/aliens-dark-descent/"
+      },
+      {
+        "id": "X-S22",
+        "name": "Alien: Romulus — synopsis officiel",
+        "url": "https://www.20thcenturystudios.com/movies/alien-romulus"
+      },
+      {
+        "id": "X-S23",
+        "name": "Alien vs. Predator — synopsis officiel",
+        "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator"
+      },
+      {
+        "id": "X-S24",
+        "name": "Alien: Covenant — synopsis officiel",
+        "url": "https://www.20thcenturystudios.com/movies/alien-covenant"
+      },
+      {
+        "id": "X-S25",
+        "name": "Prometheus Series 3 — LV-223",
+        "url": "https://store.necaonline.com/blogs/news/174241607-announcing-prometheus-series-3-action-figures"
+      },
+      {
+        "id": "X-S26",
+        "name": "The Aliens: Fireteam Elite Pathogen Expansion Is Available Now",
+        "url": "https://news.xbox.com/en-us/2022/08/30/the-aliens-fireteam-elite-pathogen-expansion-is-available-now/"
+      },
+      {
+        "id": "Y-S01",
+        "name": "Predator — fiche officielle du film",
+        "url": "https://www.20thcenturystudios.com/movies/predator"
+      },
+      {
+        "id": "Y-S02",
+        "name": "Ultimate Jungle Hunter — catalogue NECA",
+        "url": "https://store.necaonline.com/products/predator-ultimate-jungle-hunter-7-scale-action-figure"
+      },
+      {
+        "id": "Y-S03",
+        "name": "Predator: Hunting Grounds — classes DLC officielles",
+        "url": "https://predator.illfonic.com/"
+      },
+      {
+        "id": "Y-S04",
+        "name": "Predator 2 — Ultimate City Hunter",
+        "url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure"
+      },
+      {
+        "id": "Y-S05",
+        "name": "Prey — fiche officielle du film",
+        "url": "https://www.20thcenturystudios.com/movies/prey"
+      },
+      {
+        "id": "Y-S06",
+        "name": "Prey — ULTRAmate Feral Predator",
+        "url": "https://store.necaonline.com/collections/pre-orders/products/prey-ultramate-feral-predator-7-inch-scale-action-figure"
+      },
+      {
+        "id": "Y-S07",
+        "name": "July free update comes to Predator: Hunting Grounds",
+        "url": "https://blog.playstation.com/?p=333379"
+      },
+      {
+        "id": "Y-S08",
+        "name": "Predator: Hunting Grounds August update",
+        "url": "https://blog.playstation.com/2020/08/19/predator-hunting-grounds-august-update/"
+      },
+      {
+        "id": "Y-S09",
+        "name": "The Predator — Scout, Hunter, Berserker",
+        "url": "https://predator.illfonic.com/the-predator/"
+      },
+      {
+        "id": "Y-S10",
+        "name": "Hunting Party DLC Pack 3 — Patch Notes 2.47",
+        "url": "https://forum.predator.illfonic.com/t/hunting-party-dlc-pack-3/29879"
+      },
+      {
+        "id": "Y-S11",
+        "name": "Predators 1/4 Scale — Elder / Greyback",
+        "url": "https://store.necaonline.com/blogs/news/shipping-predators-1-4-scale-nightmare-on-elm-st-series-4-kick-ass-2-prop-replicas"
+      },
+      {
+        "id": "Y-S12",
+        "name": "Predators — fiche officielle du film",
+        "url": "https://www.20thcenturystudios.com/movies/predators"
+      },
+      {
+        "id": "Y-S13",
+        "name": "Still Ugly After All These Years — Predators",
+        "url": "https://store.necaonline.com/blogs/news/still-ugly-after-all-these-years"
+      },
+      {
+        "id": "Y-S14",
+        "name": "Camo Cloaked Falconer — Predators Series 7",
+        "url": "https://store.necaonline.com/blogs/news/closer-look-predators-series-7-camo-cloaked-falconer-predator-action-figure"
+      },
+      {
+        "id": "Y-S15",
+        "name": "The Predator (2018) — Armored Assassin",
+        "url": "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      },
+      {
+        "id": "Y-S16",
+        "name": "Predator: Badlands — fiche officielle du film",
+        "url": "https://www.20thcenturystudios.com/movies/predator-badlands"
+      },
+      {
+        "id": "Y-S17",
+        "name": "Predator: Badlands — personnages et intrigue",
+        "url": "https://www.disneyplus.com/explore/articles/predator-badlands-movie"
+      },
+      {
+        "id": "Y-S18",
+        "name": "Predator: Killer of Killers — fiche officielle",
+        "url": "https://www.20thcenturystudios.com/movies/predator-killer-of-killers"
+      },
+      {
+        "id": "Y-S19",
+        "name": "Ultimate Bad Blood & Enforcer — série Dark Horse",
+        "url": "https://store.necaonline.com/blogs/news/shipping-this-week-nightmare-on-elm-street-accessory-set-ultimate-bad-blood-enforcer-predator-2-pack-1"
+      },
+      {
+        "id": "Y-S20",
+        "name": "Closer Look: Enforcer Predator",
+        "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-enforcer-predator-action-figure-from-series-12"
+      },
+      {
+        "id": "Y-S21",
+        "name": "Predator: The Last Hunt — recueil officiel",
+        "url": "https://www.marvel.com/comics/collection/110461/predator_the_last_hunt_trade_paperback"
+      },
+      {
+        "id": "Y-S22",
+        "name": "Ultimate Scarface — Concrete Jungle",
+        "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-video-game-appearance-ultimate-scarface-predator"
+      },
+      {
+        "id": "Y-S23",
+        "name": "Concrete Jungle — Stone Heart",
+        "url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator"
+      },
+      {
+        "id": "Y-S24",
+        "name": "Aliens vs. Predator — fiche Steam officielle",
+        "url": "https://store.steampowered.com/app/10680/Aliens_vs_Predator/?l=french"
+      },
+      {
+        "id": "Y-S25",
+        "name": "Predator Action Figure Visual Guides 2022",
+        "url": "https://store.necaonline.com/blogs/news/12-days-of-downloads-2022-day-2-predator-action-figure-visual-guides"
+      },
+      {
+        "id": "H-S01",
+        "name": "Aliens Versus Predator: Extinction — manuel EA archivé",
+        "url": "https://gamingalexandria.com/ps2/Aliens%20Versus%20Predator%20Extinction/Aliens%20Versus%20Predator%20Extinction%20-%20Manual.pdf"
+      },
+      {
+        "id": "H-S02",
+        "name": "Aliens: Fireteam Elite — présentation officielle",
+        "url": "https://www.aliensfireteamelite.com/"
+      },
+      {
+        "id": "H-S03",
+        "name": "Aliens: Fireteam Elite — notes de version",
+        "url": "https://www.aliensfireteamelite.com/en/releasenotes/"
+      },
+      {
+        "id": "H-S04",
+        "name": "Dark Descent — bande-annonce de l’histoire",
+        "url": "https://www.focus-entmt.com/en/news/tindalos-and-focus-reveal-story-trailer-for-aliens-dark-descent"
+      },
+      {
+        "id": "H-S05",
+        "name": "Dark Descent — FAQ du 13 juin 2023",
+        "url": "https://support.focus-entmt.com/hc/en-us/articles/16126166561425-FREQUENTLY-ASKED-QUESTIONS-JUNE-13-2023"
+      },
+      {
+        "id": "H-S06",
+        "name": "Alien: Isolation — The Trigger",
+        "url": "https://store.epicgames.com/p/alien-isolation--the-trigger?lang=en-US"
+      },
+      {
+        "id": "H-S07",
+        "name": "Predator: Hunting Grounds — The Fireteam",
+        "url": "https://predator.illfonic.com/the-fireteam/"
+      },
+      {
+        "id": "H-S08",
+        "name": "Alien: Earth — personnages",
+        "url": "https://www.fxnetworks.com/shows/alien-earth/characters"
+      },
+      {
+        "id": "H-S09",
+        "name": "Alien: Earth — présentation de la série",
+        "url": "https://abc.com/show/95f00a9c-4cd4-4307-8eac-1485d9e439ea/about-the-show"
+      },
+      {
+        "id": "H-S10",
+        "name": "Alien: Earth — nouvelle série FX",
+        "url": "https://thewaltdisneycompany.com/news/alien-earth-fx-noah-hawley/"
+      },
+      {
+        "id": "H-S11",
+        "name": "Alien (2022) #3",
+        "url": "https://www.marvel.com/comics/issue/103780/read"
+      },
+      {
+        "id": "H-S12",
+        "name": "Alien (2021) #7 — fiche officielle",
+        "url": "https://www.marvel.com/comics/issue/96969/alien_2021_7_variant/variant"
+      },
+      {
+        "id": "H-S13",
+        "name": "Alien (2021) #3",
+        "url": "https://www.marvel.com/comics/issue/89571/alien_2021_3"
+      },
+      {
+        "id": "H-S14",
+        "name": "Predator: Badlands — histoire et personnages",
+        "url": "https://www.disneyplus.com/explore/articles/predator-badlands-movie"
+      },
+      {
+        "id": "H-S15",
+        "name": "Predator (2022) #1",
+        "url": "https://www.marvel.com/comics/issue/89617/predator"
+      },
+      {
+        "id": "H-S16",
+        "name": "Predator (2022) #2",
+        "url": "https://www.marvel.com/comics/issue/89619/predator"
+      },
+      {
+        "id": "H-S17",
+        "name": "Prey — notes de production officielles",
+        "url": "https://lumiere-a.akamaihd.net/v1/documents/prey_final_production_notes_bios_59_82be4e25.pdf"
+      },
+      {
+        "id": "R-S01",
+        "name": "Alien: Earth — scène officielle de l’épisode 2",
+        "url": "https://www.fxnetworks.com/shows/alien-earth/video-extras/video/689cd9cc46e0fb00016d6877"
+      },
+      {
+        "id": "R-S02",
+        "name": "Alien (2021) #10",
+        "url": "https://www.marvel.com/comics/issue/89581/alien_2021_10"
+      }
+    ]
+  }
+}
