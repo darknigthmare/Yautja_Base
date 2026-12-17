@@ -14542,6 +14542,109 @@
         "src-game-avp-arcade"
       ],
       "note": "Association de contexte arcade: adversaire ou arme ramassable du jeu où Hunter est jouable; ne démontre pas une rencontre obligatoire ni un équipement exclusif."
+    },
+    {
+      "id": "rel-lot279-faction-guerrillas-system-hunt",
+      "from_id": "yautja-game-phg-faction-guerrillas",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-faction-pmc-system-hunt",
+      "from_id": "yautja-game-phg-faction-pmc",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-map-derailed-system-hunt",
+      "from_id": "yautja-game-phg-map-derailed",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-maps-index",
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-map-excavation-system-predkour",
+      "from_id": "yautja-game-phg-map-excavation",
+      "to_id": "yautja-game-phg-system-predkour",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-excavation"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-system-claim-system-hunt",
+      "from_id": "yautja-game-phg-system-claim",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-system-custom-private-system-clash",
+      "from_id": "yautja-game-phg-system-custom-private",
+      "to_id": "yautja-game-phg-system-clash",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-valkyrie",
+        "src-game-phg-excavation"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-system-custom-private-system-hunt",
+      "from_id": "yautja-game-phg-system-custom-private",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-valkyrie",
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-system-trophy-scan-system-claim",
+      "from_id": "yautja-game-phg-system-trophy-scan",
+      "to_id": "yautja-game-phg-system-claim",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
+    },
+    {
+      "id": "rel-lot279-system-stealth-kill-system-hunt",
+      "from_id": "yautja-game-phg-system-stealth-kill",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310",
+        "src-game-phg-about"
+      ],
+      "note": "Association de contexte de jeu issue des fiches locales; conditions et versions exactes à confirmer."
     }
   ]
 }
