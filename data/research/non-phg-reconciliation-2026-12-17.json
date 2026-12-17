@@ -1,0 +1,183 @@
+{
+  "status": "partial",
+  "catalogs_checked": [
+    "catalog/character.md",
+    "catalog/cosmetic.md"
+  ],
+  "matches": [
+    {
+      "existing_id": "yautja-game-2010-dark",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-2010-lord",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-2010-spartan",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-concrete-scarface",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-concrete-stone-heart",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-concrete-swift-knife",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-concrete-long-spear",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-capcom-hunter",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-capcom-warrior",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-capcom-mad-predator",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-capcom-dutch",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-capcom-linn",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-brawler",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-disc-master",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-hunter",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-military-blazer",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-military-hydra",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-spear-master",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-stalker",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-extinction-vanguard",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-avp2-prince",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-primal-ancient",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-gb-last-predator",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-young-warrior",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-mkx-guest",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    },
+    {
+      "existing_id": "yautja-game-fortnite-outfit",
+      "action": "enrich_existing",
+      "status": "matched_catalog_id"
+    }
+  ],
+  "cosmetic_candidates": [
+    {
+      "work": "concrete-jungle",
+      "names": [
+        "Jungle Hunter",
+        "City Hunter",
+        "Alien Hunter",
+        "Dark Blade Clan",
+        "Ritual Armor",
+        "Bad Blood"
+      ]
+    },
+    {
+      "work": "avp2010",
+      "names": [
+        "Dark",
+        "Claw",
+        "Stalker",
+        "Hunter",
+        "Wolf",
+        "Spartan",
+        "Lord",
+        "Alien"
+      ]
+    },
+    {
+      "work": "avp-evolution",
+      "names": [
+        "Classic",
+        "Wolf",
+        "Falconer",
+        "Tracker",
+        "Celtic",
+        "Chopper",
+        "Berserker"
+      ]
+    }
+  ],
+  "rules": [
+    "Cosmetic names absent from cosmetic catalog are candidates, not proven absent from entire corpus.",
+    "Do not create character IDs for skins.",
+    "Check weapon, equipment and gameplay catalogs before promotion.",
+    "No generated exports changed."
+  ]
+}
