@@ -5277,6 +5277,61 @@
         "src-game-concrete-walkthrough2"
       ],
       "note": "Tableau Unlocks consulté ; valeur numérique non établie."
+    },
+    {
+      "id": "relation-lot224-ritual-2",
+      "from_id": "yautja-game-concrete-ritual-2",
+      "to_id": "yautja-game-concrete-dead-man-enforcers",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Adversaire associé au déblocage selon relevé lot219 ; ne présume pas sa présence dans le défi bonus."
+    },
+    {
+      "id": "relation-lot224-ritual-4",
+      "from_id": "yautja-game-concrete-ritual-4",
+      "to_id": "yautja-game-concrete-viktor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Adversaire associé au déblocage selon relevé lot219 ; ne présume pas sa présence dans le défi bonus."
+    },
+    {
+      "id": "relation-lot224-ritual-5",
+      "from_id": "yautja-game-concrete-ritual-5",
+      "to_id": "yautja-game-concrete-group-monster-squad",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Adversaire associé au déblocage selon relevé lot219 ; ne présume pas sa présence dans le défi bonus."
+    },
+    {
+      "id": "relation-lot224-ritual-6",
+      "from_id": "yautja-game-concrete-ritual-6",
+      "to_id": "yautja-game-concrete-bruno-borgia",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Adversaire associé au déblocage selon relevé lot219 ; ne présume pas sa présence dans le défi bonus."
+    },
+    {
+      "id": "relation-lot224-ritual-8",
+      "from_id": "yautja-game-concrete-ritual-8",
+      "to_id": "yautja-game-concrete-stone-heart",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Adversaire associé au déblocage selon relevé lot219 ; ne présume pas sa présence dans le défi bonus."
     }
   ]
 }
