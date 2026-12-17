@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-central-faction-link-001",
+      "canonical_ref": "yautja-film-comanche-prey",
+      "name": "Communauté comanche de Prey",
+      "kind": "faction",
+      "profile_type": "community",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "continuity": "Prey",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-002",
+      "canonical_ref": "yautja-film-human-prey-2010",
+      "name": "Groupe de proies humaines de Predators",
+      "kind": "faction",
+      "profile_type": "temporary_group",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ],
+      "continuity": "Predators",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-003",
+      "canonical_ref": "yautja-film-weyland-yutani-badlands",
+      "name": "Weyland-Yutani dans Badlands",
+      "kind": "faction",
+      "profile_type": "corporation",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-yard-badlands"
+      ],
+      "continuity": "Predator: Badlands",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-004",
+      "canonical_ref": "yautja-game-capcom-rogue-marines",
+      "name": "Soldats adverses — Capcom arcade",
+      "kind": "faction",
+      "profile_type": "military_group",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "continuity": "avp-capcom-1994",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-005",
+      "canonical_ref": "yautja-game-concrete-borgia-industries",
+      "name": "Borgia Industries — Concrete Jungle",
+      "kind": "faction",
+      "profile_type": "corporation",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-index"
+      ],
+      "continuity": "concrete-jungle",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-006",
+      "canonical_ref": "yautja-print-chigusa",
+      "name": "Chigusa Corporation",
+      "kind": "faction",
+      "profile_type": "corporation",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-avp-original",
+        "work-print-three-world"
+      ],
+      "source_ids": [
+        "src-print-avp-original-story",
+        "src-print-three-world"
+      ],
+      "continuity": "avp_dark_horse",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-007",
+      "canonical_ref": "yautja-print-rage",
+      "name": "La Rage",
+      "kind": "faction",
+      "profile_type": "mixed_or_uncertain",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-invasion",
+        "work-print-armageddon"
+      ],
+      "source_ids": [
+        "src-print-invasion",
+        "src-print-armageddon"
+      ],
+      "continuity": "rage_war",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-008",
+      "canonical_ref": "yautja-print-reapers",
+      "name": "Reapers",
+      "kind": "faction",
+      "profile_type": "clandestine_group",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-hunters-hunted"
+      ],
+      "source_ids": [
+        "src-print-hunters-hunted"
+      ],
+      "continuity": "the_predator_prequel",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-009",
+      "canonical_ref": "yautja-print-stargazer",
+      "name": "Project Stargazer — préquelle romanesque",
+      "kind": "faction",
+      "profile_type": "research_program",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-hunters-hunted"
+      ],
+      "source_ids": [
+        "src-print-hunters-hunted"
+      ],
+      "continuity": "the_predator_prequel",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-010",
+      "canonical_ref": "yautja-game-concrete-irish-gang",
+      "name": "Irish Gang — concrete-jungle",
+      "kind": "faction",
+      "profile_type": "criminal_group",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "continuity": "concrete-jungle",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-011",
+      "canonical_ref": "yautja-game-concrete-borgia-security",
+      "name": "Borgia Security — concrete-jungle",
+      "kind": "faction",
+      "profile_type": "corporate_security",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "continuity": "concrete-jungle",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-central-faction-link-012",
+      "canonical_ref": "yautja-film-prey22-french-trappers",
+      "name": "French trappers — Prey 2022",
+      "kind": "faction",
+      "profile_type": "historical_group",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "continuity": "Prey (2022)",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false,
+      "automatic_hostility": false
+    }
+  ],
+  "already_linked": [
+    "yautja-game-phg-faction-fireteam",
+    "yautja-game-phg-faction-guerrillas",
+    "yautja-game-phg-faction-pmc",
+    "yautja-game-phg-faction-stargazer"
+  ],
+  "classification_note": "Human-associated factions, not necessarily exclusively human; no automatic equivalence between continuities."
+}
