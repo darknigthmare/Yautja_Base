@@ -1,4 +1,4 @@
-# gameplay — 45 références
+# gameplay — 52 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -578,4 +578,123 @@ Création originale déclarée dans Apex Hunt.
 **Notes** : Identifiant local event_apex_thermal_storm. Vérification documentaire uniquement.
 
 **Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Warhead Swarm — avp-extinction
+
+- **ID** : `yautja-game-extinction-warhead-swarm`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Glory Strike — avp-extinction
+
+- **ID** : `yautja-game-extinction-glory-strike`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Target tagging — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-target-tagging`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Evidence removal — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-evidence-removal`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Tech vision — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-tech-vision`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Thermal vision — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-thermal-vision`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Alien vision — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-alien-vision`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
 
