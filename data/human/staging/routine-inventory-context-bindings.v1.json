@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-routine-inventory-binding-001",
+      "routine_ref": "human-draft-routine-001",
+      "inventory_profile_ref": "human-draft-inventory-profiles-006",
+      "archetype_ref": "human-draft-pecheur",
+      "source_ref": "human-draft-context-binding-001",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-002",
+      "routine_ref": "human-draft-routine-001",
+      "inventory_profile_ref": "human-draft-inventory-profiles-007",
+      "archetype_ref": "human-draft-pecheur",
+      "source_ref": "human-draft-context-binding-002",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-003",
+      "routine_ref": "human-draft-routine-002",
+      "inventory_profile_ref": "human-draft-inventory-profiles-008",
+      "archetype_ref": "human-draft-agriculteur",
+      "source_ref": "human-draft-inventory-audit-008",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-004",
+      "routine_ref": "human-draft-routine-003",
+      "inventory_profile_ref": "human-draft-inventory-profiles-019",
+      "archetype_ref": "human-draft-medecin",
+      "source_ref": "human-draft-inventory-audit-019",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-005",
+      "routine_ref": "human-draft-routine-004",
+      "inventory_profile_ref": "human-draft-inventory-profiles-020",
+      "archetype_ref": "human-draft-infirmier",
+      "source_ref": "human-draft-inventory-audit-020",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-006",
+      "routine_ref": "human-draft-routine-005",
+      "inventory_profile_ref": "human-draft-inventory-profiles-023",
+      "archetype_ref": "human-draft-biologiste",
+      "source_ref": "human-draft-context-binding-012",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-007",
+      "routine_ref": "human-draft-routine-006",
+      "inventory_profile_ref": "human-draft-inventory-profiles-011",
+      "archetype_ref": "human-draft-mecanicien",
+      "source_ref": "human-draft-inventory-audit-011",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-008",
+      "routine_ref": "human-draft-routine-007",
+      "inventory_profile_ref": "human-draft-inventory-profiles-028",
+      "archetype_ref": "human-draft-cuisinier",
+      "source_ref": "human-draft-inventory-audit-028",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-009",
+      "routine_ref": "human-draft-routine-008",
+      "inventory_profile_ref": "human-draft-inventory-profiles-029",
+      "archetype_ref": "human-draft-serveur",
+      "source_ref": "human-draft-inventory-audit-029",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-010",
+      "routine_ref": "human-draft-routine-008",
+      "inventory_profile_ref": "human-draft-inventory-profiles-030",
+      "archetype_ref": "human-draft-serveur",
+      "source_ref": "human-draft-context-binding-013",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-011",
+      "routine_ref": "human-draft-routine-010",
+      "inventory_profile_ref": "human-draft-inventory-profiles-016",
+      "archetype_ref": "human-draft-docker",
+      "source_ref": "human-draft-inventory-audit-016",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-012",
+      "routine_ref": "human-draft-routine-011",
+      "inventory_profile_ref": "human-draft-inventory-profiles-017",
+      "archetype_ref": "human-draft-marin",
+      "source_ref": "human-draft-inventory-audit-017",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-013",
+      "routine_ref": "human-draft-routine-013",
+      "inventory_profile_ref": "human-draft-inventory-profiles-015",
+      "archetype_ref": "human-draft-mineur",
+      "source_ref": "human-draft-inventory-audit-015",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-014",
+      "routine_ref": "human-draft-routine-014",
+      "inventory_profile_ref": "human-draft-inventory-profiles-012",
+      "archetype_ref": "human-draft-electricien",
+      "source_ref": "human-draft-inventory-audit-012",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-015",
+      "routine_ref": "human-draft-routine-015",
+      "inventory_profile_ref": "human-draft-inventory-profiles-027",
+      "archetype_ref": "human-draft-journaliste",
+      "source_ref": "human-draft-inventory-audit-027",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-016",
+      "routine_ref": "human-draft-routine-016",
+      "inventory_profile_ref": "human-draft-inventory-profiles-018",
+      "archetype_ref": "human-draft-pilote-civil",
+      "source_ref": "human-draft-inventory-audit-018",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-017",
+      "routine_ref": "human-draft-routine-018",
+      "inventory_profile_ref": "human-draft-inventory-profiles-004",
+      "archetype_ref": "human-draft-touriste",
+      "source_ref": "human-draft-context-binding-003",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-018",
+      "routine_ref": "human-draft-routine-018",
+      "inventory_profile_ref": "human-draft-inventory-profiles-005",
+      "archetype_ref": "human-draft-touriste",
+      "source_ref": "human-draft-context-binding-004",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-019",
+      "routine_ref": "human-draft-routine-021",
+      "inventory_profile_ref": "human-draft-inventory-profiles-036",
+      "archetype_ref": "human-draft-policier",
+      "source_ref": "human-draft-context-binding-006",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-020",
+      "routine_ref": "human-draft-routine-021",
+      "inventory_profile_ref": "human-draft-inventory-profiles-037",
+      "archetype_ref": "human-draft-policier",
+      "source_ref": "human-draft-context-binding-005",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-021",
+      "routine_ref": "human-draft-routine-022",
+      "inventory_profile_ref": "human-draft-inventory-profiles-038",
+      "archetype_ref": "human-draft-fantassin",
+      "source_ref": "human-draft-context-binding-008",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-022",
+      "routine_ref": "human-draft-routine-022",
+      "inventory_profile_ref": "human-draft-inventory-profiles-039",
+      "archetype_ref": "human-draft-fantassin",
+      "source_ref": "human-draft-context-binding-007",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-023",
+      "routine_ref": "human-draft-routine-023",
+      "inventory_profile_ref": "human-draft-inventory-profiles-040",
+      "archetype_ref": "human-draft-colon-spatial",
+      "source_ref": "human-draft-inventory-audit-040",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-024",
+      "routine_ref": "human-draft-routine-024",
+      "inventory_profile_ref": "human-draft-inventory-profiles-024",
+      "archetype_ref": "human-draft-archeologue",
+      "source_ref": "human-draft-inventory-audit-024",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-025",
+      "routine_ref": "human-draft-routine-024",
+      "inventory_profile_ref": "human-draft-inventory-profiles-023",
+      "archetype_ref": "human-draft-archeologue",
+      "source_ref": "human-draft-context-binding-012",
+      "source_status": "proposed",
+      "status": "proposed_review",
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-routine-inventory-binding-026",
+      "routine_ref": "human-draft-routine-025",
+      "inventory_profile_ref": "human-draft-inventory-profiles-021",
+      "archetype_ref": "human-draft-sage-femme",
+      "source_ref": "human-draft-inventory-audit-021",
+      "source_status": "exact_name_match",
+      "status": "proposed_review",
+      "equip_automatically": false
+    }
+  ],
+  "uncovered_routines": [
+    "Enseignant",
+    "Commerçant",
+    "Retraité",
+    "Étudiant",
+    "Agent de sécurité"
+  ]
+}
