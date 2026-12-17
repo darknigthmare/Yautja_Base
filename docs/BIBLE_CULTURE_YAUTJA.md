@@ -392,3 +392,14 @@ Les notes visuelles ne prouvent ni la présence d'une image ni sa fidélité. Pr
 
 ## 67. Badlands : autorité familiale, parures et mérite
 Dossier à vérifier sur le film : Njohrr, Kwei et Dek illustrent des rapports familiaux et une autorité de clan. Les sources de production indexées au lot197 permettent d'étudier les ornements de Njohrr, mais ne suffisent pas à établir un code vestimentaire universel. Distinguer statut social, parenté, mérite, accès aux équipements et contrainte exercée par le chef. Comparer les scènes de protection de Dek par Kwei et les règles d'accès au camouflage et au canon d'épaule déjà recensées. Pour les jeux originaux, prévoir des règles variables par clan, mentor et rang ; ces propositions ne sont pas des faits canoniques. Références visuelles à relever : costume entier, cape, ornements, casque, inscriptions et scènes de dialogue. Sources existantes : src-avpg-badlands-father-weta, src-avpg-badlands-weta, src-film-badlands-disney. Aucun nouveau contrôle primaire dans ce lot.
+
+## 68. Killer of Killers : pouvoir, captivité et symbolisme du Grendel King
+
+### Observations et limites
+Le Grendel King est associé à une parure osseuse et à un masque en crâne Yautja dans les descriptions de production indexées sous `src-avpg-kok-warlord`. Le catalogue distingue le personnage, l'arène et la biostase des captifs. La signification religieuse du costume, le statut juridique des captifs et le caractère universel de ces pratiques ne sont pas établis par ces seuls éléments. Ne pas assimiler automatiquement le Warlord au Black God ni à un Bad Blood.
+
+### Applications originales (non canoniques)
+Pour La Longue Chasse et Hive Warriors : distinguer autorité politique, prestige de chasse, intimidation, gestion des captifs et légitimité rituelle. Prévoir des réactions variables selon clan et allégeance, ainsi que des conflits entre traditions locales et autorité du chef. Les parures ne doivent pas suffire à déterminer l'alignement d'un personnage.
+
+### Documentation visuelle à contrôler
+Vues avant/arrière du costume, masque, cape, arène, dispositifs de stase ; distinguer concepts, images finales et adaptations. Sources déjà indexées : `src-avpg-kok-warlord`, `src-avpg-kok-farzad`. Aucun nouveau contrôle primaire dans ce lot.
