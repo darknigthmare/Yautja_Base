@@ -13337,6 +13337,28 @@
         "src-print-neca18"
       ],
       "note": "Rapprochement narratif ou adaptation romanesque; présence précise et identité intercontinuité à confirmer dans le texte original."
+    },
+    {
+      "id": "rel-lot270-kalakta",
+      "from_id": "yautja-print-kalakta",
+      "to_id": "yautja-print-clan-677",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "note": "Affiliation déclarée dans la fiche historique."
+    },
+    {
+      "id": "rel-lot270-yaquita",
+      "from_id": "yautja-print-yaquita",
+      "to_id": "yautja-print-wounded-clan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-secondary-avpc-armageddon"
+      ],
+      "note": "Affiliation déclarée dans la fiche historique."
     }
   ]
 }
