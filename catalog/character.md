@@ -1,4 +1,4 @@
-# character — 403 références
+# character — 404 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -625,7 +625,7 @@ Personnage interprété par Dakota Beavers et identifié dans les photographies 
 
 Personnage lié à une séquence de réparation chez Weyland-Yutani.
 
-**Notes** : Identité et rôle narratif complet à recouper avec le film.
+**Notes** : Identité et rôle narratif complet à recouper avec le film. Pistes à confirmer : synthétique antagoniste, pilote du Super Power Loader (yautja-film-badlands-super-power-loader), conflit avec Abe dans une scène supprimée. Ne pas confondre montage final et suppléments. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -637,6 +637,8 @@ Personnage lié à une séquence de réparation chez Weyland-Yutani.
 - **Vérification** : verified
 
 Synthétique Weyland-Yutani privée de la partie inférieure du corps.
+
+**Notes** :  Pistes de modularité : partie supérieure et inférieure séparées, transport dorsal, reconnexion des jambes ; distinguer accessoires de figurine et équipement filmique. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -1658,7 +1660,7 @@ Chasseur de la BD AVP originale lié au parcours de Machiko.
 
 - Contrôler les accessoires BD et les ajouts propres à la figurine séparément.
 
-**Notes** :  Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.
+**Notes** :  Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-dachande (adaptation romanesque). Conserver les deux identifiants ; ne pas fusionner les événements.
 
 **Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
@@ -1696,7 +1698,7 @@ Design Kenner repris dans une série hommage NECA.
 
 Noms romanesques associés au chasseur surnommé Broken Tusk.
 
-**Notes** : Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.
+**Notes** : Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-broken-tusk (comic original). Conserver les deux identifiants ; ne pas fusionner les événements.
 
 **Sources de la fiche** : [Aliens vs. Predator: Prey — Novel Plot & Lore](https://www.avpcentral.com/aliens-vs-predator-prey) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
@@ -5381,6 +5383,7 @@ Candidat de documentation du film Prey.
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
+- **Alias** : Njohrr, Njhorr, Father Predator
 
 Piste documentaire du film Badlands; présence et appellation à confirmer.
 
@@ -5388,7 +5391,24 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Squirt
+
+- **ID** : `yautja-film-genna-squirt`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. Individu candidat de l'espèce Spray Snake.
+
+**Sources de la fiche** : [Genna — Spray Snake, Squirt](https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/)
 
