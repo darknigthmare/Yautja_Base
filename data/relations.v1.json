@@ -1021,6 +1021,28 @@
         "src-project-long-biomask-editions-index"
       ],
       "note": "Association historique CL006, limitée à Three World War."
+    },
+    {
+      "id": "relation-film-medical-kit-1987",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-film-medical-kit-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Association de scène à contrôler sur le film."
+    },
+    {
+      "id": "relation-film-medical-kit-1990",
+      "from_id": "yautja-film-city-hunter",
+      "to_id": "yautja-film-medical-kit-1990",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "note": "Association de scène à contrôler sur le film."
     }
   ]
 }
