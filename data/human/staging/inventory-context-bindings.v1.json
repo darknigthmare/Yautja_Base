@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-context-binding-001",
+      "inventory_profile_ref": "human-draft-inventory-profiles-006",
+      "compatible_archetype_refs": [
+        "human-draft-pecheur",
+        "human-draft-patron-pecheur"
+      ],
+      "status": "proposed",
+      "context": "Pêcheur côtier",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-002",
+      "inventory_profile_ref": "human-draft-inventory-profiles-007",
+      "compatible_archetype_refs": [
+        "human-draft-pecheur",
+        "human-draft-patron-pecheur"
+      ],
+      "status": "proposed",
+      "context": "Pêcheur hauturier",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-003",
+      "inventory_profile_ref": "human-draft-inventory-profiles-004",
+      "compatible_archetype_refs": [
+        "human-draft-touriste"
+      ],
+      "status": "proposed",
+      "context": "Touriste à la plage",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-004",
+      "inventory_profile_ref": "human-draft-inventory-profiles-005",
+      "compatible_archetype_refs": [
+        "human-draft-touriste"
+      ],
+      "status": "proposed",
+      "context": "Touriste en randonnée",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-005",
+      "inventory_profile_ref": "human-draft-inventory-profiles-037",
+      "compatible_archetype_refs": [
+        "human-draft-policier",
+        "human-draft-gendarme",
+        "human-draft-policier-municipal",
+        "human-draft-policier-maritime"
+      ],
+      "status": "proposed",
+      "context": "Policier en service",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-006",
+      "inventory_profile_ref": "human-draft-inventory-profiles-036",
+      "compatible_archetype_refs": [
+        "human-draft-policier",
+        "human-draft-gendarme",
+        "human-draft-policier-municipal",
+        "human-draft-policier-maritime"
+      ],
+      "status": "proposed",
+      "context": "Policier hors service",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-007",
+      "inventory_profile_ref": "human-draft-inventory-profiles-039",
+      "compatible_archetype_refs": [
+        "human-draft-fantassin",
+        "human-draft-officier",
+        "human-draft-marin-militaire",
+        "human-draft-pilote-militaire"
+      ],
+      "status": "proposed",
+      "context": "Militaire en service",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-008",
+      "inventory_profile_ref": "human-draft-inventory-profiles-038",
+      "compatible_archetype_refs": [
+        "human-draft-fantassin",
+        "human-draft-officier",
+        "human-draft-marin-militaire",
+        "human-draft-pilote-militaire"
+      ],
+      "status": "proposed",
+      "context": "Militaire au repos",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-009",
+      "inventory_profile_ref": "human-draft-inventory-profiles-001",
+      "compatible_archetype_refs": [
+        "human-draft-habitant-rural",
+        "human-draft-habitant-urbain",
+        "human-draft-habitant-cotier",
+        "human-draft-habitant-isole"
+      ],
+      "status": "proposed",
+      "context": "Civil au domicile",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-010",
+      "inventory_profile_ref": "human-draft-inventory-profiles-002",
+      "compatible_archetype_refs": [
+        "human-draft-habitant-rural",
+        "human-draft-habitant-urbain",
+        "human-draft-habitant-cotier",
+        "human-draft-habitant-isole"
+      ],
+      "status": "proposed",
+      "context": "Civil au marché",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-011",
+      "inventory_profile_ref": "human-draft-inventory-profiles-003",
+      "compatible_archetype_refs": [
+        "human-draft-habitant-rural",
+        "human-draft-habitant-urbain",
+        "human-draft-habitant-cotier",
+        "human-draft-habitant-isole"
+      ],
+      "status": "proposed",
+      "context": "Civil en déplacement",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-012",
+      "inventory_profile_ref": "human-draft-inventory-profiles-023",
+      "compatible_archetype_refs": [
+        "human-draft-biologiste",
+        "human-draft-geologue",
+        "human-draft-botaniste",
+        "human-draft-xenobiologiste",
+        "human-draft-archeologue"
+      ],
+      "status": "proposed",
+      "context": "Scientifique de terrain",
+      "exhaustive": false
+    },
+    {
+      "id": "human-draft-context-binding-013",
+      "inventory_profile_ref": "human-draft-inventory-profiles-030",
+      "compatible_archetype_refs": [
+        "human-draft-receptionniste",
+        "human-draft-concierge",
+        "human-draft-serveur",
+        "human-draft-agent-d-entretien"
+      ],
+      "status": "proposed",
+      "context": "Personnel hôtelier",
+      "exhaustive": false
+    }
+  ]
+}
