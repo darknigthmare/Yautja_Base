@@ -5879,6 +5879,446 @@
         "src-game-phg-predator"
       ],
       "note": "Rapprochement documentaire de famille par nom commun; modèles et gameplay distincts, identité géométrique non vérifiée."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-ash-marches-service-hall",
+      "from_id": "yautja-project-longue-npc-ash-marches-service-hall",
+      "to_id": "yautja-project-longue-clan-maisons-des-braises",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-ash-marches-service-forge",
+      "from_id": "yautja-project-longue-npc-ash-marches-service-forge",
+      "to_id": "yautja-project-longue-clan-maisons-des-braises",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-ash-marches-service-clinic",
+      "from_id": "yautja-project-longue-npc-ash-marches-service-clinic",
+      "to_id": "yautja-project-longue-clan-maisons-des-braises",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-ash-marches-service-archive",
+      "from_id": "yautja-project-longue-npc-ash-marches-service-archive",
+      "to_id": "yautja-project-longue-clan-maisons-des-braises",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-glass-desert-service-hall",
+      "from_id": "yautja-project-longue-npc-glass-desert-service-hall",
+      "to_id": "yautja-project-longue-clan-peuple-des-citernes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-glass-desert-service-forge",
+      "from_id": "yautja-project-longue-npc-glass-desert-service-forge",
+      "to_id": "yautja-project-longue-clan-peuple-des-citernes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-glass-desert-service-clinic",
+      "from_id": "yautja-project-longue-npc-glass-desert-service-clinic",
+      "to_id": "yautja-project-longue-clan-peuple-des-citernes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-glass-desert-service-archive",
+      "from_id": "yautja-project-longue-npc-glass-desert-service-archive",
+      "to_id": "yautja-project-longue-clan-peuple-des-citernes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-pillar-jungle-service-hall",
+      "from_id": "yautja-project-longue-npc-pillar-jungle-service-hall",
+      "to_id": "yautja-project-longue-clan-gardiens-des-hautes-branches",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-pillar-jungle-service-forge",
+      "from_id": "yautja-project-longue-npc-pillar-jungle-service-forge",
+      "to_id": "yautja-project-longue-clan-gardiens-des-hautes-branches",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-pillar-jungle-service-clinic",
+      "from_id": "yautja-project-longue-npc-pillar-jungle-service-clinic",
+      "to_id": "yautja-project-longue-clan-gardiens-des-hautes-branches",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-pillar-jungle-service-archive",
+      "from_id": "yautja-project-longue-npc-pillar-jungle-service-archive",
+      "to_id": "yautja-project-longue-clan-gardiens-des-hautes-branches",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-luminous-marshes-service-hall",
+      "from_id": "yautja-project-longue-npc-luminous-marshes-service-hall",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-eaux-calmes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-luminous-marshes-service-forge",
+      "from_id": "yautja-project-longue-npc-luminous-marshes-service-forge",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-eaux-calmes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-luminous-marshes-service-clinic",
+      "from_id": "yautja-project-longue-npc-luminous-marshes-service-clinic",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-eaux-calmes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-luminous-marshes-service-archive",
+      "from_id": "yautja-project-longue-npc-luminous-marshes-service-archive",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-eaux-calmes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-storm-chain-service-hall",
+      "from_id": "yautja-project-longue-npc-storm-chain-service-hall",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-cretes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-storm-chain-service-forge",
+      "from_id": "yautja-project-longue-npc-storm-chain-service-forge",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-cretes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-storm-chain-service-clinic",
+      "from_id": "yautja-project-longue-npc-storm-chain-service-clinic",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-cretes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-storm-chain-service-archive",
+      "from_id": "yautja-project-longue-npc-storm-chain-service-archive",
+      "to_id": "yautja-project-longue-clan-veilleurs-des-cretes",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-leviathan-coast-service-hall",
+      "from_id": "yautja-project-longue-npc-leviathan-coast-service-hall",
+      "to_id": "yautja-project-longue-clan-maisons-du-rivage",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-leviathan-coast-service-forge",
+      "from_id": "yautja-project-longue-npc-leviathan-coast-service-forge",
+      "to_id": "yautja-project-longue-clan-maisons-du-rivage",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-leviathan-coast-service-clinic",
+      "from_id": "yautja-project-longue-npc-leviathan-coast-service-clinic",
+      "to_id": "yautja-project-longue-clan-maisons-du-rivage",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-leviathan-coast-service-archive",
+      "from_id": "yautja-project-longue-npc-leviathan-coast-service-archive",
+      "to_id": "yautja-project-longue-clan-maisons-du-rivage",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-thermal-caves-service-hall",
+      "from_id": "yautja-project-longue-npc-thermal-caves-service-hall",
+      "to_id": "yautja-project-longue-clan-artisans-de-la-roche-chaude",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-thermal-caves-service-forge",
+      "from_id": "yautja-project-longue-npc-thermal-caves-service-forge",
+      "to_id": "yautja-project-longue-clan-artisans-de-la-roche-chaude",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-thermal-caves-service-clinic",
+      "from_id": "yautja-project-longue-npc-thermal-caves-service-clinic",
+      "to_id": "yautja-project-longue-clan-artisans-de-la-roche-chaude",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-thermal-caves-service-archive",
+      "from_id": "yautja-project-longue-npc-thermal-caves-service-archive",
+      "to_id": "yautja-project-longue-clan-artisans-de-la-roche-chaude",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-cold-crown-service-hall",
+      "from_id": "yautja-project-longue-npc-cold-crown-service-hall",
+      "to_id": "yautja-project-longue-clan-maisons-du-givre",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-cold-crown-service-forge",
+      "from_id": "yautja-project-longue-npc-cold-crown-service-forge",
+      "to_id": "yautja-project-longue-clan-maisons-du-givre",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-cold-crown-service-clinic",
+      "from_id": "yautja-project-longue-npc-cold-crown-service-clinic",
+      "to_id": "yautja-project-longue-clan-maisons-du-givre",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-cold-crown-service-archive",
+      "from_id": "yautja-project-longue-npc-cold-crown-service-archive",
+      "to_id": "yautja-project-longue-clan-maisons-du-givre",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-first-city-ruins-service-hall",
+      "from_id": "yautja-project-longue-npc-first-city-ruins-service-hall",
+      "to_id": "yautja-project-longue-clan-conservateurs-des-anciennes-pierres",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-first-city-ruins-service-forge",
+      "from_id": "yautja-project-longue-npc-first-city-ruins-service-forge",
+      "to_id": "yautja-project-longue-clan-conservateurs-des-anciennes-pierres",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-first-city-ruins-service-clinic",
+      "from_id": "yautja-project-longue-npc-first-city-ruins-service-clinic",
+      "to_id": "yautja-project-longue-clan-conservateurs-des-anciennes-pierres",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-first-city-ruins-service-archive",
+      "from_id": "yautja-project-longue-npc-first-city-ruins-service-archive",
+      "to_id": "yautja-project-longue-clan-conservateurs-des-anciennes-pierres",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-forbidden-reserve-service-hall",
+      "from_id": "yautja-project-longue-npc-forbidden-reserve-service-hall",
+      "to_id": "yautja-project-longue-clan-gardiens-du-confinement",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-forbidden-reserve-service-forge",
+      "from_id": "yautja-project-longue-npc-forbidden-reserve-service-forge",
+      "to_id": "yautja-project-longue-clan-gardiens-du-confinement",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-forbidden-reserve-service-clinic",
+      "from_id": "yautja-project-longue-npc-forbidden-reserve-service-clinic",
+      "to_id": "yautja-project-longue-clan-gardiens-du-confinement",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
+    },
+    {
+      "id": "rel-clan-yautja-project-longue-npc-forbidden-reserve-service-archive",
+      "from_id": "yautja-project-longue-npc-forbidden-reserve-service-archive",
+      "to_id": "yautja-project-longue-clan-gardiens-du-confinement",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Affiliation déclarée dans les métadonnées du PNJ V115."
     }
   ]
 }
