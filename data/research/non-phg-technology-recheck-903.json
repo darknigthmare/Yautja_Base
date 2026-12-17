@@ -1,0 +1,183 @@
+{
+  "base_blob": "6e6dd031ce541654ae9f858414b44b8de23bb234",
+  "rows": [
+    {
+      "work": "extinction",
+      "name": "Omni-viewer",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "extinction",
+      "name": "Killscreen Generator",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "extinction",
+      "name": "Warhead Swarm",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "extinction",
+      "name": "Dual Blazer",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "extinction",
+      "name": "Glory Strike",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "primal-hunt",
+      "name": "Stasis field",
+      "classification_note": "Distinguish artifact effect from separate device.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "primal-hunt",
+      "name": "Ancient cloak",
+      "classification_note": "Distinguish artifact effect from separate device.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-evolution",
+      "name": "Medikit",
+      "classification_note": "Check film relationships and gameplay category.",
+      "matches": [
+        {
+          "id": "yautja-film-medicomp-1987",
+          "kind": "equipment",
+          "work_ids": [
+            "work-film-predator-1987"
+          ]
+        }
+      ],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-evolution",
+      "name": "Energy Recharger",
+      "classification_note": "Check film relationships and gameplay category.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-evolution",
+      "name": "Falconer drone",
+      "classification_note": "Check film relationships and gameplay category.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Target tagging",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Evidence removal device",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Cloak",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Tech vision",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Thermal vision",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Alien vision",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "fortnite",
+      "name": "Hunter's Trophy",
+      "classification_note": "Cosmetic, temporary item and emote respectively; verify.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "fortnite",
+      "name": "Cloaking Device",
+      "classification_note": "Cosmetic, temporary item and emote respectively; verify.",
+      "matches": [],
+      "verification": "to_verify",
+      "current_matches": []
+    },
+    {
+      "work": "fortnite",
+      "name": "Bio-Helmet Online",
+      "classification_note": "Cosmetic, temporary item and emote respectively; verify.",
+      "matches": [
+        {
+          "id": "yautja-game-fortnite-biohelmet",
+          "kind": "animation",
+          "work_ids": [
+            "work-game-fortnite-predator"
+          ]
+        }
+      ],
+      "verification": "to_verify",
+      "current_matches": [
+        {
+          "id": "yautja-game-fortnite-biohelmet",
+          "kind": "animation",
+          "work_ids": [
+            "work-game-fortnite-predator"
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "research_only",
+  "notes": "Exact name comparison only; no source or visual certification."
+}
