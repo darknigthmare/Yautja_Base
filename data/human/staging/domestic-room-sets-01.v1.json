@@ -1,0 +1,864 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-domestic-room-set-001",
+      "name": "Chambre historique rurale",
+      "era": "historical",
+      "setting": "rural",
+      "wealth": "modest",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-001"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-008",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-048"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-007",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-002",
+      "name": "Chambre historique aisée",
+      "era": "historical",
+      "setting": "urban",
+      "wealth": "affluent",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-002"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-006"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-010",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-003",
+      "name": "Cuisine historique rurale",
+      "era": "historical",
+      "setting": "rural",
+      "wealth": "modest",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-004"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-007"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-054"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-007",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-009"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-012",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-010"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-004",
+      "name": "Salle commune historique",
+      "era": "historical",
+      "setting": "rural",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-004"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-005"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-074"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-008",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-044"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-005",
+      "name": "Chambre enfant historique",
+      "era": "historical",
+      "setting": "residential",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-003"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-010",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-046"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-014"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-006",
+      "name": "Atelier scolaire historique",
+      "era": "historical",
+      "setting": "education",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-education-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-011"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-012",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-050"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-005"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-007",
+      "name": "Salon contemporain modeste",
+      "era": "modern",
+      "setting": "urban",
+      "wealth": "modest",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-007",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-018"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-021"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-017"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-008",
+      "name": "Salon contemporain familial",
+      "era": "modern",
+      "setting": "residential",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-007",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-018"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-021"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-022"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-003",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-009",
+      "name": "Cuisine contemporaine compacte",
+      "era": "modern",
+      "setting": "urban",
+      "wealth": "modest",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-019"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-012",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-020"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-001",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-004",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-010",
+      "name": "Cuisine contemporaine familiale",
+      "era": "modern",
+      "setting": "residential",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-017"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-047"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-019"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-012",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-020"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-011",
+      "name": "Chambre enfant contemporaine",
+      "era": "modern",
+      "setting": "residential",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-015"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-040"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-041"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-toys-010",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-012",
+      "name": "Bureau scolaire contemporain",
+      "era": "modern",
+      "setting": "education",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-025"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-education-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-058"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-education-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-061"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-education-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-062"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-013",
+      "name": "Buanderie contemporaine",
+      "era": "modern",
+      "setting": "residential",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-024"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-064"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-001",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-014",
+      "name": "Jardin résidentiel contemporain",
+      "era": "modern",
+      "setting": "rural",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-garden-003",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-072"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-073"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-006",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-015",
+      "name": "Cabine coloniale individuelle",
+      "era": "future",
+      "setting": "colonial",
+      "wealth": "modest",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-026"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-030"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-010",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-049"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-037"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-016",
+      "name": "Cabine coloniale familiale",
+      "era": "future",
+      "setting": "colonial",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-027"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-028"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-030"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-033"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-017",
+      "name": "Mess de station",
+      "era": "future",
+      "setting": "industrial",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-029"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-006",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-012",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-032"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-011",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-031"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-018",
+      "name": "Salle de repos scientifique",
+      "era": "future",
+      "setting": "scientific",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-007",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-033"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-kitchen-010",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-057"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-036"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-019",
+      "name": "Quartier militaire de repos",
+      "era": "future",
+      "setting": "military",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-026"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-030"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-037"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-020",
+      "name": "Salon corporatif haut de gamme",
+      "era": "future",
+      "setting": "corporate",
+      "wealth": "affluent",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-007",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-033"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-036"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-029"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-021",
+      "name": "Salle de loisirs coloniale",
+      "era": "future",
+      "setting": "colonial",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-leisure-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-034"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-068"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-070"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-022",
+      "name": "Buanderie orbitale",
+      "era": "future",
+      "setting": "industrial",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-006",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-035"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-housekeeping-001",
+          "variant_candidate_refs": [],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-023",
+      "name": "Habitat colonial désaffecté",
+      "era": "future",
+      "setting": "colonial",
+      "wealth": "unknown",
+      "condition": "abandoned",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-furniture-001",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-026"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-009",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-030"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-furniture-005",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-029"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-leisure-004",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-037"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    },
+    {
+      "id": "human-draft-domestic-room-set-024",
+      "name": "Coin hydroponique résidentiel",
+      "era": "future",
+      "setting": "colonial",
+      "wealth": "standard",
+      "condition": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-domestic-object-garden-003",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-071"
+          ],
+          "fallback": "requires_era_review"
+        },
+        {
+          "object_ref": "human-draft-domestic-object-garden-002",
+          "variant_candidate_refs": [
+            "human-draft-domestic-era-variant-036"
+          ],
+          "fallback": "requires_era_review"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null
+    }
+  ],
+  "policy": "Original room composition candidates; missing era variants require review, not automatic cross-era substitution. Wealth labels describe fictional furnishing budgets only."
+}
