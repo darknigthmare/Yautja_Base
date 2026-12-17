@@ -1,0 +1,2259 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-assistance-mount-001",
+      "part_ref": "human-draft-assistance-part-stroller-001",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.001",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-001"
+    },
+    {
+      "id": "human-draft-assistance-mount-002",
+      "part_ref": "human-draft-assistance-part-stroller-002",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.002",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "rotation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-002"
+    },
+    {
+      "id": "human-draft-assistance-mount-003",
+      "part_ref": "human-draft-assistance-part-stroller-003",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.003",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "rotation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-003"
+    },
+    {
+      "id": "human-draft-assistance-mount-004",
+      "part_ref": "human-draft-assistance-part-stroller-004",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.004",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-004"
+    },
+    {
+      "id": "human-draft-assistance-mount-005",
+      "part_ref": "human-draft-assistance-part-stroller-005",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.005",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "articulation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-005"
+    },
+    {
+      "id": "human-draft-assistance-mount-006",
+      "part_ref": "human-draft-assistance-part-stroller-006",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.006",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-006"
+    },
+    {
+      "id": "human-draft-assistance-mount-007",
+      "part_ref": "human-draft-assistance-part-stroller-007",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.007",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-007"
+    },
+    {
+      "id": "human-draft-assistance-mount-008",
+      "part_ref": "human-draft-assistance-part-stroller-008",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.008",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-008"
+    },
+    {
+      "id": "human-draft-assistance-mount-009",
+      "part_ref": "human-draft-assistance-part-stroller-009",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.009",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-009"
+    },
+    {
+      "id": "human-draft-assistance-mount-010",
+      "part_ref": "human-draft-assistance-part-stroller-010",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.010",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "articulation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-010"
+    },
+    {
+      "id": "human-draft-assistance-mount-011",
+      "part_ref": "human-draft-assistance-part-stroller-011",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.011",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-011"
+    },
+    {
+      "id": "human-draft-assistance-mount-012",
+      "part_ref": "human-draft-assistance-part-stroller-012",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.012",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-012"
+    },
+    {
+      "id": "human-draft-assistance-mount-013",
+      "part_ref": "human-draft-assistance-part-stroller-013",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.013",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-013"
+    },
+    {
+      "id": "human-draft-assistance-mount-014",
+      "part_ref": "human-draft-assistance-part-stroller-014",
+      "parent_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "mount_key": "stroller.014",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-stroller-014"
+    },
+    {
+      "id": "human-draft-assistance-mount-015",
+      "part_ref": "human-draft-assistance-part-wheelchair-001",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.001",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-001"
+    },
+    {
+      "id": "human-draft-assistance-mount-016",
+      "part_ref": "human-draft-assistance-part-wheelchair-002",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.002",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-002"
+    },
+    {
+      "id": "human-draft-assistance-mount-017",
+      "part_ref": "human-draft-assistance-part-wheelchair-003",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.003",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-003"
+    },
+    {
+      "id": "human-draft-assistance-mount-018",
+      "part_ref": "human-draft-assistance-part-wheelchair-004",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.004",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-004"
+    },
+    {
+      "id": "human-draft-assistance-mount-019",
+      "part_ref": "human-draft-assistance-part-wheelchair-005",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.005",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-005"
+    },
+    {
+      "id": "human-draft-assistance-mount-020",
+      "part_ref": "human-draft-assistance-part-wheelchair-006",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.006",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-006"
+    },
+    {
+      "id": "human-draft-assistance-mount-021",
+      "part_ref": "human-draft-assistance-part-wheelchair-007",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.007",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-007"
+    },
+    {
+      "id": "human-draft-assistance-mount-022",
+      "part_ref": "human-draft-assistance-part-wheelchair-008",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.008",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "rotation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-008"
+    },
+    {
+      "id": "human-draft-assistance-mount-023",
+      "part_ref": "human-draft-assistance-part-wheelchair-009",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.009",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "rotation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-009"
+    },
+    {
+      "id": "human-draft-assistance-mount-024",
+      "part_ref": "human-draft-assistance-part-wheelchair-010",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.010",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-010"
+    },
+    {
+      "id": "human-draft-assistance-mount-025",
+      "part_ref": "human-draft-assistance-part-wheelchair-011",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.011",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "articulation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-011"
+    },
+    {
+      "id": "human-draft-assistance-mount-026",
+      "part_ref": "human-draft-assistance-part-wheelchair-012",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.012",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-012"
+    },
+    {
+      "id": "human-draft-assistance-mount-027",
+      "part_ref": "human-draft-assistance-part-wheelchair-013",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-012",
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "wheelchair.013",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-wheelchair-013"
+    },
+    {
+      "id": "human-draft-assistance-mount-028",
+      "part_ref": "human-draft-assistance-part-powered-wheelchair-001",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "powered-wheelchair.001",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-powered-wheelchair-001"
+    },
+    {
+      "id": "human-draft-assistance-mount-029",
+      "part_ref": "human-draft-assistance-part-powered-wheelchair-002",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "powered-wheelchair.002",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "articulation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-powered-wheelchair-002"
+    },
+    {
+      "id": "human-draft-assistance-mount-030",
+      "part_ref": "human-draft-assistance-part-powered-wheelchair-003",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "powered-wheelchair.003",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-powered-wheelchair-003"
+    },
+    {
+      "id": "human-draft-assistance-mount-031",
+      "part_ref": "human-draft-assistance-part-powered-wheelchair-004",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "powered-wheelchair.004",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-powered-wheelchair-004"
+    },
+    {
+      "id": "human-draft-assistance-mount-032",
+      "part_ref": "human-draft-assistance-part-powered-wheelchair-005",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "mount_key": "powered-wheelchair.005",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-powered-wheelchair-005"
+    },
+    {
+      "id": "human-draft-assistance-mount-033",
+      "part_ref": "human-draft-assistance-part-walker-001",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.001",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-001"
+    },
+    {
+      "id": "human-draft-assistance-mount-034",
+      "part_ref": "human-draft-assistance-part-walker-002",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.002",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-002"
+    },
+    {
+      "id": "human-draft-assistance-mount-035",
+      "part_ref": "human-draft-assistance-part-walker-003",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.003",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-003"
+    },
+    {
+      "id": "human-draft-assistance-mount-036",
+      "part_ref": "human-draft-assistance-part-walker-004",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.004",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-004"
+    },
+    {
+      "id": "human-draft-assistance-mount-037",
+      "part_ref": "human-draft-assistance-part-walker-005",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.005",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "rotation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-005"
+    },
+    {
+      "id": "human-draft-assistance-mount-038",
+      "part_ref": "human-draft-assistance-part-walker-006",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.006",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-006"
+    },
+    {
+      "id": "human-draft-assistance-mount-039",
+      "part_ref": "human-draft-assistance-part-walker-007",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-016"
+      ],
+      "mount_key": "walker.007",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-walker-007"
+    },
+    {
+      "id": "human-draft-assistance-mount-040",
+      "part_ref": "human-draft-assistance-part-cane-crutch-001",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "mount_key": "cane-crutch.001",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-cane-crutch-001"
+    },
+    {
+      "id": "human-draft-assistance-mount-041",
+      "part_ref": "human-draft-assistance-part-cane-crutch-002",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "mount_key": "cane-crutch.002",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-cane-crutch-002"
+    },
+    {
+      "id": "human-draft-assistance-mount-042",
+      "part_ref": "human-draft-assistance-part-cane-crutch-003",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "mount_key": "cane-crutch.003",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "fixed_or_model_specific",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-cane-crutch-003"
+    },
+    {
+      "id": "human-draft-assistance-mount-043",
+      "part_ref": "human-draft-assistance-part-cane-crutch-004",
+      "parent_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015"
+      ],
+      "mount_key": "cane-crutch.004",
+      "coordinate_space": "parent_device_local",
+      "views": {
+        "side_left": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "side_right": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "rear": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "front": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "top_down": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        },
+        "three_quarter": {
+          "pivot": null,
+          "rotation": null,
+          "depth_order": null,
+          "asset_ref": null
+        }
+      },
+      "joint_type": "articulation_candidate",
+      "status": "requires_asset_calibration",
+      "mirror_policy": "explicit_review",
+      "palette_sync_ref": "human-draft-assistance-part-cane-crutch-004"
+    }
+  ],
+  "policy": "Logical game rig placeholders; null values intentional until actual sprites and model-specific pivots are measured. No physical modification guidance."
+}
