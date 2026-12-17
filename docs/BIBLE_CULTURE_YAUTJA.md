@@ -231,3 +231,9 @@ Ces termes sont des pistes documentaires, non une hiérarchie universelle attest
 
 ## 39. Profils de règles claniques — contrat de simulation original
 Chaque règle contient : identifiant stable, version, juridiction, déclencheur, conditions, exceptions, priorité, réponse possible, preuves requises et possibilité de recours. Les règles contradictoires sont évaluées selon la juridiction applicable ; une information inconnue ne devient pas une culpabilité. Les profils de chasse, de guerre et de vie civile sont distincts. Tests attendus : conflit de juridiction, ordre illégitime, erreur d'identification, changement de clan, rite reconnu par un clan mais non par un autre. Aucun de ces tests n'est déclaré exécuté.
+
+## 40. Mythologie, religion et Black God — dossier de recherche
+Le terme Black God est une piste à vérifier sur les textes originaux, avec orthographe, traduction, locuteur, œuvre et page. Distinguer divinité, figure mythique, personnification, invocation et croyance individuelle. Ne pas attribuer un panthéon universel aux Yautja ni fusionner les représentations Hish et autres continuités. Rechercher séparément récits de création, mort, ancêtres, symboles, objets rituels et lieux sacrés. Les cultes et cérémonies inventés pour les jeux sont des créations originales explicitement étiquetées.
+
+## 41. Chasse souterraine et adaptation culturelle
+Le groupe descriptif E5C003 (yautja-print-candidate-pellucidar-hunters) est une piste du crossover Tarzan versus Predator: At the Earth's Core. Son organisation et ses pratiques restent à vérifier dans les fascicules. Pour les jeux, les adaptations originales peuvent inclure orientation sans ciel visible, cartographie de cavernes, gestion des ressources, campements et traditions locales ; aucune n'est attribuée au groupe officiel sans preuve.
