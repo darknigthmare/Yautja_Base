@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-clothing-gap-001",
+      "name": "Gants de manutention portuaire",
+      "family": "professional",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "canonical_ref": null,
+      "compatible_anatomy_refs": []
+    },
+    {
+      "id": "human-draft-clothing-gap-002",
+      "name": "Gants de nettoyage professionnel",
+      "family": "professional",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "canonical_ref": null,
+      "compatible_anatomy_refs": []
+    }
+  ],
+  "corrections": [
+    {
+      "binding_ref": "human-draft-inventory-binding-021",
+      "resolve_name": "Gants de service",
+      "add_equipment_ref": "human-draft-clothing-gap-001"
+    },
+    {
+      "binding_ref": "human-draft-inventory-binding-035",
+      "resolve_name": "Gants de service",
+      "add_equipment_ref": "human-draft-clothing-gap-002"
+    }
+  ],
+  "note": "Distinct occupational gloves; military service glove not reused as equivalent."
+}
