@@ -389,3 +389,6 @@ Prioriser œuvres primaires, IllFonic, AVP Central, AVP Galaxy, Xenopedia/Fandom
   }
 }
 Les notes visuelles ne prouvent ni la présence d'une image ni sa fidélité. Priorité : personnages nommés, biomasks, équipements signatures, puis variantes et environnements. Pour les rites, relever les scènes et leur contexte avant toute généralisation culturelle. Les galeries précédemment indexées restent à inspecter image par image.
+
+## 67. Badlands : autorité familiale, parures et mérite
+Dossier à vérifier sur le film : Njohrr, Kwei et Dek illustrent des rapports familiaux et une autorité de clan. Les sources de production indexées au lot197 permettent d'étudier les ornements de Njohrr, mais ne suffisent pas à établir un code vestimentaire universel. Distinguer statut social, parenté, mérite, accès aux équipements et contrainte exercée par le chef. Comparer les scènes de protection de Dek par Kwei et les règles d'accès au camouflage et au canon d'épaule déjà recensées. Pour les jeux originaux, prévoir des règles variables par clan, mentor et rang ; ces propositions ne sont pas des faits canoniques. Références visuelles à relever : costume entier, cape, ornements, casque, inscriptions et scènes de dialogue. Sources existantes : src-avpg-badlands-father-weta, src-avpg-badlands-weta, src-film-badlands-disney. Aucun nouveau contrôle primaire dans ce lot.
