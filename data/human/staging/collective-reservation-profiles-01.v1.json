@@ -1,0 +1,1303 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-collective-reservation-001",
+      "activity_ref": "human-draft-collective-activity-001",
+      "room_ref": "human-draft-professional-room-set-025",
+      "mode": "queue",
+      "capacity_candidate": 8,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "fifo_candidate",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-002",
+      "activity_ref": "human-draft-collective-activity-002",
+      "room_ref": "human-draft-professional-room-set-022",
+      "mode": "queue",
+      "capacity_candidate": 6,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "fifo_candidate",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-003",
+      "activity_ref": "human-draft-collective-activity-003",
+      "room_ref": "human-draft-professional-room-set-001",
+      "mode": "waiting",
+      "capacity_candidate": 8,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "optional_appointment_candidate",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-004",
+      "activity_ref": "human-draft-collective-activity-004",
+      "room_ref": "human-draft-professional-room-set-007",
+      "mode": "group",
+      "capacity_candidate": 24,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-005",
+      "activity_ref": "human-draft-collective-activity-005",
+      "room_ref": "human-draft-professional-room-set-006",
+      "mode": "group",
+      "capacity_candidate": 8,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-006",
+      "activity_ref": "human-draft-collective-activity-006",
+      "room_ref": "human-draft-professional-room-set-009",
+      "mode": "group",
+      "capacity_candidate": 12,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-007",
+      "activity_ref": "human-draft-collective-activity-007",
+      "room_ref": "human-draft-professional-room-set-010",
+      "mode": "team",
+      "capacity_candidate": 4,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-008",
+      "activity_ref": "human-draft-collective-activity-008",
+      "room_ref": "human-draft-professional-room-set-026",
+      "mode": "queue",
+      "capacity_candidate": 6,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "fifo_candidate",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-009",
+      "activity_ref": "human-draft-collective-activity-009",
+      "room_ref": "human-draft-professional-room-set-013",
+      "mode": "team",
+      "capacity_candidate": 4,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-010",
+      "activity_ref": "human-draft-collective-activity-010",
+      "room_ref": "human-draft-professional-room-set-027",
+      "mode": "team",
+      "capacity_candidate": 8,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-011",
+      "activity_ref": "human-draft-collective-activity-011",
+      "room_ref": "human-draft-professional-room-set-017",
+      "mode": "team",
+      "capacity_candidate": 6,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-012",
+      "activity_ref": "human-draft-collective-activity-012",
+      "room_ref": "human-draft-professional-room-set-028",
+      "mode": "team",
+      "capacity_candidate": 8,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-013",
+      "activity_ref": "human-draft-collective-activity-013",
+      "room_ref": "human-draft-professional-room-set-020",
+      "mode": "team",
+      "capacity_candidate": 4,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-014",
+      "activity_ref": "human-draft-collective-activity-014",
+      "room_ref": "human-draft-professional-room-set-023",
+      "mode": "group",
+      "capacity_candidate": 16,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-015",
+      "activity_ref": "human-draft-collective-activity-015",
+      "room_ref": "human-draft-professional-room-set-019",
+      "mode": "team",
+      "capacity_candidate": 4,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "contextual_review",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-collective-reservation-016",
+      "activity_ref": "human-draft-collective-activity-016",
+      "room_ref": "human-draft-professional-room-set-029",
+      "mode": "queue",
+      "capacity_candidate": 6,
+      "capacity_verified": false,
+      "states": [
+        "requested",
+        "waiting",
+        "reserved",
+        "active",
+        "completed",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        [
+          "requested",
+          "waiting",
+          "capacity_unavailable"
+        ],
+        [
+          "requested",
+          "reserved",
+          "capacity_available"
+        ],
+        [
+          "waiting",
+          "reserved",
+          "slot_available"
+        ],
+        [
+          "reserved",
+          "active",
+          "participant_ready"
+        ],
+        [
+          "active",
+          "completed",
+          "activity_finished"
+        ],
+        [
+          "requested",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "waiting",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "reserved",
+          "cancelled",
+          "withdraw"
+        ],
+        [
+          "active",
+          "cancelled",
+          "interrupt"
+        ],
+        [
+          "waiting",
+          "expired",
+          "timeout"
+        ],
+        [
+          "reserved",
+          "expired",
+          "timeout"
+        ]
+      ],
+      "ordering": "fifo_candidate",
+      "appointment_policy": "contextual_review",
+      "reservation_timeout_ms": null,
+      "release_on_terminal_state": true,
+      "atomic_capacity_check_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Declarative game reservation profiles. Capacity, priority exceptions, timeout, accessibility and atomic allocation require runtime validation."
+}
