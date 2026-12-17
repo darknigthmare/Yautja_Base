@@ -1,0 +1,89 @@
+{
+  "status": "review_only",
+  "source": "Yautja_Catalogue_Detaille_V6_2026-12-10.xlsx",
+  "source_sha256": "fc95c4ba20545763e3baa7ba2d34576bd985ad5362c99333cef422f8defacd6b",
+  "records": [
+    {
+      "local_id": "single_scythe",
+      "historical_ids": [
+        "GI234",
+        "GI302",
+        "EI0318",
+        "EI0613"
+      ],
+      "decision": "related_only",
+      "reason": "Different works or blade types; Predators attribution not established."
+    },
+    {
+      "local_id": "super_cleaver",
+      "historical_ids": [],
+      "decision": "unresolved"
+    },
+    {
+      "local_id": "broadsword",
+      "historical_ids": [
+        "GI223"
+      ],
+      "decision": "related_only",
+      "reason": "Nanovibronic Edge is not proof of ceremonial broadsword."
+    },
+    {
+      "local_id": "daggers",
+      "historical_ids": [
+        "FI0040",
+        "FI0079",
+        "FI0091",
+        "EI0485",
+        "EI0447",
+        "R5I001",
+        "R4I004"
+      ],
+      "decision": "family_only",
+      "reason": "Preserve distinct owners and editions."
+    },
+    {
+      "local_id": "pirate_hook",
+      "historical_ids": [
+        "EI0621",
+        "EI0525",
+        "EI0004"
+      ],
+      "decision": "related_only",
+      "reason": "Different owners; PHG Pirate attribution not established."
+    },
+    {
+      "local_id": "gatling_plasma",
+      "historical_ids": [
+        "R4I025"
+      ],
+      "decision": "related_only",
+      "reason": "Prodos Unleashed reference, not proof of Predators film attribution."
+    },
+    {
+      "local_id": "burner_rifle",
+      "historical_ids": [
+        "EI0106",
+        "EI0017",
+        "EI0098"
+      ],
+      "decision": "family_only",
+      "reason": "Machiko cycle references do not establish Extinction attribution."
+    },
+    {
+      "local_id": "plasma_turret",
+      "historical_ids": [
+        "F4I028"
+      ],
+      "decision": "rejected_equivalence",
+      "reason": "Harpoon turret is not plasma turret."
+    },
+    {
+      "local_id": "emp_mine",
+      "historical_ids": [
+        "GI192"
+      ],
+      "decision": "rejected_equivalence",
+      "reason": "Concrete Jungle Sonic Mine is not proof of The Predator EMP mine."
+    }
+  ]
+}
