@@ -1,0 +1,202 @@
+{
+  "status": "partial",
+  "catalog_checked": "catalog/weapon.md",
+  "matches": [
+    {
+      "existing_id": "yautja-game-avp2-combistick",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-disc",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-netgun",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-plasma-pistol",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-plasmacaster",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-remote-bomb",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-speargun",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-wristblades",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-disc",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-plasma-pistol",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-plasmacaster",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-speargun",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-wristblades",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-combistick",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-glaive",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-maul",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-plasmacaster",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-smart-disc",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-speargun",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-wristblades",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-bleeder-spears",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-nanovibronic",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-omni-caster",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-plasma-glaive",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-predgun",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-combistick",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-shoulder-cannon",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-smart-disk",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-wrist-blade",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-primal-energy-flechette",
+      "action": "enrich_existing"
+    }
+  ],
+  "review": [
+    {
+      "id": "yautja-game-capcom-hunter-polearm",
+      "issue": "Check Hunter versus Warrior attribution against arcade footage; preserve ID until resolved."
+    },
+    {
+      "id": "yautja-game-capcom-hunter-caster",
+      "issue": "Check both playable Yautja cannon variants."
+    }
+  ],
+  "candidate_groups": [
+    {
+      "work": "concrete-jungle",
+      "kind": "upgrade",
+      "count": 14,
+      "rule": "Two upgrades per seven existing weapon IDs; verify visual and functional differences."
+    },
+    {
+      "work": "avp-evolution",
+      "kind": "weapon_variant",
+      "names": [
+        "Novice Blades",
+        "Tracker Blades",
+        "Falconer Blades",
+        "Yautja Blades",
+        "Long Blades",
+        "Inquisitor Combi Stick",
+        "Executioner Combi Stick",
+        "Autarch Combi Stick",
+        "Shiucutter",
+        "Lifescythe",
+        "Praetorian's Tip",
+        "Nanovibronic Disc",
+        "Poli Nanovibronic Disc",
+        "Smart Disc",
+        "Shuriken",
+        "Net Gun",
+        "Double Net Gun",
+        "Triple Net Gun",
+        "Proximity Mines",
+        "Laser Traps"
+      ]
+    },
+    {
+      "work": "avp2010",
+      "kind": "weapon",
+      "names": [
+        "Wristblades",
+        "Plasmacaster",
+        "Smart Disc",
+        "Combistick",
+        "Proximity Mines"
+      ]
+    },
+    {
+      "work": "avp-requiem-psp",
+      "kind": "weapon",
+      "names": [
+        "Wristblades",
+        "Single Plasmacaster",
+        "Dual Plasmacaster",
+        "Combistick",
+        "Throwing Disc",
+        "Shuriken",
+        "Hand Cannon",
+        "Laser Mines",
+        "Razor Whip (unconfirmed)"
+      ]
+    }
+  ],
+  "rules": [
+    "Candidate absence from weapon catalog is not proof of absence from full corpus.",
+    "Check equipment, gameplay and source data before creating IDs.",
+    "Separate weapon, upgrade, projectile, cosmetic and ability.",
+    "No generated exports modified."
+  ]
+}
