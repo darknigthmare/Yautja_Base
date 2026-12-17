@@ -4914,6 +4914,61 @@
         "src-game-concrete-walkthrough2"
       ],
       "note": "Mention dans le guide AVP Galaxy, section niveau 27 ; nature exacte et modèle à vérifier dans le jeu."
+    },
+    {
+      "id": "relation-lot217-chief-obrien",
+      "from_id": "yautja-game-concrete-mission-15",
+      "to_id": "yautja-game-concrete-chief-obrien",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Mention explicite dans le guide consulté ; contrôle en jeu restant."
+    },
+    {
+      "id": "relation-lot217-doctor-ventura",
+      "from_id": "yautja-game-concrete-mission-17",
+      "to_id": "yautja-game-concrete-doctor-ventura",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Mention explicite dans le guide consulté ; contrôle en jeu restant."
+    },
+    {
+      "id": "relation-lot217-dead-man-enforcers",
+      "from_id": "yautja-game-concrete-mission-05",
+      "to_id": "yautja-game-concrete-dead-man-enforcers",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Mention explicite dans le guide consulté ; contrôle en jeu restant."
+    },
+    {
+      "id": "relation-lot217-pack-9",
+      "from_id": "yautja-game-concrete-mission-18",
+      "to_id": "yautja-game-concrete-pack-9",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Mention explicite dans le guide consulté ; contrôle en jeu restant."
+    },
+    {
+      "id": "relation-lot217-super-ulysses",
+      "from_id": "yautja-game-concrete-mission-20",
+      "to_id": "yautja-game-concrete-super-ulysses",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Mention explicite dans le guide consulté ; contrôle en jeu restant."
     }
   ]
 }
