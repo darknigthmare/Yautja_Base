@@ -323,12 +323,15 @@
       ],
       "source_ids": [
         "src-film-prey-flintlock",
-        "src-project-hive-tcg-arsenal-crosswalk"
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-avpg-prey-farzad"
       ],
       "verification": "partial",
       "summary": "Ses projectiles convergent vers la visée laser du masque.",
       "traits": [],
-      "visual_notes": [],
+      "visual_notes": [
+        "Concepts de production Farzad Varahramyan, source src-avpg-prey-farzad ; comparaison au film requise."
+      ],
       "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
@@ -2201,12 +2204,15 @@
       ],
       "source_ids": [
         "src-film-prey-flintlock",
-        "src-project-hive-tcg-arsenal-crosswalk"
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-avpg-prey-farzad"
       ],
       "verification": "verified",
       "summary": "Protection de bras utilisée pour dévier les flèches de Taabe.",
       "traits": [],
-      "visual_notes": [],
+      "visual_notes": [
+        "Concepts de production Farzad Varahramyan, source src-avpg-prey-farzad ; comparaison au film requise."
+      ],
       "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
@@ -24731,6 +24737,116 @@
         "Index illustré à inspecter : https://www.exophase.com/game/predator-hunting-grounds-psn-2/trophies/"
       ],
       "notes": "Succès de plateforme PS5 ; icône individuelle non inspectée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey-spear",
+      "name": "Lance de Feral",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de production relevée dans le lot194 ; présence et forme finale à distinguer du concept.",
+      "traits": [],
+      "visual_notes": [
+        "Article de concept art Farzad Varahramyan déjà indexé : src-avpg-prey-farzad ; image individuelle non inspectée."
+      ],
+      "notes": "Ne pas assimiler concept abandonné au canon film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey-netgun",
+      "name": "Netgun de Feral",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de production relevée dans le lot194 ; présence et forme finale à distinguer du concept.",
+      "traits": [],
+      "visual_notes": [
+        "Article de concept art Farzad Varahramyan déjà indexé : src-avpg-prey-farzad ; image individuelle non inspectée."
+      ],
+      "notes": "Ne pas assimiler concept abandonné au canon film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey-medicomp",
+      "name": "Medicomp de Feral",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de production relevée dans le lot194 ; présence et forme finale à distinguer du concept.",
+      "traits": [],
+      "visual_notes": [
+        "Article de concept art Farzad Varahramyan déjà indexé : src-avpg-prey-farzad ; image individuelle non inspectée."
+      ],
+      "notes": "Ne pas assimiler concept abandonné au canon film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey-cut-clamp",
+      "name": "Cut-Clamp — concept Prey",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de production relevée dans le lot194 ; présence et forme finale à distinguer du concept.",
+      "traits": [],
+      "visual_notes": [
+        "Article de concept art Farzad Varahramyan déjà indexé : src-avpg-prey-farzad ; image individuelle non inspectée."
+      ],
+      "notes": "Ne pas assimiler concept abandonné au canon film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey-armor",
+      "name": "Armure de Feral",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-avpg-prey-farzad"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de production relevée dans le lot194 ; présence et forme finale à distinguer du concept.",
+      "traits": [],
+      "visual_notes": [
+        "Article de concept art Farzad Varahramyan déjà indexé : src-avpg-prey-farzad ; image individuelle non inspectée."
+      ],
+      "notes": "Ne pas assimiler concept abandonné au canon film.",
       "visual_fidelity_verified": false
     }
   ]
