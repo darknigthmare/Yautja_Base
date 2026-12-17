@@ -1,0 +1,647 @@
+{
+  "version": 1,
+  "status": "staging",
+  "note": "16 base colors with four proposed undertone parameters; not 64 separately rendered colors.",
+  "entries": [
+    {
+      "id": "human-draft-skin-001",
+      "name": "Pigmentation 1 / neutral",
+      "base_hex": "#f8e1d1",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-002",
+      "name": "Pigmentation 1 / warm",
+      "base_hex": "#f8e1d1",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-003",
+      "name": "Pigmentation 1 / cool",
+      "base_hex": "#f8e1d1",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-004",
+      "name": "Pigmentation 1 / olive",
+      "base_hex": "#f8e1d1",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-005",
+      "name": "Pigmentation 2 / neutral",
+      "base_hex": "#f1cfb8",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-006",
+      "name": "Pigmentation 2 / warm",
+      "base_hex": "#f1cfb8",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-007",
+      "name": "Pigmentation 2 / cool",
+      "base_hex": "#f1cfb8",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-008",
+      "name": "Pigmentation 2 / olive",
+      "base_hex": "#f1cfb8",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-009",
+      "name": "Pigmentation 3 / neutral",
+      "base_hex": "#e9bda1",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-010",
+      "name": "Pigmentation 3 / warm",
+      "base_hex": "#e9bda1",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-011",
+      "name": "Pigmentation 3 / cool",
+      "base_hex": "#e9bda1",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-012",
+      "name": "Pigmentation 3 / olive",
+      "base_hex": "#e9bda1",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-013",
+      "name": "Pigmentation 4 / neutral",
+      "base_hex": "#dca887",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-014",
+      "name": "Pigmentation 4 / warm",
+      "base_hex": "#dca887",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-015",
+      "name": "Pigmentation 4 / cool",
+      "base_hex": "#dca887",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-016",
+      "name": "Pigmentation 4 / olive",
+      "base_hex": "#dca887",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-017",
+      "name": "Pigmentation 5 / neutral",
+      "base_hex": "#ce9270",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-018",
+      "name": "Pigmentation 5 / warm",
+      "base_hex": "#ce9270",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-019",
+      "name": "Pigmentation 5 / cool",
+      "base_hex": "#ce9270",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-020",
+      "name": "Pigmentation 5 / olive",
+      "base_hex": "#ce9270",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-021",
+      "name": "Pigmentation 6 / neutral",
+      "base_hex": "#bd805e",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-022",
+      "name": "Pigmentation 6 / warm",
+      "base_hex": "#bd805e",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-023",
+      "name": "Pigmentation 6 / cool",
+      "base_hex": "#bd805e",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-024",
+      "name": "Pigmentation 6 / olive",
+      "base_hex": "#bd805e",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-025",
+      "name": "Pigmentation 7 / neutral",
+      "base_hex": "#aa6b4d",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-026",
+      "name": "Pigmentation 7 / warm",
+      "base_hex": "#aa6b4d",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-027",
+      "name": "Pigmentation 7 / cool",
+      "base_hex": "#aa6b4d",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-028",
+      "name": "Pigmentation 7 / olive",
+      "base_hex": "#aa6b4d",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-029",
+      "name": "Pigmentation 8 / neutral",
+      "base_hex": "#94583e",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-030",
+      "name": "Pigmentation 8 / warm",
+      "base_hex": "#94583e",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-031",
+      "name": "Pigmentation 8 / cool",
+      "base_hex": "#94583e",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-032",
+      "name": "Pigmentation 8 / olive",
+      "base_hex": "#94583e",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-033",
+      "name": "Pigmentation 9 / neutral",
+      "base_hex": "#814b36",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-034",
+      "name": "Pigmentation 9 / warm",
+      "base_hex": "#814b36",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-035",
+      "name": "Pigmentation 9 / cool",
+      "base_hex": "#814b36",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-036",
+      "name": "Pigmentation 9 / olive",
+      "base_hex": "#814b36",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-037",
+      "name": "Pigmentation 10 / neutral",
+      "base_hex": "#713e2c",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-038",
+      "name": "Pigmentation 10 / warm",
+      "base_hex": "#713e2c",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-039",
+      "name": "Pigmentation 10 / cool",
+      "base_hex": "#713e2c",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-040",
+      "name": "Pigmentation 10 / olive",
+      "base_hex": "#713e2c",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-041",
+      "name": "Pigmentation 11 / neutral",
+      "base_hex": "#603426",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-042",
+      "name": "Pigmentation 11 / warm",
+      "base_hex": "#603426",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-043",
+      "name": "Pigmentation 11 / cool",
+      "base_hex": "#603426",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-044",
+      "name": "Pigmentation 11 / olive",
+      "base_hex": "#603426",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-045",
+      "name": "Pigmentation 12 / neutral",
+      "base_hex": "#512b21",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-046",
+      "name": "Pigmentation 12 / warm",
+      "base_hex": "#512b21",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-047",
+      "name": "Pigmentation 12 / cool",
+      "base_hex": "#512b21",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-048",
+      "name": "Pigmentation 12 / olive",
+      "base_hex": "#512b21",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-049",
+      "name": "Pigmentation 13 / neutral",
+      "base_hex": "#43241d",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-050",
+      "name": "Pigmentation 13 / warm",
+      "base_hex": "#43241d",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-051",
+      "name": "Pigmentation 13 / cool",
+      "base_hex": "#43241d",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-052",
+      "name": "Pigmentation 13 / olive",
+      "base_hex": "#43241d",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-053",
+      "name": "Pigmentation 14 / neutral",
+      "base_hex": "#37201b",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-054",
+      "name": "Pigmentation 14 / warm",
+      "base_hex": "#37201b",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-055",
+      "name": "Pigmentation 14 / cool",
+      "base_hex": "#37201b",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-056",
+      "name": "Pigmentation 14 / olive",
+      "base_hex": "#37201b",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-057",
+      "name": "Pigmentation 15 / neutral",
+      "base_hex": "#2c1a17",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-058",
+      "name": "Pigmentation 15 / warm",
+      "base_hex": "#2c1a17",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-059",
+      "name": "Pigmentation 15 / cool",
+      "base_hex": "#2c1a17",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-060",
+      "name": "Pigmentation 15 / olive",
+      "base_hex": "#2c1a17",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-061",
+      "name": "Pigmentation 16 / neutral",
+      "base_hex": "#211411",
+      "undertone": "neutral",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-062",
+      "name": "Pigmentation 16 / warm",
+      "base_hex": "#211411",
+      "undertone": "warm",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-063",
+      "name": "Pigmentation 16 / cool",
+      "base_hex": "#211411",
+      "undertone": "cool",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    },
+    {
+      "id": "human-draft-skin-064",
+      "name": "Pigmentation 16 / olive",
+      "base_hex": "#211411",
+      "undertone": "olive",
+      "origin": "original_template",
+      "status": "planned",
+      "material_ref": null,
+      "ethnicity_inference": false
+    }
+  ]
+}
