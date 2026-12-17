@@ -1,0 +1,967 @@
+{
+  "version": 1,
+  "status": "staging",
+  "note": "Gameplay descriptors, not clinical classifications; overlapping states allowed.",
+  "entries": [
+    {
+      "id": "human-draft-medical-001",
+      "name": "Bonne santé",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-002",
+      "name": "Fatigue légère",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-003",
+      "name": "Fatigue importante",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-004",
+      "name": "Épuisement",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-005",
+      "name": "Déshydratation",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-006",
+      "name": "Faim",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-007",
+      "name": "Malnutrition",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-008",
+      "name": "Fièvre",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-009",
+      "name": "Malaise",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-010",
+      "name": "Convalescence",
+      "family": "general",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-011",
+      "name": "Contusion",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-012",
+      "name": "Éraflure",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-013",
+      "name": "Plaie superficielle",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-014",
+      "name": "Entorse",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-015",
+      "name": "Luxation",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-016",
+      "name": "Fracture",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-017",
+      "name": "Brûlure",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-018",
+      "name": "Blessure en cours de soin",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-019",
+      "name": "Blessure stabilisée",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-020",
+      "name": "Cicatrice ancienne",
+      "family": "injury",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-021",
+      "name": "Grossesse premier trimestre",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-022",
+      "name": "Grossesse deuxième trimestre",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-023",
+      "name": "Grossesse troisième trimestre",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-024",
+      "name": "Suivi prénatal",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-025",
+      "name": "Repos prescrit",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-026",
+      "name": "Travail obstétrical",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-027",
+      "name": "Post-partum immédiat",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-028",
+      "name": "Récupération post-partum",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-029",
+      "name": "Allaitement",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-030",
+      "name": "Suivi postnatal",
+      "family": "maternity",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-031",
+      "name": "Mobilité réduite temporaire",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-032",
+      "name": "Mobilité réduite permanente",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-033",
+      "name": "Amputation de membre supérieur",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-034",
+      "name": "Amputation de membre inférieur",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-035",
+      "name": "Utilisation de prothèse",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-036",
+      "name": "Utilisation d'orthèse",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-037",
+      "name": "Utilisation de fauteuil",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-038",
+      "name": "Utilisation de béquilles",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-039",
+      "name": "Utilisation de canne",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-040",
+      "name": "Utilisation de déambulateur",
+      "family": "mobility",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-041",
+      "name": "Basse vision",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-042",
+      "name": "Cécité",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-043",
+      "name": "Daltonisme",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-044",
+      "name": "Surdité",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-045",
+      "name": "Audition réduite",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-046",
+      "name": "Implant auditif",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-047",
+      "name": "Lunettes correctrices",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-048",
+      "name": "Sensibilité lumineuse",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-049",
+      "name": "Vertiges",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-050",
+      "name": "Trouble de l'équilibre",
+      "family": "sensory",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-051",
+      "name": "Hypothermie",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-052",
+      "name": "Hyperthermie",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-053",
+      "name": "Mal des transports",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-054",
+      "name": "Mal des montagnes",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-055",
+      "name": "Exposition à la fumée",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-056",
+      "name": "Irritation cutanée",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-057",
+      "name": "Réaction allergique",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-058",
+      "name": "Infection respiratoire",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-059",
+      "name": "Infection digestive",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-060",
+      "name": "Isolement sanitaire",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-061",
+      "name": "Stress",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-062",
+      "name": "Anxiété",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-063",
+      "name": "Peur",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-064",
+      "name": "Deuil",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-065",
+      "name": "Choc émotionnel",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-066",
+      "name": "Trouble du sommeil",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-067",
+      "name": "Fatigue mentale",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-068",
+      "name": "Détresse aiguë",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-069",
+      "name": "Récupération émotionnelle",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-070",
+      "name": "Soutien psychologique",
+      "family": "psychological",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-071",
+      "name": "Stase active",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-072",
+      "name": "Réveil de stase",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-073",
+      "name": "Adaptation gravitationnelle",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-074",
+      "name": "Suivi cybernétique",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-075",
+      "name": "Maintenance implant",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-076",
+      "name": "Rééducation augmentée",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-077",
+      "name": "Observation xénobiologique",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-078",
+      "name": "Quarantaine extraterrestre",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-079",
+      "name": "Récupération après exposition fictive",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    },
+    {
+      "id": "human-draft-medical-080",
+      "name": "Suivi xénomédical",
+      "family": "fictional",
+      "origin": "original_template",
+      "status": "planned",
+      "clinical_reference": null,
+      "gameplay": {
+        "hunt_targeting_modifier": false,
+        "care_context": true
+      }
+    }
+  ]
+}
