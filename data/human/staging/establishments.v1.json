@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-establishment-001",
+      "name": "Boulangerie",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-002",
+      "name": "Boucherie",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-003",
+      "name": "Poissonnerie",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-004",
+      "name": "Épicerie",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-005",
+      "name": "Supermarché",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-006",
+      "name": "Restaurant",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-007",
+      "name": "Café",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-008",
+      "name": "Bar",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-009",
+      "name": "Marché",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-010",
+      "name": "Conserverie",
+      "family": "food",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-011",
+      "name": "Ferme",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-012",
+      "name": "Élevage",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-013",
+      "name": "Plantation",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-014",
+      "name": "Verger",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-015",
+      "name": "Serre",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-016",
+      "name": "Coopérative",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-017",
+      "name": "Exploitation forestière",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-018",
+      "name": "Ferme hydroponique",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-019",
+      "name": "Laiterie",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-020",
+      "name": "Moulin",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-021",
+      "name": "Port",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-022",
+      "name": "Pêcherie",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-023",
+      "name": "Chantier naval",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-024",
+      "name": "Marina",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-025",
+      "name": "Compagnie maritime",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-026",
+      "name": "Centre de plongée",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-027",
+      "name": "Ferry",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-028",
+      "name": "Entrepôt",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-029",
+      "name": "Criée",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-030",
+      "name": "Atelier naval",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-031",
+      "name": "Usine",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-032",
+      "name": "Mine",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-033",
+      "name": "Raffinerie",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-034",
+      "name": "Carrière",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-035",
+      "name": "Aciérie",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-036",
+      "name": "Scierie",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-037",
+      "name": "Centrale",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-038",
+      "name": "Usine robotique",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-039",
+      "name": "Recyclage",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-040",
+      "name": "Manufacture",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-041",
+      "name": "Hôtel",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-042",
+      "name": "Resort",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-043",
+      "name": "Camping",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-044",
+      "name": "Auberge",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-045",
+      "name": "Agence touristique",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-046",
+      "name": "Centre nautique",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-047",
+      "name": "Spa",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-048",
+      "name": "Parc",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-049",
+      "name": "Club sportif",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-050",
+      "name": "Centre culturel",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-051",
+      "name": "Hôpital",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-052",
+      "name": "Clinique",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-053",
+      "name": "Pharmacie",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-054",
+      "name": "Maternité",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-055",
+      "name": "Cabinet médical",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-056",
+      "name": "Dentiste",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-057",
+      "name": "Laboratoire médical",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-058",
+      "name": "Centre de rééducation",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-059",
+      "name": "Service ambulancier",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-060",
+      "name": "Maison de retraite",
+      "family": "health",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-061",
+      "name": "Banque",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-062",
+      "name": "Assurance",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-063",
+      "name": "Poste",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-064",
+      "name": "Coiffeur",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-065",
+      "name": "Pressing",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-066",
+      "name": "Garage",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-067",
+      "name": "Station-service",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-068",
+      "name": "Réparateur",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-069",
+      "name": "Agence immobilière",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-070",
+      "name": "Entreprise de nettoyage",
+      "family": "services",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-071",
+      "name": "École",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-072",
+      "name": "Collège",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-073",
+      "name": "Lycée",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-074",
+      "name": "Université",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-075",
+      "name": "Bibliothèque",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-076",
+      "name": "Musée",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-077",
+      "name": "Cinéma",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-078",
+      "name": "Théâtre",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-079",
+      "name": "Salle d'arcade",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-080",
+      "name": "Centre communautaire",
+      "family": "culture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-081",
+      "name": "Commissariat",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-082",
+      "name": "Caserne",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-083",
+      "name": "Prison",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-084",
+      "name": "Centre de secours",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-085",
+      "name": "Laboratoire",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-086",
+      "name": "Observatoire",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-087",
+      "name": "Station météo",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-088",
+      "name": "Centre de quarantaine",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-089",
+      "name": "Centre d'entraînement",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-090",
+      "name": "Agence de sécurité",
+      "family": "security_research",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-091",
+      "name": "Chantier spatial",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-092",
+      "name": "Centre de stase",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-093",
+      "name": "Clinique cybernétique",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-094",
+      "name": "Usine de synthétiques",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-095",
+      "name": "Centre de terraformation",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-096",
+      "name": "Raffinerie extraterrestre",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-097",
+      "name": "Laboratoire xénobiologique",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-098",
+      "name": "Comptoir orbital",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-099",
+      "name": "Atelier technologique Yautja",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-establishment-100",
+      "name": "Centre interespèces",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    }
+  ]
+}
