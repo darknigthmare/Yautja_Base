@@ -10470,6 +10470,117 @@
         "src-avpg-phg-four-masks-245"
       ],
       "note": "Appartenance au catalogue cosmétique; emplacement et compatibilité à vérifier individuellement."
+    },
+    {
+      "id": "rel-lot253-perk-spectral-awareness",
+      "from_id": "yautja-game-phg-perk-spectral-awareness",
+      "to_id": "yautja-game-phg-system-perk-predator",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-exiled228",
+        "src-phg-perks-community",
+        "src-phg-predator-perks-community"
+      ],
+      "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
+    },
+    {
+      "id": "rel-lot253-system-mask-scars",
+      "from_id": "yautja-game-phg-system-mask-scars",
+      "to_id": "yautja-game-phg-system-customization",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-party1",
+        "src-game-phg-225",
+        "src-game-phg-june2020",
+        "src-game-phg-viking208",
+        "src-game-phg-emissary239",
+        "src-game-phg-bionic242",
+        "src-game-phg-deluxe",
+        "src-game-phg-exiled228",
+        "src-game-phg-alpha114",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-game-phg-anubis",
+        "src-project-long-biomask-editions-index",
+        "src-game-phg-father",
+        "src-game-phg-jotun",
+        "src-game-phg-oni",
+        "src-game-phg-spec219",
+        "src-game-phg-223",
+        "src-game-phg-240",
+        "src-game-phg-feral310",
+        "src-phg-avpg-trophies202109",
+        "src-avpg-phg-four-masks-245"
+      ],
+      "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
+    },
+    {
+      "id": "rel-lot253-classic-hunt-no-bots",
+      "from_id": "yautja-game-phg-classic-hunt-no-bots",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-exiled228",
+        "src-game-phg-about"
+      ],
+      "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
+    },
+    {
+      "id": "rel-lot253-system-night-maps",
+      "from_id": "yautja-game-phg-system-night-maps",
+      "to_id": "yautja-game-phg-system-hunt",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-exiled228",
+        "src-game-phg-about"
+      ],
+      "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
+    },
+    {
+      "id": "rel-lot253-field-lockers",
+      "from_id": "yautja-game-phg-field-lockers",
+      "to_id": "yautja-game-phg-system-customization",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-240",
+        "src-game-phg-225",
+        "src-game-phg-june2020",
+        "src-game-phg-viking208",
+        "src-game-phg-emissary239",
+        "src-game-phg-bionic242",
+        "src-game-phg-deluxe",
+        "src-game-phg-party1",
+        "src-game-phg-exiled228",
+        "src-game-phg-alpha114",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-game-phg-anubis",
+        "src-project-long-biomask-editions-index",
+        "src-game-phg-father",
+        "src-game-phg-jotun",
+        "src-game-phg-oni",
+        "src-game-phg-spec219",
+        "src-game-phg-223",
+        "src-game-phg-feral310",
+        "src-phg-avpg-trophies202109",
+        "src-avpg-phg-four-masks-245"
+      ],
+      "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
+    },
+    {
+      "id": "rel-lot253-system-daily-weekly-challenges",
+      "from_id": "yautja-game-phg-system-daily-weekly-challenges",
+      "to_id": "yautja-game-phg-veritanium",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310",
+        "src-game-phg-exiled228"
+      ],
+      "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
     }
   ]
 }
