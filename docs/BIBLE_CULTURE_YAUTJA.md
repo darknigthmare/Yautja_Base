@@ -270,3 +270,6 @@ Les fiches yautja-film-medical-kit-1987 et yautja-film-medical-kit-1990 constitu
 
 ## 52. Anatomie individuelle et modifications corporelles
 Les fiches yautja-biology-city-hunter-forearm-loss, yautja-biology-wolf-facial-injury et yautja-biology-bionic-augmentation sont des pistes individuelles. Distinguer lésion, cicatrice, absence de membre, implant, prothèse amovible, armure et modification génétique. Pour les jeux, chaque modification possède un identifiant, un côté anatomique, un gabarit compatible, des points d'attache et des variantes par vue. Une lésion ne prouve pas une augmentation ; une classe commerciale ne prouve pas une espèce. Les sources primaires et la fidélité visuelle restent à contrôler.
+
+## 53. Morphologie crânienne, mandibules et ajustement du biomask
+Feral, Berserker et Three-Mandibled disposent de fiches anatomiques provisoires. Distinguer observation visuelle, variation individuelle, lésion et hypothèse taxonomique. Pour les jeux, documenter largeur et profondeur de tête, pivots mandibulaires indépendants, dégagement des yeux, attaches des dreadlocks, volume intérieur du masque et tests d'intersection en mouvement. Les valeurs sont des paramètres de production à mesurer sur références, non des dimensions canoniques établies. Ne pas certifier la fidélité visuelle sans contrôle des vues originales.
