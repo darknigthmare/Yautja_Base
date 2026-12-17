@@ -1,4 +1,4 @@
-# cosmetic — 73 références
+# cosmetic — 74 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1101,4 +1101,21 @@ Candidat de crossover, distinct de la continuité principale.
 **Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
 
 **Sources de la fiche** : [Predator Joins the Fortnite Chapter 2 Season 5 Battle Pass](https://www.fortnite.com/news/predator-joins-the-fortnite-chapter-2-season-5-battle-pass)
+
+## Combinaison en filet — Predator 1987
+
+- **ID** : `yautja-film-p87-net-bodysuit`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
 
