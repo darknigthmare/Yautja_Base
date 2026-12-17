@@ -83,3 +83,21 @@ Chaque rite peut avoir des variantes claniques, des conditions d'accessibilité 
 Axes indépendants : patience, prudence, loyauté, ambition, curiosité, attachement aux traditions, tolérance aux étrangers, goût du duel, coopération. Les profils ne sont pas déterminés par le sexe ou la morphologie. Les artisans, soigneurs, pilotes, archivistes, éducateurs et diplomates disposent de routines propres, sans obligation de comportement guerrier permanent.
 
 Habitat : espaces privés, ateliers, lieux de mémoire, salles communes, zones de formation. Économie : entretien, transmission, réparation, échange et provenance des objets. Langue : registre formel, gestes, signes de clan, vocalisations et traduction contextuelle ; aucun lexique inventé n'est présenté comme attesté.
+
+## 13. Religion, mythologie et mémoire
+
+Pistes documentaires à vérifier par œuvre : Black God, récits d'origine, symboles sacrés, rapports à la mort et aux ancêtres. Ne pas identifier automatiquement le Black God à une divinité unique de tous les clans. Distinguer récit mythique, croyance individuelle, institution religieuse et fait historique.
+
+Design original : profils de croyances facultatifs (culte ancestral, tradition de chasse, scepticisme, syncrétisme), sanctuaires, gardiens de mémoire, pèlerinages, offrandes symboliques et commémorations. Les croyances influencent dialogues et rites, jamais automatiquement la moralité. Chaque sanctuaire possède une provenance, un clan, un accès et des usages distincts.
+
+## 14. Parenté, enfance et transmission (design original)
+
+Cycle : naissance, protection familiale, éducation collective, apprentissage technique, choix de vocation, autonomie, transmission. Distinguer parent biologique, tuteur, mentor, héritier et frère d'armes. Aucun rôle n'est imposé par le sexe. Un apprenti peut devenir artisan, pilote, diplomate ou chasseur. Les liens évoluent par confiance, obligations, conflits et réconciliation. Héritage : objets, récits, techniques et responsabilités ; la succession n'est pas nécessairement héréditaire.
+
+## 15. Justice clanique et Enforcers (design original)
+
+Procédure : signalement, identification de la juridiction, collecte de preuves, audition, jugement, recours, exécution et réhabilitation éventuelle. Distinguer accusation, condamnation, exil et statut Bad Blood. Un mandat précise autorité, cible, motif, durée, limites et conditions de clôture. Un Enforcer peut refuser un mandat illégitime ; les conflits de juridiction ouvrent une médiation. Sanctions graduées : restitution, réparation, restriction de privilèges, exclusion, exil. Les comportements de la BD Bad Blood sont une piste documentaire distincte ; aucune procédure universelle n'est attestée ici.
+
+## 16. Critères d'acceptation des adaptateurs
+
+Tester : même acte sous deux codes claniques différents ; accusation sans preuve ; témoin contradictoire ; changement de mentor ; héritage contesté ; rite échoué sans mort ; croyance minoritaire ; réhabilitation ; mandat expiré. Les événements doivent être reproductibles, explicables et conserver la version du code appliqué. Aucun de ces systèmes n'est déclaré implémenté par la seule présence de cette bible.
