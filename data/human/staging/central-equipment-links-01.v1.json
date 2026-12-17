@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-central-equipment-link-001",
+      "canonical_ref": "yautja-film-flintlock-p2",
+      "name": "Pistolet à silex remis à Harrigan",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "continuity": "Predator 2",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-002",
+      "canonical_ref": "yautja-film-flintlock-prey",
+      "name": "Pistolet Adolini dans Prey",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock"
+      ],
+      "continuity": "Prey",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-003",
+      "canonical_ref": "yautja-game-capcom-pulse-rifle",
+      "name": "Pulse Rifle — Capcom arcade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "continuity": "avp-capcom-1994",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-004",
+      "canonical_ref": "yautja-game-capcom-smartgun",
+      "name": "Smartgun — Capcom arcade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "continuity": "avp-capcom-1994",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-005",
+      "canonical_ref": "yautja-film-p87-detail-military-radio",
+      "name": "Military radio — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-006",
+      "canonical_ref": "yautja-film-p87-detail-binoculars",
+      "name": "Binoculars — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-007",
+      "canonical_ref": "yautja-film-p87-detail-dog-tags",
+      "name": "Dog tags — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-008",
+      "canonical_ref": "yautja-film-p87-detail-combat-backpack",
+      "name": "Combat backpack — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-009",
+      "canonical_ref": "yautja-film-p87-detail-ammunition-belt",
+      "name": "Ammunition belt — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-010",
+      "canonical_ref": "yautja-film-p87-detail-military-camouflage-clothing",
+      "name": "Military camouflage clothing — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-011",
+      "canonical_ref": "yautja-film-p87-detail-combat-knife",
+      "name": "Combat knife — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-012",
+      "canonical_ref": "yautja-film-p87-detail-rope",
+      "name": "Rope — Predator 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "continuity": "Predator (1987)",
+      "association": "human_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-013",
+      "canonical_ref": "yautja-film-avp04-lex-improvised-shield",
+      "name": "Lex improvised shield — AVP 2004",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "continuity": "Alien vs. Predator (2004)",
+      "association": "human_used_nonhuman_technology_or_material",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-014",
+      "canonical_ref": "yautja-film-avp04-lex-improvised-spear",
+      "name": "Lex improvised spear — AVP 2004",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "continuity": "Alien vs. Predator (2004)",
+      "association": "human_used_nonhuman_technology_or_material",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-015",
+      "canonical_ref": "yautja-film-p2018-predator-killer-suit",
+      "name": "Predator Killer suit — The Predator 2018",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "continuity": "The Predator (2018)",
+      "association": "human_used_nonhuman_technology_or_material",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-016",
+      "canonical_ref": "yautja-film-thia-repair",
+      "name": "Dispositif de réparation de Thia",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-yard-badlands"
+      ],
+      "continuity": "Predator: Badlands",
+      "association": "synthetic_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-equipment-link-017",
+      "canonical_ref": "yautja-film-badlands25-tessa-equipment",
+      "name": "Tessa equipment — Badlands",
+      "kind": "equipment",
+      "origin": "licensed",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney"
+      ],
+      "continuity": "Predator: Badlands",
+      "association": "synthetic_associated",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    }
+  ],
+  "classification_note": "Human-associated use is not proof of human manufacture; preserve source continuity and item identity."
+}
