@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-equipment-semantic-001",
+      "subject_ref": "human-draft-accessories-bags-002",
+      "object_ref": "human-draft-accessories-bags-001",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-002",
+      "subject_ref": "human-draft-accessories-professional-003",
+      "object_ref": "human-draft-accessories-bags-004",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-003",
+      "subject_ref": "human-draft-accessories-professional-007",
+      "object_ref": "human-draft-accessories-bags-004",
+      "relation": "specialization",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-004",
+      "subject_ref": "human-draft-accessories-bags-003",
+      "object_ref": "human-draft-accessories-bags-004",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-005",
+      "subject_ref": "human-draft-accessories-bags-005",
+      "object_ref": "human-draft-accessories-bags-008",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-006",
+      "subject_ref": "human-draft-accessories-bags-006",
+      "object_ref": "human-draft-accessories-bags-007",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-007",
+      "subject_ref": "human-draft-accessories-family-007",
+      "object_ref": "human-draft-accessories-family-005",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-008",
+      "subject_ref": "human-draft-accessories-family-002",
+      "object_ref": "human-draft-accessories-family-001",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-009",
+      "subject_ref": "human-draft-accessories-family-010",
+      "object_ref": "human-draft-accessories-family-001",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-010",
+      "subject_ref": "human-draft-accessories-family-009",
+      "object_ref": "human-draft-accessories-family-001",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-011",
+      "subject_ref": "human-draft-accessories-personal-003",
+      "object_ref": "human-draft-accessories-personal-002",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-012",
+      "subject_ref": "human-draft-accessories-eyewear-006",
+      "object_ref": "human-draft-accessories-eyewear-001",
+      "relation": "orthogonal_attribute",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-013",
+      "subject_ref": "human-draft-accessories-eyewear-005",
+      "object_ref": "human-draft-accessories-eyewear-007",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-014",
+      "subject_ref": "human-draft-accessories-eyewear-008",
+      "object_ref": "human-draft-accessories-eyewear-009",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-015",
+      "subject_ref": "human-draft-portable-items-005",
+      "object_ref": "human-draft-portable-items-004",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-016",
+      "subject_ref": "human-draft-portable-items-002",
+      "object_ref": "human-draft-portable-items-001",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-017",
+      "subject_ref": "human-draft-accessories-personal-009",
+      "object_ref": "human-draft-portable-items-013",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-018",
+      "subject_ref": "human-draft-historical-item-010",
+      "object_ref": "human-draft-accessories-personal-009",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-019",
+      "subject_ref": "human-draft-historical-item-005",
+      "object_ref": "human-draft-portable-items-035",
+      "relation": "era_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-020",
+      "subject_ref": "human-draft-historical-item-009",
+      "object_ref": "human-draft-portable-items-007",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-021",
+      "subject_ref": "human-draft-portable-items-044",
+      "object_ref": "human-draft-portable-items-011",
+      "relation": "setting_variant",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-022",
+      "subject_ref": "human-draft-portable-items-043",
+      "object_ref": "human-draft-portable-items-042",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-023",
+      "subject_ref": "human-draft-accessories-professional-002",
+      "object_ref": "human-draft-accessories-professional-009",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-024",
+      "subject_ref": "human-draft-portable-items-020",
+      "object_ref": "human-draft-accessories-professional-009",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-025",
+      "subject_ref": "human-draft-prosthetics-013",
+      "object_ref": "human-draft-prosthetics-012",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-026",
+      "subject_ref": "human-draft-prosthetics-018",
+      "object_ref": "human-draft-prosthetics-004",
+      "relation": "orthogonal_attribute",
+      "status": "proposed_review",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-equipment-semantic-027",
+      "subject_ref": "human-draft-prosthetics-019",
+      "object_ref": "human-draft-prosthetics-018",
+      "relation": "related_not_equivalent",
+      "status": "proposed_review",
+      "merge_allowed": false
+    }
+  ],
+  "unresolved_candidates": [
+    [
+      "Implant auditif",
+      "Audioprothèse",
+      "related_not_equivalent"
+    ]
+  ]
+}
