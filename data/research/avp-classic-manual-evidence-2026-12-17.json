@@ -1,0 +1,87 @@
+{
+  "status": "source_reviewed_not_imported",
+  "work_id": "work-game-avp-gold-2000",
+  "sources": [
+    {
+      "id": "manual",
+      "url": "https://manuals.plus/m/20667db73754bd04c89397cccfc162dfe9292d04e9ee2a490121a77cd1f616bb",
+      "scope": "Manual transcription, Predator section"
+    },
+    {
+      "id": "controls",
+      "url": "https://cdn.steamstatic.com/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Controls%20Guide.pdf?t=1579791217",
+      "scope": "Official controls guide"
+    }
+  ],
+  "rows": [
+    {
+      "id": "yautja-game-classic-wristblades",
+      "claim": "Cloak compatible; no field energy.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-plasmacaster",
+      "claim": "Cloak compatible; uses field energy.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-plasma-pistol",
+      "claim": "Firing disables cloak; uses field energy.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-speargun",
+      "claim": "Firing disables cloak; no field energy.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-disc",
+      "claim": "Throw disables cloak; recall uses field energy.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-medicomp",
+      "claim": "Healing and secondary fire suppression.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-grappling-hook",
+      "claim": "Restricted to certain bonus episodes.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-field-energy",
+      "claim": "Passive recovery and instant recharge pickups.",
+      "found": true,
+      "source": "manual"
+    },
+    {
+      "id": "yautja-game-classic-cloak-weapons",
+      "claim": "Movement reduces cloak effectiveness; weapon restrictions are game-specific.",
+      "found": true,
+      "source": "manual"
+    }
+  ],
+  "additional": [
+    {
+      "name": "Vision modes",
+      "claim": "No field energy consumed"
+    },
+    {
+      "name": "Long range zoom",
+      "claim": "Helmet function"
+    },
+    {
+      "name": "HUD",
+      "claim": "Health, field energy and spear ammunition"
+    }
+  ],
+  "notes": "Manual text reviewed; original gameplay frames not inspected. No central import or visual certification."
+}
