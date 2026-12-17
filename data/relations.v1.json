@@ -3758,6 +3758,183 @@
         "src-project-apex-catalog-index-20261216"
       ],
       "note": "Association personnage et masque."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-alien-vision",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-alien-vision",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-combistick",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-combistick",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-fire-mine",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-fire-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-glaive",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-glaive",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-maul",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-maul",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-medicomp",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-medicomp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-neuro-scan",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-neuro-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-plasma-mine",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-plasma-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-plasmacaster",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-plasmacaster",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-pulse-mine",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-pulse-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-smart-disc",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-smart-disc",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-sonic-mine",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-sonic-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-speargun",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-speargun",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-thermal-vision",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-thermal-vision",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-vocal-mimicry",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-vocal-mimicry",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot205-yautja-game-concrete-wristblades",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-wristblades",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
     }
   ]
 }
