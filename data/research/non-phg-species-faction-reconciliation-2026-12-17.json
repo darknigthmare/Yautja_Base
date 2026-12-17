@@ -1,0 +1,133 @@
+{
+  "status": "partial",
+  "catalogs_checked": [
+    "species",
+    "faction",
+    "biology"
+  ],
+  "matches": [
+    {
+      "id": "yautja-game-capcom-alien-stalker",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-alien-warrior",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-arachnoid",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-chestburster",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-chrysalis",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-defender",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-facehugger",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-infectoid",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-queen",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-razor-claws",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-capcom-smasher",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-extinction-vydrach",
+      "category": "species"
+    },
+    {
+      "id": "yautja-game-2010-young-blood-pack",
+      "category": "faction"
+    },
+    {
+      "id": "yautja-game-capcom-rogue-marines",
+      "category": "faction"
+    },
+    {
+      "id": "yautja-game-concrete-borgia-industries",
+      "category": "faction"
+    },
+    {
+      "id": "yautja-game-evolution-jungle-clan",
+      "category": "faction"
+    },
+    {
+      "id": "yautja-game-evolution-super-predators",
+      "category": "faction"
+    }
+  ],
+  "candidates": [
+    {
+      "work": "avp-evolution",
+      "names": [
+        "Drone",
+        "Runner",
+        "Warrior",
+        "Warrior Carved",
+        "Resurrection Warrior",
+        "Praetorian",
+        "Berserker-Alien",
+        "Predalien"
+      ],
+      "note": "Modular appearance families; verify biological classification and Alien_base links."
+    },
+    {
+      "work": "avp-snes",
+      "names": [
+        "Crocodile Alien",
+        "Gorilla Alien",
+        "Gargoyle Alien",
+        "Snake Alien"
+      ],
+      "note": "Uploader encounter labels; verify official names."
+    },
+    {
+      "work": "avp2-primal-hunt",
+      "names": [
+        "Predalien"
+      ],
+      "note": "Distinct narrative occurrence; check existing species and character IDs."
+    },
+    {
+      "work": "concrete-jungle",
+      "names": [
+        "Stone Heart",
+        "Swift Knife",
+        "Long Spear"
+      ],
+      "note": "Existing character IDs; cybernetic modification not a new species."
+    },
+    {
+      "work": "avp-extinction",
+      "names": [
+        "rival Predator clans"
+      ],
+      "note": "Verify names and mission evidence."
+    }
+  ],
+  "rules": [
+    "Do not treat classes, skins or military roles as biological taxa.",
+    "Preserve existing IDs and link Alien_base where supported.",
+    "No external sources or visual assets inspected this pass.",
+    "No generated exports changed."
+  ]
+}
