@@ -1,0 +1,23 @@
+{
+  "status": "historical_lookup",
+  "visual_links": {
+    "total": 5065,
+    "resolved": 5058,
+    "unresolved": 7,
+    "additional": 48
+  },
+  "unresolved_targets": {
+    "G4K027": 1,
+    "G4K028": 1,
+    "G4K030": 1,
+    "E6K001": 2,
+    "E6K002": 2
+  },
+  "sources": {
+    "current_historical": 461,
+    "legacy": 139,
+    "total": 600,
+    "unique_ids": 600
+  },
+  "policy": "Exact ID lookup in six supplementary tables; no new source or image verification."
+}
