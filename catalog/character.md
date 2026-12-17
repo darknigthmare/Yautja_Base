@@ -1,4 +1,4 @@
-# character — 403 références
+# character — 419 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -271,7 +271,7 @@ Mère de Rory et épouse séparée de Quinn.
 
 Chasseur associé à un dispositif de reconnaissance volant.
 
-**Notes** : Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique.
+**Notes** : Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Audit à réaliser : fixation et déploiement du drone, biomask et distinction des éditions sous licence. Pistes non vérifiées dans cette passe.
 
 **Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film))
 
@@ -625,7 +625,7 @@ Personnage interprété par Dakota Beavers et identifié dans les photographies 
 
 Personnage lié à une séquence de réparation chez Weyland-Yutani.
 
-**Notes** : Identité et rôle narratif complet à recouper avec le film.
+**Notes** : Identité et rôle narratif complet à recouper avec le film. Pistes à confirmer : synthétique antagoniste, pilote du Super Power Loader (yautja-film-badlands-super-power-loader), conflit avec Abe dans une scène supprimée. Ne pas confondre montage final et suppléments. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -637,6 +637,8 @@ Personnage lié à une séquence de réparation chez Weyland-Yutani.
 - **Vérification** : verified
 
 Synthétique Weyland-Yutani privée de la partie inférieure du corps.
+
+**Notes** :  Pistes de modularité : partie supérieure et inférieure séparées, transport dorsal, reconnexion des jambes ; distinguer accessoires de figurine et équipement filmique. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -660,7 +662,7 @@ Mécanicien et pilote pendant la Seconde Guerre mondiale.
 
 Un des chasseurs identifiés dans la documentation secondaire.
 
-**Notes** : Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Référence d’adaptation biomask La Longue Chasse : film-film-predators-2010-biomask-tracker-silhouette-de-masque. Association au personnage, sans certification géométrique.
+**Notes** : Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Référence d’adaptation biomask La Longue Chasse : film-film-predators-2010-biomask-tracker-silhouette-de-masque. Association au personnage, sans certification géométrique. Audit à réaliser : relation avec les créatures de chasse, équipement et comportement ; ne pas assimiler les créatures à une variante du chasseur. Pistes non vérifiées dans cette passe.
 
 **Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film)) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
@@ -1658,7 +1660,7 @@ Chasseur de la BD AVP originale lié au parcours de Machiko.
 
 - Contrôler les accessoires BD et les ajouts propres à la figurine séparément.
 
-**Notes** :  Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.
+**Notes** :  Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-dachande (adaptation romanesque). Conserver les deux identifiants ; ne pas fusionner les événements.
 
 **Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
@@ -1696,7 +1698,7 @@ Design Kenner repris dans une série hommage NECA.
 
 Noms romanesques associés au chasseur surnommé Broken Tusk.
 
-**Notes** : Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.
+**Notes** : Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-broken-tusk (comic original). Conserver les deux identifiants ; ne pas fusionner les événements.
 
 **Sources de la fiche** : [Aliens vs. Predator: Prey — Novel Plot & Lore](https://www.avpcentral.com/aliens-vs-predator-prey) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
@@ -5303,7 +5305,7 @@ Candidat de documentation du film Predators.
 
 - Référence filmique individuelle à collecter.
 
-**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+**Notes** : Source générale; vérifier identité et recoupements interœuvres. Audit à réaliser : armure récupérée, camouflage, équipement de survie, refuge et distinction des accessoires de ses adaptations imprimées. Pistes non vérifiées dans cette passe.
 
 **Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
 
@@ -5381,6 +5383,7 @@ Candidat de documentation du film Prey.
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
+- **Alias** : Njohrr, Njhorr, Father Predator
 
 Piste documentaire du film Badlands; présence et appellation à confirmer.
 
@@ -5388,7 +5391,279 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Squirt
+
+- **ID** : `yautja-film-genna-squirt`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. Individu candidat de l'espèce Spray Snake.
+
+**Sources de la fiche** : [Genna — Spray Snake, Squirt](https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/)
+
+## Four-Armed Predator
+
+- **ID** : `yautja-print-four-armed-predator`
+- **Œuvres** : Predators: Preserve the Game
+- **Provenance** : licensed · predator_dark_horse
+- **Vérification** : to_verify
+
+Chasseur à quatre bras signalé dans le registre documentaire de Preserve the Game (2010).
+
+**Points à examiner pour la réalisation visuelle**
+
+- Gabarit à quatre bras à documenter à partir des planches originales.
+
+**Notes** : Registre data/research/predators-2010-comic-continuity-review.json. Source secondaire candidate https://www.avpcentral.com/four-armed-predator ; la source omnibus établit la bibliographie, pas l'anatomie. Ne pas fusionner avec Heavy Infantry Predator Kenner. Origine biologique non établie.
+
+**Sources de la fiche** : [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf)
+
+## Aruka — Prey 2022
+
+- **ID** : `yautja-film-prey22-aruka`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Michelle Thrush.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Wasape — Prey 2022
+
+- **ID** : `yautja-film-prey22-wasape`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Stormee Kipp.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Itsee — Prey 2022
+
+- **ID** : `yautja-film-prey22-itsee`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Harlan Blayne Kytwayhat.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Puhi — Prey 2022
+
+- **ID** : `yautja-film-prey22-puhi`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Samuel Marty.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Huupi — Prey 2022
+
+- **ID** : `yautja-film-prey22-huupi`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Tymon Carter.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Chief Kehetu — Prey 2022
+
+- **ID** : `yautja-film-prey22-chief-kehetu`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Julian Black Antelope.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Sumu — Prey 2022
+
+- **ID** : `yautja-film-prey22-sumu`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Stefany Mathias.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Big Beard — Prey 2022
+
+- **ID** : `yautja-film-prey22-big-beard`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Mike Paterson.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Tabu — Prey 2022
+
+- **ID** : `yautja-film-prey22-tabu`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Skye Pelletier.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Paaka — Prey 2022
+
+- **ID** : `yautja-film-prey22-paaka`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Corvin Mack.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Ania — Prey 2022
+
+- **ID** : `yautja-film-prey22-ania`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Cody Big Tobacco.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Rambert — Prey 2022
+
+- **ID** : `yautja-film-prey22-rambert`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Stephan Schroeder.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Spyglass — Prey 2022
+
+- **ID** : `yautja-film-prey22-spyglass`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Troy Mundle.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
+
+## Waxed Mustache — Prey 2022
+
+- **ID** : `yautja-film-prey22-waxed-mustache`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : partial
+
+Personnage crédité, interprété par Nelson Leis.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Apparence et costume à documenter.
+
+**Notes** : Registre data/research/prey-secondary-character-audit.json. Présence dans le montage final et rôle précis non vérifiés indépendamment.
+
+**Sources de la fiche** : [Prey (2022) — distribution](https://www.flickchart.com/movie/prey-2022/credits) · [Prey (2022) — distribution](https://www.allocine.fr/film/fichefilm-288439/casting/)
 
