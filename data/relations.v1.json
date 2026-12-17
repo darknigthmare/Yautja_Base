@@ -3935,6 +3935,39 @@
         "src-game-concrete-walkthrough"
       ],
       "note": "Association documentaire au catalogue Concrete Jungle ; disponibilité, conditions et variantes à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot206-long-spear",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-long-spear",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-xenopedia"
+      ],
+      "note": "Personnage Yautja distinct dans Concrete Jungle ; relation narrative à vérifier, jamais classé comme arme."
+    },
+    {
+      "id": "relation-lot206-swift-knife",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-swift-knife",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-xenopedia"
+      ],
+      "note": "Personnage Yautja distinct dans Concrete Jungle ; relation narrative à vérifier, jamais classé comme arme."
+    },
+    {
+      "id": "relation-lot206-stone-heart",
+      "from_id": "yautja-game-concrete-scarface",
+      "to_id": "yautja-game-concrete-stone-heart",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-xenopedia"
+      ],
+      "note": "Personnage Yautja distinct dans Concrete Jungle ; relation narrative à vérifier, jamais classé comme arme."
     }
   ]
 }
