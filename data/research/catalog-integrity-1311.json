@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "entities": 1311,
+    "sources": 233,
+    "works": 183
+  },
+  "duplicate_entity_ids": [],
+  "duplicate_source_ids": [],
+  "duplicate_work_ids": [],
+  "duplicate_source_urls": [
+    {
+      "key": "https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json",
+      "ids": [
+        "src-project-long-biomask-editions-index",
+        "src-project-long-homeworld-npc-index"
+      ]
+    }
+  ],
+  "name_alias_collisions": [
+    {
+      "key": "dark — avp 2010",
+      "ids": [
+        "yautja-game-2010-dark",
+        "yautja-game-2010-skin-dark"
+      ]
+    },
+    {
+      "key": "lord — avp 2010",
+      "ids": [
+        "yautja-game-2010-lord",
+        "yautja-game-2010-skin-lord"
+      ]
+    },
+    {
+      "key": "spartan — avp 2010",
+      "ids": [
+        "yautja-game-2010-spartan",
+        "yautja-game-2010-skin-spartan"
+      ]
+    },
+    {
+      "key": "broken tusk",
+      "ids": [
+        "yautja-print-broken-tusk",
+        "yautja-print-dachande"
+      ]
+    }
+  ],
+  "missing_source_refs": [],
+  "missing_work_refs": [],
+  "unsourced_entities": [
+    "yautja-culture-honor-code",
+    "yautja-culture-ranks",
+    "yautja-film-biological-comparison",
+    "yautja-film-thermal-mud",
+    "yautja-film-prey22-cut-clamp"
+  ],
+  "notes": "Static catalog checks only; no semantic dedup, test suite or export generation."
+}
