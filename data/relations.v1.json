@@ -2985,6 +2985,127 @@
         "src-game-phg-viking208"
       ],
       "note": "Compatibilité historique chapitre 62 ; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg181-class-elder-cosmetic-armor-gold",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-cosmetic-armor-gold",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-elder-cosmetic-armor-platinum",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-cosmetic-armor-platinum",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-alpha-cosmetic-armor-gold",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-cosmetic-armor-gold",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-alpha-cosmetic-armor-platinum",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-cosmetic-armor-platinum",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-jungle-hunter-87-cosmetic-armor-gold",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-cosmetic-armor-gold",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-jungle-hunter-87-cosmetic-armor-platinum",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-cosmetic-armor-platinum",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-valkyrie-cosmetic-valkyrie-ps-tint",
+      "from_id": "yautja-game-phg-class-valkyrie",
+      "to_id": "yautja-game-phg-cosmetic-valkyrie-ps-tint",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-valkyrie-cosmetic-valkyrie-epic-tint",
+      "from_id": "yautja-game-phg-class-valkyrie",
+      "to_id": "yautja-game-phg-cosmetic-valkyrie-epic-tint",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-exiled-cosmetic-exiled-steam-armor",
+      "from_id": "yautja-game-phg-class-exiled",
+      "to_id": "yautja-game-phg-cosmetic-exiled-steam-armor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-class-hunter-cosmetic-armor-paroxysm",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-cosmetic-armor-paroxysm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg181-map-backwater-map-backwater-day",
+      "from_id": "yautja-game-phg-map-backwater",
+      "to_id": "yautja-game-phg-map-backwater-day",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239"
+      ],
+      "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
     }
   ]
 }
