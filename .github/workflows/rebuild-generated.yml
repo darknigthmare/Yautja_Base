@@ -4,6 +4,10 @@ on:
   push:
     paths:
       - '.github/workflows/rebuild-generated.yml'
+      - 'data/*.v1.json'
+      - 'scripts/build.mjs'
+      - 'scripts/lib.mjs'
+      - 'src/**'
 permissions:
   contents: write
 concurrency:
