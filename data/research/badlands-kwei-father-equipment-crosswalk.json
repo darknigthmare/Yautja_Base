@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "entity_id": "yautja-film-kwei",
+      "existing_equipment_ids": [
+        "yautja-film-biomask-kwei"
+      ],
+      "source_ids": [
+        "src-film-yard-project",
+        "src-project-long-biomask-editions-index"
+      ],
+      "targets": [
+        {
+          "component": "chest armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "shoulder armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "forearm armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "leg armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "belt and ornaments",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "back equipment",
+          "status": "pending_visual_evidence"
+        }
+      ]
+    },
+    {
+      "entity_id": "yautja-film-badlands25-dek-father",
+      "existing_equipment_ids": [],
+      "source_ids": [
+        "src-film-badlands-disney"
+      ],
+      "targets": [
+        {
+          "component": "biomask",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "chest armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "shoulder armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "forearm armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "leg armor",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "belt and ornaments",
+          "status": "pending_visual_evidence"
+        },
+        {
+          "component": "back equipment",
+          "status": "pending_visual_evidence"
+        }
+      ]
+    }
+  ],
+  "excluded_identity_ids": [
+    "yautja-game-phg-cosmetic-mask-father",
+    "yautja-print-kwei-lar-ja"
+  ],
+  "notes": "Existing catalog evidence only. Targets do not assert presence. No new external verification."
+}
