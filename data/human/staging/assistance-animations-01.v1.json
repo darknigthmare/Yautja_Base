@@ -1,0 +1,917 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-assistance-animation-stroller-001",
+      "name": "Pousser une poussette au repos",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-002",
+      "name": "Marche avec poussette",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-003",
+      "name": "Arrêt avec poussette",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-004",
+      "name": "Virage gauche avec poussette",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-005",
+      "name": "Virage droit avec poussette",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-006",
+      "name": "Stationner une poussette",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-007",
+      "name": "Ouvrir la capote",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-stroller-008",
+      "name": "Fermer la capote",
+      "family": "stroller",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-001",
+        "human-draft-accessories-family-002",
+        "human-draft-accessories-family-009",
+        "human-draft-accessories-family-010"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-family-001",
+      "name": "Marche avec porte-bébé ventral",
+      "family": "family",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-004",
+        "human-draft-accessories-family-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-family-002",
+      "name": "Marche avec porte-bébé dorsal",
+      "family": "family",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-004",
+        "human-draft-accessories-family-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-family-003",
+      "name": "Repos avec porte-bébé",
+      "family": "family",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-004",
+        "human-draft-accessories-family-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-family-004",
+      "name": "Consulter le sac à langer",
+      "family": "family",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-004",
+        "human-draft-accessories-family-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-family-005",
+      "name": "Ranger un accessoire familial",
+      "family": "family",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-004",
+        "human-draft-accessories-family-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-family-006",
+      "name": "Saluer en portant un bébé",
+      "family": "family",
+      "equipment_candidate_refs": [
+        "human-draft-accessories-family-003",
+        "human-draft-accessories-family-004",
+        "human-draft-accessories-family-005"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-001",
+      "name": "Repos en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-002",
+      "name": "Déplacement autonome en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-003",
+      "name": "Virage gauche en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-004",
+      "name": "Virage droit en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-005",
+      "name": "Arrêt en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-006",
+      "name": "Interaction assise en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-manual-wheelchair-007",
+      "name": "Déplacement accompagné en fauteuil manuel",
+      "family": "manual-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-012"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-powered-wheelchair-001",
+      "name": "Repos en fauteuil électrique",
+      "family": "powered-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-powered-wheelchair-002",
+      "name": "Déplacement en fauteuil électrique",
+      "family": "powered-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-powered-wheelchair-003",
+      "name": "Virage en fauteuil électrique",
+      "family": "powered-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-powered-wheelchair-004",
+      "name": "Arrêt en fauteuil électrique",
+      "family": "powered-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-powered-wheelchair-005",
+      "name": "Interaction avec commande de fauteuil",
+      "family": "powered-wheelchair",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-013"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-walking-aid-001",
+      "name": "Marche avec canne",
+      "family": "walking-aid",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015",
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-walking-aid-002",
+      "name": "Repos avec canne",
+      "family": "walking-aid",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015",
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-walking-aid-003",
+      "name": "Marche avec béquilles",
+      "family": "walking-aid",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015",
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-walking-aid-004",
+      "name": "Repos avec béquilles",
+      "family": "walking-aid",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015",
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-walking-aid-005",
+      "name": "Marche avec déambulateur",
+      "family": "walking-aid",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015",
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-walking-aid-006",
+      "name": "Arrêt avec déambulateur",
+      "family": "walking-aid",
+      "equipment_candidate_refs": [
+        "human-draft-prosthetics-014",
+        "human-draft-prosthetics-015",
+        "human-draft-prosthetics-016"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-daily-001",
+      "name": "S'asseoir avec adaptation de posture",
+      "family": "daily",
+      "equipment_candidate_refs": [],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-daily-002",
+      "name": "Se relever avec adaptation de posture",
+      "family": "daily",
+      "equipment_candidate_refs": [],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-daily-003",
+      "name": "Repos debout avec posture personnalisée",
+      "family": "daily",
+      "equipment_candidate_refs": [],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-daily-004",
+      "name": "Marche lente personnalisée",
+      "family": "daily",
+      "equipment_candidate_refs": [],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": true,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-daily-005",
+      "name": "Interaction à hauteur assise",
+      "family": "daily",
+      "equipment_candidate_refs": [],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    },
+    {
+      "id": "human-draft-assistance-animation-daily-006",
+      "name": "Conversation avec accompagnateur",
+      "family": "daily",
+      "equipment_candidate_refs": [],
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "views": [
+        "side_left",
+        "side_right",
+        "rear",
+        "front",
+        "top_down",
+        "three_quarter"
+      ],
+      "duration_ms": null,
+      "loop_candidate": false,
+      "requires_rig_review": true,
+      "medical_state_required": false
+    }
+  ],
+  "policy": "Fictional animation specifications, not clinical movement instructions. Equipment compatibility and individual posture require rig review; no compulsory pregnancy or disability animation."
+}
