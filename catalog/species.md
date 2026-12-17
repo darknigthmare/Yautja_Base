@@ -1,4 +1,4 @@
-# species — 29 références
+# species — 44 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -377,4 +377,321 @@ Faune originale déclarée dans Ascension, rôle herd.
 **Notes** : Référence locale dharos:herd ; monde dharos. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
 
 **Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Facehugger — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-facehugger`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Alien Warrior — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-alien-warrior`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Predalien — avp2-2001
+
+- **ID** : `yautja-game-archetype-avp2-2001-predalien`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Alien Runner — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-alien-runner`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Alien Drone — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-alien-drone`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Alien Praetorian — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-alien-praetorian`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Predalien — avp2010
+
+- **ID** : `yautja-game-species-avp2010-predalien`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- intro
+- full body
+- arena
+- phase transitions
+- attacks
+- defeat
+
+**Notes** : Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Alien Queen — avp2010
+
+- **ID** : `yautja-game-species-avp2010-alien-queen`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- intro
+- full body
+- arena
+- phase transitions
+- attacks
+- defeat
+
+**Notes** : Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Alien Queen — avp2-2001
+
+- **ID** : `yautja-game-species-avp2-2001-alien-queen`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- intro
+- full body
+- arena
+- phase transitions
+- attacks
+- defeat
+
+**Notes** : Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Alien Queen — avp-last-clan-1993
+
+- **ID** : `yautja-game-species-avp-last-clan-1993-alien-queen`
+- **Œuvres** : Alien vs. Predator: The Last of His Clan — Game Boy
+- **Provenance** : licensed · avp-last-clan-1993
+- **Vérification** : to_verify
+
+Candidat de bestiaire propre à cette adaptation; présence et rôle de boss à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- intro
+- full body
+- arena
+- phase transitions
+- attacks
+- defeat
+
+**Notes** : Piste du registre non-phg-boss-encounter-reconciliation-964.json; source générale, preuve individuelle non établie.
+
+**Sources de la fiche** : [Alien vs Predator: The Last of His Clan (1993)](https://www.mobygames.com/game/24743/alien-vs-predator-the-last-of-his-clan/)
+
+## Crocodile Alien — avp-snes-1993
+
+- **ID** : `yautja-game-bestiarum-avp-snes-crocodile-alien`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Gorilla Alien — avp-snes-1993
+
+- **ID** : `yautja-game-bestiarum-avp-snes-gorilla-alien`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Gargoyle Alien — avp-snes-1993
+
+- **ID** : `yautja-game-bestiarum-avp-snes-gargoyle-alien`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Snake Alien — avp-snes-1993
+
+- **ID** : `yautja-game-bestiarum-avp-snes-snake-alien`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Predalien — avp2-primal-hunt
+
+- **ID** : `yautja-game-bestiarum-avp2-primal-hunt-predalien`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de bestiaire ou apparence xénomorphe propre au jeu.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Silhouette, modèle, animations et menu à vérifier.
+
+**Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
+
+**Sources de la fiche** : [Aliens Versus Predator 2: Primal Hunt (2002)](https://www.mobygames.com/game/8449/aliens-versus-predator-2-primal-hunt/)
 

@@ -1,4 +1,4 @@
-# faction — 23 références
+# faction — 25 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -277,4 +277,38 @@ Clan associé à Hashori dans le cycle Rage War.
 **Notes** : Aucune règle de recrutement, taille ni hiérarchie générale n’est déduite du seul nom.
 
 **Sources de la fiche** : [Hashori: Widow Clan Hunter of the Rage War](https://www.avpcentral.com/hashori-predator)
+
+## Irish Gang — concrete-jungle
+
+- **ID** : `yautja-game-concrete-irish-gang`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Groupe ou archétype candidat; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales à collecter.
+
+**Notes** : Appellation descriptive, preuve individuelle non établie.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Borgia Security — concrete-jungle
+
+- **ID** : `yautja-game-concrete-borgia-security`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Groupe ou archétype candidat; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales à collecter.
+
+**Notes** : Appellation descriptive, preuve individuelle non établie.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
 
