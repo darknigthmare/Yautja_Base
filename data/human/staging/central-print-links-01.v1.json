@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-central-print-link-001",
+      "canonical_ref": "yautja-print-andar",
+      "name": "Andar Ciejek",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-flesh-blood"
+      ],
+      "source_ids": [
+        "src-print-flesh"
+      ],
+      "continuity": "hish_novel_portrayal",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-002",
+      "canonical_ref": "yautja-print-caryn",
+      "name": "Caryn Delacroix / Ash Parnall",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-deadliest"
+      ],
+      "source_ids": [
+        "src-print-deadliest"
+      ],
+      "continuity": "avp_deadliest",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-003",
+      "canonical_ref": "yautja-print-devlin",
+      "name": "Scott Devlin",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-stalking"
+      ],
+      "source_ids": [
+        "src-print-stalking"
+      ],
+      "continuity": "hunting_grounds_prequel",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-004",
+      "canonical_ref": "yautja-print-elden",
+      "name": "Elden",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "continuity": "fire_and_stone",
+      "species_classification": "synthetic_or_modified_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-005",
+      "canonical_ref": "yautja-print-enoch",
+      "name": "Enoch Nakai",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-big-game-novel",
+        "work-print-hunters"
+      ],
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-hunters-announcement"
+      ],
+      "continuity": "predator_dark_horse",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-006",
+      "canonical_ref": "yautja-print-francis",
+      "name": "Francis Lane",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "continuity": "fire_and_stone",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-007",
+      "canonical_ref": "yautja-print-jaya",
+      "name": "Jaya Soames",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-hunters"
+      ],
+      "source_ids": [
+        "src-print-hunters-story"
+      ],
+      "continuity": "predator_dark_horse",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-008",
+      "canonical_ref": "yautja-print-john-gustat",
+      "name": "John Gustat",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-south-china"
+      ],
+      "source_ids": [
+        "src-print-south-china"
+      ],
+      "continuity": "predator_dh_press",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-009",
+      "canonical_ref": "yautja-print-john-schaefer",
+      "name": "John Schaefer",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-concrete-jungle-comic",
+        "work-print-theta-last"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni1",
+        "src-print-theta-last"
+      ],
+      "continuity": "predator_dark_horse_marvel_link",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-010",
+      "canonical_ref": "yautja-print-liliya",
+      "name": "Liliya",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-armageddon"
+      ],
+      "source_ids": [
+        "src-print-armageddon"
+      ],
+      "continuity": "rage_war",
+      "species_classification": "synthetic_or_modified_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-011",
+      "canonical_ref": "yautja-print-mandy",
+      "name": "Mandy Graves",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-bad-blood",
+        "work-print-hunters"
+      ],
+      "source_ids": [
+        "src-print-hunters-announcement"
+      ],
+      "continuity": "predator_dark_horse",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-012",
+      "canonical_ref": "yautja-print-randall",
+      "name": "Randall Ness",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-forever-midnight"
+      ],
+      "source_ids": [
+        "src-print-midnight"
+      ],
+      "continuity": "hish_novel_portrayal",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-013",
+      "canonical_ref": "yautja-print-roger",
+      "name": "Roger Elliott",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-hunters-hunted"
+      ],
+      "source_ids": [
+        "src-print-hunters-hunted"
+      ],
+      "continuity": "the_predator_prequel",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-014",
+      "canonical_ref": "yautja-print-theta",
+      "name": "Theta Berwick",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-print-theta2022",
+        "work-print-theta2023",
+        "work-print-theta-last"
+      ],
+      "source_ids": [
+        "src-print-theta2022",
+        "src-print-theta-saga"
+      ],
+      "continuity": "marvel_theta",
+      "species_classification": "human_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-print-link-015",
+      "canonical_ref": "yautja-print-toy",
+      "name": "TOY",
+      "origin": "licensed",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-print-deadliest"
+      ],
+      "source_ids": [
+        "src-print-deadliest"
+      ],
+      "continuity": "avp_deadliest",
+      "species_classification": "synthetic_or_modified_candidate",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    }
+  ],
+  "already_linked": [
+    "yautja-print-machiko"
+  ],
+  "classification_note": "Provisional species classification; synthetic and modified identities require individual evidence review."
+}
