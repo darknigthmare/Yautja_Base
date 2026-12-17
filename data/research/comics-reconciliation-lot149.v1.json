@@ -1,9 +1,9 @@
 {
   "counts": {
     "total": 94,
-    "unique": 78,
+    "unique": 79,
     "multiple": 1,
-    "unresolved": 15
+    "unresolved": 14
   },
   "records": [
     {
@@ -391,7 +391,10 @@
     {
       "historical_id": "E5C003",
       "name": "Chasseurs de Pellucidar — groupe",
-      "candidates": []
+      "candidates": [
+        "yautja-print-candidate-pellucidar-hunters"
+      ],
+      "method": "explicit_provisional_import"
     },
     {
       "historical_id": "E5C002",
