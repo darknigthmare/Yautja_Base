@@ -1,0 +1,101 @@
+{
+  "status": "source_reviewed_not_imported",
+  "work_id": "work-game-avp-requiem-psp",
+  "existing": [
+    {
+      "id": "yautja-game-requiem-gunnison",
+      "name": "Gunnison — Requiem PSP"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.avpgalaxy.net/games/avp-requiem/predator-weapons-equipment/",
+      "scope": "weapons and equipment"
+    },
+    {
+      "url": "https://www.avpgalaxy.net/games/avp-requiem/",
+      "scope": "campaign and absence of Predalien"
+    },
+    {
+      "url": "https://www.avpgalaxy.net/games/avp-requiem/enemies/",
+      "scope": "enemy and noncombatant distinctions"
+    },
+    {
+      "url": "https://weyland.fandom.com/wiki/Aliens_V_Predator_Requiem",
+      "scope": "mission labels, secondary"
+    },
+    {
+      "url": "https://www.mobygames.com/game/36757/aliens-vs-predator-requiem/",
+      "scope": "mechanics"
+    },
+    {
+      "url": "https://www.pocketgamer.com/aliens-vs-predator-requiem/aliens-vs-predator-psp-screenshots-and-details-tracked-down/",
+      "scope": "contemporary announcement"
+    },
+    {
+      "url": "https://avp.fandom.com/wiki/Aliens_vs._Predator%3A_Requiem_%28video_game%29",
+      "scope": "honor and HUD"
+    }
+  ],
+  "weapons": [
+    "Wristblades",
+    "Shoulder Cannon",
+    "Dual Shoulder Cannons",
+    "Combistick",
+    "Shuriken",
+    "Smart Disk",
+    "Hand-Held Cannon",
+    "Trip Mine"
+  ],
+  "systems": [
+    "Biomask",
+    "Infrared",
+    "Alien Vision",
+    "Pred-Tech",
+    "Tagging",
+    "Cloaking",
+    "Map",
+    "Evidence Removal",
+    "Honor Points",
+    "Health Regeneration"
+  ],
+  "routes": {
+    "intro": [
+      "Arrival"
+    ],
+    "underground": [
+      "The Crash Site",
+      "Upper Sewers",
+      "Deep Sewers",
+      "Suburbs"
+    ],
+    "industrial": [
+      "Forest",
+      "The High School",
+      "Power Station Exterior",
+      "The Power Station"
+    ],
+    "suburban": [
+      "Cemetery",
+      "Back Streets",
+      "Store",
+      "Main Street"
+    ],
+    "final": [
+      "Hospital Exterior",
+      "Hospital Interior"
+    ]
+  },
+  "corrections": [
+    "Predalien absent according to AVP Galaxy development overview.",
+    "Queen appears in final cutscene, not playable boss.",
+    "Live facehuggers appear in opening only; husks are objectives.",
+    "No Runners according to enemy guide.",
+    "Helicopter is final boss; exact model unconfirmed."
+  ],
+  "visual_leads": [
+    "https://www.youtube.com/watch?v=PTVGwKQNkyA",
+    "https://www.youtube.com/watch?v=QRGG9USh1-0"
+  ],
+  "notes": "Web source excerpts inspected; video frames not inspected. Mission spelling secondary. No central import."
+}
