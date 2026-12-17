@@ -1,0 +1,34 @@
+{
+  "manufacturer": "Bandai",
+  "line": "S.H. MonsterArts",
+  "edition": "Wolf Predator Heavy Armed Version",
+  "scope": "licensed_product",
+  "source_id": "src-film-supp-wolf-toy",
+  "source_url": "https://toynewsi.com/136-22190",
+  "source_type": "secondary",
+  "verification": "existing_catalogue_evidence_only",
+  "notes": "Extracted from existing docs/SOURCES.md and catalog/weapon.md; no independent source or image recheck. Partial inventory.",
+  "rows": [
+    {
+      "component": "dual shoulder cannons",
+      "candidate_entity_id": "yautja-film-dual-plasmacasters-wolf",
+      "relation": "existing_documentary_source_link",
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "component": "shuriken",
+      "candidate_entity_id": "yautja-film-shuriken-wolf",
+      "relation": "existing_documentary_source_link",
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "component": "whip",
+      "candidate_entity_id": "yautja-film-razor-whip-wolf",
+      "relation": "existing_documentary_source_link",
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    }
+  ]
+}
