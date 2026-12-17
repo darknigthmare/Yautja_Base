@@ -1,0 +1,282 @@
+{
+  "lot": 295,
+  "entries": [
+    {
+      "id": "yautja-print-perses",
+      "name": "Perses",
+      "work_ids": [
+        "work-print-avp-fire",
+        "work-print-predator-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "verification": "partial",
+      "summary": "Vaisseau du cycle Fire and Stone; plans intérieurs à relever dans la BD.",
+      "sources": [
+        {
+          "id": "src-print-avp-fire-story",
+          "title": "Alien vs. Predator: Fire and Stone",
+          "url": "https://www.avpcentral.com/alien-vs-predator-fire-and-stone",
+          "publisher": "AvP Central",
+          "source_type": "secondary",
+          "checked_at": "2026-11-06",
+          "supports": "Repérage des quatre numéros, personnages et vaisseaux.",
+          "retrieval_ref": "turn28search0"
+        }
+      ],
+      "next_check": "Verify exterior, interior, crew, ownership and chronology from primary work."
+    },
+    {
+      "id": "yautja-print-sandpiper",
+      "name": "Sandpiper",
+      "work_ids": [
+        "work-print-theta2023"
+      ],
+      "source_ids": [
+        "src-print-theta2023"
+      ],
+      "verification": "verified",
+      "summary": "Vaisseau dont la possession devient l’enjeu de la fin de The Preserve.",
+      "sources": [
+        {
+          "id": "src-print-theta2023",
+          "title": "Predator (2023) #5",
+          "url": "https://www.marvel.com/comics/issue/107414/predator_2023_5",
+          "publisher": "Marvel",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Conclusion de The Preserve; vaisseau Sandpiper.",
+          "retrieval_ref": "turn23search4"
+        }
+      ],
+      "next_check": "Verify exterior, interior, crew, ownership and chronology from primary work."
+    },
+    {
+      "id": "yautja-film-reference-vehicle-game-preserve-ship",
+      "name": "Transport de la planète-réserve",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "sources": [
+        {
+          "id": "src-film-predators",
+          "title": "Predators — fiche officielle",
+          "url": "https://www.20thcenturystudios.com/movies/predators",
+          "publisher": "20th Century Studios",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Date, Royce, groupe de tueurs, planète extraterrestre, nouvelle génération de chasseurs."
+        },
+        {
+          "id": "src-project-apex-catalog-index-20261216",
+          "title": "Yautja_Base — index Apex Hunt",
+          "url": "https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json",
+          "publisher": "darknigthmare",
+          "source_type": "project",
+          "checked_at": "2026-12-16",
+          "supports": "Références locales déclarées; aucune certification de fidélité film."
+        }
+      ],
+      "next_check": "Verify exterior, interior, crew, ownership and chronology from primary work."
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avp-clan-ship",
+      "name": "Vaisseau du rite antarctique",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "sources": [
+        {
+          "id": "src-film-avp",
+          "title": "Alien vs. Predator — fiche officielle",
+          "url": "https://www.20thcenturystudios.com/movies/alien-vs-predator",
+          "publisher": "20th Century Studios",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Date, pyramide antarctique automatisée, rite de passage et alliance avec une humaine."
+        },
+        {
+          "id": "src-project-apex-catalog-index-20261216",
+          "title": "Yautja_Base — index Apex Hunt",
+          "url": "https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json",
+          "publisher": "darknigthmare",
+          "source_type": "project",
+          "checked_at": "2026-12-16",
+          "supports": "Références locales déclarées; aucune certification de fidélité film."
+        }
+      ],
+      "next_check": "Verify exterior, interior, crew, ownership and chronology from primary work."
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avpr-scout-wreck",
+      "name": "Éclaireur Yautja écrasé",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "sources": [
+        {
+          "id": "src-film-avpr",
+          "title": "Aliens vs. Predator: Requiem — fiche officielle",
+          "url": "https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem",
+          "publisher": "20th Century Studios",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Date, réalisateurs, distribution et affrontement terrestre."
+        },
+        {
+          "id": "src-project-apex-catalog-index-20261216",
+          "title": "Yautja_Base — index Apex Hunt",
+          "url": "https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json",
+          "publisher": "darknigthmare",
+          "source_type": "project",
+          "checked_at": "2026-12-16",
+          "supports": "Références locales déclarées; aucune certification de fidélité film."
+        }
+      ],
+      "next_check": "Verify exterior, interior, crew, ownership and chronology from primary work."
+    },
+    {
+      "id": "yautja-game-requiem-gunnison",
+      "name": "Gunnison — Requiem PSP",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "partial",
+      "summary": "Ville visée par la mission d’éradication.",
+      "sources": [
+        {
+          "id": "src-game-avp-requiem-psp",
+          "title": "Aliens vs. Predator: Requiem — release details",
+          "url": "https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data",
+          "publisher": "GameFAQs, notice commerciale archivée",
+          "source_type": "secondary",
+          "checked_at": "2026-11-06",
+          "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+        }
+      ],
+      "next_check": "Verify spelling, geography, map boundaries and depicted landmarks from primary work."
+    },
+    {
+      "id": "yautja-game-snes-new-shanghai",
+      "name": "New Shanghai — SNES",
+      "work_ids": [
+        "work-game-avp-snes-1993"
+      ],
+      "source_ids": [
+        "src-game-avp-snes"
+      ],
+      "verification": "partial",
+      "summary": "Colonie du scénario de la version SNES.",
+      "sources": [
+        {
+          "id": "src-game-avp-snes",
+          "title": "Alien vs Predator (1993) — SNES",
+          "url": "https://www.mobygames.com/game/20503/alien-vs-predator/",
+          "publisher": "MobyGames",
+          "source_type": "secondary",
+          "checked_at": "2026-11-06",
+          "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+        }
+      ],
+      "next_check": "Verify spelling, geography, map boundaries and depicted landmarks from primary work."
+    },
+    {
+      "id": "yautja-print-bloodshed-arena",
+      "name": "Arène clandestine de Bloodshed",
+      "work_ids": [
+        "work-print-bloodshed"
+      ],
+      "source_ids": [
+        "src-print-bloodshed"
+      ],
+      "verification": "verified",
+      "summary": "Tournoi d’arts martiaux où l’arrivée d’un Predator transforme la compétition en survie.",
+      "sources": [
+        {
+          "id": "src-print-bloodshed",
+          "title": "Predator: Bloodshed #1",
+          "url": "https://prhcomics.com/book/?isbn=75960621517100111",
+          "publisher": "Penguin Random House / Marvel",
+          "source_type": "official",
+          "checked_at": "2026-11-06",
+          "supports": "Parution 25/02/2026 et tournoi clandestin d’arts martiaux.",
+          "retrieval_ref": "turn26search2"
+        }
+      ],
+      "next_check": "Verify spelling, geography, map boundaries and depicted landmarks from primary work."
+    },
+    {
+      "id": "yautja-print-caparis",
+      "name": "Caparis VII",
+      "work_ids": [
+        "work-print-three-world"
+      ],
+      "source_ids": [
+        "src-print-three-world"
+      ],
+      "verification": "partial",
+      "summary": "Monde minier au cœur de Three World War.",
+      "sources": [
+        {
+          "id": "src-print-three-world",
+          "title": "Aliens vs. Predator: Three World War",
+          "url": "https://www.avpcentral.com/aliens-vs-predator-three-world-war",
+          "publisher": "AvP Central",
+          "source_type": "secondary",
+          "checked_at": "2026-11-06",
+          "supports": "Machiko, Killers, Hunters et Caparis VII; à vérifier par numéro.",
+          "retrieval_ref": "turn28search3"
+        }
+      ],
+      "next_check": "Verify spelling, geography, map boundaries and depicted landmarks from primary work."
+    },
+    {
+      "id": "yautja-print-felicity",
+      "name": "Felicity",
+      "work_ids": [
+        "work-print-flesh-blood"
+      ],
+      "source_ids": [
+        "src-print-flesh"
+      ],
+      "verification": "partial",
+      "summary": "Planète minière de Flesh and Blood.",
+      "sources": [
+        {
+          "id": "src-print-flesh",
+          "title": "Predator: Flesh and Blood",
+          "url": "https://avp.fandom.com/wiki/Predator%3A_Flesh_and_Blood",
+          "publisher": "Xenopedia",
+          "source_type": "secondary",
+          "checked_at": "2026-11-06",
+          "supports": "Famille Ciejek et Felicity; contrôle dans le roman nécessaire.",
+          "retrieval_ref": "turn21search4"
+        }
+      ],
+      "next_check": "Verify spelling, geography, map boundaries and depicted landmarks from primary work."
+    }
+  ],
+  "policy": "No inferred ownership, geography or visual fidelity; separate original level design from documented locations."
+}
