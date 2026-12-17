@@ -1,0 +1,84 @@
+{
+  "lot": 301,
+  "entries": [
+    {
+      "id": "yautja-project-hive-ascension-eshra-hydra",
+      "name": "Hydre d’Eshra — ESHRA",
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "verification": "verified",
+      "summary": "Faune originale déclarée dans Ascension, rôle prey."
+    },
+    {
+      "id": "yautja-project-hive-ascension-kharuun-sand-maw",
+      "name": "Gueule des sables — KHARUUN",
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "verification": "verified",
+      "summary": "Faune originale déclarée dans Ascension, rôle prey."
+    },
+    {
+      "id": "yautja-project-hive-ascension-terek-va-hive-mind",
+      "name": "Esprit de ruche des profondeurs — TEREK-VA",
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "source_ids": [
+        "src-project-hive-ascension-index"
+      ],
+      "verification": "verified",
+      "summary": "Faune originale déclarée dans Ascension, rôle prey."
+    },
+    {
+      "id": "yautja-project-hive-raan",
+      "name": "Raan",
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "verification": "verified",
+      "summary": "Commandante du siège de la Citadelle."
+    },
+    {
+      "id": "yautja-project-hive-sel",
+      "name": "Sel",
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "verification": "verified",
+      "summary": "Porte-parole armée du clan rival, négociatrice."
+    },
+    {
+      "id": "yautja-project-hive-narek",
+      "name": "Narek",
+      "work_ids": [
+        "work-project-hive-warriors"
+      ],
+      "source_ids": [
+        "src-project-hive-named-rivals"
+      ],
+      "verification": "verified",
+      "summary": "Gardien rival d’un site de captivité, scénario inspiré de The Last Hunt."
+    }
+  ],
+  "coverage": {
+    "expected": 135,
+    "unique": 135,
+    "missing": [],
+    "duplicate_occurrences": 0
+  },
+  "policy": "Original project content only; verify local design and implementation separately from licensed canon."
+}
