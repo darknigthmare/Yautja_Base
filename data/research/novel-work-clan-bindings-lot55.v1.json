@@ -1,0 +1,47 @@
+{
+  "status": "candidate_only",
+  "records": [
+    {
+      "name": "Ca'toll",
+      "historical_id": "EC111",
+      "work_id": "work-print-rift-war",
+      "clan_candidate": "Judone Tree",
+      "evidence": "V6 row 271, secondary source ES243"
+    },
+    {
+      "name": "Ny'ytap",
+      "historical_id": "EC110",
+      "work_id": "work-print-rift-war",
+      "clan_candidate": "Judone Tree",
+      "evidence": "V6 row 272, secondary source ES242"
+    },
+    {
+      "name": "Ar'Wen",
+      "work_id": "work-print-rift-war",
+      "clan_candidate": null
+    },
+    {
+      "name": "T'U'Sa",
+      "work_id": "work-print-rift-war",
+      "clan_candidate": null
+    },
+    {
+      "name": "Luna",
+      "work_id": "work-print-eyes-demon",
+      "story": "The Titans",
+      "clan_candidate": null
+    }
+  ],
+  "clan": {
+    "name": "Judone Tree",
+    "origin": "licensed",
+    "work_id": "work-print-rift-war",
+    "historical_sources": [
+      "ES242",
+      "ES243"
+    ],
+    "status": "secondary_source_pending",
+    "master_exact_name_match": false
+  },
+  "policy": "Work metadata verification does not validate character or clan claims; no clan inferred for remaining characters."
+}
