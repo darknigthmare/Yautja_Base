@@ -1,0 +1,624 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-alien-base-link-001",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "faction.uscm"
+      },
+      "name": "United States Colonial Marine Corps",
+      "category": "faction",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "uscm"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "uscm"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-002",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "faction.weyland-yutani"
+      },
+      "name": "Weyland-Yutani",
+      "category": "faction",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weyland-yutani"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "company"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-003",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "faction.seegson"
+      },
+      "name": "Seegson",
+      "category": "faction",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "seegson"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-004",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "faction.upp"
+      },
+      "name": "Union of Progressive Peoples",
+      "category": "faction",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "upp"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-005",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "faction.hyperdyne"
+      },
+      "name": "Hyperdyne Systems",
+      "category": "faction",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "hyperdyne"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-006",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.access-tuner"
+      },
+      "name": "Access Tuner",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-002-access-tuner"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-007",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.cutting-torch"
+      },
+      "name": "Cutting Torch",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-029-cutting-torch"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-004-cutting-torch"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-008",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.maintenance-jack"
+      },
+      "name": "Maintenance Jack",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "weapon-030-maintenance-jack"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-003-maintenance-jack"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-009",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.motion-tracker"
+      },
+      "name": "Motion Tracker",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-001-motion-tracker"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "m314"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-010",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.synthetic-repair-kit"
+      },
+      "name": "Synthetic Repair Kit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-029-synthetic-repair-kit"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-011",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.medkit"
+      },
+      "name": "Medkit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-006-medkit"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-012",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.trauma-kit"
+      },
+      "name": "Trauma Kit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-007-trauma-kit"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "trauma"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-013",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.pressure-suit"
+      },
+      "name": "Pressure Suit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-011-pressure-suit"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-014",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.hazmat-suit"
+      },
+      "name": "Hazmat Suit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-012-hazmat-suit"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-015",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.rebreather"
+      },
+      "name": "Rebreather",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-008-rebreather"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-016",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.welding-kit"
+      },
+      "name": "Welding Kit",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-013-welding-kit"
+        },
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/alien.js",
+          "blobSha": "20edb256d4dd486624c97376678b634a34fa2832",
+          "localId": "welder"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-017",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.portable-battery"
+      },
+      "name": "Portable Battery",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-014-portable-battery"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-018",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.colony-beacon"
+      },
+      "name": "Colony Beacon",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-030-colony-beacon"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-019",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m3-personnel-armor"
+      },
+      "name": "M3 Personnel Armor",
+      "category": "equipment",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "equipment-009-m3-personnel-armor"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-020",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.ud-4l-cheyenne-dropship"
+      },
+      "name": "UD-4L Cheyenne Dropship",
+      "category": "vehicle",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "vehicle-009-ud-4l-cheyenne-dropship"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-021",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.uscm-assault-gunship"
+      },
+      "name": "USCM Assault Gunship",
+      "category": "vehicle",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "vehicle-025-uscm-assault-gunship"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-022",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.seegson-maintenance-tram"
+      },
+      "name": "Seegson Maintenance Tram",
+      "category": "vehicle",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "vehicle-017-seegson-maintenance-tram"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-023",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.hyperdyne-synthetic-carrier"
+      },
+      "name": "Hyperdyne Synthetic Carrier",
+      "category": "vehicle",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "vehicle-030-hyperdyne-synthetic-carrier"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-024",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.weyland-eva-7c-series-pressure-pod"
+      },
+      "name": "Weyland EVA-7C Series Pressure Pod",
+      "category": "vehicle",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "vehicle-019-submersible-survey-skiff"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-link-025",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.weyland-yutani-executive-shuttle"
+      },
+      "name": "Weyland-Yutani Executive Shuttle",
+      "category": "vehicle",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "vehicle-028-weyland-yutani-executive-shuttle"
+        }
+      ],
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    }
+  ],
+  "policy": "External project source is not independent canon evidence; reconcile overlap before promotion."
+}
