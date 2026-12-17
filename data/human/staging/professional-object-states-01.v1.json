@@ -1,0 +1,6993 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-state-001",
+      "object_ref": "human-draft-professional-object-medical-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-001",
+      "role_binding_ref": "human-draft-professional-role-link-001",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-002",
+      "object_ref": "human-draft-professional-object-medical-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-002",
+      "role_binding_ref": "human-draft-professional-role-link-002",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-003",
+      "object_ref": "human-draft-professional-object-medical-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-003",
+      "role_binding_ref": "human-draft-professional-role-link-003",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-004",
+      "object_ref": "human-draft-professional-object-medical-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-004",
+      "role_binding_ref": "human-draft-professional-role-link-004",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-005",
+      "object_ref": "human-draft-professional-object-medical-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-041",
+      "role_binding_ref": "human-draft-professional-role-link-005",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-006",
+      "object_ref": "human-draft-professional-object-medical-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-042",
+      "role_binding_ref": "human-draft-professional-role-link-006",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-007",
+      "object_ref": "human-draft-professional-object-medical-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-005",
+      "role_binding_ref": "human-draft-professional-role-link-007",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-008",
+      "object_ref": "human-draft-professional-object-medical-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-043",
+      "role_binding_ref": "human-draft-professional-role-link-008",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-009",
+      "object_ref": "human-draft-professional-object-medical-009",
+      "cycle_ref": "human-draft-professional-animation-cycle-044",
+      "role_binding_ref": "human-draft-professional-role-link-009",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-010",
+      "object_ref": "human-draft-professional-object-medical-010",
+      "cycle_ref": "human-draft-professional-animation-cycle-045",
+      "role_binding_ref": "human-draft-professional-role-link-010",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-011",
+      "object_ref": "human-draft-professional-object-education-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-006",
+      "role_binding_ref": "human-draft-professional-role-link-011",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-012",
+      "object_ref": "human-draft-professional-object-education-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-007",
+      "role_binding_ref": "human-draft-professional-role-link-012",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-013",
+      "object_ref": "human-draft-professional-object-education-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-008",
+      "role_binding_ref": "human-draft-professional-role-link-013",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-014",
+      "object_ref": "human-draft-professional-object-education-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-046",
+      "role_binding_ref": "human-draft-professional-role-link-014",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-015",
+      "object_ref": "human-draft-professional-object-education-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-047",
+      "role_binding_ref": "human-draft-professional-role-link-015",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-016",
+      "object_ref": "human-draft-professional-object-education-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-048",
+      "role_binding_ref": "human-draft-professional-role-link-016",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-017",
+      "object_ref": "human-draft-professional-object-education-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-049",
+      "role_binding_ref": "human-draft-professional-role-link-017",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-018",
+      "object_ref": "human-draft-professional-object-education-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-009",
+      "role_binding_ref": "human-draft-professional-role-link-018",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-019",
+      "object_ref": "human-draft-professional-object-retail-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-010",
+      "role_binding_ref": "human-draft-professional-role-link-019",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-020",
+      "object_ref": "human-draft-professional-object-retail-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-011",
+      "role_binding_ref": "human-draft-professional-role-link-020",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-021",
+      "object_ref": "human-draft-professional-object-retail-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-012",
+      "role_binding_ref": "human-draft-professional-role-link-021",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-022",
+      "object_ref": "human-draft-professional-object-retail-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-050",
+      "role_binding_ref": "human-draft-professional-role-link-022",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-023",
+      "object_ref": "human-draft-professional-object-retail-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-051",
+      "role_binding_ref": "human-draft-professional-role-link-023",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-024",
+      "object_ref": "human-draft-professional-object-retail-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-014",
+      "role_binding_ref": "human-draft-professional-role-link-024",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-025",
+      "object_ref": "human-draft-professional-object-retail-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-052",
+      "role_binding_ref": "human-draft-professional-role-link-025",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-026",
+      "object_ref": "human-draft-professional-object-retail-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-013",
+      "role_binding_ref": "human-draft-professional-role-link-026",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-027",
+      "object_ref": "human-draft-professional-object-hospitality-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-015",
+      "role_binding_ref": "human-draft-professional-role-link-027",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-028",
+      "object_ref": "human-draft-professional-object-hospitality-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-016",
+      "role_binding_ref": "human-draft-professional-role-link-028",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-029",
+      "object_ref": "human-draft-professional-object-hospitality-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-017",
+      "role_binding_ref": "human-draft-professional-role-link-029",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-030",
+      "object_ref": "human-draft-professional-object-hospitality-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-018",
+      "role_binding_ref": "human-draft-professional-role-link-030",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-031",
+      "object_ref": "human-draft-professional-object-hospitality-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-053",
+      "role_binding_ref": "human-draft-professional-role-link-031",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-032",
+      "object_ref": "human-draft-professional-object-hospitality-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-054",
+      "role_binding_ref": "human-draft-professional-role-link-032",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-033",
+      "object_ref": "human-draft-professional-object-hospitality-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-019",
+      "role_binding_ref": "human-draft-professional-role-link-033",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-034",
+      "object_ref": "human-draft-professional-object-hospitality-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-055",
+      "role_binding_ref": "human-draft-professional-role-link-034",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-035",
+      "object_ref": "human-draft-professional-object-industrial-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-020",
+      "role_binding_ref": "human-draft-professional-role-link-035",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-036",
+      "object_ref": "human-draft-professional-object-industrial-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-056",
+      "role_binding_ref": "human-draft-professional-role-link-036",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-037",
+      "object_ref": "human-draft-professional-object-industrial-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-021",
+      "role_binding_ref": "human-draft-professional-role-link-037",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-038",
+      "object_ref": "human-draft-professional-object-industrial-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-057",
+      "role_binding_ref": "human-draft-professional-role-link-038",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-039",
+      "object_ref": "human-draft-professional-object-industrial-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-022",
+      "role_binding_ref": "human-draft-professional-role-link-039",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-040",
+      "object_ref": "human-draft-professional-object-industrial-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-023",
+      "role_binding_ref": "human-draft-professional-role-link-040",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-041",
+      "object_ref": "human-draft-professional-object-industrial-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-024",
+      "role_binding_ref": "human-draft-professional-role-link-041",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-042",
+      "object_ref": "human-draft-professional-object-industrial-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-058",
+      "role_binding_ref": "human-draft-professional-role-link-042",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-043",
+      "object_ref": "human-draft-professional-object-maritime-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-059",
+      "role_binding_ref": "human-draft-professional-role-link-043",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-044",
+      "object_ref": "human-draft-professional-object-maritime-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-060",
+      "role_binding_ref": "human-draft-professional-role-link-044",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-045",
+      "object_ref": "human-draft-professional-object-maritime-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-028",
+      "role_binding_ref": "human-draft-professional-role-link-045",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-046",
+      "object_ref": "human-draft-professional-object-maritime-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-025",
+      "role_binding_ref": "human-draft-professional-role-link-046",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-047",
+      "object_ref": "human-draft-professional-object-maritime-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-026",
+      "role_binding_ref": "human-draft-professional-role-link-047",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-048",
+      "object_ref": "human-draft-professional-object-maritime-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-027",
+      "role_binding_ref": "human-draft-professional-role-link-048",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-049",
+      "object_ref": "human-draft-professional-object-science-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-029",
+      "role_binding_ref": "human-draft-professional-role-link-049",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-050",
+      "object_ref": "human-draft-professional-object-science-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-061",
+      "role_binding_ref": "human-draft-professional-role-link-050",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-051",
+      "object_ref": "human-draft-professional-object-science-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-062",
+      "role_binding_ref": "human-draft-professional-role-link-051",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-052",
+      "object_ref": "human-draft-professional-object-science-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-030",
+      "role_binding_ref": "human-draft-professional-role-link-052",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-053",
+      "object_ref": "human-draft-professional-object-science-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-063",
+      "role_binding_ref": "human-draft-professional-role-link-053",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-054",
+      "object_ref": "human-draft-professional-object-science-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-031",
+      "role_binding_ref": "human-draft-professional-role-link-054",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-055",
+      "object_ref": "human-draft-professional-object-science-007",
+      "cycle_ref": "human-draft-professional-animation-cycle-064",
+      "role_binding_ref": "human-draft-professional-role-link-055",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-056",
+      "object_ref": "human-draft-professional-object-science-008",
+      "cycle_ref": "human-draft-professional-animation-cycle-032",
+      "role_binding_ref": "human-draft-professional-role-link-056",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-057",
+      "object_ref": "human-draft-professional-object-administration-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-033",
+      "role_binding_ref": "human-draft-professional-role-link-057",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-058",
+      "object_ref": "human-draft-professional-object-administration-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-034",
+      "role_binding_ref": "human-draft-professional-role-link-058",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-059",
+      "object_ref": "human-draft-professional-object-administration-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-035",
+      "role_binding_ref": "human-draft-professional-role-link-059",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-060",
+      "object_ref": "human-draft-professional-object-administration-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-065",
+      "role_binding_ref": "human-draft-professional-role-link-060",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-061",
+      "object_ref": "human-draft-professional-object-administration-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-036",
+      "role_binding_ref": "human-draft-professional-role-link-061",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-062",
+      "object_ref": "human-draft-professional-object-administration-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-066",
+      "role_binding_ref": "human-draft-professional-role-link-062",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-063",
+      "object_ref": "human-draft-professional-object-security-001",
+      "cycle_ref": "human-draft-professional-animation-cycle-037",
+      "role_binding_ref": "human-draft-professional-role-link-063",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-064",
+      "object_ref": "human-draft-professional-object-security-002",
+      "cycle_ref": "human-draft-professional-animation-cycle-038",
+      "role_binding_ref": "human-draft-professional-role-link-064",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-065",
+      "object_ref": "human-draft-professional-object-security-003",
+      "cycle_ref": "human-draft-professional-animation-cycle-039",
+      "role_binding_ref": "human-draft-professional-role-link-065",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-066",
+      "object_ref": "human-draft-professional-object-security-004",
+      "cycle_ref": "human-draft-professional-animation-cycle-040",
+      "role_binding_ref": "human-draft-professional-role-link-066",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-067",
+      "object_ref": "human-draft-professional-object-security-005",
+      "cycle_ref": "human-draft-professional-animation-cycle-067",
+      "role_binding_ref": "human-draft-professional-role-link-067",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-professional-state-068",
+      "object_ref": "human-draft-professional-object-security-006",
+      "cycle_ref": "human-draft-professional-animation-cycle-068",
+      "role_binding_ref": "human-draft-professional-role-link-068",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintain"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "stock",
+          "initial": "unknown",
+          "states": [
+            "unknown",
+            "empty",
+            "partial",
+            "full"
+          ],
+          "transitions": [
+            [
+              "unknown",
+              "empty",
+              "inspect_empty"
+            ],
+            [
+              "unknown",
+              "partial",
+              "inspect_partial"
+            ],
+            [
+              "unknown",
+              "full",
+              "inspect_full"
+            ],
+            [
+              "empty",
+              "partial",
+              "restock"
+            ],
+            [
+              "partial",
+              "full",
+              "restock"
+            ],
+            [
+              "full",
+              "partial",
+              "withdraw"
+            ],
+            [
+              "partial",
+              "empty",
+              "withdraw"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "guards": [
+        "availability",
+        "reservation_owner",
+        "task_permission",
+        "accessibility"
+      ],
+      "release_on_interrupt": true,
+      "status": "planned",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Declarative fictional game states only; power and stock axes are provisional, capacities and equipment-specific interlocks require review. No real machine operating instructions."
+}
