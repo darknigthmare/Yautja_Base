@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "status": "audit",
+  "scope": [
+    "portable-items",
+    "historical-inventory-items",
+    "inventory-bindings",
+    "inventory-bindings-extension-01",
+    "inventory-context-bindings",
+    "equipment-states",
+    "honor-classifications",
+    "interactions",
+    "quests",
+    "inventory-archetype-audit"
+  ],
+  "reference_registers": [
+    "accessories",
+    "inventory-profiles",
+    "inventory-profiles-extension-01",
+    "clothing-inventory-gap-fixes"
+  ],
+  "counts": {
+    "entries": 323,
+    "refs_checked": 336
+  },
+  "duplicate_ids": [],
+  "missing_refs": [],
+  "limitations": "Only equipment, inventory profile and binding reference types checked; no semantic or central corpus validation."
+}
