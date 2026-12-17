@@ -13489,6 +13489,122 @@
         "src-collectibles-ambush"
       ],
       "note": "Appartenance documentaire à la famille de designs; pas une affiliation narrative."
+    },
+    {
+      "id": "rel-lot272-yautja-print-golden-angel-yautja-film-elder",
+      "from_id": "yautja-print-golden-angel",
+      "to_id": "yautja-film-elder",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-neca-golden",
+        "src-project-long-biomask-editions-index",
+        "src-film-winston-p2"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-print-grand-elder-yautja-film-yautja-prime",
+      "from_id": "yautja-print-grand-elder",
+      "to_id": "yautja-film-yautja-prime",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-neca-clan-leader-official",
+        "src-toyark-clan-leader-bio",
+        "src-film-yard-breakdown"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-print-enforcer-yautja-print-bad-blood",
+      "from_id": "yautja-print-enforcer",
+      "to_id": "yautja-print-bad-blood",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-neca-bad-blood",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-print-grand-elder-yautja-culture-ranks",
+      "from_id": "yautja-print-grand-elder",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-neca-clan-leader-official",
+        "src-toyark-clan-leader-bio"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-film-elder-yautja-culture-ranks",
+      "from_id": "yautja-film-elder",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-film-elder-avp-yautja-culture-ranks",
+      "from_id": "yautja-film-elder-avp",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-plot"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-game-phg-class-elder-yautja-culture-ranks",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-print-candidate-homeworld-elder-yautja-culture-ranks",
+      "from_id": "yautja-print-candidate-homeworld-elder",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-print-candidate-tartarus-elder-yautja-culture-ranks",
+      "from_id": "yautja-print-candidate-tartarus-elder",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
+    },
+    {
+      "id": "rel-lot272-yautja-print-candidate-gotham-elder-yautja-culture-ranks",
+      "from_id": "yautja-print-candidate-gotham-elder",
+      "to_id": "yautja-culture-ranks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "note": "Rapprochement documentaire de rang, récit ou adaptation; ne démontre ni identité commune ni hiérarchie universelle."
     }
   ]
 }
