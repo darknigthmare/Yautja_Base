@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "status": "audit",
+  "scope": [
+    "communities",
+    "establishments",
+    "island-profiles",
+    "households",
+    "rare-profiles",
+    "territorial-status"
+  ],
+  "counts": {
+    "entries": 302,
+    "unique_ids": 302
+  },
+  "duplicates": [],
+  "collisions": [],
+  "missingNames": [],
+  "registers": [
+    {
+      "name": "communities",
+      "count": 100,
+      "fields": [
+        "id",
+        "name",
+        "family",
+        "origin",
+        "status",
+        "canonical_ref"
+      ]
+    },
+    {
+      "name": "establishments",
+      "count": 100,
+      "fields": [
+        "id",
+        "name",
+        "family",
+        "origin",
+        "status",
+        "canonical_ref"
+      ]
+    },
+    {
+      "name": "island-profiles",
+      "count": 50,
+      "fields": [
+        "id",
+        "name",
+        "family",
+        "origin",
+        "status",
+        "canonical_ref"
+      ]
+    },
+    {
+      "name": "households",
+      "count": 20,
+      "fields": [
+        "id",
+        "name",
+        "origin",
+        "status",
+        "canonical_ref"
+      ]
+    },
+    {
+      "name": "rare-profiles",
+      "count": 20,
+      "fields": [
+        "id",
+        "name",
+        "origin",
+        "status",
+        "canonical_ref"
+      ]
+    },
+    {
+      "name": "territorial-status",
+      "count": 12,
+      "fields": [
+        "id",
+        "name",
+        "origin",
+        "status",
+        "canonical_ref"
+      ]
+    }
+  ],
+  "limitations": "Name and ID integrity only; no geographic, economic, household or population simulation validation."
+}
