@@ -1,0 +1,122 @@
+{
+  "source_path": "data/research/hiya-component-crosswalk-01.json",
+  "source_blob": "98de56556df3d494d838202e923ba260f0c52843",
+  "notes": "Research only. Display accessories are not fictional equipment. No new canonical IDs.",
+  "rows": [
+    {
+      "edition": "City Hunter",
+      "component": "display base",
+      "component_index": 0,
+      "source_url": "https://otaku2shuume.jp/2018feb18rev/",
+      "scope": "licensed_product",
+      "category": "display_accessory",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:City Hunter:0",
+      "asset_slot": "display",
+      "required_evidence": [
+        "edition-specific component reference",
+        "catalogue search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "City Hunter",
+      "component": "base connector",
+      "component_index": 1,
+      "source_url": "https://otaku2shuume.jp/2018feb18rev/",
+      "scope": "licensed_product",
+      "category": "display_accessory",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:City Hunter:1",
+      "asset_slot": "display",
+      "required_evidence": [
+        "edition-specific component reference",
+        "catalogue search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "City Hunter",
+      "component": "alternate hands",
+      "component_index": 2,
+      "source_url": "https://otaku2shuume.jp/2018feb18rev/",
+      "scope": "licensed_product",
+      "category": "pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:City Hunter:2",
+      "asset_slot": "hands",
+      "required_evidence": [
+        "edition-specific component reference",
+        "catalogue search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Active Camouflage Celtic",
+      "component": "display stand",
+      "component_index": 0,
+      "source_url": "https://www.1999.co.jp/eng/10820182",
+      "scope": "licensed_product",
+      "category": "display_accessory",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Active Camouflage Celtic:0",
+      "asset_slot": "display",
+      "required_evidence": [
+        "edition-specific component reference",
+        "catalogue search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Active Camouflage Celtic",
+      "component": "darts (translation uncertain)",
+      "component_index": 3,
+      "source_url": "https://www.1999.co.jp/eng/10820182",
+      "scope": "licensed_product",
+      "category": "uncertain_projectile",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Active Camouflage Celtic:3",
+      "asset_slot": null,
+      "required_evidence": [
+        "original language product description",
+        "accessory photograph",
+        "identity review"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "edition": "Active Camouflage Celtic",
+      "component": "hand parts",
+      "component_index": 5,
+      "source_url": "https://www.1999.co.jp/eng/10820182",
+      "scope": "licensed_product",
+      "category": "pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "research_key": "hiya:Active Camouflage Celtic:5",
+      "asset_slot": "hands",
+      "required_evidence": [
+        "edition-specific component reference",
+        "catalogue search"
+      ],
+      "status": "pending_evidence"
+    }
+  ]
+}
