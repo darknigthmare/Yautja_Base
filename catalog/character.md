@@ -1,4 +1,4 @@
-# character — 344 références
+# character — 362 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -4388,4 +4388,310 @@ Désignation de porteur candidate issue de l’index local de biomasks.
 **Notes** : Piste documentaire antérieure ; identité, espèce, désignation et présence exacte à vérifier sur les planches. Ne pas considérer comme nom personnel établi.
 
 **Sources de la fiche** : [Predators From Comics](https://www.avpcentral.com/predators-from-the-comics)
+
+## Rookie — avp2010
+
+- **ID** : `yautja-game-2010-character-rookie`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Tequila — avp2010
+
+- **ID** : `yautja-game-2010-character-tequila`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Katya — avp2010
+
+- **ID** : `yautja-game-2010-character-katya`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Karl Bishop Weyland — avp2010
+
+- **ID** : `yautja-game-2010-character-karl-bishop-weyland`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Specimen 6 — avp2010
+
+- **ID** : `yautja-game-2010-character-specimen-6`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Sergeant — avp2010
+
+- **ID** : `yautja-game-2010-character-sergeant`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Gibson — avp2010
+
+- **ID** : `yautja-game-2010-character-gibson`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Andrew Harrison — avp2-2001
+
+- **ID** : `yautja-game-avp2-character-andrew-harrison`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Dunya — avp2-2001
+
+- **ID** : `yautja-game-avp2-character-dunya`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## General Rykov — avp2-2001
+
+- **ID** : `yautja-game-avp2-character-general-rykov`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Dr. Eisenberg — avp2-2001
+
+- **ID** : `yautja-game-avp2-character-dr-eisenberg`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Major McCain — avp2-2001
+
+- **ID** : `yautja-game-avp2-character-major-mccain`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Tomiko — avp2-2001
+
+- **ID** : `yautja-game-avp2-character-tomiko`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## El Hongo — concrete-jungle
+
+- **ID** : `yautja-game-concrete-character-el-hongo`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Baby Blew — concrete-jungle
+
+- **ID** : `yautja-game-concrete-character-baby-blew`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Jungle Hunter protagonist — avp-evolution
+
+- **ID** : `yautja-game-evolution-character-jungle-hunter-protagonist`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Super Predator leader — avp-evolution
+
+- **ID** : `yautja-game-evolution-character-super-predator-leader`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Alien protagonist — avp-evolution
+
+- **ID** : `yautja-game-evolution-character-alien-protagonist`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références du jeu original à collecter.
+
+**Notes** : Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
 
