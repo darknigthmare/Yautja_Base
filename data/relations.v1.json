@@ -1158,6 +1158,39 @@
         "src-game-phg-alpha114"
       ],
       "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-blood-luminescence",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-biology-blood-luminescence",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-mandible-motion",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-biology-mandible-motion",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-unmasked-vision",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-biology-unmasked-vision",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Observation individuelle à vérifier."
     }
   ]
 }
