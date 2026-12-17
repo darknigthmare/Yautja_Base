@@ -3724,6 +3724,40 @@
         "src-avpg-phg-oni-gallery"
       ],
       "note": "Rapprochement documentaire ; adaptation PHG distincte du film, attribution et fidélité à contrôler."
+    },
+    {
+      "id": "relation-lot204-yautja-game-phg-cosmetic-mask-sempi",
+      "from_id": "yautja-film-biomask-scar",
+      "to_id": "yautja-game-phg-cosmetic-mask-sempi",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-phg-four-masks-245"
+      ],
+      "note": "Ressemblance rapportée par AVP Galaxy, pas identité de modèle."
+    },
+    {
+      "id": "relation-lot204-yautja-game-phg-class-scar",
+      "from_id": "yautja-film-scar",
+      "to_id": "yautja-game-phg-class-scar",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-party3"
+      ],
+      "note": "Adaptation vidéoludique distincte."
+    },
+    {
+      "id": "relation-lot204-yautja-film-biomask-scar",
+      "from_id": "yautja-film-scar",
+      "to_id": "yautja-film-biomask-scar",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "note": "Association personnage et masque."
     }
   ]
 }
