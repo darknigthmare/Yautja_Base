@@ -329,7 +329,7 @@
       "summary": "Ses projectiles convergent vers la visée laser du masque.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
+      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Appellation candidate du scénario : Crossbolt ; ne pas fusionner avec la variante PHG. Voir data/research/prey-2022-production-script-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -26609,7 +26609,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. Appellation candidate du scénario : END sphere ; correspondance fonctionnelle à vérifier. Voir data/research/prey-2022-production-script-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -26653,7 +26653,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. Piste du scénario : alliage liquide de fermeture des plaies ; Cut Clamp à traiter séparément. Voir data/research/prey-2022-production-script-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -27498,6 +27498,28 @@
         "Gabarit à quatre bras à documenter à partir des planches originales."
       ],
       "notes": "Registre data/research/predators-2010-comic-continuity-review.json. Source secondaire candidate https://www.avpcentral.com/four-armed-predator ; la source omnibus établit la bibliographie, pas l'anatomie. Ne pas fusionner avec Heavy Infantry Predator Kenner. Origine biologique non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-prey22-cut-clamp",
+      "name": "Cut Clamp — Prey",
+      "kind": "weapon",
+      "aliases": [
+        "Cut Clamp"
+      ],
+      "continuity": "Prey (2022)",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Dispositif sectionneur candidat identifié dans le registre du scénario de Prey.",
+      "traits": [],
+      "visual_notes": [
+        "Fonction, forme et présence au montage final à confirmer."
+      ],
+      "notes": "Source candidate : data/research/prey-2022-production-script-review.json ; ne pas classer comme outil médical sans preuve. Contrôle nominal uniquement.",
       "visual_fidelity_verified": false
     }
   ]
