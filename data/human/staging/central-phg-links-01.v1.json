@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-central-phg-link-001",
+      "canonical_ref": "yautja-game-phg-faction-fireteam",
+      "name": "Fireteam — PHG",
+      "kind": "faction",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "continuity": "phg",
+      "profile_type": "faction",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-002",
+      "canonical_ref": "yautja-game-phg-faction-guerrillas",
+      "name": "Guerrillas — PHG",
+      "kind": "faction",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "continuity": "phg",
+      "profile_type": "faction",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-003",
+      "canonical_ref": "yautja-game-phg-faction-pmc",
+      "name": "PMC soldiers — PHG",
+      "kind": "faction",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "continuity": "phg",
+      "profile_type": "faction",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-004",
+      "canonical_ref": "yautja-game-phg-faction-stargazer",
+      "name": "Stargazer — PHG",
+      "kind": "faction",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "continuity": "phg",
+      "profile_type": "faction",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-005",
+      "canonical_ref": "yautja-game-phg-human-assault",
+      "name": "Assault — PHG",
+      "kind": "character",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-fireteam"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-006",
+      "canonical_ref": "yautja-game-phg-human-dante",
+      "name": "Dante « Beast Mode » Jefferson — PHG",
+      "kind": "character",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "continuity": "phg",
+      "profile_type": "named_human",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-007",
+      "canonical_ref": "yautja-game-phg-human-owlf-operative",
+      "name": "OWLF Operative — PHG",
+      "kind": "character",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-008",
+      "canonical_ref": "yautja-game-phg-human-recon",
+      "name": "Recon — PHG",
+      "kind": "character",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-fireteam"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-009",
+      "canonical_ref": "yautja-game-phg-human-scout",
+      "name": "Scout Fireteam — PHG",
+      "kind": "character",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-fireteam"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-010",
+      "canonical_ref": "yautja-game-phg-human-support",
+      "name": "Support — PHG",
+      "kind": "character",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-fireteam"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-011",
+      "canonical_ref": "yautja-game-phg-human-weapon-b34s-t",
+      "name": "B34S-T — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-012",
+      "canonical_ref": "yautja-game-phg-human-weapon-dutch-knife",
+      "name": "Couteau de Dutch — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-013",
+      "canonical_ref": "yautja-game-phg-human-weapon-emp-mine",
+      "name": "EMP Mine — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-014",
+      "canonical_ref": "yautja-game-phg-human-weapon-hammerhead",
+      "name": "QR5 Hammerhead — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-015",
+      "canonical_ref": "yautja-game-phg-human-weapon-mercenary87",
+      "name": "Mercenary 87 — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch87"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-016",
+      "canonical_ref": "yautja-game-phg-human-weapon-nrv-e",
+      "name": "NRV-E — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-017",
+      "canonical_ref": "yautja-game-phg-human-weapon-pdl",
+      "name": "PDL — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-central-phg-link-018",
+      "canonical_ref": "yautja-game-phg-human-weapon-plasma-rifle",
+      "name": "Plasma Rifle OWLF — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "continuity": "phg",
+      "profile_type": "playable_class",
+      "status": "linked_existing_no_duplicate",
+      "merge_allowed": false
+    }
+  ],
+  "already_linked": [
+    "yautja-game-phg-human-dutch1987",
+    "yautja-game-phg-human-dutch2025",
+    "yautja-game-phg-human-isabelle"
+  ]
+}
