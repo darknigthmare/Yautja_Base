@@ -1,0 +1,3276 @@
+{
+  "status": "source_baseline",
+  "counts": {
+    "equipment": {
+      "total": 81,
+      "licensed": 76,
+      "project_original": 5,
+      "fan": 0,
+      "verified": 28,
+      "partial": 38,
+      "to_verify": 15
+    },
+    "weapon": {
+      "total": 82,
+      "licensed": 82,
+      "project_original": 0,
+      "fan": 0,
+      "verified": 52,
+      "partial": 23,
+      "to_verify": 7
+    },
+    "vehicle": {
+      "total": 21,
+      "licensed": 17,
+      "project_original": 4,
+      "fan": 0,
+      "verified": 6,
+      "partial": 8,
+      "to_verify": 7
+    },
+    "cosmetic": {
+      "total": 41,
+      "licensed": 33,
+      "project_original": 8,
+      "fan": 0,
+      "verified": 37,
+      "partial": 4,
+      "to_verify": 0
+    }
+  },
+  "records": [
+    {
+      "id": "yautja-film-biomask-1987",
+      "name": "Masque du chasseur de 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-boltgun-prey",
+      "name": "Lance-projectiles du Feral",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-cloak-1987",
+      "name": "Camouflage du chasseur de 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-combistick-p2",
+      "name": "Combistick de Predator 2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-dissolving-liquid-wolf",
+      "name": "Liquide dissolvant de Wolf",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-drop-pod-1987",
+      "name": "Capsule d’insertion de Predator",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-dual-plasmacasters-wolf",
+      "name": "Double canon d’épaule de Wolf",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-falconer-drone",
+      "name": "Drone du Falconer",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-flintlock-p2",
+      "name": "Pistolet à silex remis à Harrigan",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-flintlock-prey",
+      "name": "Pistolet Adolini dans Prey",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-kok-stasis",
+      "name": "Biostase des captifs",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok-ending"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-mask-targeting-prey",
+      "name": "Visée du masque du Feral",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-medicomp-1987",
+      "name": "Trousse de soins du chasseur de 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-mothership-1987",
+      "name": "Vaisseau de l’ouverture de Predator",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-netgun",
+      "name": "Lance-filet",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-plasmacaster-1987",
+      "name": "Canon d’épaule du chasseur de 1987",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-razor-whip-wolf",
+      "name": "Fouet de Wolf",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-self-destruct-1987",
+      "name": "Autodestruction du chasseur de 1987",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-shield-prey",
+      "name": "Bouclier du Feral",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-ship-forcefield",
+      "name": "Champ du vaisseau de The Predator",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-ship-p2",
+      "name": "Vaisseau de Predator 2",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-shuriken-wolf",
+      "name": "Shuriken associé à Wolf",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-smart-disc-p2",
+      "name": "Smart disc de Predator 2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-thermal-mud",
+      "name": "Boue et perception thermique",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-thia-repair",
+      "name": "Dispositif de réparation de Thia",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-yard-badlands"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-trophy-alien-skull",
+      "name": "Crâne Alien de la salle des trophées",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-wristblades-1987",
+      "name": "Lames de poignet du chasseur de 1987",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-lord-mask",
+      "name": "Bio-casque de Lord — AvP 2010",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-lord"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-charge-emitter",
+      "name": "Charge Emitter — AvP2",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-combistick",
+      "name": "Combistick — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-disc",
+      "name": "Disc — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-energy-sift",
+      "name": "Energy Sift — AvP2",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-medicomp",
+      "name": "Medicomp — AvP2",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-netgun",
+      "name": "Netgun — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-plasma-pistol",
+      "name": "Plasma Pistol — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-plasmacaster",
+      "name": "Plasmacaster — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-remote-bomb",
+      "name": "Remote Bomb — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-speargun",
+      "name": "Speargun — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-vision-em",
+      "name": "Electromagnetic mode — AvP2",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-vision-predtech",
+      "name": "PredTech mode — AvP2",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-vision-thermal",
+      "name": "Thermal mode — AvP2",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-wristblades",
+      "name": "Wristblades — AvP2",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-capcom-hunter-caster",
+      "name": "Canon d’épaule du Hunter — Capcom arcade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-capcom-hunter-polearm",
+      "name": "Arme d’hast du Hunter — Capcom arcade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-capcom-power-loader",
+      "name": "Power Loader — Capcom arcade",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-capcom-pulse-rifle",
+      "name": "Pulse Rifle — Capcom arcade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-capcom-smartgun",
+      "name": "Smartgun — Capcom arcade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-disc",
+      "name": "Disc — AvP Classic",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-grappling-hook",
+      "name": "Grappling Hook — AvP Classic",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-medicomp",
+      "name": "MediComp — AvP Classic",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-plasma-pistol",
+      "name": "Plasma Pistol — AvP Classic",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-plasmacaster",
+      "name": "Plasmacaster — AvP Classic",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-speargun",
+      "name": "Speargun — AvP Classic",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-classic-manual-archive",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-classic-wristblades",
+      "name": "Wristblades — AvP Classic",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-alien-vision",
+      "name": "Vision Alien — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-combistick",
+      "name": "Combistick — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-fire-mine",
+      "name": "Fire Mine — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-glaive",
+      "name": "Glaive — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-maul",
+      "name": "Maul — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-medicomp",
+      "name": "Medicomp — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-neuro-scan",
+      "name": "Neuro Scan — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-plasma-mine",
+      "name": "Plasma Mine — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-plasmacaster",
+      "name": "Plasmacaster — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-pulse-mine",
+      "name": "Pulse Mine — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-smart-disc",
+      "name": "Smart Disc — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-sonic-mine",
+      "name": "Sonic Mine — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-speargun",
+      "name": "Spear Gun — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-thermal-vision",
+      "name": "Vision thermique — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-vocal-mimicry",
+      "name": "Vocal Mimicry — Concrete Jungle",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-wristblades",
+      "name": "Wristblades — Concrete Jungle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-bleeder-spears",
+      "name": "Bleeder Spears — Extinction",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-nanovibronic",
+      "name": "Nanovibronic Edge — Extinction",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-omni-caster",
+      "name": "Omni Caster — Extinction",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-phoenix-armor",
+      "name": "Phoenix Armor — Extinction",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-plasma-glaive",
+      "name": "Plasma Glaive — Extinction",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-predgun",
+      "name": "PredGun — Extinction",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-shrine",
+      "name": "Shrine — Extinction",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-outfit",
+      "name": "Predator Outfit — Fortnite",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-audio-analyzer",
+      "name": "Audio Waveform Analyzer — Jaguar",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-combistick",
+      "name": "Combi-Stick — Jaguar",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-health-pak",
+      "name": "Health-Pak — Jaguar",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-shoulder-cannon",
+      "name": "Shoulder Cannon — Jaguar",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-smart-disk",
+      "name": "Smart Disk — Jaguar",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-spectrum",
+      "name": "Multispectrum Filter — Jaguar",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-jaguar-wrist-blade",
+      "name": "Wrist Blade — Jaguar",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-alpha-sickle",
+      "name": "Alpha Sickle — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-ancient-disc",
+      "name": "Ancient Disc — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-battle-axe",
+      "name": "Battle Axe — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-bear-trap",
+      "name": "Bear Trap — PHG",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-chain-whip",
+      "name": "Chain Whip — PHG",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-oni"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-classic-combistick",
+      "name": "Classic Combistick — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cloak",
+      "name": "Camouflage optique — PHG",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-combistick",
+      "name": "Combi-Stick — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-armor-crimson",
+      "name": "Crimson — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-armor-gold",
+      "name": "Golden — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-armor-platinum",
+      "name": "Platinum — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-armor-requiem",
+      "name": "Requiem — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-armor-sage",
+      "name": "Sage — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-aurora",
+      "name": "Aurora — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-emissary239"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-bone",
+      "name": "Bone — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-bionic242"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-eclipse",
+      "name": "Eclipse — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-deluxe"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-falconer",
+      "name": "Falconer Mask — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-party1"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-foxtrot",
+      "name": "Foxtrot — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-journeyman",
+      "name": "Journeyman — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-mors",
+      "name": "Mors — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-mr-black",
+      "name": "Mr. Black Mask — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-party1"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-prophet",
+      "name": "Prophet — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-rebreather",
+      "name": "City Hunter Rebreather — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-salamander",
+      "name": "Salamander — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-obsidian",
+      "name": "Obsidian — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-playstation-warpaint",
+      "name": "PlayStation War Paint — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-deluxe"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-skin-cell",
+      "name": "Cell — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-skin-hydra",
+      "name": "Hydra — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-skin-ivy",
+      "name": "Ivy — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-june2020"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-skin-slice",
+      "name": "Slice — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-skin-terror",
+      "name": "Terror — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-skin-virus",
+      "name": "Virus — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-tank-predlocks",
+      "name": "Tank — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-emissary239"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-warpaint-rise",
+      "name": "Rise — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-crossbolt-gun",
+      "name": "Crossbolt Gun — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-drone",
+      "name": "Drone — PHG",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-witch"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-dual-swords",
+      "name": "Dual Swords — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exalted"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-elder-sword",
+      "name": "Elder Sword — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-eye-of-ra",
+      "name": "Eye of Ra — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-anubis"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-feral-shield",
+      "name": "Shield — Feral — PHG",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-feral-spear",
+      "name": "Feral Spear — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-handheld-plasma",
+      "name": "Handheld Plasma Caster — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-anubis"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-hook",
+      "name": "Hook — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exiled228",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-b34s-t",
+      "name": "B34S-T — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-dutch-knife",
+      "name": "Couteau de Dutch — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-emp-mine",
+      "name": "EMP Mine — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-hammerhead",
+      "name": "QR5 Hammerhead — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-mercenary87",
+      "name": "Mercenary 87 — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch87"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-nrv-e",
+      "name": "NRV-E — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-pdl",
+      "name": "PDL — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-plasma-rifle",
+      "name": "Plasma Rifle OWLF — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-katana",
+      "name": "Predator Katana — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-samurai",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-netgun",
+      "name": "Net Gun — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-norse-hammer",
+      "name": "Norse Hammer — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-valkyrie"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-plasma-caster",
+      "name": "Plasma Caster — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-shock-gauntlet",
+      "name": "Shock Gauntlet — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-jotun"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-smart-disc",
+      "name": "Smart Disc — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-trident",
+      "name": "Trident — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-gladiator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-war-club",
+      "name": "War Club — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-wrist-blades",
+      "name": "Wrist Blades — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-wrist-launcher",
+      "name": "Wrist Launcher — PHG",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-yautja-bow",
+      "name": "Yautja Bow — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-yautja-sword",
+      "name": "Yautja Sword — PHG",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-father"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-primal-artifact",
+      "name": "Artefact — Primal Hunt",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-primal-energy-flechette",
+      "name": "Energy Flechette — Primal Hunt",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-wildlands-mask",
+      "name": "Predator Mask — Wildlands",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-wildlands-predator"
+      ],
+      "source_ids": [
+        "src-game-wildlands-predator"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ahab-engineer-gun",
+      "name": "Fusil d’Ingénieur — accessoire Ahab",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-neca-ahab"
+      ],
+      "source_ids": [
+        "src-print-neca-ahab"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-blade-fighter",
+      "name": "Blade Fighter",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-neca-blade"
+      ],
+      "source_ids": [
+        "src-print-neca-blade"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-helios",
+      "name": "Helios",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-liberte",
+      "name": "Liberté",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-deadliest"
+      ],
+      "source_ids": [
+        "src-print-deadliest"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-perses",
+      "name": "Perses",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire",
+        "work-print-predator-fire"
+      ],
+      "source_ids": [
+        "src-print-avp-fire-story"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-sandpiper",
+      "name": "Sandpiper",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-theta2023"
+      ],
+      "source_ids": [
+        "src-print-theta2023"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-vibranium",
+      "name": "Arsenal Yautja en vibranium",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-marvel-kills"
+      ],
+      "source_ids": [
+        "src-print-marvel-kills"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-xo-trophy",
+      "name": "Casque X-O — trophée du crossover Magnus",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-magnus"
+      ],
+      "source_ids": [
+        "src-print-magnus-trophy"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-zeere-za",
+      "name": "Zeere Za",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-incursion",
+        "work-print-invasion",
+        "work-print-armageddon"
+      ],
+      "source_ids": [
+        "src-print-hashori"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-requiem",
+      "name": "Biomask concept · Requiem",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-nova",
+      "name": "Biomask concept · Nova",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-instinct",
+      "name": "Biomask concept · Instinct",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-glypic",
+      "name": "Biomask concept · Glypic",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-tyrant",
+      "name": "Biomask concept · Tyrant",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-warlord",
+      "name": "Biomask concept · Warlord",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-longue-mask-concept-v133-paroxysm",
+      "name": "Biomask concept · Paroxysm",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-longue-chasse"
+      ],
+      "source_ids": [
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-anubis",
+      "name": "Biomask Anubis — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-anubis",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-father",
+      "name": "Biomask Father / Njohrr — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-father",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-jotun",
+      "name": "Biomask Jotun — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-jotun",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-oni",
+      "name": "Biomask Oni — PHG",
+      "kind": "cosmetic",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-oni",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-tracker",
+      "name": "Biomask de Tracker",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-feral",
+      "name": "Biomask de Feral",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-wolf",
+      "name": "Biomask de Wolf",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-kwei",
+      "name": "Biomask de Kwei",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-yard-project",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-city-hunter",
+      "name": "Biomask de City Hunter",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-berserker",
+      "name": "Biomask de Berserker",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-falconer",
+      "name": "Biomask de Falconer",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-scar",
+      "name": "Biomask de Scar",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-celtic",
+      "name": "Biomask de Celtic",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-chopper",
+      "name": "Biomask de Chopper",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-fugitive",
+      "name": "Biomask de Fugitive",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-killer-viking",
+      "name": "Biomask — Chasseur viking",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-killer-samurai",
+      "name": "Biomask — Chasseur japonais",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-killer-pilot",
+      "name": "Biomask — Chasseur aérien",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-dek",
+      "name": "Biomask — Dek",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-elder",
+      "name": "Biomask — Elder / Grayback",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-boar",
+      "name": "Biomask — Boar — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-shaman",
+      "name": "Biomask — Shaman — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-snake",
+      "name": "Biomask — Snake — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-guardian",
+      "name": "Biomask — Guardian — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-stalker",
+      "name": "Biomask — Stalker — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-warrior",
+      "name": "Biomask — Warrior — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-armored",
+      "name": "Biomask — Armored Lost — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-scout",
+      "name": "Biomask — Scout — Lost Tribe",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-big-game",
+      "name": "Référence biomask — Big Game",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-big-game-comic"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni1",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-gotham-blood-ties-fils",
+      "name": "Référence biomask — Gotham · jeune chasseur",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-batman3"
+      ],
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-gotham-bloodmatch",
+      "name": "Référence biomask — Gotham · Bloodmatch",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-batman2"
+      ],
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-gotham-enforcer-fleuve",
+      "name": "Référence biomask — Gotham · Enforcer du fleuve",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-batman2"
+      ],
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-wolverine-traqueur-couverture",
+      "name": "Référence biomask — Traqueur de Logan · couverture",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-wolverine"
+      ],
+      "source_ids": [
+        "src-print-wolverine",
+        "src-project-long-biomask-editions-index"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-mask-apex-ancestral",
+      "name": "Gardien ancestral Apex",
+      "kind": "cosmetic",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-tech-apex-decoy",
+      "name": "Leurre holographique Apex",
+      "kind": "equipment",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-trophy-barge",
+      "name": "Barge aux trophées Apex",
+      "kind": "vehicle",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-scout-shuttle",
+      "name": "Navette éclaireuse Apex",
+      "kind": "vehicle",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-clan-interceptor",
+      "name": "Intercepteur de clan Apex",
+      "kind": "vehicle",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-cleaner-shuttle",
+      "name": "Navette de confinement Apex",
+      "kind": "vehicle",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-support-cache-balanced",
+      "name": "Conteneur de chasse polyvalent",
+      "kind": "equipment",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-support-cache-medicomp",
+      "name": "Cache Medicomp",
+      "kind": "equipment",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-support-cache-energy",
+      "name": "Cellule d’énergie de terrain",
+      "kind": "equipment",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-project-apex-support-cache-trophy",
+      "name": "Reliquaire de trophées",
+      "kind": "equipment",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "source_ids": [
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-game-preserve-ship",
+      "name": "Transport de la planète-réserve",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-feral-scout",
+      "name": "Éclaireur du Feral",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avp-clan-ship",
+      "name": "Vaisseau du rite antarctique",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-wolf-cleaner-ship",
+      "name": "Appareil du nettoyeur Wolf",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-badlands-clan-craft",
+      "name": "Appareil du clan de Dek",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands",
+        "src-film-badlands-disney",
+        "src-film-badlands-stream",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-fugitive-escape-craft",
+      "name": "Appareil du Fugitive",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avpr-scout-wreck",
+      "name": "Éclaireur Yautja écrasé",
+      "kind": "vehicle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-single-scythe",
+      "name": "Extended Single Scythe Wristblade",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-super-cleaver",
+      "name": "Super Scythe Arm Cleaver",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca",
+        "src-game-concrete-index",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-broadsword",
+      "name": "Ceremonial Yautja Broadsword",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-daggers",
+      "name": "Ceremonial Yautja Daggers",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990",
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-p2",
+        "src-film-avp",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-gatling-plasma",
+      "name": "Gatling Plasma Heavy Cannon",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-burner-rifle",
+      "name": "Burner Plasma Rifle",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-plasma-turret",
+      "name": "Plasma Deployable Sentry Turret",
+      "kind": "weapon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-audio-lure",
+      "name": "Audio Lure & Voice Mimicry Module",
+      "kind": "equipment",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "visual_fidelity_verified": false
+    }
+  ]
+}
