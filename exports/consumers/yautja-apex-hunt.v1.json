@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "5b7f2d65cea9503b6704b4a1a970629bdf2114500ad09d6e7d8008b42a531123",
+  "dataset_sha256": "ebaf2d8426f523679221c3251f3e7cef5c881b48c82c1fb3a9d0c18188dbc767",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -22839,7 +22839,11 @@
       "id": "yautja-film-badlands25-dek-father",
       "name": "Dek father — Badlands",
       "kind": "character",
-      "aliases": [],
+      "aliases": [
+        "Njohrr",
+        "Njhorr",
+        "Father Predator"
+      ],
       "continuity": "Predator: Badlands",
       "origin": "licensed",
       "work_ids": [
@@ -22854,7 +22858,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; rapprochement avec les parents existants à vérifier.",
+      "notes": "Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.",
       "visual_fidelity_verified": false
     },
     {

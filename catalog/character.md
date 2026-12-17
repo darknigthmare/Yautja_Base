@@ -5381,6 +5381,7 @@ Candidat de documentation du film Prey.
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
+- **Alias** : Njohrr, Njhorr, Father Predator
 
 Piste documentaire du film Badlands; présence et appellation à confirmer.
 
@@ -5388,7 +5389,7 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
 
