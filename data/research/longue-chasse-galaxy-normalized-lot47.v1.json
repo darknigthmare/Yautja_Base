@@ -1,0 +1,2124 @@
+{
+  "status": "research_only",
+  "source_blob": "931df7c5980974c7366746528abaa5233e50d2e7",
+  "origin": "project-original",
+  "historical": [
+    {
+      "bodyId": "planet-oseris-iv",
+      "systemId": "system-oseris",
+      "name": "Oseris-IV",
+      "bodyType": "planet",
+      "biome": "jungle",
+      "missionId": "jungle-vey"
+    },
+    {
+      "bodyId": "planet-oseris-ii",
+      "systemId": "system-oseris",
+      "name": "Oseris-II",
+      "bodyType": "planet",
+      "biome": "jungle",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-khepri",
+      "systemId": "system-oseris",
+      "name": "Lune Khepri",
+      "bodyType": "moon",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "belt-saal",
+      "systemId": "system-oseris",
+      "name": "Ceinture Saal",
+      "bodyType": "asteroid-belt",
+      "biome": "desert",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-nivalis-k",
+      "systemId": "system-nivalis",
+      "name": "Nivalis-K",
+      "bodyType": "planet",
+      "biome": "ice",
+      "missionId": "ice-cryostalker"
+    },
+    {
+      "bodyId": "planet-nivalis-c",
+      "systemId": "system-nivalis",
+      "name": "Nivalis-C",
+      "bodyType": "planet",
+      "biome": "ice",
+      "missionId": null
+    },
+    {
+      "bodyId": "giant-boreal",
+      "systemId": "system-nivalis",
+      "name": "Géante Boréal",
+      "bodyType": "gas-giant",
+      "biome": "ocean",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-kite",
+      "systemId": "system-nivalis",
+      "name": "Lune Kite",
+      "bodyType": "moon",
+      "biome": "ice",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-cinder-12",
+      "systemId": "system-cinder",
+      "name": "Cinder-12",
+      "bodyType": "planet",
+      "biome": "volcano",
+      "missionId": "volcano-bad-blood"
+    },
+    {
+      "bodyId": "planet-ferrum-6",
+      "systemId": "system-cinder",
+      "name": "Ferrum-6",
+      "bodyType": "planet",
+      "biome": "volcano",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-pyre",
+      "systemId": "system-cinder",
+      "name": "Lune Pyre",
+      "bodyType": "moon",
+      "biome": "volcano",
+      "missionId": null
+    },
+    {
+      "bodyId": "belt-forge-ring",
+      "systemId": "system-cinder",
+      "name": "Anneau Forge",
+      "bodyType": "asteroid-belt",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-naraka-delta",
+      "systemId": "system-naraka",
+      "name": "Naraka-Delta",
+      "bodyType": "planet",
+      "biome": "swamp",
+      "missionId": "swamp-hydra"
+    },
+    {
+      "bodyId": "planet-naraka-theta",
+      "systemId": "system-naraka",
+      "name": "Naraka-Theta",
+      "bodyType": "planet",
+      "biome": "swamp",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-blackwater",
+      "systemId": "system-naraka",
+      "name": "Lune Blackwater",
+      "bodyType": "moon",
+      "biome": "swamp",
+      "missionId": null
+    },
+    {
+      "bodyId": "belt-ghar-wreck-reef",
+      "systemId": "system-naraka",
+      "name": "Récif d’épaves Ghar",
+      "bodyType": "asteroid-belt",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-serekh-9",
+      "systemId": "system-serekh",
+      "name": "Serekh-9",
+      "bodyType": "planet",
+      "biome": "desert",
+      "missionId": "desert-sandmaw"
+    },
+    {
+      "bodyId": "planet-serekh-prime",
+      "systemId": "system-serekh",
+      "name": "Serekh-Prime",
+      "bodyType": "planet",
+      "biome": "desert",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-ossuary",
+      "systemId": "system-serekh",
+      "name": "Lune Ossuaire",
+      "bodyType": "moon",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "station-pilgrim-relay",
+      "systemId": "system-serekh",
+      "name": "Relais du Pèlerin",
+      "bodyType": "station",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-pelagos-m",
+      "systemId": "system-pelagos",
+      "name": "Pelagos-M",
+      "bodyType": "planet",
+      "biome": "ocean",
+      "missionId": "ocean-leviathan"
+    },
+    {
+      "bodyId": "planet-thalassa-8",
+      "systemId": "system-pelagos",
+      "name": "Thalassa-8",
+      "bodyType": "planet",
+      "biome": "ocean",
+      "missionId": null
+    },
+    {
+      "bodyId": "giant-tempest",
+      "systemId": "system-pelagos",
+      "name": "Géante Tempest",
+      "bodyType": "gas-giant",
+      "biome": "ocean",
+      "missionId": null
+    },
+    {
+      "bodyId": "station-watcher-platform",
+      "systemId": "system-pelagos",
+      "name": "Plateforme Watcher",
+      "bodyType": "station",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-mycora-v",
+      "systemId": "system-mycora",
+      "name": "Mycora-V",
+      "bodyType": "planet",
+      "biome": "fungal",
+      "missionId": "fungal-hivemind"
+    },
+    {
+      "bodyId": "planet-mycora-nox",
+      "systemId": "system-mycora",
+      "name": "Mycora-Nox",
+      "bodyType": "planet",
+      "biome": "fungal",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-quarantine",
+      "systemId": "system-mycora",
+      "name": "Lune Quarantaine",
+      "bodyType": "moon",
+      "biome": "fungal",
+      "missionId": null
+    },
+    {
+      "bodyId": "anomaly-spore-drift",
+      "systemId": "system-mycora",
+      "name": "Dérive des Spores",
+      "bodyType": "anomaly",
+      "biome": "fungal",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-acheron-sigma",
+      "systemId": "system-acheron",
+      "name": "Acheron-Sigma",
+      "bodyType": "planet",
+      "biome": "ruins",
+      "missionId": "ruins-ancient-guardian"
+    },
+    {
+      "bodyId": "planet-acheron-tau",
+      "systemId": "system-acheron",
+      "name": "Acheron-Tau",
+      "bodyType": "planet",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "station-acheron-orbital-city",
+      "systemId": "system-acheron",
+      "name": "Cité orbitale Acheron",
+      "bodyType": "station",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "moon-obsidian",
+      "systemId": "system-acheron",
+      "name": "Lune Obsidienne",
+      "bodyType": "moon",
+      "biome": "volcano",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-kaail-prime",
+      "systemId": "system-kaail",
+      "name": "Kaail-Prime",
+      "bodyType": "planet",
+      "biome": "jungle",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-kaail-rook",
+      "systemId": "system-kaail",
+      "name": "Kaail-Rook",
+      "bodyType": "planet",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "station-herd-sanctuary",
+      "systemId": "system-kaail",
+      "name": "Sanctuaire de Harde",
+      "bodyType": "station",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-vardos-iii",
+      "systemId": "system-vardos",
+      "name": "Vardos-III",
+      "bodyType": "planet",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-carcer-7",
+      "systemId": "system-vardos",
+      "name": "Carcer-7",
+      "bodyType": "planet",
+      "biome": "desert",
+      "missionId": null
+    },
+    {
+      "bodyId": "station-vardos-shipyard",
+      "systemId": "system-vardos",
+      "name": "Chantier Vardos",
+      "bodyType": "station",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-umbra-terminus",
+      "systemId": "system-umbra",
+      "name": "Umbra-Terminus",
+      "bodyType": "planet",
+      "biome": "fungal",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-noctis-4",
+      "systemId": "system-umbra",
+      "name": "Noctis-4",
+      "bodyType": "planet",
+      "biome": "ice",
+      "missionId": null
+    },
+    {
+      "bodyId": "station-pulsar-beacon",
+      "systemId": "system-umbra",
+      "name": "Balise du Pulsar",
+      "bodyType": "station",
+      "biome": "ruins",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-aeris",
+      "systemId": "system-tempest",
+      "name": "Aeris",
+      "bodyType": "planet",
+      "biome": "ocean",
+      "missionId": null
+    },
+    {
+      "bodyId": "planet-fulmen",
+      "systemId": "system-tempest",
+      "name": "Fulmen",
+      "bodyType": "planet",
+      "biome": "volcano",
+      "missionId": null
+    },
+    {
+      "bodyId": "giant-core",
+      "systemId": "system-tempest",
+      "name": "Cœur de Géante",
+      "bodyType": "gas-giant",
+      "biome": "ocean",
+      "missionId": null
+    }
+  ],
+  "surveys": [
+    {
+      "bodyId": "planet-oseris-ii",
+      "systemId": "system-oseris",
+      "name": "Oseris-II",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Steppes des Grandes Fougères",
+        "landing": "Butte hors de la migration",
+        "landmark": "Gué des fougères géantes",
+        "evidence": "Empreintes dans la vase du gué",
+        "ecology": "Troupeaux migratoires sans proie nouvelle attribuée",
+        "lowRoute": "Berge des fougères",
+        "highRoute": "Crête de la migration"
+      }
+    },
+    {
+      "bodyId": "planet-nivalis-c",
+      "systemId": "system-nivalis",
+      "name": "Nivalis-C",
+      "biome": "ice",
+      "surface": {
+        "terrain": "ice-shelf",
+        "region": "Moraine des Mousses Carmin",
+        "landing": "Gravier haut du refuge",
+        "landmark": "Station météo de la toundra",
+        "evidence": "Dépôt salin au bord du dégel",
+        "ecology": "Mousses carmin et pistes de grands fouisseurs",
+        "lowRoute": "Dépression saline",
+        "highRoute": "Crête de la moraine"
+      }
+    },
+    {
+      "bodyId": "planet-ferrum-6",
+      "systemId": "system-cinder",
+      "name": "Ferrum-6",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "basalt",
+        "region": "Carrière de la Limaille",
+        "landing": "Dalle de la carrière",
+        "landmark": "Broyeur hors service",
+        "evidence": "Dépôt ferrique sur la rampe",
+        "ecology": "Pistes lithophages distinctes des machines",
+        "lowRoute": "Fond du ravin ferrique",
+        "highRoute": "Rampe de la carrière"
+      }
+    },
+    {
+      "bodyId": "planet-naraka-theta",
+      "systemId": "system-naraka",
+      "name": "Naraka-Theta",
+      "biome": "swamp",
+      "surface": {
+        "terrain": "marsh",
+        "region": "Mangrove des Chants Bas",
+        "landing": "Racine au-dessus de la marée",
+        "landmark": "Arche de la forêt noire",
+        "evidence": "Vibration d’une racine après la marée",
+        "ecology": "Signatures grégaires observables sans omniscience",
+        "lowRoute": "Chenal des chants",
+        "highRoute": "Chaussée des racines"
+      }
+    },
+    {
+      "bodyId": "planet-serekh-prime",
+      "systemId": "system-serekh",
+      "name": "Serekh-Prime",
+      "biome": "desert",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Mesas des Herbes Minérales",
+        "landing": "Butte de la savane ocre",
+        "landmark": "Mesa des pistes croisées",
+        "evidence": "Herbes couchées dans un passage abrité",
+        "ecology": "Grands chasseurs sociaux seulement signalés par leurs pistes",
+        "lowRoute": "Plaine des herbes",
+        "highRoute": "Épaulement des mesas"
+      }
+    },
+    {
+      "bodyId": "planet-thalassa-8",
+      "systemId": "system-pelagos",
+      "name": "Thalassa-8",
+      "biome": "ocean",
+      "surface": {
+        "terrain": "tidal",
+        "region": "Falaises des Courants Longs",
+        "landing": "Terrasse hors du ressac",
+        "landmark": "Fissure des courants",
+        "evidence": "Coquilles déposées par la dernière marée",
+        "ecology": "Faune côtière aux abris distincts",
+        "lowRoute": "Estran des coquilles",
+        "highRoute": "Corniche du courant"
+      }
+    },
+    {
+      "bodyId": "planet-mycora-nox",
+      "systemId": "system-mycora",
+      "name": "Mycora-Nox",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Ravin de l’Arbre Creux",
+        "landing": "Racine de la lisière",
+        "landmark": "Souche aux mycéliums lumineux",
+        "evidence": "Spores retenues sur le pont de racines",
+        "ecology": "Écologie locale distincte du Cœur-Mère de Mycora-V",
+        "lowRoute": "Fond du ravin noir",
+        "highRoute": "Pont des racines tressées"
+      }
+    },
+    {
+      "bodyId": "planet-acheron-tau",
+      "systemId": "system-acheron",
+      "name": "Acheron-Tau",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "ruins",
+        "region": "Cour des Strates Muettes",
+        "landing": "Parvis extérieur dégagé",
+        "landmark": "Mur des trois occupations",
+        "evidence": "Usure différente des trois couches du seuil",
+        "ecology": "Traces récentes sans identification des bâtisseurs",
+        "lowRoute": "Cour basse",
+        "highRoute": "Voie des terrasses"
+      }
+    },
+    {
+      "bodyId": "planet-kaail-prime",
+      "systemId": "system-kaail",
+      "name": "Kaail-Prime",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Gué des Arbres Parasols",
+        "landing": "Belvédère hors du troupeau",
+        "landmark": "Borne des pistes migratoires",
+        "evidence": "Empreintes superposées près du gué",
+        "ecology": "Mégafaune de savane, pas faune forestière par défaut technique",
+        "lowRoute": "Gué migratoire",
+        "highRoute": "Plateau des arbres parasols"
+      }
+    },
+    {
+      "bodyId": "planet-kaail-rook",
+      "systemId": "system-kaail",
+      "name": "Kaail-Rook",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "industrial",
+        "region": "Périmètre des Forteresses Mobiles",
+        "landing": "Dalle hors de la voie militaire",
+        "landmark": "Ancienne borne de roulage",
+        "evidence": "Ornière de chenille sur la voie abandonnée",
+        "ecology": "Relevé extérieur sans transformer les habitants en ennemis",
+        "lowRoute": "Ancienne voie de roulage",
+        "highRoute": "Butte d’observation"
+      }
+    },
+    {
+      "bodyId": "planet-vardos-iii",
+      "systemId": "system-vardos",
+      "name": "Vardos-III",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "industrial",
+        "region": "Quais de Service de Vardos",
+        "landing": "Quai technique autorisé",
+        "landmark": "Accès technique du métro aérien",
+        "evidence": "Cycles de vapeur du quai évacué",
+        "ecology": "Population civile hors du périmètre, aucune cible automatique",
+        "lowRoute": "Canal technique",
+        "highRoute": "Passerelle de service"
+      }
+    },
+    {
+      "bodyId": "planet-carcer-7",
+      "systemId": "system-vardos",
+      "name": "Carcer-7",
+      "biome": "desert",
+      "surface": {
+        "terrain": "dunes",
+        "region": "Canyon Extérieur de Carcer",
+        "landing": "Mesa hors du pénitencier",
+        "landmark": "Borne de périmètre désaffectée",
+        "evidence": "Sable accumulé sur une route abandonnée",
+        "ecology": "Aucun détenu converti en proie pour ce relevé",
+        "lowRoute": "Canyon des balises",
+        "highRoute": "Rebord extérieur"
+      }
+    },
+    {
+      "bodyId": "planet-umbra-terminus",
+      "systemId": "system-umbra",
+      "name": "Umbra-Terminus",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Frontière des Feuilles de Cuivre",
+        "landing": "Abri du seuil tempéré",
+        "landmark": "Héliostat de la frontière",
+        "evidence": "Variation thermique au bord de l’ombre",
+        "ecology": "Pistes thermiques à distinguer du relief chauffé",
+        "lowRoute": "Creux de l’ombre",
+        "highRoute": "Corniche tempérée"
+      }
+    },
+    {
+      "bodyId": "planet-noctis-4",
+      "systemId": "system-umbra",
+      "name": "Noctis-4",
+      "biome": "ice",
+      "surface": {
+        "terrain": "ice-shelf",
+        "region": "Banquise des Lueurs Basses",
+        "landing": "Dalle proche d’un ancien refuge",
+        "landmark": "Fissure lumineuse sous la glace",
+        "evidence": "Reflet sous-glaciaire sans cible révélée",
+        "ecology": "Faune aveugle signalée par des marques locales",
+        "lowRoute": "Dépression de la banquise",
+        "highRoute": "Crête du refuge"
+      }
+    },
+    {
+      "bodyId": "planet-aeris",
+      "systemId": "system-tempest",
+      "name": "Aeris",
+      "biome": "ocean",
+      "surface": {
+        "terrain": "storm",
+        "region": "Arches des Nids Migrateurs",
+        "landing": "Plateforme naturelle sous le vent",
+        "landmark": "Arche entre deux plateaux",
+        "evidence": "Plumes retenues dans un ancrage rocheux",
+        "ecology": "Faune volante observée depuis des appuis solides",
+        "lowRoute": "Passage sous les arches",
+        "highRoute": "Corniche des nids"
+      }
+    },
+    {
+      "bodyId": "planet-fulmen",
+      "systemId": "system-tempest",
+      "name": "Fulmen",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "storm",
+        "region": "Plateau des Marques de Foudre",
+        "landing": "Abri basaltique du départ",
+        "landmark": "Aiguille conductrice",
+        "evidence": "Fulgurite récente dans une fissure",
+        "ecology": "Pistes d’ailés conducteurs, sans rencontre garantie",
+        "lowRoute": "Dépression du plateau",
+        "highRoute": "Rebord des aiguilles"
+      }
+    },
+    {
+      "bodyId": "planet-oseris-vi",
+      "systemId": "system-oseris",
+      "name": "Oseris-VI",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "canopy",
+        "region": "Mesas des Brumes",
+        "landing": "Clairière du plateau oriental",
+        "landmark": "Arbre creux des trois passages",
+        "evidence": "Stries de griffes sur les appuis secs",
+        "ecology": "Pollinisateurs des brumes ; la piste ne révèle pas leur prédateur",
+        "lowRoute": "Fond du canyon moussu",
+        "highRoute": "Corniche des arbres creux"
+      }
+    },
+    {
+      "bodyId": "planet-nivalis-r",
+      "systemId": "system-nivalis",
+      "name": "Nivalis-R",
+      "biome": "ice",
+      "surface": {
+        "terrain": "ice-shelf",
+        "region": "Plateau des Souffles",
+        "landing": "Dalle abritée du nord",
+        "landmark": "Cheminée du Souffle Blanc",
+        "evidence": "Dépôts chauds protégés par une croûte de glace",
+        "ecology": "Terriers occupés sous les évents ; aucune proie classée",
+        "lowRoute": "Défilé des évents",
+        "highRoute": "Crête des névés"
+      }
+    },
+    {
+      "bodyId": "planet-cinder-ashen",
+      "systemId": "system-cinder",
+      "name": "Cendre-Quatre",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "basalt",
+        "region": "Plaine des Tubes Froids",
+        "landing": "Plateforme de basalte sec",
+        "landmark": "Tube de lave ouvert",
+        "evidence": "Strates de cendre autour d’un évent intermittent",
+        "ecology": "Essaims thermophiles ; passages à observer après la vapeur",
+        "lowRoute": "Couloir des fumerolles",
+        "highRoute": "Dos de la coulée refroidie"
+      }
+    },
+    {
+      "bodyId": "planet-naraka-rho",
+      "systemId": "system-naraka",
+      "name": "Naraka-Rho",
+      "biome": "swamp",
+      "surface": {
+        "terrain": "marsh",
+        "region": "Îlots des Racines Dérivantes",
+        "landing": "Îlot de roche noire",
+        "landmark": "Radeau enraciné à la berge",
+        "evidence": "Niveau des eaux sur une racine ancienne",
+        "ecology": "Petits amphibiens dans les nappes calmes",
+        "lowRoute": "Chenal de la tourbe",
+        "highRoute": "Levée des racines sèches"
+      }
+    },
+    {
+      "bodyId": "planet-serekh-kyre",
+      "systemId": "system-serekh",
+      "name": "Kyre",
+      "biome": "desert",
+      "surface": {
+        "terrain": "dunes",
+        "region": "Méandre des Caravanes",
+        "landing": "Table de grès du départ",
+        "landmark": "Balise du méandre fossilisé",
+        "evidence": "Empreintes abritées sous une dalle",
+        "ecology": "Fouisseurs de berge ; vibration distincte d’une présence confirmée",
+        "lowRoute": "Lit du fleuve sec",
+        "highRoute": "Corniche de grès"
+      }
+    },
+    {
+      "bodyId": "planet-pelagos-n",
+      "systemId": "system-pelagos",
+      "name": "Pelagos-N",
+      "biome": "ocean",
+      "surface": {
+        "terrain": "tidal",
+        "region": "Terrasses de la Marée Froide",
+        "landing": "Anse de galets abritée",
+        "landmark": "Arche du courant polaire",
+        "evidence": "Ligne d’algues sur la paroi de l’arche",
+        "ecology": "Nids côtiers à préserver pendant le relevé",
+        "lowRoute": "Estran sous l’arche",
+        "highRoute": "Sentier de falaise"
+      }
+    },
+    {
+      "bodyId": "planet-mycora-delta",
+      "systemId": "system-mycora",
+      "name": "Mycora-Delta",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Dalles des Spores Errantes",
+        "landing": "Dalle stérile en lisière",
+        "landmark": "Racine minéralisée suspendue",
+        "evidence": "Spores retenues dans une fissure protégée",
+        "ecology": "Brouteurs locaux ; aucun lien établi avec le Cœur-Mère de Mycora-V",
+        "lowRoute": "Dépression des lamelles",
+        "highRoute": "Dalle ventilée"
+      }
+    },
+    {
+      "bodyId": "planet-acheron-eta",
+      "systemId": "system-acheron",
+      "name": "Acheron-Êta",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "ruins",
+        "region": "Arches de l’Aqueduc Muet",
+        "landing": "Parvis de pierre intact",
+        "landmark": "Pilier aux marques superposées",
+        "evidence": "Deux couches de gravure de dates inconnues",
+        "ecology": "Traces récentes distinctes de la construction ancienne",
+        "lowRoute": "Galerie des piliers",
+        "highRoute": "Passage de l’aqueduc"
+      }
+    },
+    {
+      "bodyId": "planet-kaail-mora",
+      "systemId": "system-kaail",
+      "name": "Kaail-Mora",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Gorge des Traversées",
+        "landing": "Butte à l’écart du troupeau",
+        "landmark": "Gué des empreintes croisées",
+        "evidence": "Marques de passage de tailles différentes",
+        "ecology": "Troupeau observé sans déclencher sa fuite",
+        "lowRoute": "Berge du gué",
+        "highRoute": "Éperon du veilleur"
+      }
+    },
+    {
+      "bodyId": "planet-vardos-vii",
+      "systemId": "system-vardos",
+      "name": "Vardos-VII",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "industrial",
+        "region": "Digues de l’Usine Basse",
+        "landing": "Plateforme de maintenance désaffectée",
+        "landmark": "Vanne de vidange numérotée",
+        "evidence": "Pression résiduelle de la conduite extérieure",
+        "ecology": "Zone technique évacuée ; les habitants ne deviennent pas des cibles",
+        "lowRoute": "Canal de maintenance",
+        "highRoute": "Passerelle des conduites"
+      }
+    },
+    {
+      "bodyId": "planet-umbra-vesper",
+      "systemId": "system-umbra",
+      "name": "Umbra-Vesper",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Replis de la Pénombre",
+        "landing": "Dalle du seuil tempéré",
+        "landmark": "Feuillage de la faille froide",
+        "evidence": "Résidu thermique sur une feuille abritée",
+        "ecology": "Faune locale non identifiée à distance par la seule chaleur",
+        "lowRoute": "Faille ombragée",
+        "highRoute": "Dos des dalles"
+      }
+    },
+    {
+      "bodyId": "planet-tempest-ravel",
+      "systemId": "system-tempest",
+      "name": "Ravel",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "storm",
+        "region": "Aiguilles des Fulgurites",
+        "landing": "Dépression sous le vent",
+        "landmark": "Aiguille aux impacts superposés",
+        "evidence": "Verre fraîchement fondu sur le basalte",
+        "ecology": "Indices d’abri dans les fissures, sans proie attribuée",
+        "lowRoute": "Couloir sous les rafales",
+        "highRoute": "Corniche des ancrages"
+      }
+    },
+    {
+      "bodyId": "planet-eryndor-v",
+      "systemId": "system-eryndor",
+      "name": "Eryndor-V",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "karst",
+        "region": "Dolines de la Cloche Muette",
+        "landing": "Clairière au-dessus du torrent",
+        "landmark": "Cloche de veille de la doline",
+        "evidence": "Trait de crue et joints du pont ancien",
+        "ecology": "Mousses, fougères et passages de petite faune",
+        "lowRoute": "Lit du torrent",
+        "highRoute": "Corniche de la hêtraie"
+      }
+    },
+    {
+      "bodyId": "planet-eryndor-ii",
+      "systemId": "system-eryndor",
+      "name": "Eryndor-II",
+      "biome": "swamp",
+      "surface": {
+        "terrain": "marsh",
+        "region": "Bassins des Roseaux Blancs",
+        "landing": "Levée de carbonate",
+        "landmark": "Roselière pétrifiée",
+        "evidence": "Bulles retenues sous la croûte du bassin",
+        "ecology": "Roseaux vivants aux marges des concrétions",
+        "lowRoute": "Bassin des empreintes",
+        "highRoute": "Levée des roseaux secs"
+      }
+    },
+    {
+      "bodyId": "planet-sequoia-ix",
+      "systemId": "system-sequoia",
+      "name": "Sequoia-IX",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "canopy",
+        "region": "Ravin de la Scierie Muette",
+        "landing": "Souche du débarcadère",
+        "landmark": "Monte-charge des grands troncs",
+        "evidence": "Usure du tendeur et empreintes sur le tronc tombé",
+        "ecology": "Polypores et petits fouisseurs de souche",
+        "lowRoute": "Ravin des racines",
+        "highRoute": "Chemin des troncs hauts"
+      }
+    },
+    {
+      "bodyId": "planet-sequoia-vi",
+      "systemId": "system-sequoia",
+      "name": "Sequoia-VI",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "storm",
+        "region": "Tables des Nids Abrités",
+        "landing": "Creux de la première table",
+        "landmark": "Dalle percée par les pluies",
+        "evidence": "Accumulation de brindilles sous le vent",
+        "ecology": "Petits nicheurs hors de la zone de relevé",
+        "lowRoute": "Creux des tables",
+        "highRoute": "Arête des dalles"
+      }
+    },
+    {
+      "bodyId": "planet-khar-sul",
+      "systemId": "system-khar-sul",
+      "name": "Khar-Sul",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "karst",
+        "region": "Vallée des Ancrages",
+        "landing": "Refuge de la première corniche",
+        "landmark": "Ancrage du sentier suspendu",
+        "evidence": "Érosion autour de l’ancrage et lecture de la girouette",
+        "ecology": "Lichens d’altitude et traces de visiteurs distinctes",
+        "lowRoute": "Fond de la vallée",
+        "highRoute": "Sentier des ancrages"
+      }
+    },
+    {
+      "bodyId": "planet-khar-sul-vesh",
+      "systemId": "system-khar-sul",
+      "name": "Vesh",
+      "biome": "desert",
+      "surface": {
+        "terrain": "dunes",
+        "region": "Plateaux du Sel Pâle",
+        "landing": "Dalle hors des dépôts",
+        "landmark": "Ravin des strates blanches",
+        "evidence": "Empreinte protégée sous une dalle de sel",
+        "ecology": "Petite faune des anfractuosités, sans proie dominante attribuée",
+        "lowRoute": "Bassin de poussière",
+        "highRoute": "Bord du plateau"
+      }
+    },
+    {
+      "bodyId": "planet-aruun-prime",
+      "systemId": "system-aruun",
+      "name": "Aruun-Prime",
+      "biome": "ocean",
+      "surface": {
+        "terrain": "tidal",
+        "region": "Lagunes des Deux Passages",
+        "landing": "Racine de la rive sèche",
+        "landmark": "Arche des racines salines",
+        "evidence": "Sel récent sur une racine normalement sèche",
+        "ecology": "Crustacés des vasques ; passage préservé pendant le relevé",
+        "lowRoute": "Chenal de liaison",
+        "highRoute": "Arche des racines"
+      }
+    },
+    {
+      "bodyId": "planet-aruun-sere",
+      "systemId": "system-aruun",
+      "name": "Aruun-Sère",
+      "biome": "desert",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Cuvettes de la Pluie Rare",
+        "landing": "Épaulement au-dessus de l’eau",
+        "landmark": "Citerne naturelle des trois strates",
+        "evidence": "Niveau ancien de l’eau et traces récentes",
+        "ecology": "Abreuvoir partagé ; aucun prélèvement ne vide la cuvette",
+        "lowRoute": "Dépression de l’abreuvoir",
+        "highRoute": "Épaulement des strates"
+      }
+    },
+    {
+      "bodyId": "planet-velsith-iv",
+      "systemId": "system-velsith",
+      "name": "Velsith-IV",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Terrasses de la Vapeur Basse",
+        "landing": "Dalle froide en lisière",
+        "landmark": "Bassin aux filaments pendants",
+        "evidence": "Filaments arrachés au bord de l’évent",
+        "ecology": "Détritivores locaux sans réseau mental supposé",
+        "lowRoute": "Bassin des filaments",
+        "highRoute": "Terrasse ventilée"
+      }
+    },
+    {
+      "bodyId": "planet-velsith-rim",
+      "systemId": "system-velsith",
+      "name": "Velsith-Rim",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "basalt",
+        "region": "Rift des Ponts Froids",
+        "landing": "Plateau de la première arche",
+        "landmark": "Pont de basalte stratifié",
+        "evidence": "Dépôt récent au pied d’une ancienne fissure",
+        "ecology": "Extrêmophiles confinés aux marges chaudes",
+        "lowRoute": "Fond du rift",
+        "highRoute": "Dos du pont refroidi"
+      }
+    },
+    {
+      "bodyId": "planet-thren-ii",
+      "systemId": "system-thren",
+      "name": "Thren-II",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Mares des Dalles Noires",
+        "landing": "Dalle de la rive haute",
+        "landmark": "Mare sous les colonnes de basalte",
+        "evidence": "Pistes de contournement du ravin noyé",
+        "ecology": "Troupeaux mobiles ; la carte enregistre le passage et non leur position",
+        "lowRoute": "Lisière des mares",
+        "highRoute": "Dalles du haut ravin"
+      }
+    },
+    {
+      "bodyId": "planet-thren-vaal",
+      "systemId": "system-thren",
+      "name": "Thren-Vaal",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "ruins",
+        "region": "Terrasses des Usages Perdus",
+        "landing": "Parvis dégagé de la dune",
+        "landmark": "Mur aux plaques résonnantes",
+        "evidence": "Traces d’usure autour des plaques",
+        "ecology": "Faune de sable hors des chambres fermées",
+        "lowRoute": "Cour ensablée",
+        "highRoute": "Terrasse des murs ouverts"
+      }
+    }
+  ],
+  "planets": [
+    {
+      "id": "planet-oseris-vi",
+      "bodyId": "planet-oseris-vi",
+      "systemId": "system-oseris",
+      "name": "Oseris-VI",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "canopy",
+        "region": "Mesas des Brumes",
+        "landing": "Clairière du plateau oriental",
+        "landmark": "Arbre creux des trois passages",
+        "evidence": "Stries de griffes sur les appuis secs",
+        "ecology": "Pollinisateurs des brumes ; la piste ne révèle pas leur prédateur",
+        "lowRoute": "Fond du canyon moussu",
+        "highRoute": "Corniche des arbres creux"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.7,
+        "angleDegrees": 140,
+        "inclinationDegrees": 11
+      },
+      "accent": "#75b98a"
+    },
+    {
+      "id": "planet-nivalis-r",
+      "bodyId": "planet-nivalis-r",
+      "systemId": "system-nivalis",
+      "name": "Nivalis-R",
+      "biome": "ice",
+      "surface": {
+        "terrain": "ice-shelf",
+        "region": "Plateau des Souffles",
+        "landing": "Dalle abritée du nord",
+        "landmark": "Cheminée du Souffle Blanc",
+        "evidence": "Dépôts chauds protégés par une croûte de glace",
+        "ecology": "Terriers occupés sous les évents ; aucune proie classée",
+        "lowRoute": "Défilé des évents",
+        "highRoute": "Crête des névés"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.68,
+        "angleDegrees": 292,
+        "inclinationDegrees": -16
+      },
+      "accent": "#a9dce6"
+    },
+    {
+      "id": "planet-cinder-ashen",
+      "bodyId": "planet-cinder-ashen",
+      "systemId": "system-cinder",
+      "name": "Cendre-Quatre",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "basalt",
+        "region": "Plaine des Tubes Froids",
+        "landing": "Plateforme de basalte sec",
+        "landmark": "Tube de lave ouvert",
+        "evidence": "Strates de cendre autour d’un évent intermittent",
+        "ecology": "Essaims thermophiles ; passages à observer après la vapeur",
+        "lowRoute": "Couloir des fumerolles",
+        "highRoute": "Dos de la coulée refroidie"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.76,
+        "angleDegrees": 316,
+        "inclinationDegrees": 9
+      },
+      "accent": "#dc9c6e"
+    },
+    {
+      "id": "planet-naraka-rho",
+      "bodyId": "planet-naraka-rho",
+      "systemId": "system-naraka",
+      "name": "Naraka-Rho",
+      "biome": "swamp",
+      "surface": {
+        "terrain": "marsh",
+        "region": "Îlots des Racines Dérivantes",
+        "landing": "Îlot de roche noire",
+        "landmark": "Radeau enraciné à la berge",
+        "evidence": "Niveau des eaux sur une racine ancienne",
+        "ecology": "Petits amphibiens dans les nappes calmes",
+        "lowRoute": "Chenal de la tourbe",
+        "highRoute": "Levée des racines sèches"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.78,
+        "angleDegrees": 174,
+        "inclinationDegrees": -8
+      },
+      "accent": "#80b193"
+    },
+    {
+      "id": "planet-serekh-kyre",
+      "bodyId": "planet-serekh-kyre",
+      "systemId": "system-serekh",
+      "name": "Kyre",
+      "biome": "desert",
+      "surface": {
+        "terrain": "dunes",
+        "region": "Méandre des Caravanes",
+        "landing": "Table de grès du départ",
+        "landmark": "Balise du méandre fossilisé",
+        "evidence": "Empreintes abritées sous une dalle",
+        "ecology": "Fouisseurs de berge ; vibration distincte d’une présence confirmée",
+        "lowRoute": "Lit du fleuve sec",
+        "highRoute": "Corniche de grès"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.72,
+        "angleDegrees": 258,
+        "inclinationDegrees": 14
+      },
+      "accent": "#dbc88d"
+    },
+    {
+      "id": "planet-pelagos-n",
+      "bodyId": "planet-pelagos-n",
+      "systemId": "system-pelagos",
+      "name": "Pelagos-N",
+      "biome": "ocean",
+      "surface": {
+        "terrain": "tidal",
+        "region": "Terrasses de la Marée Froide",
+        "landing": "Anse de galets abritée",
+        "landmark": "Arche du courant polaire",
+        "evidence": "Ligne d’algues sur la paroi de l’arche",
+        "ecology": "Nids côtiers à préserver pendant le relevé",
+        "lowRoute": "Estran sous l’arche",
+        "highRoute": "Sentier de falaise"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.68,
+        "angleDegrees": 194,
+        "inclinationDegrees": -11
+      },
+      "accent": "#70c7cd"
+    },
+    {
+      "id": "planet-mycora-delta",
+      "bodyId": "planet-mycora-delta",
+      "systemId": "system-mycora",
+      "name": "Mycora-Delta",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Dalles des Spores Errantes",
+        "landing": "Dalle stérile en lisière",
+        "landmark": "Racine minéralisée suspendue",
+        "evidence": "Spores retenues dans une fissure protégée",
+        "ecology": "Brouteurs locaux ; aucun lien établi avec le Cœur-Mère de Mycora-V",
+        "lowRoute": "Dépression des lamelles",
+        "highRoute": "Dalle ventilée"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.72,
+        "angleDegrees": 308,
+        "inclinationDegrees": 13
+      },
+      "accent": "#b68dd0"
+    },
+    {
+      "id": "planet-acheron-eta",
+      "bodyId": "planet-acheron-eta",
+      "systemId": "system-acheron",
+      "name": "Acheron-Êta",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "ruins",
+        "region": "Arches de l’Aqueduc Muet",
+        "landing": "Parvis de pierre intact",
+        "landmark": "Pilier aux marques superposées",
+        "evidence": "Deux couches de gravure de dates inconnues",
+        "ecology": "Traces récentes distinctes de la construction ancienne",
+        "lowRoute": "Galerie des piliers",
+        "highRoute": "Passage de l’aqueduc"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.72,
+        "angleDegrees": 266,
+        "inclinationDegrees": -10
+      },
+      "accent": "#bcb8a4"
+    },
+    {
+      "id": "planet-kaail-mora",
+      "bodyId": "planet-kaail-mora",
+      "systemId": "system-kaail",
+      "name": "Kaail-Mora",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Gorge des Traversées",
+        "landing": "Butte à l’écart du troupeau",
+        "landmark": "Gué des empreintes croisées",
+        "evidence": "Marques de passage de tailles différentes",
+        "ecology": "Troupeau observé sans déclencher sa fuite",
+        "lowRoute": "Berge du gué",
+        "highRoute": "Éperon du veilleur"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.74,
+        "angleDegrees": 180,
+        "inclinationDegrees": 7
+      },
+      "accent": "#b7be71"
+    },
+    {
+      "id": "planet-vardos-vii",
+      "bodyId": "planet-vardos-vii",
+      "systemId": "system-vardos",
+      "name": "Vardos-VII",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "industrial",
+        "region": "Digues de l’Usine Basse",
+        "landing": "Plateforme de maintenance désaffectée",
+        "landmark": "Vanne de vidange numérotée",
+        "evidence": "Pression résiduelle de la conduite extérieure",
+        "ecology": "Zone technique évacuée ; les habitants ne deviennent pas des cibles",
+        "lowRoute": "Canal de maintenance",
+        "highRoute": "Passerelle des conduites"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.77,
+        "angleDegrees": 282,
+        "inclinationDegrees": -15
+      },
+      "accent": "#baa692"
+    },
+    {
+      "id": "planet-umbra-vesper",
+      "bodyId": "planet-umbra-vesper",
+      "systemId": "system-umbra",
+      "name": "Umbra-Vesper",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Replis de la Pénombre",
+        "landing": "Dalle du seuil tempéré",
+        "landmark": "Feuillage de la faille froide",
+        "evidence": "Résidu thermique sur une feuille abritée",
+        "ecology": "Faune locale non identifiée à distance par la seule chaleur",
+        "lowRoute": "Faille ombragée",
+        "highRoute": "Dos des dalles"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.74,
+        "angleDegrees": 235,
+        "inclinationDegrees": 17
+      },
+      "accent": "#9180b5"
+    },
+    {
+      "id": "planet-tempest-ravel",
+      "bodyId": "planet-tempest-ravel",
+      "systemId": "system-tempest",
+      "name": "Ravel",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "storm",
+        "region": "Aiguilles des Fulgurites",
+        "landing": "Dépression sous le vent",
+        "landmark": "Aiguille aux impacts superposés",
+        "evidence": "Verre fraîchement fondu sur le basalte",
+        "ecology": "Indices d’abri dans les fissures, sans proie attribuée",
+        "lowRoute": "Couloir sous les rafales",
+        "highRoute": "Corniche des ancrages"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.71,
+        "angleDegrees": 250,
+        "inclinationDegrees": -6
+      },
+      "accent": "#a8b7d3"
+    },
+    {
+      "id": "planet-eryndor-v",
+      "bodyId": "planet-eryndor-v",
+      "systemId": "system-eryndor",
+      "name": "Eryndor-V",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "karst",
+        "region": "Dolines de la Cloche Muette",
+        "landing": "Clairière au-dessus du torrent",
+        "landmark": "Cloche de veille de la doline",
+        "evidence": "Trait de crue et joints du pont ancien",
+        "ecology": "Mousses, fougères et passages de petite faune",
+        "lowRoute": "Lit du torrent",
+        "highRoute": "Corniche de la hêtraie"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.45,
+        "angleDegrees": 218,
+        "inclinationDegrees": 8
+      },
+      "accent": "#a4bf9e"
+    },
+    {
+      "id": "planet-eryndor-ii",
+      "bodyId": "planet-eryndor-ii",
+      "systemId": "system-eryndor",
+      "name": "Eryndor-II",
+      "biome": "swamp",
+      "surface": {
+        "terrain": "marsh",
+        "region": "Bassins des Roseaux Blancs",
+        "landing": "Levée de carbonate",
+        "landmark": "Roselière pétrifiée",
+        "evidence": "Bulles retenues sous la croûte du bassin",
+        "ecology": "Roseaux vivants aux marges des concrétions",
+        "lowRoute": "Bassin des empreintes",
+        "highRoute": "Levée des roseaux secs"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.73,
+        "angleDegrees": 44,
+        "inclinationDegrees": -12
+      },
+      "accent": "#8dc1b0"
+    },
+    {
+      "id": "planet-sequoia-ix",
+      "bodyId": "planet-sequoia-ix",
+      "systemId": "system-sequoia",
+      "name": "Sequoia-IX",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "canopy",
+        "region": "Ravin de la Scierie Muette",
+        "landing": "Souche du débarcadère",
+        "landmark": "Monte-charge des grands troncs",
+        "evidence": "Usure du tendeur et empreintes sur le tronc tombé",
+        "ecology": "Polypores et petits fouisseurs de souche",
+        "lowRoute": "Ravin des racines",
+        "highRoute": "Chemin des troncs hauts"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.46,
+        "angleDegrees": 170,
+        "inclinationDegrees": 7
+      },
+      "accent": "#789865"
+    },
+    {
+      "id": "planet-sequoia-vi",
+      "bodyId": "planet-sequoia-vi",
+      "systemId": "system-sequoia",
+      "name": "Sequoia-VI",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "storm",
+        "region": "Tables des Nids Abrités",
+        "landing": "Creux de la première table",
+        "landmark": "Dalle percée par les pluies",
+        "evidence": "Accumulation de brindilles sous le vent",
+        "ecology": "Petits nicheurs hors de la zone de relevé",
+        "lowRoute": "Creux des tables",
+        "highRoute": "Arête des dalles"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.75,
+        "angleDegrees": 324,
+        "inclinationDegrees": -16
+      },
+      "accent": "#b5b897"
+    },
+    {
+      "id": "planet-khar-sul",
+      "bodyId": "planet-khar-sul",
+      "systemId": "system-khar-sul",
+      "name": "Khar-Sul",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "karst",
+        "region": "Vallée des Ancrages",
+        "landing": "Refuge de la première corniche",
+        "landmark": "Ancrage du sentier suspendu",
+        "evidence": "Érosion autour de l’ancrage et lecture de la girouette",
+        "ecology": "Lichens d’altitude et traces de visiteurs distinctes",
+        "lowRoute": "Fond de la vallée",
+        "highRoute": "Sentier des ancrages"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.44,
+        "angleDegrees": 224,
+        "inclinationDegrees": -4
+      },
+      "accent": "#aab0a5"
+    },
+    {
+      "id": "planet-khar-sul-vesh",
+      "bodyId": "planet-khar-sul-vesh",
+      "systemId": "system-khar-sul",
+      "name": "Vesh",
+      "biome": "desert",
+      "surface": {
+        "terrain": "dunes",
+        "region": "Plateaux du Sel Pâle",
+        "landing": "Dalle hors des dépôts",
+        "landmark": "Ravin des strates blanches",
+        "evidence": "Empreinte protégée sous une dalle de sel",
+        "ecology": "Petite faune des anfractuosités, sans proie dominante attribuée",
+        "lowRoute": "Bassin de poussière",
+        "highRoute": "Bord du plateau"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.72,
+        "angleDegrees": 30,
+        "inclinationDegrees": 12
+      },
+      "accent": "#cebd91"
+    },
+    {
+      "id": "planet-aruun-prime",
+      "bodyId": "planet-aruun-prime",
+      "systemId": "system-aruun",
+      "name": "Aruun-Prime",
+      "biome": "ocean",
+      "surface": {
+        "terrain": "tidal",
+        "region": "Lagunes des Deux Passages",
+        "landing": "Racine de la rive sèche",
+        "landmark": "Arche des racines salines",
+        "evidence": "Sel récent sur une racine normalement sèche",
+        "ecology": "Crustacés des vasques ; passage préservé pendant le relevé",
+        "lowRoute": "Chenal de liaison",
+        "highRoute": "Arche des racines"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.38,
+        "angleDegrees": 238,
+        "inclinationDegrees": -9
+      },
+      "accent": "#81cdbd"
+    },
+    {
+      "id": "planet-aruun-sere",
+      "bodyId": "planet-aruun-sere",
+      "systemId": "system-aruun",
+      "name": "Aruun-Sère",
+      "biome": "desert",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Cuvettes de la Pluie Rare",
+        "landing": "Épaulement au-dessus de l’eau",
+        "landmark": "Citerne naturelle des trois strates",
+        "evidence": "Niveau ancien de l’eau et traces récentes",
+        "ecology": "Abreuvoir partagé ; aucun prélèvement ne vide la cuvette",
+        "lowRoute": "Dépression de l’abreuvoir",
+        "highRoute": "Épaulement des strates"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.6,
+        "angleDegrees": 55,
+        "inclinationDegrees": 14
+      },
+      "accent": "#c7c080"
+    },
+    {
+      "id": "planet-velsith-iv",
+      "bodyId": "planet-velsith-iv",
+      "systemId": "system-velsith",
+      "name": "Velsith-IV",
+      "biome": "fungal",
+      "surface": {
+        "terrain": "fungal",
+        "region": "Terrasses de la Vapeur Basse",
+        "landing": "Dalle froide en lisière",
+        "landmark": "Bassin aux filaments pendants",
+        "evidence": "Filaments arrachés au bord de l’évent",
+        "ecology": "Détritivores locaux sans réseau mental supposé",
+        "lowRoute": "Bassin des filaments",
+        "highRoute": "Terrasse ventilée"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.44,
+        "angleDegrees": 178,
+        "inclinationDegrees": 12
+      },
+      "accent": "#b38eb2"
+    },
+    {
+      "id": "planet-velsith-rim",
+      "bodyId": "planet-velsith-rim",
+      "systemId": "system-velsith",
+      "name": "Velsith-Rim",
+      "biome": "volcano",
+      "surface": {
+        "terrain": "basalt",
+        "region": "Rift des Ponts Froids",
+        "landing": "Plateau de la première arche",
+        "landmark": "Pont de basalte stratifié",
+        "evidence": "Dépôt récent au pied d’une ancienne fissure",
+        "ecology": "Extrêmophiles confinés aux marges chaudes",
+        "lowRoute": "Fond du rift",
+        "highRoute": "Dos du pont refroidi"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.71,
+        "angleDegrees": 320,
+        "inclinationDegrees": -8
+      },
+      "accent": "#ce927a"
+    },
+    {
+      "id": "planet-thren-ii",
+      "bodyId": "planet-thren-ii",
+      "systemId": "system-thren",
+      "name": "Thren-II",
+      "biome": "jungle",
+      "surface": {
+        "terrain": "savanna",
+        "region": "Mares des Dalles Noires",
+        "landing": "Dalle de la rive haute",
+        "landmark": "Mare sous les colonnes de basalte",
+        "evidence": "Pistes de contournement du ravin noyé",
+        "ecology": "Troupeaux mobiles ; la carte enregistre le passage et non leur position",
+        "lowRoute": "Lisière des mares",
+        "highRoute": "Dalles du haut ravin"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.42,
+        "angleDegrees": 208,
+        "inclinationDegrees": -5
+      },
+      "accent": "#adc08c"
+    },
+    {
+      "id": "planet-thren-vaal",
+      "bodyId": "planet-thren-vaal",
+      "systemId": "system-thren",
+      "name": "Thren-Vaal",
+      "biome": "ruins",
+      "surface": {
+        "terrain": "ruins",
+        "region": "Terrasses des Usages Perdus",
+        "landing": "Parvis dégagé de la dune",
+        "landmark": "Mur aux plaques résonnantes",
+        "evidence": "Traces d’usure autour des plaques",
+        "ecology": "Faune de sable hors des chambres fermées",
+        "lowRoute": "Cour ensablée",
+        "highRoute": "Terrasse des murs ouverts"
+      },
+      "type": "planet",
+      "orbit": {
+        "radius": 0.7,
+        "angleDegrees": 28,
+        "inclinationDegrees": 13
+      },
+      "accent": "#c3ab8d"
+    }
+  ],
+  "orbital": [
+    {
+      "system": "oseris",
+      "id": "moon-saal-ridge",
+      "name": "Lune des Crêtes de Saal",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Crêtes sans atmosphère",
+      "summary": "Ce satellite d’Oseris-VI expose des strates rocheuses sur sa face éclairée.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Réflexions des crêtes",
+      "hazard": "Vide et débris en orbite",
+      "orbit": {
+        "radius": 0.77,
+        "angleDegrees": 164,
+        "inclinationDegrees": 9
+      },
+      "accent": "#a6afa2"
+    },
+    {
+      "system": "nivalis",
+      "id": "station-boreal-outpost",
+      "name": "Vigie Boréal",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Station de veille extérieure",
+      "summary": "Une vigie cartographiée au-delà des routes intérieures de Nivalis.",
+      "population": "Occupation non confirmée",
+      "signal": "Balise de navigation",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.87,
+        "angleDegrees": 205,
+        "inclinationDegrees": 5
+      },
+      "accent": "#a6cedb"
+    },
+    {
+      "system": "cinder",
+      "id": "moon-ferrum-shard",
+      "name": "Éclat de Ferrum",
+      "type": "moon",
+      "biome": "volcano",
+      "environment": "Éclat rocheux ferrique",
+      "summary": "Un satellite de Ferrum-6 présente des ravins sombres et des crêtes brillantes.",
+      "population": "Aucune population établie",
+      "signal": "Albédo ferrique variable",
+      "hazard": "Éboulis et vide",
+      "orbit": {
+        "radius": 0.54,
+        "angleDegrees": 190,
+        "inclinationDegrees": -6
+      },
+      "accent": "#b88f7a"
+    },
+    {
+      "system": "serekh",
+      "id": "moon-serekh-dusk",
+      "name": "Lune du Crépuscule",
+      "type": "moon",
+      "biome": "desert",
+      "environment": "Plateaux de poussière",
+      "summary": "Serekh-Prime et ses plaines ocres dominent l’horizon de ce satellite.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Contraste thermique des plateaux",
+      "hazard": "Vide et températures extrêmes",
+      "orbit": {
+        "radius": 0.59,
+        "angleDegrees": 141,
+        "inclinationDegrees": 8
+      },
+      "accent": "#bfb18c"
+    },
+    {
+      "system": "pelagos",
+      "id": "moon-thalassa-shell",
+      "name": "Coquille de Thalassa",
+      "type": "moon",
+      "biome": "ice",
+      "environment": "Croûte glacée fracturée",
+      "summary": "Cette lune de Thalassa-8 conserve une croûte claire traversée de fissures.",
+      "population": "Aucune biosignature interprétée",
+      "signal": "Réflexions sous la croûte",
+      "hazard": "Vide et fractures de glace",
+      "orbit": {
+        "radius": 0.81,
+        "angleDegrees": 337,
+        "inclinationDegrees": -9
+      },
+      "accent": "#bdd8d7"
+    },
+    {
+      "system": "kaail",
+      "id": "moon-kaail-watch",
+      "name": "Lune de la Veille",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Plateau de surveillance",
+      "summary": "Un relief dégagé suit le déplacement apparent de Kaail-Prime.",
+      "population": "Aucune installation accessible",
+      "signal": "Réflexions périodiques",
+      "hazard": "Vide et relief escarpé",
+      "orbit": {
+        "radius": 0.55,
+        "angleDegrees": 305,
+        "inclinationDegrees": 10
+      },
+      "accent": "#b4b1a0"
+    },
+    {
+      "system": "vardos",
+      "id": "moon-vardos-foundation",
+      "name": "Fondation de Vardos",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Roche excavée",
+      "summary": "Des terrassements anciens marquent ce satellite de Vardos-III.",
+      "population": "Sites fermés sans accès confirmé",
+      "signal": "Balises espacées",
+      "hazard": "Vide et poussières abrasives",
+      "orbit": {
+        "radius": 0.51,
+        "angleDegrees": 182,
+        "inclinationDegrees": -6
+      },
+      "accent": "#b6aaa1"
+    },
+    {
+      "system": "umbra",
+      "id": "moon-umbra-occulter",
+      "name": "Occulteur d’Umbra",
+      "type": "moon",
+      "biome": "ice",
+      "environment": "Satellite sombre rétrograde",
+      "summary": "Ce satellite d’Umbra-Terminus décrit une orbite rétrograde dans la carte du jeu.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Occultations régulières",
+      "hazard": "Vide et éclairement très faible",
+      "orbit": {
+        "radius": 0.57,
+        "angleDegrees": 99,
+        "inclinationDegrees": 19
+      },
+      "accent": "#9b95b6"
+    },
+    {
+      "system": "eryndor",
+      "id": "moon-eryndor-cairn",
+      "name": "Cairn d’Eryndor",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Collines rocheuses",
+      "summary": "Une lune d’Eryndor-V dont les crêtes portent de larges dépôts clairs.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Relief du terminateur",
+      "hazard": "Vide et éboulis",
+      "orbit": {
+        "radius": 0.53,
+        "angleDegrees": 247,
+        "inclinationDegrees": 11
+      },
+      "accent": "#b6b9a2"
+    },
+    {
+      "system": "eryndor",
+      "id": "station-eryndor-wayhouse",
+      "name": "Relais d’Eryndor",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Relais de transit",
+      "summary": "Un relais cartographié surveille les approches du système.",
+      "population": "Services non accessibles",
+      "signal": "Identification du relais",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.27,
+        "angleDegrees": 45,
+        "inclinationDegrees": 2
+      },
+      "accent": "#b6ccbc"
+    },
+    {
+      "system": "eryndor",
+      "id": "belt-eryndor-ruin-field",
+      "name": "Champ des Strates d’Eryndor",
+      "type": "asteroid-belt",
+      "biome": "ruins",
+      "environment": "Fragments stratifiés",
+      "summary": "Des fragments de compositions variées occupent une large ceinture extérieure.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Échos dispersés",
+      "hazard": "Collisions et visibilité réduite",
+      "orbit": {
+        "radius": 0.94,
+        "angleDegrees": 125,
+        "inclinationDegrees": 18
+      },
+      "accent": "#b2b3a5"
+    },
+    {
+      "system": "sequoia",
+      "id": "moon-sequoia-bark",
+      "name": "Écorce de Sequoia",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Stries rocheuses",
+      "summary": "Cette lune de Sequoia-IX doit son nom de carte à ses longues stries parallèles.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Ombres de crêtes parallèles",
+      "hazard": "Vide et fractures",
+      "orbit": {
+        "radius": 0.54,
+        "angleDegrees": 196,
+        "inclinationDegrees": 10
+      },
+      "accent": "#b7ac91"
+    },
+    {
+      "system": "sequoia",
+      "id": "station-sequoia-canopy",
+      "name": "Relais de la Canopée",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Relais orbital forestier",
+      "summary": "Une station de transit suit les accès cartographiés aux deux mondes de Sequoia.",
+      "population": "Services non accessibles",
+      "signal": "Balise du relais",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.26,
+        "angleDegrees": 48,
+        "inclinationDegrees": -3
+      },
+      "accent": "#c3bd98"
+    },
+    {
+      "system": "khar-sul",
+      "id": "moon-khar-sul-echo",
+      "name": "Écho de Khar-Sul",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Ravines sèches",
+      "summary": "Les ravines de cette lune de Khar-Sul restent visibles durant ses passages éclairés.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Réflexions des ravines",
+      "hazard": "Vide et crêtes friables",
+      "orbit": {
+        "radius": 0.52,
+        "angleDegrees": 253,
+        "inclinationDegrees": -7
+      },
+      "accent": "#c2bbb0"
+    },
+    {
+      "system": "khar-sul",
+      "id": "station-khar-sul-foundry",
+      "name": "Relais des Ancrages",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Plateforme de navigation",
+      "summary": "Un relais balise les abords du système sans service de surface disponible.",
+      "population": "Services non accessibles",
+      "signal": "Balise des Ancrages",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.25,
+        "angleDegrees": 74,
+        "inclinationDegrees": 3
+      },
+      "accent": "#b9bca8"
+    },
+    {
+      "system": "khar-sul",
+      "id": "belt-khar-sul-glass",
+      "name": "Ceinture de Verre de Khar-Sul",
+      "type": "asteroid-belt",
+      "biome": "desert",
+      "environment": "Fragments vitrifiés",
+      "summary": "Des roches à reflets vitreux traversent les routes extérieures.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Éclats brefs dans les poussières",
+      "hazard": "Débris coupants et collisions",
+      "orbit": {
+        "radius": 0.93,
+        "angleDegrees": 152,
+        "inclinationDegrees": -16
+      },
+      "accent": "#cbbfac"
+    },
+    {
+      "system": "aruun",
+      "id": "giant-aruun-nacre",
+      "name": "Géante Nacre",
+      "type": "gas-giant",
+      "biome": "ocean",
+      "environment": "Bandes atmosphériques nacrées",
+      "summary": "Une géante gazeuse aux bandes claires domine les orbites extérieures d’Aruun.",
+      "population": "Signaux atmosphériques non résolus",
+      "signal": "Variations des couches nuageuses",
+      "hazard": "Pression et gravité incompatibles avec un débarquement",
+      "orbit": {
+        "radius": 0.86,
+        "angleDegrees": 173,
+        "inclinationDegrees": 10
+      },
+      "accent": "#c3d6c6"
+    },
+    {
+      "system": "aruun",
+      "id": "moon-aruun-vel",
+      "name": "Lune Vel",
+      "type": "moon",
+      "biome": "ice",
+      "environment": "Glaces sous une géante",
+      "summary": "Vel orbite autour de Nacre ; ses zones brillantes répondent à son éclairage.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Reflets de la croûte glacée",
+      "hazard": "Vide et fractures",
+      "orbit": {
+        "radius": 0.93,
+        "angleDegrees": 203,
+        "inclinationDegrees": 12
+      },
+      "accent": "#bedbd6"
+    },
+    {
+      "system": "aruun",
+      "id": "station-aruun-tidewatch",
+      "name": "Vigie des Marées",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Relais de mesure orbital",
+      "summary": "Une vigie de la carte locale suit les cycles visibles des mondes d’Aruun.",
+      "population": "Services non accessibles",
+      "signal": "Mesures de navigation",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.23,
+        "angleDegrees": 320,
+        "inclinationDegrees": -3
+      },
+      "accent": "#9acdc3"
+    },
+    {
+      "system": "velsith",
+      "id": "moon-velsith-lacuna",
+      "name": "Lacune de Velsith",
+      "type": "moon",
+      "biome": "volcano",
+      "environment": "Cavités basaltiques",
+      "summary": "Ce satellite de Velsith-IV porte des cavités et des nappes de roche sombre.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Anomalies d’albédo locales",
+      "hazard": "Vide et cavités instables",
+      "orbit": {
+        "radius": 0.52,
+        "angleDegrees": 207,
+        "inclinationDegrees": 14
+      },
+      "accent": "#a79ba8"
+    },
+    {
+      "system": "velsith",
+      "id": "station-velsith-lens",
+      "name": "Relais de la Lentille",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Observatoire de navigation",
+      "summary": "Une station de la carte relève les approches des deux mondes de Velsith.",
+      "population": "Services non accessibles",
+      "signal": "Balise de l’observatoire",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.25,
+        "angleDegrees": 52,
+        "inclinationDegrees": 1
+      },
+      "accent": "#c2a8c0"
+    },
+    {
+      "system": "thren",
+      "id": "moon-thren-palisade",
+      "name": "Palissade de Thren",
+      "type": "moon",
+      "biome": "ruins",
+      "environment": "Crêtes alignées",
+      "summary": "Une succession de crêtes marque le satellite de Thren-II.",
+      "population": "Aucun habitat confirmé",
+      "signal": "Ombres étirées des crêtes",
+      "hazard": "Vide et parois instables",
+      "orbit": {
+        "radius": 0.5,
+        "angleDegrees": 236,
+        "inclinationDegrees": -9
+      },
+      "accent": "#bbae96"
+    },
+    {
+      "system": "thren",
+      "id": "station-thren-repeater",
+      "name": "Relais de Thren",
+      "type": "station",
+      "biome": "ruins",
+      "environment": "Répéteur de navigation",
+      "summary": "Une station cartographiée relaie l’identification des routes de Thren.",
+      "population": "Services non accessibles",
+      "signal": "Pulses du répéteur",
+      "hazard": "Amarrage indisponible",
+      "orbit": {
+        "radius": 0.24,
+        "angleDegrees": 80,
+        "inclinationDegrees": 2
+      },
+      "accent": "#c1c09f"
+    },
+    {
+      "system": "thren",
+      "id": "anomaly-thren-resonance",
+      "name": "Résonance de Thren",
+      "type": "anomaly",
+      "biome": "ruins",
+      "environment": "Signal non attribué",
+      "summary": "Un signal récurrent demeure sans origine établie dans les relevés orbitaux.",
+      "population": "Aucune présence déduite du signal",
+      "signal": "Résonance intermittente",
+      "hazard": "Origine et accès inconnus",
+      "orbit": {
+        "radius": 0.91,
+        "angleDegrees": 301,
+        "inclinationDegrees": 17
+      },
+      "accent": "#b6a8ce"
+    }
+  ],
+  "systems": [
+    {
+      "id": "system-eryndor",
+      "name": "Eryndor",
+      "starClass": "Naine jaune G8V",
+      "summary": "Des plateaux karstiques et des bassins de roseaux occupent les approches d’une étoile douce.",
+      "position": {
+        "x": 8,
+        "y": 48
+      },
+      "accent": "#a9c5a5",
+      "visualProfile": {
+        "backgroundKey": "eryndor-karst-light",
+        "orbitScale": 0.96,
+        "orbitEccentricity": 0.07,
+        "orbitTiltDegrees": -8,
+        "starGlow": "#eed0a1"
+      }
+    },
+    {
+      "id": "system-sequoia",
+      "name": "Sequoia",
+      "starClass": "Naine orange K4V",
+      "summary": "Des mondes de grands arbres et de tables rocheuses suivent des orbites distinctes.",
+      "position": {
+        "x": 22,
+        "y": 43
+      },
+      "accent": "#a3b78a",
+      "visualProfile": {
+        "backgroundKey": "sequoia-forest-haze",
+        "orbitScale": 0.93,
+        "orbitEccentricity": 0.11,
+        "orbitTiltDegrees": 7,
+        "starGlow": "#e7b77d"
+      }
+    },
+    {
+      "id": "system-khar-sul",
+      "name": "Khar-Sul",
+      "starClass": "Naine jaune G5V",
+      "summary": "Vallées hautes et routes de grès bordent une ceinture de fragments vitreux.",
+      "position": {
+        "x": 14,
+        "y": 62
+      },
+      "accent": "#c5bf9e",
+      "visualProfile": {
+        "backgroundKey": "khar-sul-pale-height",
+        "orbitScale": 0.98,
+        "orbitEccentricity": 0.09,
+        "orbitTiltDegrees": -12,
+        "starGlow": "#efdbb1"
+      }
+    },
+    {
+      "id": "system-aruun",
+      "name": "Aruun",
+      "starClass": "Naine orange K1V",
+      "summary": "Lagunes, cuvettes sèches et la géante Nacre partagent les routes d’Aruun.",
+      "position": {
+        "x": 86,
+        "y": 45
+      },
+      "accent": "#9ecfc4",
+      "visualProfile": {
+        "backgroundKey": "aruun-tide-glow",
+        "orbitScale": 0.95,
+        "orbitEccentricity": 0.1,
+        "orbitTiltDegrees": 5,
+        "starGlow": "#f1c394"
+      }
+    },
+    {
+      "id": "system-velsith",
+      "name": "Velsith",
+      "starClass": "Naine rouge M0V",
+      "summary": "Des terrasses fongiques et des rifts de basalte occupent les deux mondes intérieurs.",
+      "position": {
+        "x": 94,
+        "y": 59
+      },
+      "accent": "#b7a0b7",
+      "visualProfile": {
+        "backgroundKey": "velsith-vapour-rim",
+        "orbitScale": 0.94,
+        "orbitEccentricity": 0.13,
+        "orbitTiltDegrees": -6,
+        "starGlow": "#dc9f93"
+      }
+    },
+    {
+      "id": "system-thren",
+      "name": "Thren",
+      "starClass": "Naine jaune G9V",
+      "summary": "Des mares de savane et des terrasses de ruines forment deux destinations séparées.",
+      "position": {
+        "x": 79,
+        "y": 64
+      },
+      "accent": "#c3bd94",
+      "visualProfile": {
+        "backgroundKey": "thren-quiet-echo",
+        "orbitScale": 0.97,
+        "orbitEccentricity": 0.06,
+        "orbitTiltDegrees": 9,
+        "starGlow": "#e8c99a"
+      }
+    }
+  ],
+  "identity_count": 92
+}
