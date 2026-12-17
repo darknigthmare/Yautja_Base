@@ -1,0 +1,72 @@
+{
+  "status": "research_only",
+  "rows": [
+    {
+      "name": "Alien vs Predator — Atari Lynx",
+      "type": "cancelled_port_candidate",
+      "lead": "Atari Lynx prototype and development history",
+      "status": "to_verify",
+      "evidence": [],
+      "existing_work_ids": []
+    },
+    {
+      "name": "Predator VR",
+      "type": "vr_release_or_experience_candidate",
+      "lead": "Predator VR arcade experience FoxNext",
+      "status": "to_verify",
+      "evidence": [],
+      "existing_work_ids": []
+    },
+    {
+      "name": "Alien vs Predator — Capcom arcade",
+      "type": "unused_content_research",
+      "work_id": "work-game-avp-capcom-1994",
+      "lead": "development materials and unused sprites",
+      "status": "to_verify",
+      "evidence": [],
+      "existing_work_ids": [
+        "work-game-avp-capcom-1994"
+      ]
+    },
+    {
+      "name": "Predator Concrete Jungle",
+      "type": "unused_content_research",
+      "work_id": "work-game-concrete-jungle",
+      "lead": "development screenshots and unused assets",
+      "status": "to_verify",
+      "evidence": [],
+      "existing_work_ids": [
+        "work-game-concrete-jungle"
+      ]
+    },
+    {
+      "name": "Aliens versus Predator 2",
+      "type": "unused_content_research",
+      "work_id": "work-game-avp2-2001",
+      "lead": "pre-release builds and cut content",
+      "status": "to_verify",
+      "evidence": [],
+      "existing_work_ids": [
+        "work-game-avp2-2001"
+      ]
+    },
+    {
+      "name": "Aliens vs Predator 2010",
+      "type": "unused_content_research",
+      "work_id": "work-game-avp2010",
+      "lead": "concept art and pre-release footage",
+      "status": "to_verify",
+      "evidence": [],
+      "existing_work_ids": [
+        "work-game-avp2010"
+      ]
+    }
+  ],
+  "rules": [
+    "Research leads do not establish existence of unused assets.",
+    "Distinguish announced, cancelled, prototype, released, and fan-made.",
+    "Require dated primary evidence or attributable archival documentation.",
+    "No leaked builds or original media redistributed.",
+    "No external sources inspected this pass."
+  ]
+}
