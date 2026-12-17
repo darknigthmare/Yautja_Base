@@ -1,4 +1,4 @@
-# species — 44 références
+# species — 45 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -694,4 +694,21 @@ Candidat de bestiaire ou apparence xénomorphe propre au jeu.
 **Notes** : Classification provisoire: les apparences Evolution ne sont pas présumées être des espèces distinctes. Aucun identifiant Alien_base inféré.
 
 **Sources de la fiche** : [Aliens Versus Predator 2: Primal Hunt (2002)](https://www.mobygames.com/game/8449/aliens-versus-predator-2-primal-hunt/)
+
+## Scorpions — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-scorpions`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
 
