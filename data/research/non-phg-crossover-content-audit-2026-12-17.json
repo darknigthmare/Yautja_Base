@@ -1,0 +1,202 @@
+{
+  "status": "research_only",
+  "base_blob": "57ba139459f0a3896d813dbb2b80a38c5ccd8776",
+  "rows": [
+    {
+      "work_id": "work-game-mkx-predator",
+      "existing": [
+        {
+          "id": "yautja-game-mkx-guest",
+          "name": "Predator — Mortal Kombat X",
+          "kind": "character"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Warrior",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Hunter",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Hish-Qu-Ten",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "alternate costume",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "fatalities",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "brutalities",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "intro and victory",
+          "status": "to_verify",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "work_id": "work-game-wildlands-predator",
+      "existing": [
+        {
+          "id": "yautja-game-wildlands-challenge",
+          "name": "Predator Challenge — Wildlands",
+          "kind": "gameplay"
+        },
+        {
+          "id": "yautja-game-wildlands-mask",
+          "name": "Predator Mask — Wildlands",
+          "kind": "equipment"
+        }
+      ],
+      "targets": [
+        {
+          "name": "The Jungle Moved",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Predator boss",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "bio-mask reward",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Predator themed equipment",
+          "status": "to_verify",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "work_id": "work-game-fortnite-predator",
+      "existing": [
+        {
+          "id": "yautja-game-fortnite-biohelmet",
+          "name": "Bio-helmet Online — Fortnite",
+          "kind": "animation"
+        },
+        {
+          "id": "yautja-game-fortnite-outfit",
+          "name": "Predator Outfit — Fortnite",
+          "kind": "cosmetic"
+        },
+        {
+          "id": "yautja-game-fortnite-stronghold",
+          "name": "Stealthy Stronghold — Fortnite",
+          "kind": "location"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Predator outfit",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Hunter's Trophy",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Yautja Wristblades",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Bio-Helmet Online",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Cloaking Device",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Stealthy Stronghold",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Jungle Hunter quests",
+          "status": "to_verify",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "work_id": "work-game-ghosts-predator",
+      "existing": [
+        {
+          "id": "yautja-game-ghosts-predator-form",
+          "name": "Forme Predator — Call of Duty: Ghosts",
+          "kind": "gameplay"
+        },
+        {
+          "id": "yautja-game-ghosts-ruins",
+          "name": "Ruins — Call of Duty: Ghosts",
+          "kind": "location"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Ruins",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "Predator transformation",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "wristblades",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "plasmacaster",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "cloak",
+          "status": "to_verify",
+          "evidence": []
+        },
+        {
+          "name": "self-destruct",
+          "status": "to_verify",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "excluded_pending_license_review": [
+    "Brodator"
+  ],
+  "notes": [
+    "Crossover licensing does not establish main continuity canon.",
+    "Targets require source verification; no external media inspected.",
+    "Preserve existing entity IDs and distinguish removed content from current availability."
+  ]
+}
