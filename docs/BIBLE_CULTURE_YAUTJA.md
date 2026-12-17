@@ -101,3 +101,15 @@ Procédure : signalement, identification de la juridiction, collecte de preuves,
 ## 16. Critères d'acceptation des adaptateurs
 
 Tester : même acte sous deux codes claniques différents ; accusation sans preuve ; témoin contradictoire ; changement de mentor ; héritage contesté ; rite échoué sans mort ; croyance minoritaire ; réhabilitation ; mandat expiré. Les événements doivent être reproductibles, explicables et conserver la version du code appliqué. Aucun de ces systèmes n'est déclaré implémenté par la seule présence de cette bible.
+
+## 17. Hiérarchie et métiers (design original)
+Séparer rang de chasse, métier, autorité politique, mandat judiciaire et prestige. Un Elder peut conseiller sans commander ; un artisan peut être maître de forge sans rang Elite. Profils : apprenti, pisteur, chasseur, éclaireur, pilote, navigateur, ingénieur, forgeron, armurier, soigneur, éleveur, archiviste, enseignant, diplomate, médiateur, gardien, Enforcer. Chaque métier possède compétences, horaires, lieux, outils, responsabilités et apprentissage. Les titres attestés doivent être indexés par œuvre ; aucune caste universelle n'est affirmée.
+
+## 18. Langue et communication
+Badlands constitue une piste attestée pour la langue interprétée à l'écran (src-film-badlands-language). Distinguer mots attestés, traduction officielle, translittération secondaire et lexique original. Design : salutation, défi, avertissement, appel de secours, ordre, refus, gratitude, deuil, négociation. Chaque acte communicatif possède intention, destinataire, registre, canal (voix, geste, inscription, radio) et compréhension. Le mimétisme sonore est distinct de la maîtrise linguistique. Aucun mot yautja inédit n'est présenté comme canon.
+
+## 19. Habitat, alimentation et médecine (design original)
+Quartiers résidentiels, ateliers, infirmeries, espaces d'entraînement, archives, salles de conseil, marchés, hangars et réserves. Routines : sommeil, repas, entretien, soins, formation, échanges, loisirs, cérémonies. Les besoins varient selon âge, blessure, environnement et métier. Aliments et traitements spécifiques exigent des preuves par œuvre ; ne pas inventer une physiologie universelle. Les prothèses ont provenance, entretien, compatibilité et consentement.
+
+## 20. Économie et diplomatie (design original)
+Flux : collecte, transformation, fabrication, entretien, transport, échange, héritage. Distinguer propriété, prêt, don, trophée et bien collectif. Accords claniques : accès aux réserves, passage territorial, assistance, arbitrage, trêve, échange de savoir. Chaque accord a parties, durée, obligations, exceptions et procédure de rupture. La guerre n'est pas l'état par défaut. Tests : artisan sans rang guerrier, traduction ambiguë, rupture d'approvisionnement, prêt restitué, trêve respectée malgré rivalité.
