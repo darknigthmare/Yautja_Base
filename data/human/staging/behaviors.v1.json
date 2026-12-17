@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-behavior-001",
+      "name": "Saluer un voisin",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-002",
+      "name": "Discuter en famille",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-003",
+      "name": "Aider un collègue",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-004",
+      "name": "Partager un repas",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-005",
+      "name": "Accueillir un visiteur",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-006",
+      "name": "Participer à une fête",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-007",
+      "name": "Rendre visite",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-008",
+      "name": "Écouter un récit",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-009",
+      "name": "Remercier",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-010",
+      "name": "Résoudre un désaccord",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-011",
+      "name": "Chercher nourriture",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-012",
+      "name": "Chercher eau",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-013",
+      "name": "Chercher repos",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-014",
+      "name": "Chercher abri",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-015",
+      "name": "Consulter médecin",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-016",
+      "name": "Se détendre",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-017",
+      "name": "Chercher compagnie",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-018",
+      "name": "Prendre soin de son foyer",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-019",
+      "name": "Entretenir ses biens",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-020",
+      "name": "Faire des courses",
+      "family": "needs",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-021",
+      "name": "Rejoindre lieu de travail",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-022",
+      "name": "Commencer service",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-023",
+      "name": "Effectuer tâche",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-024",
+      "name": "Prendre pause",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-025",
+      "name": "Terminer service",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-026",
+      "name": "Ranger outils",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-027",
+      "name": "Recevoir livraison",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-028",
+      "name": "Vérifier stock",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-029",
+      "name": "Demander assistance",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-030",
+      "name": "Rentrer domicile",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-031",
+      "name": "Observer anomalie",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-032",
+      "name": "Signaler événement",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-033",
+      "name": "Interrompre activité",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-034",
+      "name": "Rejoindre proches",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-035",
+      "name": "Suivre consignes de secours",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-036",
+      "name": "Évacuer",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-037",
+      "name": "Accueillir survivants",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-038",
+      "name": "Participer reconstruction",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-039",
+      "name": "Reprendre routine",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-040",
+      "name": "Partager information",
+      "family": "events",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-041",
+      "name": "Observer visiteur extraterrestre",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-042",
+      "name": "Communiquer pacifiquement",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-043",
+      "name": "Accepter assistance",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-044",
+      "name": "Refuser interaction",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-045",
+      "name": "Reconnaître allié",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-046",
+      "name": "Échanger objet",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-047",
+      "name": "Respecter sanctuaire",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-048",
+      "name": "Participer médiation",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-049",
+      "name": "Transmettre souvenir",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-behavior-050",
+      "name": "Coopérer volontairement",
+      "family": "diplomacy",
+      "origin": "original_template",
+      "status": "planned",
+      "implementation_ref": null,
+      "automatic_hostility": false
+    }
+  ]
+}
