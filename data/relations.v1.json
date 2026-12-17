@@ -15259,6 +15259,50 @@
         "src-print-flesh"
       ],
       "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot302-field-energy-plasma-pistol",
+      "from_id": "yautja-game-classic-field-energy",
+      "to_id": "yautja-game-classic-plasma-pistol",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "note": "La fiche du pistolet indique une consommation de la réserve commune. Association fondée sur les résumés existants; manuel non relu dans ce lot."
+    },
+    {
+      "id": "rel-lot302-field-energy-disc",
+      "from_id": "yautja-game-classic-field-energy",
+      "to_id": "yautja-game-classic-disc",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "note": "Le rappel du disque consomme de l’énergie selon la fiche du manuel. Association fondée sur les résumés existants; manuel non relu dans ce lot."
+    },
+    {
+      "id": "rel-lot302-cloak-weapons-wristblades",
+      "from_id": "yautja-game-classic-cloak-weapons",
+      "to_id": "yautja-game-classic-wristblades",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "note": "Les lames figurent explicitement parmi les armes utilisables camouflé dans cette édition. Association fondée sur les résumés existants; manuel non relu dans ce lot."
+    },
+    {
+      "id": "rel-lot302-cloak-weapons-plasmacaster",
+      "from_id": "yautja-game-classic-cloak-weapons",
+      "to_id": "yautja-game-classic-plasmacaster",
+      "relationship": "related_reference",
+      "verification": "verified_metadata",
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ],
+      "note": "Le canon figure explicitement parmi les armes utilisables camouflé dans cette édition. Association fondée sur les résumés existants; manuel non relu dans ce lot."
     }
   ]
 }
