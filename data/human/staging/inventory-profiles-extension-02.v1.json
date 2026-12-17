@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-inventory-profiles-101",
+      "name": "Enseignant",
+      "archetype_ref": "human-draft-enseignant",
+      "routine_ref": "human-draft-routine-009",
+      "equipment_refs": [
+        "human-draft-portable-items-013",
+        "human-draft-portable-items-015",
+        "human-draft-accessories-bags-004",
+        "human-draft-portable-items-011",
+        "human-draft-accessories-personal-009"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "resolution_status": "candidate",
+      "automatic_hostility": false,
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-102",
+      "name": "Commerçant",
+      "archetype_ref": "human-draft-commercant",
+      "routine_ref": "human-draft-routine-012",
+      "equipment_refs": [
+        "human-draft-accessories-personal-009",
+        "human-draft-accessories-personal-004",
+        "human-draft-accessories-personal-005",
+        "human-draft-accessories-personal-006",
+        "human-draft-accessories-personal-007"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "resolution_status": "candidate",
+      "automatic_hostility": false,
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-103",
+      "name": "Retraité",
+      "archetype_ref": "human-draft-retraite",
+      "routine_ref": "human-draft-routine-017",
+      "equipment_refs": [
+        "human-draft-accessories-personal-005",
+        "human-draft-accessories-personal-004",
+        "human-draft-accessories-eyewear-006",
+        "human-draft-portable-items-013",
+        "human-draft-portable-items-048"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "resolution_status": "candidate",
+      "automatic_hostility": false,
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-104",
+      "name": "Étudiant",
+      "archetype_ref": "human-draft-etudiant",
+      "routine_ref": "human-draft-routine-019",
+      "equipment_refs": [
+        "human-draft-accessories-bags-001",
+        "human-draft-portable-items-013",
+        "human-draft-portable-items-016",
+        "human-draft-portable-items-012",
+        "human-draft-portable-items-015"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "resolution_status": "candidate",
+      "automatic_hostility": false,
+      "equip_automatically": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-105",
+      "name": "Agent de sécurité",
+      "archetype_ref": "human-draft-agent-de-securite",
+      "routine_ref": "human-draft-routine-020",
+      "equipment_refs": [
+        "human-draft-portable-items-010",
+        "human-draft-portable-items-004",
+        "human-draft-accessories-personal-007",
+        "human-draft-accessories-personal-006",
+        "human-draft-accessories-personal-009"
+      ],
+      "origin": "original_template",
+      "status": "planned",
+      "resolution_status": "candidate",
+      "automatic_hostility": false,
+      "equip_automatically": false
+    }
+  ]
+}
