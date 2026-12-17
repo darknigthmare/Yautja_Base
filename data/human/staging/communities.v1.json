@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-community-001",
+      "name": "Hameau",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-002",
+      "name": "Village",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-003",
+      "name": "Bourg",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-004",
+      "name": "Quartier résidentiel",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-005",
+      "name": "Banlieue",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-006",
+      "name": "Centre-ville",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-007",
+      "name": "Lotissement",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-008",
+      "name": "Résidence de luxe",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-009",
+      "name": "Habitat collectif",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-010",
+      "name": "Communauté isolée",
+      "family": "residential",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-011",
+      "name": "Village de pêcheurs",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-012",
+      "name": "Port commercial",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-013",
+      "name": "Marina",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-014",
+      "name": "Chantier naval",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-015",
+      "name": "Communauté de plongeurs",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-016",
+      "name": "Port militaire",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-017",
+      "name": "Village flottant",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-018",
+      "name": "Phare habité",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-019",
+      "name": "Comptoir maritime",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-020",
+      "name": "Équipage résident",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-021",
+      "name": "Ferme familiale",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-022",
+      "name": "Plantation",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-023",
+      "name": "Élevage",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-024",
+      "name": "Coopérative",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-025",
+      "name": "Verger",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-026",
+      "name": "Village maraîcher",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-027",
+      "name": "Communauté pastorale",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-028",
+      "name": "Ferme hydroponique",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-029",
+      "name": "Ferme coloniale",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-030",
+      "name": "Exploitation forestière",
+      "family": "agriculture",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-031",
+      "name": "Mine",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-032",
+      "name": "Raffinerie",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-033",
+      "name": "Usine",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-034",
+      "name": "Centrale",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-035",
+      "name": "Carrière",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-036",
+      "name": "Complexe robotique",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-037",
+      "name": "Atelier collectif",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-038",
+      "name": "Centre logistique",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-039",
+      "name": "Chantier",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-040",
+      "name": "Zone de recyclage",
+      "family": "industry",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-041",
+      "name": "Hôtel",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-042",
+      "name": "Resort",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-043",
+      "name": "Camping",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-044",
+      "name": "Village de vacances",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-045",
+      "name": "Station balnéaire",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-046",
+      "name": "Centre sportif",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-047",
+      "name": "Complexe thermal",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-048",
+      "name": "Parc naturel",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-049",
+      "name": "Club nautique",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-050",
+      "name": "Centre culturel",
+      "family": "tourism",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-051",
+      "name": "Laboratoire",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-052",
+      "name": "Observatoire",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-053",
+      "name": "Station météo",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-054",
+      "name": "Centre biologique",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-055",
+      "name": "Fouilles archéologiques",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-056",
+      "name": "Station océanographique",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-057",
+      "name": "Centre médical",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-058",
+      "name": "Laboratoire spatial",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-059",
+      "name": "Station de terraformation",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-060",
+      "name": "Centre extraterrestre",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-061",
+      "name": "Caserne",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-062",
+      "name": "Base navale",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-063",
+      "name": "Base aérienne",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-064",
+      "name": "Centre de formation",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-065",
+      "name": "Garnison",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-066",
+      "name": "Avant-poste",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-067",
+      "name": "Camp logistique",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-068",
+      "name": "Poste frontalier",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-069",
+      "name": "Installation mercenaire",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-070",
+      "name": "Base USCM",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-071",
+      "name": "Camp nomade",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-072",
+      "name": "Village antique",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-073",
+      "name": "Domaine médiéval",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-074",
+      "name": "Monastère",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-075",
+      "name": "Forteresse",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-076",
+      "name": "Village nordique",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-077",
+      "name": "Village japonais",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-078",
+      "name": "Comptoir commercial",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-079",
+      "name": "Port pirate",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-080",
+      "name": "Communauté pastorale historique",
+      "family": "historical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-081",
+      "name": "Camp de réfugiés",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-082",
+      "name": "Camp de naufragés",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-083",
+      "name": "Refuge médical",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-084",
+      "name": "Communauté évacuée",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-085",
+      "name": "Camp humanitaire",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-086",
+      "name": "Groupe de survivants",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-087",
+      "name": "Communauté de récupérateurs",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-088",
+      "name": "Abri collectif",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-089",
+      "name": "Camp de quarantaine",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-090",
+      "name": "Village en reconstruction",
+      "family": "survival",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-091",
+      "name": "Colonie minière",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-092",
+      "name": "Station orbitale",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-093",
+      "name": "Quartier corporatif",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-094",
+      "name": "Colonie scientifique",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-095",
+      "name": "Habitat pressurisé",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-096",
+      "name": "Communauté augmentée",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-097",
+      "name": "Colonie indépendante",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-098",
+      "name": "Communauté humaine-Yautja",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-099",
+      "name": "Complexe pénitentiaire spatial",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-community-100",
+      "name": "Communauté interespèces",
+      "family": "future",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    }
+  ]
+}
