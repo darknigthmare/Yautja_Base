@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "status": "staging_not_deduplicated_against_core",
+  "entries": [
+    {
+      "id": "human-draft-habitant-rural",
+      "name": "Habitant rural",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-habitant-urbain",
+      "name": "Habitant urbain",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-habitant-cotier",
+      "name": "Habitant côtier",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-habitant-isole",
+      "name": "Habitant isolé",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-touriste",
+      "name": "Touriste",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-etudiant",
+      "name": "Étudiant",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-retraite",
+      "name": "Retraité",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-naufrage",
+      "name": "Naufragé",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-refugie",
+      "name": "Réfugié",
+      "family": "civil",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-pecheur",
+      "name": "Pêcheur",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-marin",
+      "name": "Marin",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-capitaine",
+      "name": "Capitaine",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-docker",
+      "name": "Docker",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-plongeur",
+      "name": "Plongeur",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-mecanicien-naval",
+      "name": "Mécanicien naval",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-sauveteur",
+      "name": "Sauveteur",
+      "family": "maritime",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-agriculteur",
+      "name": "Agriculteur",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-eleveur",
+      "name": "Éleveur",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-mineur",
+      "name": "Mineur",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-soudeur",
+      "name": "Soudeur",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-charpentier",
+      "name": "Charpentier",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-electricien",
+      "name": "Électricien",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-mecanicien",
+      "name": "Mécanicien",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-cuisinier",
+      "name": "Cuisinier",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-serveur",
+      "name": "Serveur",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-commercant",
+      "name": "Commerçant",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-enseignant",
+      "name": "Enseignant",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-journaliste",
+      "name": "Journaliste",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-pilote-civil",
+      "name": "Pilote civil",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-medecin",
+      "name": "Médecin",
+      "family": "medical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-infirmier",
+      "name": "Infirmier",
+      "family": "medical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-sage-femme",
+      "name": "Sage-femme",
+      "family": "medical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-chirurgien",
+      "name": "Chirurgien",
+      "family": "medical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-ambulancier",
+      "name": "Ambulancier",
+      "family": "medical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-kinesitherapeute",
+      "name": "Kinésithérapeute",
+      "family": "medical",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-biologiste",
+      "name": "Biologiste",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-xenobiologiste",
+      "name": "Xénobiologiste",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-archeologue",
+      "name": "Archéologue",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-xenoarcheologue",
+      "name": "Xénoarchéologue",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-geneticien",
+      "name": "Généticien",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-geologue",
+      "name": "Géologue",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-botaniste",
+      "name": "Botaniste",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-oceanographe",
+      "name": "Océanographe",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-roboticien",
+      "name": "Roboticien",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-technicien-de-stase",
+      "name": "Technicien de stase",
+      "family": "science",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-policier",
+      "name": "Policier",
+      "family": "security",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-inspecteur",
+      "name": "Inspecteur",
+      "family": "security",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-garde-forestier",
+      "name": "Garde forestier",
+      "family": "security",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-agent-de-securite",
+      "name": "Agent de sécurité",
+      "family": "security",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-douanier",
+      "name": "Douanier",
+      "family": "security",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-gardien-de-prison",
+      "name": "Gardien de prison",
+      "family": "security",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-fantassin",
+      "name": "Fantassin",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-officier",
+      "name": "Officier",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-eclaireur",
+      "name": "Éclaireur",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-medecin-militaire",
+      "name": "Médecin militaire",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-pilote-militaire",
+      "name": "Pilote militaire",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-ingenieur-militaire",
+      "name": "Ingénieur militaire",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-logisticien",
+      "name": "Logisticien",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-operateur-radio",
+      "name": "Opérateur radio",
+      "family": "military",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-chasseur",
+      "name": "Chasseur",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-trappeur",
+      "name": "Trappeur",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-survivaliste",
+      "name": "Survivaliste",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-mercenaire",
+      "name": "Mercenaire",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-contrebandier",
+      "name": "Contrebandier",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-explorateur",
+      "name": "Explorateur",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-diplomate",
+      "name": "Diplomate",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-artisan",
+      "name": "Artisan",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    },
+    {
+      "id": "human-draft-colon-spatial",
+      "name": "Colon spatial",
+      "family": "other",
+      "origin": "original_template",
+      "status": "planned",
+      "canonical_ref": null
+    }
+  ],
+  "independent_dimensions": {
+    "age": [
+      "minor",
+      "adult",
+      "senior"
+    ],
+    "medical": [
+      "none",
+      "pregnancy",
+      "injury",
+      "convalescence"
+    ],
+    "equipment": [
+      "none",
+      "professional_tool",
+      "stored_weapon",
+      "carried_weapon"
+    ],
+    "residency": [
+      "permanent",
+      "seasonal",
+      "visitor",
+      "displaced"
+    ],
+    "attitude": [
+      "neutral",
+      "cooperative",
+      "defensive",
+      "hostile"
+    ]
+  },
+  "rules": {
+    "minor_hunt_eligible": false,
+    "pregnancy_hunt_eligible": false,
+    "weapon_ownership_implies_hostility": false,
+    "occupation_implies_hostility": false
+  },
+  "consumer": "the-isles"
+}
