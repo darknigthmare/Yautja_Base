@@ -1224,6 +1224,40 @@
         "src-film-p87"
       ],
       "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-jungle-cranial-appendages",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-biology-jungle-cranial-appendages",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-feral-cranial-appendages",
+      "from_id": "yautja-film-feral",
+      "to_id": "yautja-biology-feral-cranial-appendages",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-yautja-biology-dek-cranial-appendages",
+      "from_id": "yautja-film-dek",
+      "to_id": "yautja-biology-dek-cranial-appendages",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-disney"
+      ],
+      "note": "Observation individuelle à vérifier."
     }
   ]
 }
