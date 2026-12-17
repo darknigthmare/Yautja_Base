@@ -1,0 +1,695 @@
+{
+  "repository": "darknigthmare/Yautja-hive-warriors",
+  "source": "js/data/charactersData.js",
+  "source_blob": "d561c6d783c2f495d48ea1fa6bfb2efc4a7b860a",
+  "status": "research_only",
+  "hunters": [
+    {
+      "local_id": "jungle_hunter",
+      "name": "JUNGLE HUNTER (1987)",
+      "class_tag": "GUERRIER ÉQUILIBRÉ",
+      "icon": "hunter_jungle_1987"
+    },
+    {
+      "local_id": "wolf_predator",
+      "name": "WOLF PREDATOR (AVP REQUIEM)",
+      "class_tag": "NETTOYEUR VÉTÉRAN",
+      "icon": "hunter_wolf_2007"
+    },
+    {
+      "local_id": "alpha_predator",
+      "name": "ALPHA PREDATOR (HUNTING GROUNDS)",
+      "class_tag": "PRÉDATEUR ANCESTRAL",
+      "icon": "hunter_alpha_phg"
+    },
+    {
+      "local_id": "feral_predator",
+      "name": "FERAL PREDATOR (PREY 2022)",
+      "class_tag": "CHASSEUR ARCHAÏQUE",
+      "icon": "hunter_feral_1719"
+    },
+    {
+      "local_id": "samurai_predator",
+      "name": "SAMURAI PREDATOR (PHG DLC)",
+      "class_tag": "RONIN DU SANG",
+      "icon": "hunter_samurai_phg"
+    },
+    {
+      "local_id": "viking_predator",
+      "name": "VIKING PREDATOR (PHG DLC)",
+      "class_tag": "BERSERKER NORDIQUE",
+      "icon": "hunter_viking_phg"
+    },
+    {
+      "local_id": "city_hunter",
+      "name": "CITY HUNTER (PREDATOR 2)",
+      "class_tag": "TRAQUEUR AGILE",
+      "icon": "hunter_city_1997"
+    },
+    {
+      "local_id": "scar_predator",
+      "name": "SCAR PREDATOR (AVP 2004)",
+      "class_tag": "INITIÉ ENSANGLANTÉ",
+      "icon": "hunter_scar_2004"
+    },
+    {
+      "local_id": "celtic_predator",
+      "name": "CELTIC PREDATOR (AVP 2004)",
+      "class_tag": "LUTTEUR D’ASSAUT",
+      "icon": "hunter_celtic_2004"
+    },
+    {
+      "local_id": "chopper_predator",
+      "name": "CHOPPER PREDATOR (AVP 2004)",
+      "class_tag": "EXÉCUTEUR AUX CIMETERRES",
+      "icon": "hunter_chopper_2004"
+    },
+    {
+      "local_id": "berserker_predator",
+      "name": "BERSERKER PREDATOR (PREDATORS 2010)",
+      "class_tag": "TRAQUEUR DE LA RÉSERVE",
+      "icon": "hunter_berserker_2010"
+    },
+    {
+      "local_id": "tracker_predator",
+      "name": "TRACKER PREDATOR (PREDATORS 2010)",
+      "class_tag": "MAÎTRE DE TRAQUE",
+      "icon": "hunter_tracker_2010"
+    },
+    {
+      "local_id": "falconer_predator",
+      "name": "FALCONER PREDATOR (PREDATORS 2010)",
+      "class_tag": "ÉCLAIREUR DU CIEL",
+      "icon": "hunter_falconer_2010"
+    },
+    {
+      "local_id": "ahab_predator",
+      "name": "AHAB PREDATOR (FIRE AND STONE)",
+      "class_tag": "ANCIEN CHASSEUR DE TITANS",
+      "icon": "hunter_ahab_elder"
+    },
+    {
+      "local_id": "scarface_predator",
+      "name": "SCARFACE (CONCRETE JUNGLE 2005)",
+      "class_tag": "EXILÉ DE NEONOPOLIS",
+      "icon": "hunter_scarface_2005"
+    },
+    {
+      "local_id": "dek_predator",
+      "name": "DEK (PREDATOR: BADLANDS 2025)",
+      "class_tag": "EXILÉ DE GENNA",
+      "icon": "hunter_dek_badlands"
+    },
+    {
+      "local_id": "classic_predator",
+      "name": "CLASSIC PREDATOR (PREDATORS 2010)",
+      "class_tag": "SURVIVANT LIBÉRÉ",
+      "icon": "hunter_classic_2010"
+    },
+    {
+      "local_id": "fugitive_predator",
+      "name": "FUGITIVE PREDATOR (THE PREDATOR 2018)",
+      "class_tag": "ÉCLAIREUR FUGITIF",
+      "icon": "hunter_fugitive_2018"
+    },
+    {
+      "local_id": "greyback_elder_predator",
+      "name": "GREYBACK ELDER (PREDATOR 2 / 1718)",
+      "class_tag": "ANCIEN DE LA TRIBU",
+      "icon": "hunter_greyback_1990"
+    },
+    {
+      "local_id": "elder_avp_predator",
+      "name": "ANTARCTIC ELDER (AVP 2004)",
+      "class_tag": "HIÉRARQUE DU RITE",
+      "icon": "hunter_elder_avp_2004"
+    },
+    {
+      "local_id": "dark_predator",
+      "name": "DARK (ALIENS VS. PREDATOR 2010)",
+      "class_tag": "ÉLITE DE BG-386",
+      "icon": "hunter_dark_2010"
+    },
+    {
+      "local_id": "kok_pilot_predator",
+      "name": "AVIATOR HUNTER (KILLER OF KILLERS 2025)",
+      "class_tag": "TRAQUEUR DU PACIFIQUE",
+      "icon": "hunter_kok_pilot_2025"
+    },
+    {
+      "local_id": "broken_tusk_predator",
+      "name": "BROKEN TUSK / DACHANDE (AVP 1989)",
+      "class_tag": "MENTOR DE RYUSHI",
+      "icon": "hunter_broken_tusk_1989"
+    },
+    {
+      "local_id": "enforcer_predator",
+      "name": "ENFORCER PREDATOR (BAD BLOOD)",
+      "class_tag": "ARBITRE DU CLAN",
+      "icon": "hunter_enforcer_dh"
+    },
+    {
+      "local_id": "bad_blood_predator",
+      "name": "BAD BLOOD (DARK HORSE / NECA)",
+      "class_tag": "RENÉGAT SANGLANT",
+      "icon": "hunter_bad_blood_dh"
+    },
+    {
+      "local_id": "prince_predator",
+      "name": "PRINCE (AVP2 2001)",
+      "class_tag": "VÉTÉRAN DE LV-1201",
+      "icon": "hunter_prince_2001"
+    },
+    {
+      "local_id": "upgrade_predator",
+      "name": "UPGRADE PREDATOR (THE PREDATOR 2018)",
+      "class_tag": "COLOSSE EXO-DERMIQUE",
+      "icon": "hunter_upgrade_2018"
+    },
+    {
+      "local_id": "kok_viking_hunter",
+      "name": "FJORD HUNTER 841 (KILLER OF KILLERS)",
+      "class_tag": "PILLARD BORÉAL 841",
+      "icon": "hunter_kok_viking_841"
+    },
+    {
+      "local_id": "kok_samurai_hunter",
+      "name": "SENGOKU HUNTER 1609 (KILLER OF KILLERS)",
+      "class_tag": "OMBRE DE SENGOKU 1609",
+      "icon": "hunter_kok_samurai_1609"
+    },
+    {
+      "local_id": "stalker_kenner_predator",
+      "name": "STALKER (HOMMAGE KENNER / NECA)",
+      "class_tag": "TRAQUEUR PHOSPHORESCENT",
+      "icon": "hunter_stalker_kenner"
+    },
+    {
+      "local_id": "cleopatra_predator",
+      "name": "CLEOPATRA (HUNTING GROUNDS)",
+      "class_tag": "REINE DES SABLES",
+      "icon": "hunter_cleopatra_phg"
+    },
+    {
+      "local_id": "anubis_predator",
+      "name": "ANUBIS (HUNTING GROUNDS)",
+      "class_tag": "GARDIEN D’OBSIDIENNE",
+      "icon": "hunter_anubis_phg"
+    },
+    {
+      "local_id": "valkyrie_predator",
+      "name": "VALKYRIE (HUNTING GROUNDS)",
+      "class_tag": "CHASSERESSE AILÉE",
+      "icon": "hunter_valkyrie_phg"
+    },
+    {
+      "local_id": "pirate_predator",
+      "name": "PIRATE (HUNTING GROUNDS)",
+      "class_tag": "CORSAIRE DES CARAÏBES",
+      "icon": "hunter_pirate_phg"
+    },
+    {
+      "local_id": "lord_predator",
+      "name": "LORD (AVP 2010 — BG-386)",
+      "class_tag": "SEIGNEUR DU SARCOPHAGE",
+      "icon": "hunter_lord_2010"
+    },
+    {
+      "local_id": "big_mama_predator",
+      "name": "BIG MAMA (DEADLIEST OF THE SPECIES)",
+      "class_tag": "MATRIARCHE DE CLAN",
+      "icon": "hunter_big_mama_dh"
+    },
+    {
+      "local_id": "bionic_predator",
+      "name": "BIONIC (HUNTING GROUNDS)",
+      "class_tag": "AUGMENTÉ CYBERNÉTIQUE",
+      "icon": "hunter_bionic_phg"
+    },
+    {
+      "local_id": "emissary_predator",
+      "name": "EMISSARY (HUNTING GROUNDS)",
+      "class_tag": "ÉMISSAIRE TACTIQUE",
+      "icon": "hunter_emissary_phg"
+    },
+    {
+      "local_id": "oni_predator",
+      "name": "ONI (HUNTING GROUNDS)",
+      "class_tag": "DÉMON DE GUERRE ONI",
+      "icon": "hunter_oni_phg"
+    },
+    {
+      "local_id": "hornhead_predator",
+      "name": "HORNHEAD (LIFE AND DEATH)",
+      "class_tag": "CHEF DE CLAN CORNU",
+      "icon": "hunter_hornhead_dh"
+    },
+    {
+      "local_id": "lasershot_predator",
+      "name": "LASERSHOT (HOMMAGE KENNER / NECA)",
+      "class_tag": "CHEF CYBER-VISEUR",
+      "icon": "hunter_lasershot_kenner"
+    },
+    {
+      "local_id": "capcom_warrior_predator",
+      "name": "PREDATOR WARRIOR (CAPCOM ARCADE 1994)",
+      "class_tag": "COMBATTANT D’ARCADE 94",
+      "icon": "hunter_capcom_warrior"
+    },
+    {
+      "local_id": "ancient_primal_predator",
+      "name": "ANCIENT PREDATOR (PRIMAL HUNT 2002)",
+      "class_tag": "ANCÊTRE DE LV-1201",
+      "icon": "hunter_ancient_primal"
+    },
+    {
+      "local_id": "vanguard_extinction_predator",
+      "name": "VANGUARD (AVP: EXTINCTION)",
+      "class_tag": "BRISEUR DE LIGNE LV-742",
+      "icon": "hunter_vanguard_ext"
+    },
+    {
+      "local_id": "blazer_extinction_predator",
+      "name": "MILITARY BLAZER (AVP: EXTINCTION)",
+      "class_tag": "ARTILLEUR THERMIQUE",
+      "icon": "hunter_blazer_ext"
+    },
+    {
+      "local_id": "hydra_extinction_predator",
+      "name": "MILITARY HYDRA (AVP: EXTINCTION)",
+      "class_tag": "TIREUR MULTI-CIBLES",
+      "icon": "hunter_hydra_ext"
+    },
+    {
+      "local_id": "amazon_predator",
+      "name": "AMAZON (HUNTING GROUNDS)",
+      "class_tag": "CHASSERESSE DE CANOPÉE",
+      "icon": "hunter_amazon_phg"
+    },
+    {
+      "local_id": "witch_predator",
+      "name": "WITCH (HUNTING GROUNDS)",
+      "class_tag": "TRAQUEUSE RITUELLE",
+      "icon": "hunter_witch_phg"
+    },
+    {
+      "local_id": "spartan_predator",
+      "name": "SPARTAN (AVP 2010 — BG-386)",
+      "class_tag": "INSTRUCTEUR ÉLITE",
+      "icon": "hunter_spartan_2010"
+    },
+    {
+      "local_id": "smiley_predator",
+      "name": "SMILEY (CIVILIZED BEASTS)",
+      "class_tag": "TRAQUEUR AU CRÂNE PEINT",
+      "icon": "hunter_smiley_dh"
+    },
+    {
+      "local_id": "top_knot_predator",
+      "name": "TOP-KNOT (AVP: WAR / MACHIKO)",
+      "class_tag": "CHEF DE CLAN RIVAL",
+      "icon": "hunter_top_knot_dh"
+    },
+    {
+      "local_id": "exiled_predator",
+      "name": "EXILED (HUNTING GROUNDS)",
+      "class_tag": "CHASSEUR BANNI",
+      "icon": "hunter_exiled_phg"
+    },
+    {
+      "local_id": "jotun_predator",
+      "name": "JOTUN (HUNTING GROUNDS)",
+      "class_tag": "COLOSSE À PROTHÈSE",
+      "icon": "hunter_jotun_phg"
+    },
+    {
+      "local_id": "hive_wars_predator",
+      "name": "HIVE WARS (HOMMAGE KENNER / NECA)",
+      "class_tag": "PURGEUR DE RUCHE",
+      "icon": "hunter_hive_wars_kenner"
+    },
+    {
+      "local_id": "long_spear_predator",
+      "name": "LONG SPEAR (CONCRETE JUNGLE 2005)",
+      "class_tag": "LANCIER CYBERNÉTIQUE",
+      "icon": "hunter_long_spear_cj"
+    },
+    {
+      "local_id": "swift_knife_predator",
+      "name": "SWIFT KNIFE (CONCRETE JUNGLE 2005)",
+      "class_tag": "ASSASSIN CYBER-VÉLOCE",
+      "icon": "hunter_swift_knife_cj"
+    },
+    {
+      "local_id": "gladiator_phg_predator",
+      "name": "GLADIATOR (HUNTING GROUNDS 2024)",
+      "class_tag": "GLADIATEUR D’ARÈNE",
+      "icon": "hunter_gladiator_phg"
+    },
+    {
+      "local_id": "capcom_hunter_predator",
+      "name": "PREDATOR HUNTER (CAPCOM ARCADE 1994)",
+      "class_tag": "CHASSEUR D’ARCADE 94",
+      "icon": "hunter_capcom_hunter"
+    },
+    {
+      "local_id": "nightstorm_predator",
+      "name": "NIGHTSTORM (HOMMAGE KENNER / NECA)",
+      "class_tag": "SEIGNEUR ANCIEN DES SABLES",
+      "icon": "hunter_nightstorm_kenner"
+    },
+    {
+      "local_id": "spear_master_extinction_predator",
+      "name": "SPEAR MASTER (AVP: EXTINCTION)",
+      "class_tag": "MAÎTRE DE LA LANCE LV-742",
+      "icon": "hunter_spear_master_ext"
+    },
+    {
+      "local_id": "brawler_extinction_predator",
+      "name": "BRAWLER (AVP: EXTINCTION)",
+      "class_tag": "ASSAULT LAMES LV-742",
+      "icon": "hunter_brawler_ext"
+    },
+    {
+      "local_id": "disc_master_extinction_predator",
+      "name": "DISC MASTER (AVP: EXTINCTION)",
+      "class_tag": "MAÎTRE DU SMART-DISC",
+      "icon": "hunter_disc_master_ext"
+    },
+    {
+      "local_id": "stalker_extinction_predator",
+      "name": "STALKER (AVP: EXTINCTION)",
+      "class_tag": "TIREUR D’ÉLITE LV-742",
+      "icon": "hunter_stalker_ext"
+    },
+    {
+      "local_id": "exalted_phg_predator",
+      "name": "EXALTED (HUNTING GROUNDS)",
+      "class_tag": "CHASSERESSE AUX LAMES-TROPHÉES",
+      "icon": "hunter_exalted_phg"
+    },
+    {
+      "local_id": "captured_phg_predator",
+      "name": "CAPTURED (HUNTING GROUNDS)",
+      "class_tag": "PRISONNIER LIBÉRÉ",
+      "icon": "hunter_captured_phg"
+    },
+    {
+      "local_id": "father_phg_predator",
+      "name": "FATHER ELDER (HUNTING GROUNDS)",
+      "class_tag": "PATRIARCHE DU CODEX",
+      "icon": "hunter_father_phg"
+    },
+    {
+      "local_id": "last_clan_gb_predator",
+      "name": "DERNIER DU CLAN (GAME BOY 1993)",
+      "class_tag": "SURVIVANT D’ALPHA CENTAURI",
+      "icon": "hunter_last_clan_gb"
+    },
+    {
+      "local_id": "jaguar_warrior_predator",
+      "name": "JEUNE GUERRIER (ATARI JAGUAR 1994)",
+      "class_tag": "INITIÉ DE CAMP GOLGOTHA",
+      "icon": "hunter_jaguar_1994"
+    },
+    {
+      "local_id": "mkx_predator",
+      "name": "PREDATOR (MORTAL KOMBAT X)",
+      "class_tag": "COMBATTANT D’OUTWORLD",
+      "icon": "hunter_mkx_guest"
+    },
+    {
+      "local_id": "kwei_predator",
+      "name": "KWEI (BADLANDS)",
+      "class_tag": "FRÈRE & MENTOR DE DEK",
+      "icon": "hunter_kwei_badlands"
+    },
+    {
+      "local_id": "lava_planet_predator",
+      "name": "LAVA PLANET (KENNER / NECA)",
+      "class_tag": "TRAQUEUR VOLCANIQUE",
+      "icon": "hunter_lava_planet"
+    },
+    {
+      "local_id": "viper_predator",
+      "name": "VIPER (KENNER / NECA)",
+      "class_tag": "EMBUSQUÉ VENIMEUX",
+      "icon": "hunter_viper_neca"
+    },
+    {
+      "local_id": "cracked_tusk_predator",
+      "name": "CRACKED TUSK (KENNER / NECA)",
+      "class_tag": "VÉTÉRAN AU CROC BRISÉ",
+      "icon": "hunter_cracked_tusk"
+    },
+    {
+      "local_id": "ghost_predator",
+      "name": "GHOST (KENNER / NECA)",
+      "class_tag": "SPECTRE CAMOUFLÉ",
+      "icon": "hunter_ghost_neca"
+    },
+    {
+      "local_id": "scavage_predator",
+      "name": "SCAVAGE (KENNER / NECA)",
+      "class_tag": "FAUCHEUR D’OSSEMENTS",
+      "icon": "hunter_scavage_neca"
+    },
+    {
+      "local_id": "spiked_tail_predator",
+      "name": "SPIKED TAIL (KENNER / NECA)",
+      "class_tag": "ARTILLEUR BIOMÉCANIQUE",
+      "icon": "hunter_spiked_tail"
+    },
+    {
+      "local_id": "extinction_hunter_predator",
+      "name": "HUNTER (AVP EXTINCTION)",
+      "class_tag": "TIREUR D’ÉLITE LV-742",
+      "icon": "hunter_extinction_ranged"
+    },
+    {
+      "local_id": "hashori_predator",
+      "name": "HASHORI (WIDOW CLAN · RAGE WAR)",
+      "class_tag": "GUERRIÈRE DU WIDOW CLAN",
+      "icon": "hunter_hashori_widow"
+    },
+    {
+      "local_id": "renegade_predator",
+      "name": "RENEGADE (KENNER / NECA)",
+      "class_tag": "DISSIDENT CUIRASSÉ",
+      "icon": "hunter_renegade_neca"
+    },
+    {
+      "local_id": "shesh_kuk_predator",
+      "name": "SHESH-KUK (HISH-QU-TEN)",
+      "class_tag": "CHEF D’EXPÉDITION HISH",
+      "icon": "hunter_shesh_kuk"
+    },
+    {
+      "local_id": "shorty_predator",
+      "name": "SHORTY / LAR’NIX’VA (AVP WAR)",
+      "class_tag": "RIVAL DE MACHIKO",
+      "icon": "hunter_shorty_war"
+    },
+    {
+      "local_id": "skinner_predator",
+      "name": "SKINNER (MARVEL · BAD BLOOD)",
+      "class_tag": "ÉCORCHEUR SANS CLAN",
+      "icon": "hunter_skinner_marvel"
+    },
+    {
+      "local_id": "tichinde_predator",
+      "name": "TICHINDE (AVP PREY · MACHIKO)",
+      "class_tag": "JEUNE SANG REBELLE",
+      "icon": "hunter_tichinde_prey"
+    },
+    {
+      "local_id": "predator_archie_crossover",
+      "name": "CHASSEUR DE RIVERDALE (ARCHIE VS PREDATOR)",
+      "class_tag": "TRAQUEUR CROSSOVER",
+      "icon": "hunter_archie_crossover"
+    }
+  ],
+  "armory": [
+    {
+      "local_id": "wristblades",
+      "name": "Dual Retractable Wristblades",
+      "declared_origin": "Predator 1987 / AVP"
+    },
+    {
+      "local_id": "single_scythe",
+      "name": "Extended Single Scythe Wristblade",
+      "declared_origin": "Predators 2010"
+    },
+    {
+      "local_id": "super_cleaver",
+      "name": "Super Scythe Arm Cleaver",
+      "declared_origin": "Predator Concrete Jungle"
+    },
+    {
+      "local_id": "tri_maul",
+      "name": "Tri-Blade Maul",
+      "declared_origin": "Concrete Jungle / AVP Capcom 1994"
+    },
+    {
+      "local_id": "broadsword",
+      "name": "Ceremonial Yautja Broadsword",
+      "declared_origin": "AVP Extinction"
+    },
+    {
+      "local_id": "katana",
+      "name": "Samurai Yautja Katana",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "alpha_sickle",
+      "name": "Alpha Bone Sickle",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "viking_axe",
+      "name": "Viking Battle Axe",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "daggers",
+      "name": "Ceremonial Yautja Daggers",
+      "declared_origin": "Predator 2 / AVP"
+    },
+    {
+      "local_id": "war_club",
+      "name": "Bone War Club",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "feral_shield",
+      "name": "Feral Shield & Cut Blade",
+      "declared_origin": "Prey 2022"
+    },
+    {
+      "local_id": "pirate_hook",
+      "name": "Pirate Arm Hook",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "combistick",
+      "name": "Telescopic Combistick Spear",
+      "declared_origin": "Predator 2 1990"
+    },
+    {
+      "local_id": "glaive",
+      "name": "Yautja Glaive Spear",
+      "declared_origin": "Concrete Jungle"
+    },
+    {
+      "local_id": "smart_disc",
+      "name": "Smart-Disc Laser Rotor",
+      "declared_origin": "Predator 2"
+    },
+    {
+      "local_id": "shuriken",
+      "name": "6-Blade Telescopic Shuriken",
+      "declared_origin": "AVP 2004"
+    },
+    {
+      "local_id": "compound_bow",
+      "name": "Yautja Compound Bow",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "crossbow",
+      "name": "Feral Guided Bolt Launcher",
+      "declared_origin": "Prey 2022"
+    },
+    {
+      "local_id": "speargun",
+      "name": "Laser Needle SpearGun",
+      "declared_origin": "Predator 2 / AVP 1999 PC"
+    },
+    {
+      "local_id": "plasma_caster",
+      "name": "Shoulder Plasma Caster (Single)",
+      "declared_origin": "Predator 1987"
+    },
+    {
+      "local_id": "dual_caster",
+      "name": "Dual Shoulder Plasma Cannons",
+      "declared_origin": "AVP Requiem (Wolf)"
+    },
+    {
+      "local_id": "plasma_pistol",
+      "name": "Handheld Plasma Pistol",
+      "declared_origin": "AVP Requiem"
+    },
+    {
+      "local_id": "gatling_plasma",
+      "name": "Gatling Plasma Heavy Cannon",
+      "declared_origin": "Predators 2010"
+    },
+    {
+      "local_id": "burner_rifle",
+      "name": "Burner Plasma Rifle",
+      "declared_origin": "AVP Extinction"
+    },
+    {
+      "local_id": "plasma_whip",
+      "name": "Wolf Segmented Whip",
+      "declared_origin": "AVP Requiem"
+    },
+    {
+      "local_id": "netgun",
+      "name": "Razor-Wire Netgun",
+      "declared_origin": "Predator 2"
+    },
+    {
+      "local_id": "plasma_turret",
+      "name": "Plasma Deployable Sentry Turret",
+      "declared_origin": "AVP Extinction"
+    },
+    {
+      "local_id": "plasma_mines",
+      "name": "Proximity Plasma Trip-Mines",
+      "declared_origin": "AVP 2010"
+    },
+    {
+      "local_id": "emp_mine",
+      "name": "Sonic EMP Disruption Mine",
+      "declared_origin": "The Predator 2018"
+    },
+    {
+      "local_id": "bear_trap",
+      "name": "Yautja Steel Bear Trap",
+      "declared_origin": "Hunting Grounds"
+    },
+    {
+      "local_id": "audio_lure",
+      "name": "Audio Lure & Voice Mimicry Module",
+      "declared_origin": "Predator 1987"
+    },
+    {
+      "local_id": "medicomp",
+      "name": "Medicomp Bio-Gel Injection Kit",
+      "declared_origin": "Predator 1987"
+    },
+    {
+      "local_id": "acid_solvent",
+      "name": "Dissolving Blue Acid Solvent Flask",
+      "declared_origin": "AVP Requiem"
+    },
+    {
+      "local_id": "cloak",
+      "name": "Active Camouflage Cloaking Device",
+      "declared_origin": "All Lore"
+    },
+    {
+      "local_id": "thermal_mask",
+      "name": "Thermal Multi-Vision Bio-Mask",
+      "declared_origin": "All Lore"
+    },
+    {
+      "local_id": "nuke_gauntlet",
+      "name": "Tactical Nuke Wrist Computer",
+      "declared_origin": "Predator 1987"
+    }
+  ],
+  "policy": "Declared origins require independent source verification; gameplay class labels are local."
+}
