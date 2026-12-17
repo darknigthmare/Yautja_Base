@@ -240,3 +240,9 @@ Le groupe descriptif E5C003 (yautja-print-candidate-pellucidar-hunters) est une 
 
 ## 42. Exil, réintégration et appartenance — conception originale
 Le cas historique GL010 (Scarface, Concrete Jungle) sert de piste documentaire, sans généralisation. Pour les jeux : distinguer départ volontaire, bannissement, rupture familiale, perte de rang, statut Bad Blood et mandat judiciaire. Un exilé n'est pas automatiquement Bad Blood. Enregistrer autorité, motif, preuves, durée, territoire, droits suspendus et conditions de retour. La réintégration peut dépendre d'un jugement, d'une réparation ou d'une reconnaissance par un autre clan ; ces mécanismes sont originaux. Prévoir des états indépendants pour réputation, affiliation et mandat, afin de ne pas confondre réhabilitation sociale et annulation judiciaire.
+
+## 43. Mort, dépouilles et mémoire
+Distinguer traitement des dépouilles, récupération de matériel, destruction de preuves et cérémonie funéraire. La récupération du corps de City Hunter dans Predator 2 et celle de Scar dans AVP sont des pistes de scènes à vérifier ; elles ne démontrent pas un rite funéraire universel. Pour les jeux, mémorial, transmission de trophées et restitution des effets personnels sont des propositions originales. Chaque événement conserve le personnage, le clan, le lieu, les témoins et la source.
+
+## 44. Captivité, dette et parenté — conception originale
+La captivité est un état physique indépendant du rang et de l'honneur. Distinguer capture, reddition, libération, sauvetage et retour volontaire. Une capture ne déclenche pas automatiquement un bannissement. La parenté biologique, l'adoption, le mentorat et l'affiliation clanique sont des relations distinctes ; les obligations familiales peuvent entrer en conflit avec un ordre clanique. Tests proposés : sauvetage d'un rival, retour d'un captif, héritage contesté, apprenti adopté par un autre clan. Ces mécanismes ne sont pas présentés comme des coutumes attestées.
