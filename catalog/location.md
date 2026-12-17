@@ -1,4 +1,4 @@
-# location — 136 références
+# location — 173 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1729,4 +1729,633 @@ Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
 **Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
 
 **Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## LV-1201 — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-lv-1201`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Pilot ruins — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-pilot-ruins`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Artifact chamber — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-artifact-chamber`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Egg chamber — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-egg-chamber`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Stasis chamber — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-stasis-chamber`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Zeta Hive — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-zeta-hive`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Pod 5 — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-pod-5`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## Korari — avp2-primal-hunt
+
+- **ID** : `yautja-game-location-avp2-primal-hunt-korari`
+- **Œuvres** : Aliens versus Predator 2: Primal Hunt
+- **Provenance** : licensed · avp2-primal-hunt
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify parent location, proper names and overlap. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Ancient Predator (LV-1201)](https://avp.fandom.com/wiki/Ancient_Predator_%28LV-1201%29)
+
+## New Way Ruins — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-new-way-ruins`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Inner City — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-inner-city`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Church of the Dead — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-church-of-the-dead`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## New Way Field — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-new-way-field`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## South Point Docks — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-south-point-docks`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Borgia Depot — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-borgia-depot`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Uptown South — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-uptown-south`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Uptown West — concrete-jungle
+
+- **ID** : `yautja-game-location-concrete-jungle-uptown-west`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Ritual challenge labels, not necessarily distinct locations. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Sewer — avp-snes-1993
+
+- **ID** : `yautja-game-location-avp-snes-sewer`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Mountains — avp-snes-1993
+
+- **ID** : `yautja-game-location-avp-snes-mountains`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Waterfall Hive — avp-snes-1993
+
+- **ID** : `yautja-game-location-avp-snes-waterfall-hive`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Spaceport — avp-snes-1993
+
+- **ID** : `yautja-game-location-avp-snes-spaceport`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Orion Nebula — avp-snes-1993
+
+- **ID** : `yautja-game-location-avp-snes-orion-nebula`
+- **Œuvres** : Alien vs. Predator — SNES
+- **Provenance** : licensed · avp-snes-1993
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Stage labels from earlier video research; verify. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator (1993) — SNES](https://www.mobygames.com/game/20503/alien-vs-predator/)
+
+## Temple — avp-evolution
+
+- **ID** : `yautja-game-location-avp-evolution-temple`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Berserker Arena — avp-evolution
+
+- **ID** : `yautja-game-location-avp-evolution-berserker-arena`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Predator Ship interior — avp-evolution
+
+- **ID** : `yautja-game-location-avp-evolution-predator-ship-interior`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Facility — avp-evolution
+
+- **ID** : `yautja-game-location-avp-evolution-facility`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Hangars — avp-evolution
+
+- **ID** : `yautja-game-location-avp-evolution-hangars`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## MedBays — avp-evolution
+
+- **ID** : `yautja-game-location-avp-evolution-medbays`
+- **Œuvres** : Alien vs. Predator: Evolution
+- **Provenance** : licensed · avp-evolution
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs Predator: Evolution — announcement trailer](https://www.avpgalaxy.net/2013/01/28/new-avp-evolution-trailer-images/)
+
+## Crash Site — avp-requiem-psp
+
+- **ID** : `yautja-game-location-avp-requiem-psp-crash-site`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Forest — avp-requiem-psp
+
+- **ID** : `yautja-game-location-avp-requiem-psp-forest`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Cemetery — avp-requiem-psp
+
+- **ID** : `yautja-game-location-avp-requiem-psp-cemetery`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Exterior Hospital — avp-requiem-psp
+
+- **ID** : `yautja-game-location-avp-requiem-psp-exterior-hospital`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Waterfall — avp-gold-2000
+
+- **ID** : `yautja-game-location-avp-classic-waterfall`
+- **Œuvres** : Aliens versus Predator Gold Edition / Classic 2000
+- **Provenance** : licensed · avp-gold-2000
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens versus Predator Classic 2000 — manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217)
+
+## Area 52 — avp-gold-2000
+
+- **ID** : `yautja-game-location-avp-classic-area-52`
+- **Œuvres** : Aliens versus Predator Gold Edition / Classic 2000
+- **Provenance** : licensed · avp-gold-2000
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens versus Predator Classic 2000 — manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217)
+
+## Vaults — avp-gold-2000
+
+- **ID** : `yautja-game-location-avp-classic-vaults`
+- **Œuvres** : Aliens versus Predator Gold Edition / Classic 2000
+- **Provenance** : licensed · avp-gold-2000
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens versus Predator Classic 2000 — manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217)
+
+## Fury 161 — avp-gold-2000
+
+- **ID** : `yautja-game-location-avp-classic-fury-161`
+- **Œuvres** : Aliens versus Predator Gold Edition / Classic 2000
+- **Provenance** : licensed · avp-gold-2000
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens versus Predator Classic 2000 — manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217)
+
+## Caverns — avp-gold-2000
+
+- **ID** : `yautja-game-location-avp-classic-caverns`
+- **Œuvres** : Aliens versus Predator Gold Edition / Classic 2000
+- **Provenance** : licensed · avp-gold-2000
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify physical identity and work-specific variant. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Aliens versus Predator Classic 2000 — manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730/manuals/Aliens%20Versus%20Predator%20Classic%202000%20Manual.pdf?t=1579791217)
+
+## San Drad — avp-capcom-1994
+
+- **ID** : `yautja-game-location-avp-capcom-san-drad`
+- **Œuvres** : Alien vs. Predator — Capcom arcade
+- **Provenance** : licensed · avp-capcom-1994
+- **Vérification** : to_verify
+
+Candidat de localisation ou véhicule propre à cette adaptation.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Références originales, géométrie et variantes à contrôler.
+
+**Notes** : Verify original intro spelling. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
+
+**Sources de la fiche** : [Alien vs. Predator — Predator Hunter guide (2006)](https://gamefaqs.gamespot.com/arcade/583716-alien-vs-predator/faqs/41975)
 

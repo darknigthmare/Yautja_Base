@@ -1,4 +1,4 @@
-# gameplay — 45 références
+# gameplay — 96 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -578,4 +578,1109 @@ Création originale déclarée dans Apex Hunt.
 **Notes** : Identifiant local event_apex_thermal_storm. Vérification documentaire uniquement.
 
 **Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Warhead Swarm — avp-extinction
+
+- **ID** : `yautja-game-extinction-warhead-swarm`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Glory Strike — avp-extinction
+
+- **ID** : `yautja-game-extinction-glory-strike`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Target tagging — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-target-tagging`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Evidence removal — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-evidence-removal`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Tech vision — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-tech-vision`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Thermal vision — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-thermal-vision`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Alien vision — avp-requiem-psp
+
+- **ID** : `yautja-game-requiem-alien-vision`
+- **Œuvres** : Aliens vs. Predator: Requiem — PSP
+- **Provenance** : licensed · avp-requiem-psp
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Rogue Marine — avp-capcom-1994
+
+- **ID** : `yautja-game-archetype-avp-capcom-1994-rogue-marine`
+- **Œuvres** : Alien vs. Predator — Capcom arcade
+- **Provenance** : licensed · avp-capcom-1994
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Alien vs. Predator — Predator Hunter guide (2006)](https://gamefaqs.gamespot.com/arcade/583716-alien-vs-predator/faqs/41975)
+
+## Power Loader pilot — avp-capcom-1994
+
+- **ID** : `yautja-game-archetype-avp-capcom-1994-power-loader-pilot`
+- **Œuvres** : Alien vs. Predator — Capcom arcade
+- **Provenance** : licensed · avp-capcom-1994
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Alien vs. Predator — Predator Hunter guide (2006)](https://gamefaqs.gamespot.com/arcade/583716-alien-vs-predator/faqs/41975)
+
+## Gang member — concrete-jungle
+
+- **ID** : `yautja-game-archetype-concrete-jungle-gang-member`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Borgia security guard — concrete-jungle
+
+- **ID** : `yautja-game-archetype-concrete-jungle-borgia-security-guard`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Cyborg soldier — concrete-jungle
+
+- **ID** : `yautja-game-archetype-concrete-jungle-cyborg-soldier`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Police officer — concrete-jungle
+
+- **ID** : `yautja-game-archetype-concrete-jungle-police-officer`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Civilian — concrete-jungle
+
+- **ID** : `yautja-game-archetype-concrete-jungle-civilian`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Scientist — concrete-jungle
+
+- **ID** : `yautja-game-archetype-concrete-jungle-scientist`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Predator Concrete Jungle — arsenal index](https://weyland.fandom.com/wiki/Predator%3A_Concrete_Jungle)
+
+## Colonial Marine — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-colonial-marine`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Combat android — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-combat-android`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Civilian colonist — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-civilian-colonist`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Colonial Marine — avp2-2001
+
+- **ID** : `yautja-game-archetype-avp2-2001-colonial-marine`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Corporate mercenary — avp2-2001
+
+- **ID** : `yautja-game-archetype-avp2-2001-corporate-mercenary`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Combat synthetic — avp2-2001
+
+- **ID** : `yautja-game-archetype-avp2-2001-combat-synthetic`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Scientist — avp2-2001
+
+- **ID** : `yautja-game-archetype-avp2-2001-scientist`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Marine infantry — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-marine-infantry`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Smartgunner — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-smartgunner`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Combat synthetic — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-combat-synthetic`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Wristblades upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-wristblades-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-wristblades
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Copycat | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-wristblades; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Wristblades upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-wristblades-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-wristblades
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | The Machine Men | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-wristblades; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Combistick upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-combistick-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-combistick
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Dead Man Walking | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-combistick; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Combistick upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-combistick-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-combistick
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Rescue | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-combistick; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Glaive upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-glaive-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-glaive
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | The Monster Squad | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-glaive; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Glaive upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-glaive-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-glaive
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Ten Thousand Ways to Die | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-glaive; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Maul upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-maul-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-maul
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Rescue | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-maul; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Maul upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-maul-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-maul
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | The New Flesh | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-maul; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Spear Gun upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-speargun-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-speargun
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | La Famiglia | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-speargun; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Spear Gun upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-speargun-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-speargun
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Rescue | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-speargun; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Plasmacaster upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-plasmacaster-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-plasmacaster
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Under the Gun | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-plasmacaster; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Plasmacaster upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-plasmacaster-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-plasmacaster
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Hot Time in the Old Town | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-plasmacaster; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Smart Disc upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-smart-disc-upgrade-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-smart-disc
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | Rescue | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-smart-disc; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Smart Disc upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-smart-disc-upgrade-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Amélioration candidate de l'arme yautja-game-concrete-smart-disc
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Mission candidate | If It Bleeds | to_verify | [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- before and after
+- inventory label
+- equipped model
+- attack animation
+- effect
+
+**Notes** : Parent: yautja-game-concrete-smart-disc; ordre provisoire, pas un nom officiel.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Armor upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-armor-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Armor upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-armor-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Armor upgrade 3 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-armor-3`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Bandolier upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-bandolier-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Bandolier upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-bandolier-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Bandolier upgrade 3 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-bandolier-3`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Energy upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-energy-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Energy upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-energy-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Energy upgrade 3 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-energy-3`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Health upgrade 1 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-health-1`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Health upgrade 2 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-health-2`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
+
+## Health upgrade 3 — Concrete Jungle
+
+- **ID** : `yautja-game-concrete-attribute-health-3`
+- **Œuvres** : Predator: Concrete Jungle
+- **Provenance** : licensed · concrete-jungle
+- **Vérification** : to_verify
+
+Palier candidat de progression d'attribut.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Menu et effet à vérifier.
+
+**Notes** : Ordre provisoire; valeur statistique non établie.
+
+**Sources de la fiche** : [Predator: Concrete Jungle — guide SubSane](https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/faqs/36860)
 
