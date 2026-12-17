@@ -1,56 +1,56 @@
 {
   "as_of": "2026-11-06",
   "version": "0.1.0",
-  "dataset_sha256": "56c92bc4e1195e029b0d66a4a6b252dac441de5bcb053ef91edeac54f9efabc2",
-  "entities": 485,
-  "works": 179,
-  "sources": 203,
+  "dataset_sha256": "91c3f9ef62b816f6c4d2f8f1026420a49d7ecbd5be13dd1638cd7aa57ce19989",
+  "entities": 836,
+  "works": 183,
+  "sources": 221,
   "bindings": 130,
   "external_identities": 33,
-  "interwork_relations": 12,
+  "interwork_relations": 13,
   "imported_candidates": 196,
   "coverage_items": 195,
   "anthology_contributions_indexed": 46,
   "by_kind": {
     "animation": 8,
     "biology": 2,
-    "character": 178,
-    "cosmetic": 29,
+    "character": 344,
+    "cosmetic": 49,
     "culture": 10,
     "effect": 6,
-    "equipment": 46,
+    "equipment": 81,
     "faction": 23,
-    "gameplay": 41,
-    "location": 36,
-    "species": 21,
-    "vehicle": 10,
-    "weapon": 75
+    "gameplay": 45,
+    "location": 136,
+    "species": 29,
+    "vehicle": 21,
+    "weapon": 82
   },
   "by_verification": {
-    "partial": 164,
-    "to_verify": 4,
-    "verified": 317
+    "partial": 242,
+    "to_verify": 81,
+    "verified": 513
   },
   "by_origin": {
     "fan": 4,
-    "licensed": 477,
-    "project_original": 4
+    "licensed": 632,
+    "project_original": 200
   },
   "works_by_medium": {
     "anthology": 3,
-    "comic": 100,
+    "comic": 102,
     "fan_film": 1,
     "film": 9,
-    "game": 31,
+    "game": 32,
     "novel": 22,
     "reference_book": 3,
-    "toy": 10
+    "toy": 11
   },
   "source_types": {
     "creator": 12,
-    "official": 112,
-    "project": 9,
-    "secondary": 70
+    "official": 113,
+    "project": 17,
+    "secondary": 79
   },
   "consumer_bindings": {
     "avp-hunt-hive-tcg": 26,

@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "56c92bc4e1195e029b0d66a4a6b252dac441de5bcb053ef91edeac54f9efabc2",
+  "dataset_sha256": "91c3f9ef62b816f6c4d2f8f1026420a49d7ecbd5be13dd1638cd7aa57ce19989",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -252,13 +252,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-supp-jungle"
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Masque retiré avant le corps à corps avec Dutch.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Les modes de vision, interfaces et fonctions respiratoires doivent être documentés séparément ; le retrait seul ne les prouve pas.",
+      "notes": "Les modes de vision, interfaces et fonctions respiratoires doivent être documentés séparément ; le retrait seul ne les prouve pas. Références locales rapprochées : Hive thermal_mask ; TCG item.yautja.thermal_mask. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -294,13 +295,14 @@
         "work-film-prey-2022"
       ],
       "source_ids": [
-        "src-film-prey-flintlock"
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Ses projectiles convergent vers la visée laser du masque.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne.",
+      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -496,13 +498,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-p87"
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Dispositif permettant au chasseur de se dissimuler.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Aucune durée, dépense d’énergie ou efficacité universelle n’est déduite du synopsis.",
+      "notes": "Aucune durée, dépense d’énergie ou efficacité universelle n’est déduite du synopsis. Références locales rapprochées : Hive cloak ; TCG item.yautja.cloak. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -536,13 +539,14 @@
         "work-film-predator-2-1990"
       ],
       "source_ids": [
-        "src-film-weapons-p2"
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Arme de mêlée associée au City Hunter.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée.",
+      "notes": "Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée. Références locales rapprochées : Hive combistick ; TCG item.yautja.combistick. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -699,13 +703,14 @@
         "work-film-avpr-2007"
       ],
       "source_ids": [
-        "src-film-supp-wolf"
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Liquide utilisé pour supprimer des traces de Xénomorphes.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Composition chimique inconnue ; aucune recette, sélectivité absolue ou vitesse universelle de dissolution déduite.",
+      "notes": "Composition chimique inconnue ; aucune recette, sélectivité absolue ou vitesse universelle de dissolution déduite. Correspondance documentaire candidate Hive acid_solvent / TCG item.yautja.acid_solvent (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -721,13 +726,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-supp-jungle"
+        "src-film-supp-jungle",
+        "src-project-apex-catalog-index-20261216"
       ],
       "verification": "partial",
       "summary": "Petit véhicule libéré vers la Terre à l’ouverture.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Fonction d’insertion décrite par une source secondaire ; pilotage, capacité, réemploi et désignation de classe restent à vérifier.",
+      "notes": "Fonction d’insertion décrite par une source secondaire ; pilotage, capacité, réemploi et désignation de classe restent à vérifier. Référence candidate Apex vehicle_jungle_dropcraft. Association documentaire; classe exacte et géométrie non certifiées.",
       "visual_fidelity_verified": false
     },
     {
@@ -743,13 +749,14 @@
         "work-film-avpr-2007"
       ],
       "source_ids": [
-        "src-film-supp-wolf-toy"
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Deux canons figurent parmi les accessoires du produit Wolf.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Le produit confirme sa représentation commerciale ; implantation, emploi simultané et transformation éventuelle doivent être recoupés avec le film.",
+      "notes": "Le produit confirme sa représentation commerciale ; implantation, emploi simultané et transformation éventuelle doivent être recoupés avec le film. Candidat documentaire Hive dual_caster / TCG item.yautja.dual_caster ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -926,13 +933,14 @@
         "work-film-prey-2022"
       ],
       "source_ids": [
-        "src-film-prey-flintlock"
+        "src-film-prey-flintlock",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Chasseur opposé à Naru et Taabe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Feral est un nom de repérage ; il ne suffit pas à certifier une sous-espèce ou un rang.",
+      "notes": "Feral est un nom de repérage ; il ne suffit pas à certifier une sous-espèce ou un rang. Référence d’adaptation biomask La Longue Chasse : film-film-prey-2022-biomask-feral-masque-en-materiaux-organiques. Association au personnage, sans certification géométrique.",
       "visual_fidelity_verified": false
     },
     {
@@ -1146,11 +1154,21 @@
         "work-film-the-predator-2018"
       ],
       "source_ids": [
-        "src-film-p18-wiki"
+        "src-film-p18-wiki",
+        "src-project-long-companions-v56"
       ],
       "verification": "partial",
       "summary": "Deux créatures canines accompagnent la poursuite.",
-      "traits": [],
+      "traits": [
+        {
+          "label": "Adaptation La Longue Chasse — compagnon V56",
+          "value": "Le catalogue local référence Chien yautja — The Predator (2018) sous l’identifiant user-preddog-2018. Cette adaptation ne certifie pas la morphologie du film.",
+          "source_ids": [
+            "src-project-long-companions-v56"
+          ],
+          "verification": "to_verify"
+        }
+      ],
       "visual_notes": [],
       "notes": "Espèce, parenté avec les autres chiens de la franchise et taxonomie non établies.",
       "visual_fidelity_verified": false
@@ -1454,13 +1472,14 @@
         "work-film-badlands-2025"
       ],
       "source_ids": [
-        "src-film-yard-project"
+        "src-film-yard-project",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Chasseur représenté aussi par une doublure numérique.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Lien familial et rôle détaillé non certifiés par cette seule source de fabrication.",
+      "notes": "Lien familial et rôle détaillé non certifiés par cette seule source de fabrication. Référence d’adaptation biomask La Longue Chasse : film-film-badlands-2025-biomask-kwei-casque-et-silhouette. Association au personnage, sans certification géométrique.",
       "visual_fidelity_verified": false
     },
     {
@@ -1640,13 +1659,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-supp-jungle"
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Matériel utilisé pour traiter une blessure à la jambe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Medicomp est un alias documentaire. Pas de guérison instantanée, quantité de soins ou efficacité universelle déduite.",
+      "notes": "Medicomp est un alias documentaire. Pas de guérison instantanée, quantité de soins ou efficacité universelle déduite. Références locales rapprochées : Hive medicomp ; TCG item.yautja.medicomp. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -1742,13 +1762,14 @@
         "work-film-predator-2-1990"
       ],
       "source_ids": [
-        "src-film-weapons-p2"
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Arme à filet associée au City Hunter.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée.",
+      "notes": "Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée. Références locales rapprochées : Hive netgun ; TCG item.yautja.netgun. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -1805,13 +1826,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-supp-jungle"
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Arme utilisée contre l’équipe et pour se libérer d’un piège.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Plasmacaster est un alias de recherche ; portée, énergie et cadence restent non mesurées.",
+      "notes": "Plasmacaster est un alias de recherche ; portée, énergie et cadence restent non mesurées. Références locales rapprochées : Hive plasma_caster ; TCG item.yautja.plasma_caster. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -1908,13 +1930,14 @@
         "work-film-avpr-2007"
       ],
       "source_ids": [
-        "src-film-supp-wolf"
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Fouet employé pour déchirer un Xénomorphe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Origine des matériaux, résistance à l’acide et mécanisme de stockage non établis. Les aliases ne constituent pas une preuve de fabrication biologique.",
+      "notes": "Origine des matériaux, résistance à l’acide et mécanisme de stockage non établis. Les aliases ne constituent pas une preuve de fabrication biologique. Candidat documentaire Hive plasma_whip / TCG item.yautja.plasma_whip ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -2055,13 +2078,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-supp-jungle"
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Dispositif activé après la blessure mortelle du chasseur.",
       "traits": [],
       "visual_notes": [],
-      "notes": "La puissance, le rayon et la nature nucléaire ne sont pas quantifiés ici. L’acte ne certifie pas un code obligatoire pour toute l’espèce.",
+      "notes": "La puissance, le rayon et la nature nucléaire ne sont pas quantifiés ici. L’acte ne certifie pas un code obligatoire pour toute l’espèce. Candidat documentaire Hive nuke_gauntlet / TCG item.yautja.nuke_gauntlet ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -2095,13 +2119,14 @@
         "work-film-prey-2022"
       ],
       "source_ids": [
-        "src-film-prey-flintlock"
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Protection de bras utilisée pour dévier les flèches de Taabe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -2135,13 +2160,14 @@
         "work-film-predator-2-1990"
       ],
       "source_ids": [
-        "src-film-winston-p2"
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
       ],
       "verification": "partial",
       "summary": "Lieu de la rencontre finale entre Harrigan et les chasseurs.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Nom de classe, dimensions et propulsion non documentés.",
+      "notes": "Nom de classe, dimensions et propulsion non documentés. Référence candidate Apex vehicle_city_clan_ship. Association documentaire; classe exacte et géométrie non certifiées.",
       "visual_fidelity_verified": false
     },
     {
@@ -2157,13 +2183,14 @@
         "work-film-avpr-2007"
       ],
       "source_ids": [
-        "src-film-supp-wolf-toy"
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Accessoire référencé dans la présentation d’une figurine Wolf.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Attestation produit dérivé : la séquence à l’écran, le déploiement et les propriétés de l’arme restent à vérifier. Ne pas fusionner automatiquement avec le smart disc.",
+      "notes": "Attestation produit dérivé : la séquence à l’écran, le déploiement et les propriétés de l’arme restent à vérifier. Ne pas fusionner automatiquement avec le smart disc. Rapprochement candidat Hive shuriken / TCG item.yautja.shuriken ; œuvre déclarée AVP 2004. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -2177,13 +2204,14 @@
         "work-film-predator-2-1990"
       ],
       "source_ids": [
-        "src-film-weapons-p2"
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Arme de jet associée au City Hunter.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée.",
+      "notes": "Fonction détaillée, matériaux et limites à relever dans le film ; aucune statistique de jeu transférée. Références locales rapprochées : Hive smart_disc ; TCG item.yautja.smart_disc. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -2375,13 +2403,14 @@
         "work-film-predators-2010"
       ],
       "source_ids": [
-        "src-film-predators-wiki"
+        "src-film-predators-wiki",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Un des chasseurs identifiés dans la documentation secondaire.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique.",
+      "notes": "Désignation de production ou de référence ; ne pas en déduire un nom personnel, un clan ou une sous-espèce scientifique. Référence d’adaptation biomask La Longue Chasse : film-film-predators-2010-biomask-tracker-silhouette-de-masque. Association au personnage, sans certification géométrique.",
       "visual_fidelity_verified": false
     },
     {
@@ -2515,13 +2544,14 @@
         "work-film-avpr-2007"
       ],
       "source_ids": [
-        "src-film-avpr-faq"
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Chasseur nettoyeur répondant à un signal de détresse.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Nom attribué au scénario selon une FAQ secondaire ; vérification du document primaire souhaitable.",
+      "notes": "Nom attribué au scénario selon une FAQ secondaire ; vérification du document primaire souhaitable. Référence d’adaptation biomask La Longue Chasse : film-film-avpr-2007-biomask-wolf-usure-et-degats-du-casque. Association au personnage, sans certification géométrique.",
       "visual_fidelity_verified": false
     },
     {
@@ -2537,13 +2567,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-supp-jungle"
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Lames utilisées au contact, notamment contre Dillon.",
       "traits": [],
       "visual_notes": [],
-      "notes": "À relever dans le film pour longueur, nombre et déploiement ; aucune valeur de dégâts importée des jeux.",
+      "notes": "À relever dans le film pour longueur, nombre et déploiement ; aucune valeur de dégâts importée des jeux. Références locales rapprochées : Hive wristblades ; TCG item.yautja.wristblades. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -3741,13 +3772,14 @@
         "work-game-avp-gold-2000"
       ],
       "source_ids": [
-        "src-game-classic-manual-archive"
+        "src-game-classic-manual-archive",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arme tirant des éclats métalliques.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Comportement décrit par le manuel de Classic; ne pas déduire la même règle pour AvP2 ou PHG.",
+      "notes": "Comportement décrit par le manuel de Classic; ne pas déduire la même règle pour AvP2 ou PHG. Rapprochement candidat Hive speargun / TCG item.yautja.speargun ; œuvre déclarée Predator 2 / AVP 1999 PC. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -3881,13 +3913,14 @@
         "work-game-concrete-jungle"
       ],
       "source_ids": [
-        "src-game-concrete-walkthrough2"
+        "src-game-concrete-walkthrough2",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "partial",
       "summary": "Arme récupérable dans la campagne.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Relevé secondaire du jeu; vérifier graphisme, intitulé, animation et conditions dans la version choisie.",
+      "notes": "Relevé secondaire du jeu; vérifier graphisme, intitulé, animation et conditions dans la version choisie. Rapprochement candidat Hive glaive / TCG item.yautja.glaive ; œuvre déclarée Concrete Jungle. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -5061,13 +5094,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-city116"
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Faucille mentionnée dans le rééquilibrage du patch 1.16.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive alpha_sickle / TCG item.yautja.alpha_sickle (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -5101,13 +5135,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-viking208"
+        "src-game-phg-viking208",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Hache introduite avec Viking.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive viking_axe / TCG item.yautja.viking_axe (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -5121,13 +5156,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-feral310"
+        "src-game-phg-feral310",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Piège déployable attesté par le patch 3.1.0.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive bear_trap / TCG item.yautja.bear_trap (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -5167,7 +5203,7 @@
       "summary": "Classe déblocable annoncée dans le patch 1.14.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Piste d’identité personnelle : Kaail ; à confirmer par la biographie officielle avant ajout comme alias validé.",
       "visual_fidelity_verified": false
     },
     {
@@ -5201,13 +5237,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-anubis"
+        "src-game-phg-anubis",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur présenté comme prédécesseur de Cleopatra dans ce DLC.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phganubis-anubis. Correspondance de classe uniquement; géométrie non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -5461,13 +5498,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-father"
+        "src-game-phg-father",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chef Elder de clan présenté comme strict partisan du Codex.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgfather-father-njohrr. Correspondance de classe uniquement; géométrie non certifiée. Piste d’identité personnelle : Njohrr ; à confirmer par la biographie officielle avant ajout comme alias validé.",
       "visual_fidelity_verified": false
     },
     {
@@ -5541,13 +5579,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-jotun"
+        "src-game-phg-jotun",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur brutal doté d’une prothèse remplaçant une main.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgjotun-jotun. Correspondance de classe uniquement; géométrie non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -5601,13 +5640,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-oni"
+        "src-game-phg-oni",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur furtif ayant conçu le Chain Whip.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgoni-oni. Correspondance de classe uniquement; géométrie non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -6601,13 +6641,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-exiled228"
+        "src-game-phg-exiled228",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Variante de War Club associée à Exiled.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Rapprochement candidat Hive pirate_hook / TCG item.yautja.pirate_hook ; œuvre déclarée Hunting Grounds. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -6961,13 +7002,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-samurai"
+        "src-game-phg-samurai",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arme introduite avec le DLC Samurai.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive katana / TCG item.yautja.katana (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -7801,13 +7843,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-city116"
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arme de mêlée mentionnée dans le patch 1.16.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive war_club / TCG item.yautja.war_club (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -7861,13 +7904,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-predator"
+        "src-game-phg-predator",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arc compact déployable.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive compound_bow / TCG item.yautja.compound_bow (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -8065,13 +8109,14 @@
       ],
       "source_ids": [
         "src-print-neca-ahab-origin",
-        "src-print-neca-ahab"
+        "src-print-neca-ahab",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Vétéran du cycle Fire and Stone; sa variante Ultimate comporte cape et trophée d’Ingénieur.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Les accessoires et la tenue décrits proviennent de la déclinaison NECA; vérifier les pages BD pour chaque apparition.",
+      "notes": "Les accessoires et la tenue décrits proviennent de la déclinaison NECA; vérifier les pages BD pour chaque apparition. Référence de biomask local comics-ahab ; œuvre déclarée Predator : Fire and Stone. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -8166,13 +8211,14 @@
         "work-print-deadliest"
       ],
       "source_ids": [
-        "src-print-deadliest"
+        "src-print-deadliest",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Yautja féminine liée à Caryn Delacroix dans Deadliest of the Species.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Ce personnage n’établit pas à lui seul une caste universelle de matriarches.",
+      "notes": "Ce personnage n’établit pas à lui seul une caste universelle de matriarches. Référence de biomask local comics-big-mama ; œuvre déclarée Aliens/Predator: Deadliest of the Species. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -8235,7 +8281,8 @@
         "work-print-avp-original"
       ],
       "source_ids": [
-        "src-print-neca18"
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur de la BD AVP originale lié au parcours de Machiko.",
@@ -8243,7 +8290,7 @@
       "visual_notes": [
         "Contrôler les accessoires BD et les ajouts propres à la figurine séparément."
       ],
-      "notes": "",
+      "notes": " Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8319,13 +8366,14 @@
         "work-print-neca13"
       ],
       "source_ids": [
-        "src-print-neca13"
+        "src-print-neca13",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-cracked-tusk. Rééditions conservées séparément; équivalence NECA non certifiée. Référence locale candidate comics-cracked-tusk (Predator : Life and Death). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8341,13 +8389,14 @@
         "work-print-prey-novel"
       ],
       "source_ids": [
-        "src-print-prey-story"
+        "src-print-prey-story",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Noms romanesques associés au chasseur surnommé Broken Tusk.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman.",
+      "notes": "Correspondance d’adaptation à valider par scène; ne pas transférer automatiquement tous les événements de la BD au roman. Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8402,13 +8451,14 @@
         "work-print-neca-bad-blood"
       ],
       "source_ids": [
-        "src-print-neca-bad-blood"
+        "src-print-neca-bad-blood",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Adversaire de Bad Blood repris dans le coffret NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Ne suffit pas à définir une police ou une caste universelle des Yautja.",
+      "notes": "Ne suffit pas à définir une police ou une caste universelle des Yautja. Référence locale candidate comics-enforcer-bad-blood (Predator : Bad Blood). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8505,13 +8555,14 @@
         "work-print-neca-golden"
       ],
       "source_ids": [
-        "src-print-neca-golden"
+        "src-print-neca-golden",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Représentation du jeune Elder reliée par NECA au récit Predator: 1718.",
       "traits": [],
       "visual_notes": [],
-      "notes": "La version de l’histoire du pistolet doit être conservée par œuvre; pas de réconciliation automatique avec Prey.",
+      "notes": "La version de l’histoire du pistolet doit être conservée par œuvre; pas de réconciliation automatique avec Prey. Référence locale candidate comics-golden-angel-cover (Predator : 1718). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-golden-angel-planches-1718 (Predator: 1718 (A Decade of Dark Horse nº 1, 1996)). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8589,13 +8640,14 @@
         "work-print-neca10"
       ],
       "source_ids": [
-        "src-print-neca10"
+        "src-print-neca10",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Candidat de famille Kenner Hive Wars Warrior : figure-kenner-hive-wars-warrior. Attribution exacte et différence entre figurine Kenner 1998 et hommage NECA à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -8610,13 +8662,14 @@
         "work-print-neca18"
       ],
       "source_ids": [
-        "src-print-neca18"
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Predator de Life and Death représenté par NECA avec masque et épée dorsale.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence de biomask local comics-hornhead ; œuvre déclarée Predator : Life and Death. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -8754,13 +8807,14 @@
         "work-print-three-world"
       ],
       "source_ids": [
-        "src-print-three-world"
+        "src-print-three-world",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Groupe de Predators employant des Xénomorphes comme armes dans Three World War.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence locale candidate comics-killer-clan (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8774,7 +8828,8 @@
         "work-print-neca-lasershot"
       ],
       "source_ids": [
-        "src-print-neca-lasershot"
+        "src-print-neca-lasershot",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Réinterprétation NECA du Lasershot Kenner.",
@@ -8789,7 +8844,7 @@
         }
       ],
       "visual_notes": [],
-      "notes": "L’intitulé Clan Leader vient de la présentation produit; aucune hiérarchie globale n’en est déduite.",
+      "notes": "L’intitulé Clan Leader vient de la présentation produit; aucune hiérarchie globale n’en est déduite. Famille Kenner candidate dans le catalogue local : figure-kenner-lasershot. Rééditions conservées séparément; équivalence NECA non certifiée. Ne pas fusionner automatiquement avec la référence générique Kenner Clan Leader (figure-kenner-clan-leader) : identité distincte ou apparentée à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -8803,13 +8858,14 @@
         "work-print-neca10"
       ],
       "source_ids": [
-        "src-print-neca10"
+        "src-print-neca10",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-lava-planet. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -8886,13 +8942,14 @@
       ],
       "source_ids": [
         "src-print-avp-essential",
-        "src-print-neca18"
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Humaine au centre du cycle AVP original; elle gagne le respect de Broken Tusk et rejoint son groupe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja.",
+      "notes": "Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja. Référence locale candidate comics-machiko-three-world-war (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-machiko-war (Aliens vs. Predator: War). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -8987,13 +9044,14 @@
         "work-print-neca10"
       ],
       "source_ids": [
-        "src-print-neca10"
+        "src-print-neca10",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-nightstorm. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -9150,13 +9208,14 @@
         "work-print-neca13"
       ],
       "source_ids": [
-        "src-print-neca13"
+        "src-print-neca13",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-renegade-kb-1996, figure-kenner-renegade. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -9310,13 +9369,14 @@
         "work-print-neca13"
       ],
       "source_ids": [
-        "src-print-neca13"
+        "src-print-neca13",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-scavage-kb-1996, figure-kenner-scavage. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -9353,13 +9413,14 @@
         "work-print-hunters-planet"
       ],
       "source_ids": [
-        "src-print-shorty"
+        "src-print-shorty",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Version romanesque de Shorty dans Hunter’s Planet.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Fiche séparée de War afin de préserver les divergences de récit.",
+      "notes": "Fiche séparée de War afin de préserver les divergences de récit. Référence de biomask local comics-shorty ; œuvre déclarée Aliens vs. Predator: War. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -9394,13 +9455,14 @@
         "work-print-spider-man"
       ],
       "source_ids": [
-        "src-print-spider-man"
+        "src-print-spider-man",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Predator présenté sans clan ni honneur dans Predator vs. Spider-Man.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence de biomask local comics-skinner ; œuvre déclarée Predator vs. Spider-Man. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -9414,13 +9476,14 @@
         "work-print-civilized-beasts"
       ],
       "source_ids": [
-        "src-print-smiley"
+        "src-print-smiley",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Surnom donné par les colons au chef de chasse de Civilized Beasts.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence de biomask local comics-smiley ; œuvre déclarée Aliens vs. Predator: Civilized Beasts. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -9434,13 +9497,14 @@
         "work-print-neca16"
       ],
       "source_ids": [
-        "src-print-neca16"
+        "src-print-neca16",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-spiked-tail-kb-1996, figure-kenner-spiked-tail. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -9454,13 +9518,14 @@
         "work-print-neca16"
       ],
       "source_ids": [
-        "src-print-neca16"
+        "src-print-neca16",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-stalker-kb-1996, figure-kenner-stalker. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -9537,13 +9602,14 @@
         "work-print-prey-novel"
       ],
       "source_ids": [
-        "src-print-prey-story"
+        "src-print-prey-story",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Yautja du roman Prey dont la désobéissance rompt les règles de la chasse.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence de biomask local comics-tichinde ; œuvre déclarée Aliens vs. Predator (1990). Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -9558,13 +9624,14 @@
         "work-print-war-comic"
       ],
       "source_ids": [
-        "src-print-top-knot"
+        "src-print-top-knot",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "partial",
       "summary": "Rival de Broken Tusk puis chef rencontré dans le cycle de Machiko.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Ses scènes et ses équivalents romanesques doivent rester distincts.",
+      "notes": "Ses scènes et ses équivalents romanesques doivent rester distincts. Référence de biomask local comics-top-knot ; œuvre déclarée Aliens vs. Predator. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -9718,6 +9785,3284 @@
       "traits": [],
       "visual_notes": [],
       "notes": "Apparition exacte par volume et plan intérieur à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-anubis",
+      "name": "Biomask Anubis — PHG",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-anubis",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée à la classe Anubis Predator — PHG dans les adaptations documentées du projet.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-anubis.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-father",
+      "name": "Biomask Father / Njohrr — PHG",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-father",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée à la classe Father Predator — PHG dans les adaptations documentées du projet.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-father.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-jotun",
+      "name": "Biomask Jotun — PHG",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-jotun",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée à la classe Jotun Predator — PHG dans les adaptations documentées du projet.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-jotun.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-cosmetic-mask-oni",
+      "name": "Biomask Oni — PHG",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-oni",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée à la classe Oni Predator — PHG dans les adaptations documentées du projet.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-oni.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-tracker",
+      "name": "Biomask de Tracker",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predators",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Masque associé au personnage Tracker Predator ; référence d’adaptation locale documentée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage associé : yautja-film-tracker. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-feral",
+      "name": "Biomask de Feral",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Prey",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Masque associé au personnage Feral Predator ; référence d’adaptation locale documentée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage associé : yautja-film-feral. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-wolf",
+      "name": "Biomask de Wolf",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Aliens vs. Predator: Requiem",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Masque associé au personnage Wolf ; référence d’adaptation locale documentée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage associé : yautja-film-wolf. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-kwei",
+      "name": "Biomask de Kwei",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-yard-project",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "partial",
+      "summary": "Masque associé au personnage Kwei ; référence d’adaptation locale documentée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage associé : yautja-film-kwei. Modèle cinématographique à vérifier sur référence primaire; états endommagés et vues locales ne constituent pas des modèles indépendants.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-city-hunter",
+      "name": "Biomask de City Hunter",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage City Hunter adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-city-hunter ; référence locale mask_city_hunter_1990. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-berserker",
+      "name": "Biomask de Berserker",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predators",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage Berserker Predator adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-berserker ; référence locale mask_berserker_2010. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-falconer",
+      "name": "Biomask de Falconer",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predators",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage Falconer Predator adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-falconer ; référence locale mask_falconer_2010. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-scar",
+      "name": "Biomask de Scar",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage Scar adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-scar ; référence locale mask_scar_avp. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-celtic",
+      "name": "Biomask de Celtic",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage Celtic adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-celtic ; référence locale mask_celtic_avp. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-chopper",
+      "name": "Biomask de Chopper",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Alien vs. Predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage Chopper adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-chopper ; référence locale mask_chopper_avp. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-fugitive",
+      "name": "Biomask de Fugitive",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "The Predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque du personnage Fugitive Predator adaptée dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Personnage : yautja-film-fugitive ; référence locale mask_fugitive_2018. Géométrie et caractéristiques cinématographiques non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-killer-viking",
+      "name": "Biomask — Chasseur viking",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Killer of Killers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée au personnage dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Candidat documentaire : mask_kok_viking ; porteur yautja-film-killer-viking. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-killer-samurai",
+      "name": "Biomask — Chasseur japonais",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Killer of Killers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée au personnage dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Candidat documentaire : mask_kok_feudal ; porteur yautja-film-killer-samurai. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-killer-pilot",
+      "name": "Biomask — Chasseur aérien",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Killer of Killers",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée au personnage dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Candidat documentaire : mask_kok_wartime ; porteur yautja-film-killer-pilot. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-dek",
+      "name": "Biomask — Dek",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator: Badlands",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée au personnage dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Candidat documentaire : mask_dek_badlands ; porteur yautja-film-dek. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-biomask-elder",
+      "name": "Biomask — Elder / Grayback",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "partial",
+      "summary": "Référence de masque associée au personnage dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Candidat documentaire : mask_elder_lost_tribe_1990 ; porteur yautja-film-elder. Présence et géométrie exactes du masque à vérifier dans l’œuvre; ne pas confondre variantes de figurines et film.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-boar",
+      "name": "Boar — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local boar_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-shaman",
+      "name": "Shaman — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local shaman_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-snake",
+      "name": "Snake — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local snake_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-guardian",
+      "name": "Guardian — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local guardian_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-stalker",
+      "name": "Stalker — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local stalker_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-warrior",
+      "name": "Warrior — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local warrior_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-armored",
+      "name": "Armored Lost — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local armored_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-scout",
+      "name": "Scout — Lost Tribe",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’identification individuelle du groupe Lost Tribe déclaré dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local scout_lost_tribe ; groupe yautja-film-lost-tribe. Nom licencié individuel et attribution au film à confirmer par source primaire. Ne pas fusionner avec les homonymes Kenner/NECA.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-boar",
+      "name": "Biomask — Boar — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_boar_lost_tribe ; porteur candidat yautja-reference-lost-tribe-boar. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-shaman",
+      "name": "Biomask — Shaman — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_shaman_lost_tribe ; porteur candidat yautja-reference-lost-tribe-shaman. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-snake",
+      "name": "Biomask — Snake — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_snake_lost_tribe ; porteur candidat yautja-reference-lost-tribe-snake. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-guardian",
+      "name": "Biomask — Guardian — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_guardian_lost_tribe ; porteur candidat yautja-reference-lost-tribe-guardian. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-stalker",
+      "name": "Biomask — Stalker — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_stalker_lost_tribe ; porteur candidat yautja-reference-lost-tribe-stalker. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-warrior",
+      "name": "Biomask — Warrior — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_warrior_lost_tribe ; porteur candidat yautja-reference-lost-tribe-warrior. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-armored",
+      "name": "Biomask — Armored Lost — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_armored_lost_tribe ; porteur candidat yautja-reference-lost-tribe-armored. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-lost-tribe-mask-scout",
+      "name": "Biomask — Scout — Lost Tribe",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator 2",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de masque associé à une identification Lost Tribe dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale mask_scout_lost_tribe ; porteur candidat yautja-reference-lost-tribe-scout. Existence du modèle dans le film et attribution licenciée non confirmées; ne pas assimiler une figurine à un accessoire de tournage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-djinn",
+      "name": "Djinn",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-hunters",
+        "work-print-hunters2"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage déclaré dans le catalogue local des références comics.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Références locales : comics-djinn-kandahar, comics-djinn-hunters-ii. Attribution individuelle et identité entre apparitions à confirmer dans les publications; sources d’œuvre ne prouvent pas à elles seules le personnage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-wakanda-prince",
+      "name": "Prince yautja (Wakanda)",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_black_panther",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-black-panther"
+      ],
+      "source_ids": [
+        "src-print-black-panther",
+        "src-project-long-biomask-editions-index",
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Fils cadet du Predator King et frère de Graveyard ; né avec une seule jambe, dirige une expédition pour obtenir le vibranium.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Références locales : comics-predator-prince. Attribution individuelle et identité entre apparitions à confirmer dans les publications; sources d’œuvre ne prouvent pas à elles seules le personnage.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-meta-predator-atom",
+      "name": "Meta-Predator — Atom",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_jla_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-jla"
+      ],
+      "source_ids": [
+        "src-print-jla",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Groupe : yautja-print-meta-predators ; référence locale comics-meta-atom. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-meta-predator-flash",
+      "name": "Meta-Predator — Flash",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_jla_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-jla"
+      ],
+      "source_ids": [
+        "src-print-jla",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Groupe : yautja-print-meta-predators ; référence locale comics-meta-flash. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-meta-predator-green-lantern",
+      "name": "Meta-Predator — Green Lantern",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_jla_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-jla"
+      ],
+      "source_ids": [
+        "src-print-jla",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Groupe : yautja-print-meta-predators ; référence locale comics-meta-green-lantern. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-meta-predator-martian-manhunter",
+      "name": "Meta-Predator — Martian Manhunter",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_jla_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-jla"
+      ],
+      "source_ids": [
+        "src-print-jla",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Groupe : yautja-print-meta-predators ; référence locale comics-meta-martian-manhunter. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-meta-predator-wonder-woman",
+      "name": "Meta-Predator — Wonder Woman",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_jla_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-jla"
+      ],
+      "source_ids": [
+        "src-print-jla",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de membre du groupe Meta-Predators déclaré dans le catalogue local.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Groupe : yautja-print-meta-predators ; référence locale comics-meta-wonder-woman. Pouvoirs, identité individuelle et apparence à confirmer dans le comic.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-big-game",
+      "name": "Référence biomask — Big Game",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-big-game-comic"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni1",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local comics-big-game ; œuvre déclarée Predator: Big Game. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-gotham-blood-ties-fils",
+      "name": "Référence biomask — Gotham · jeune chasseur",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "dc_batman_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-batman3"
+      ],
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local comics-gotham-blood-ties-fils ; œuvre déclarée Batman versus Predator III: Blood Ties. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-gotham-bloodmatch",
+      "name": "Référence biomask — Gotham · Bloodmatch",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "dc_batman_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-batman2"
+      ],
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local comics-gotham-bloodmatch ; œuvre déclarée Batman versus Predator II: Bloodmatch. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-gotham-enforcer-fleuve",
+      "name": "Référence biomask — Gotham · Enforcer du fleuve",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "dc_batman_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-batman2"
+      ],
+      "source_ids": [
+        "src-print-batman-collection",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local comics-gotham-enforcer-fleuve ; œuvre déclarée Batman versus Predator II: Bloodmatch. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mask-reference-wolverine-traqueur-couverture",
+      "name": "Référence biomask — Traqueur de Logan · couverture",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "marvel_crossover_wolverine",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-wolverine"
+      ],
+      "source_ids": [
+        "src-print-wolverine",
+        "src-project-long-biomask-editions-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence de design déclarée dans le catalogue local, non certifiée comme modèle indépendant.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "ID local comics-wolverine-traqueur-couverture ; œuvre déclarée Predator vs. Wolverine, illustration de couverture. Attribution, présence dans les planches et distinction couverture/ récit à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-game-preserve-ship",
+      "name": "Transport de la planète-réserve",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_game_preserve_ship. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-feral-scout",
+      "name": "Éclaireur du Feral",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_feral_scout. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avp-clan-ship",
+      "name": "Vaisseau du rite antarctique",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "AVP — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_avp_clan_ship. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-wolf-cleaner-ship",
+      "name": "Appareil du nettoyeur Wolf",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "AVP — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_wolf_cleaner_ship. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-badlands-clan-craft",
+      "name": "Appareil du clan de Dek",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands",
+        "src-film-badlands-disney",
+        "src-film-badlands-stream",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_badlands_clan_craft. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-fugitive-escape-craft",
+      "name": "Appareil du Fugitive",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_fugitive_escape_craft. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avpr-scout-wreck",
+      "name": "Éclaireur Yautja écrasé",
+      "kind": "vehicle",
+      "aliases": [],
+      "continuity": "AVP — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de véhicule ou vaisseau référencé dans Apex Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Référence locale vehicle_avpr_scout_wreck. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-single-scythe",
+      "name": "Extended Single Scythe Wristblade",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : single_scythe ; item.yautja.single_scythe. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-super-cleaver",
+      "name": "Super Scythe Arm Cleaver",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca",
+        "src-game-concrete-index",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : super_cleaver ; item.yautja.super_cleaver. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-broadsword",
+      "name": "Ceremonial Yautja Broadsword",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : broadsword ; item.yautja.broadsword. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-daggers",
+      "name": "Ceremonial Yautja Daggers",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-2-1990",
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-p2",
+        "src-film-avp",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : daggers ; item.yautja.daggers. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-gatling-plasma",
+      "name": "Gatling Plasma Heavy Cannon",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : gatling_plasma ; item.yautja.gatling_plasma. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-burner-rifle",
+      "name": "Burner Plasma Rifle",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : burner_rifle ; item.yautja.burner_rifle. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-plasma-turret",
+      "name": "Plasma Deployable Sentry Turret",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : plasma_turret ; item.yautja.plasma_turret. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-reference-arsenal-audio-lure",
+      "name": "Audio Lure & Voice Mimicry Module",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "Predator — cinéma",
+      "origin": "licensed",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "verification": "to_verify",
+      "summary": "Référence d’arsenal candidate commune à Hive Warriors et AVP Hunt & Hive TCG.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Identifiants locaux : audio_lure ; item.yautja.audio_lure. Attribution à l’œuvre déclarée par les projets, non confirmée indépendamment.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-kalakta",
+      "name": "Kalakta",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "rage_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-incursion",
+        "work-print-invasion",
+        "work-print-armageddon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Ancien du 677e clan ; participe à l’alliance avec les humains.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-yaquita",
+      "name": "Yaquita",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "rage_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-armageddon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-armageddon"
+      ],
+      "verification": "partial",
+      "summary": "Chasseuse du Wounded Clan, amputée des deux jambes et utilisant une plateforme roulante.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-wendigo",
+      "name": "Wendigo",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "rage_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-incursion"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-incursion"
+      ],
+      "verification": "partial",
+      "summary": "Surnom humain d’un chasseur rencontré à Love Grove ; nom personnel inconnu.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-shamana",
+      "name": "Shamana",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "rage_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-incursion"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-incursion"
+      ],
+      "verification": "partial",
+      "summary": "Surnom humain du second chasseur de Love Grove ; nom personnel inconnu.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire ; passage original à contrôler. Aucune fusion avec un individu d’une autre œuvre.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ny-ytap",
+      "name": "Ny'ytap",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_rift_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-rift-war"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Rift War — Ancien Battlemaster.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ca-toll",
+      "name": "Ca'toll",
+      "kind": "character",
+      "aliases": [
+        "Sister Rage",
+        "Mei-Jadhi Kaail"
+      ],
+      "continuity": "avp_rift_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-rift-war"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Rift War — Capitaine de chasse.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-t-u-sa",
+      "name": "T'U'Sa",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_rift_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-rift-war"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Rift War — Membre de l'expédition.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-t-see-ka",
+      "name": "T'See'Ka",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_rift_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-rift-war"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Rift War — Membre de l'expédition.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-vai-ke",
+      "name": "Vai'ke",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_rift_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-rift-war"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Rift War — Membre de l'expédition.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ar-wen",
+      "name": "Ar'Wen",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_rift_war",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-rift-war"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Rift War — Frère de Ca'toll.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-vagouti",
+      "name": "Vagouti",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Predator: If It Bleeds — Rematch.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-nakande",
+      "name": "Nakande",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Predator: If It Bleeds — Rematch.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-a-kael",
+      "name": "A'kael",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-zan-tih",
+      "name": "Zan'tih",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-bachaann",
+      "name": "Bachaann",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-thwutha",
+      "name": "Thwutha",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Predator: Eyes of the Demon — Proving Ground.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-yeh-kull",
+      "name": "Yeh'kull",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja référencé dans Aliens vs. Predators: Ultimate Prey — Another Mother.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index secondaire AVP Central consulté le 2026-12-16; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-blood-venom",
+      "name": "Blood Venom",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Blood and Honor.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-r-kyn",
+      "name": "R'Kyn",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Little Miss Nightmare.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-la-vindi",
+      "name": "La'vindi",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Cannon Fodder.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ak-kili",
+      "name": "Ak'kili",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Bitter Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-donatiki",
+      "name": "Donatiki",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Field Trip.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-nk-mecci",
+      "name": "Nk'mecci",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Recon.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-twakese",
+      "name": "Twakese",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Bitter Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-dakdwade",
+      "name": "Dakdwade",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Bitter Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-hekkati",
+      "name": "Hekkati",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Cannon Fodder.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-sula-amini",
+      "name": "Sula'amini",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Cannon Fodder.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-zalande",
+      "name": "Zalande",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Cannon Fodder.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-old-rhino",
+      "name": "Old Rhino",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Blood and Honor.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-nightmare-kid",
+      "name": "Nightmare Kid",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Personnage référencé dans la nouvelle Gameworld.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; espèce et détails à confirmer dans le texte primaire.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ta-roga",
+      "name": "Ta'roga",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Skeld's Keep.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-kata-nu",
+      "name": "Kata'nu",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Skeld's Keep.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-tli-uukop",
+      "name": "Tli'uukop",
+      "kind": "character",
+      "aliases": [
+        "One Eye"
+      ],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Skeld's Keep.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-g-kon-dchah",
+      "name": "G'kon'dchah",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle First Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-bo-kui",
+      "name": "Bo'kui",
+      "kind": "character",
+      "aliases": [
+        "Bloody Spear"
+      ],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle First Hunt.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-hin-tui",
+      "name": "Hin'tui",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle The Hotel Mariposa.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-kwei-lar-ja",
+      "name": "Kwei Lar'ja",
+      "kind": "character",
+      "aliases": [
+        "Sly Dark"
+      ],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Sly Dark in the Daylight.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-dean",
+      "name": "Dean",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-ultimate-prey"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Below Top Secret.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-tel",
+      "name": "Tel",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-eyes-demon"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle The Distance In Their Eyes.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ki-sei",
+      "name": "Ki'Sei",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Storm Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-three-sparks",
+      "name": "Three Sparks",
+      "kind": "character",
+      "aliases": [
+        "Oni of Aokigahara"
+      ],
+      "continuity": "predator_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-if-bleeds"
+      ],
+      "source_ids": [
+        "src-secondary-avpc-novel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja identifié dans la nouvelle Three Sparks.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Index AVP Central consulté le 2026-12-16 ; texte primaire à vérifier.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-vk-leita",
+      "name": "Vk'leita",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_novels_machiko",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-prey-novel"
+      ],
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Yautja associé à Aliens vs. Predator: Prey.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-bakuub",
+      "name": "Bakuub",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_novels_machiko",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-hunters-planet"
+      ],
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Yautja associé à Aliens vs. Predator: Hunter’s Planet.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-nat-ka-pu",
+      "name": "Nat'ka'pu",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_novels_machiko",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-hunters-planet"
+      ],
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Yautja associé à Aliens vs. Predator: Hunter’s Planet.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-three-spot",
+      "name": "Three-Spot",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_novels_machiko",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-war-novel"
+      ],
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Yautja associé à Aliens vs. Predator: War — roman.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-adilgashii",
+      "name": "Adilgashii",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_bantam",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-big-game-novel"
+      ],
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Yautja associé à Predator: Big Game — roman.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. ",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-mal-rek",
+      "name": "Mal-Rek",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "hish_novel_portrayal",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-flesh-blood"
+      ],
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Hish associé à Predator: Flesh and Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-heith-rek",
+      "name": "Heith-Rek",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "hish_novel_portrayal",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-flesh-blood"
+      ],
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Hish associé à Predator: Flesh and Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-bet-karh",
+      "name": "Bet-Karh",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "hish_novel_portrayal",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-flesh-blood"
+      ],
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Hish associé à Predator: Flesh and Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-kaleps-sis",
+      "name": "Kaleps-Sis",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "hish_novel_portrayal",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-forever-midnight"
+      ],
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-midnight"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de personnage Hish associé à Predator: Forever Midnight.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; les sources bibliographiques attestent l’œuvre, pas le personnage. Identité et orthographe à confirmer. Ne pas inclure dans le registre strict Yautja.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-hook",
+      "name": "Hook",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-thicker"
+      ],
+      "source_ids": [
+        "src-print-thicker"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Alien vs. Predator: Thicker Than Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-splitter",
+      "name": "Splitter",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-thicker"
+      ],
+      "source_ids": [
+        "src-print-thicker"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Alien vs. Predator: Thicker Than Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-light-stepper",
+      "name": "Light-Stepper",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-blood-time"
+      ],
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Aliens vs. Predator: Blood Time.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-two-stripes",
+      "name": "Two Stripes",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-blood-time"
+      ],
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Aliens vs. Predator: Blood Time.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-forest-devil",
+      "name": "Forest Devil",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-pride-nghasa"
+      ],
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: The Pride at Nghasa.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-springheeled-jack",
+      "name": "Springheeled Jack",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-nemesis"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Nemesis.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-sea-hunter",
+      "name": "Sea Hunter",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-hell-hot-water"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Hell & Hot Water.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-hishinde",
+      "name": "Hishinde",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-bw-blood"
+      ],
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Black, White & Blood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-graveyard",
+      "name": "Graveyard",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_invasion",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-marvel-kills"
+      ],
+      "source_ids": [
+        "src-print-marvel-kills",
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Frère du Predator Prince, membre de la famille royale Yautja du crossover Marvel.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-predator-x",
+      "name": "Predator X",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_invasion",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-marvel-kills"
+      ],
+      "source_ids": [
+        "src-print-marvel-kills",
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Yautja capturé et conditionné par Weapon Plus dans le crossover Marvel.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-captain-hunter",
+      "name": "Captain Hunter",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-three-world"
+      ],
+      "source_ids": [
+        "src-print-avp-essential",
+        "src-print-three-world"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Aliens vs. Predator: Three World War.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-mystery-competitor",
+      "name": "Mystery Competitor",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_bloodshed",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-bloodshed"
+      ],
+      "source_ids": [
+        "src-print-bloodshed"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator: Bloodshed.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-blade",
+      "name": "Blade",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "judge_dredd_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-dredd2016"
+      ],
+      "source_ids": [
+        "src-print-dredd"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-bosu",
+      "name": "Bosu",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "judge_dredd_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-dredd2016"
+      ],
+      "source_ids": [
+        "src-print-dredd"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-snare",
+      "name": "Snare",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "judge_dredd_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-dredd2016"
+      ],
+      "source_ids": [
+        "src-print-dredd"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-two-face",
+      "name": "Two-Face",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "judge_dredd_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-dredd2016"
+      ],
+      "source_ids": [
+        "src-print-dredd"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de porteur ou individu référencé dans l’index de biomasks de La Longue Chasse pour Predator vs. Judge Dredd vs. Aliens: Splice and Dice.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste locale comics-biomask-identity-review.20261216.json ; source bibliographique non probante pour le nom, l’espèce ou l’identité. Ne pas traiter comme canon confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-sky-devil",
+      "name": "Sky Devil",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_superman_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-superman"
+      ],
+      "source_ids": [
+        "src-print-superman"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Superman vs. Predator.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-see-through-slasher",
+      "name": "See-through Slasher",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dc_batman_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-batman1"
+      ],
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Batman versus Predator.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-three-mandibled",
+      "name": "Three-Mandibled",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_theta",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-theta2022"
+      ],
+      "source_ids": [
+        "src-print-theta2022",
+        "src-print-theta-saga"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator (2022) — Day of the Hunter.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-old-dragon",
+      "name": "Old Dragon",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-xenogenesis-predator"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator: Xenogenesis.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-homeworld-elder",
+      "name": "Homeworld Elder",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-homeworld"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator: Homeworld.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-primal",
+      "name": "Primal",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-primal"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator: Primal.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-chasseur-de-red-ridge",
+      "name": "Chasseur de Red Ridge",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-kindred"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator: Kindred.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-chasseur-des-ozarks",
+      "name": "Chasseur des Ozarks",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator_dark_horse",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-hell-walkin"
+      ],
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator: Hell Come a-Walkin’.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-chasseur-de-north-am",
+      "name": "Chasseur de North Am",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "valiant_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-magnus"
+      ],
+      "source_ids": [
+        "src-print-magnus"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’individu ou désignation descriptive associé à Predator versus Magnus, Robot Fighter.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de l’index local comics-biomask-identity-review ; la bibliographie ne prouve pas l’identité. Nom personnel non établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-grand-elder",
+      "name": "Clan Leader / Grand Elder",
+      "aliases": [
+        "Grand Elder",
+        "Clan Leader Predator"
+      ],
+      "work_ids": [
+        "work-print-neca16"
+      ],
+      "source_ids": [
+        "src-neca-clan-leader-official",
+        "src-toyark-clan-leader-bio"
+      ],
+      "summary": "Dirigeant suprême de Yautja Prime dans la biographie NECA de 2016, régnant depuis plusieurs siècles.",
+      "visual_notes": [
+        "Casque amovible, appendices mécaniques flexibles, bâton spécifique."
+      ],
+      "notes": "Immortalité et conscience des appendices présentées comme rumeurs dans la biographie. Ne pas fusionner avec Lasershot.",
+      "kind": "character",
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "verification": "partial",
+      "traits": [],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-ambush",
+      "name": "Ambush Predator",
+      "aliases": [],
+      "work_ids": [
+        "work-print-kenner-ambush"
+      ],
+      "source_ids": [
+        "src-collectibles-ambush"
+      ],
+      "summary": "Design de chasseur créé pour la gamme Kenner de 1994.",
+      "visual_notes": [],
+      "notes": "Lien de design avec Viper rapporté par une source secondaire ; identité commune non établie. Œuvre Kenner dédiée enregistrée.",
+      "kind": "character",
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "verification": "partial",
+      "traits": [],
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-tartarus-elder",
+      "name": "Tartarus Clan Elder",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "life_and_death",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-predator-life"
+      ],
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat d’ancien du clan Tartarus associé au cycle Life and Death.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste de recherche antérieure ; la référence bibliographique ne confirme pas à elle seule le personnage ni son apparence.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-bear-skull",
+      "name": "Bear Skull Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_wolverine",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-wolverine"
+      ],
+      "source_ids": [
+        "src-avpc-bear-skull"
+      ],
+      "verification": "partial",
+      "summary": "Chasseur anonyme poursuivant Logan sur plusieurs générations ; porte un crâne d’ours.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-lucky-boy",
+      "name": "Lucky Boy",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_anthology",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-bw-blood"
+      ],
+      "source_ids": [
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Jeune Yautja amputé d’un bras dans le récit Bloodwood.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-punisher",
+      "name": "Punisher Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "marvel_crossover_invasion",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-marvel-kills"
+      ],
+      "source_ids": [
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Chasseur portant l’emblème du Punisher, associé à la liste de Kraven.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-planet-apes",
+      "name": "Planet of the Apes Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "planet_of_the_apes_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-planet-apes"
+      ],
+      "source_ids": [
+        "src-avpc-marvel-hunters"
+      ],
+      "verification": "partial",
+      "summary": "Chasseur blessé soumis à une influence télépathique par le général Ursus.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Source secondaire consultée ; désignation descriptive ou surnom, nom personnel non établi. Planches à contrôler.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-overkill",
+      "name": "Overkill Predator",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dark_horse_top_cow_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-overkill"
+      ],
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "verification": "to_verify",
+      "summary": "Chasseur associé au crossover Overkill.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; identité, espèce, désignation et présence exacte à vérifier sur les planches. Ne pas considérer comme nom personnel établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-print-candidate-sister-midnight",
+      "name": "Sister Midnight",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "dark_horse_top_cow_crossover",
+      "origin": "licensed",
+      "work_ids": [
+        "work-print-mindhunter"
+      ],
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "verification": "to_verify",
+      "summary": "Désignation de porteur candidate issue de l’index local de biomasks.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Piste documentaire antérieure ; identité, espèce, désignation et présence exacte à vérifier sur les planches. Ne pas considérer comme nom personnel établi.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-dark",
+      "name": "Dark — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Masque classique; apparence initiale de campagne.",
+      "traits": [
+        {
+          "label": "Rang de déblocage selon AVP Galaxy",
+          "value": 0,
+          "source_ids": [
+            "src-game-avp2010-multiplayer-skins"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-claw",
+      "name": "Claw — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Armure corporelle plus légère.",
+      "traits": [
+        {
+          "label": "Rang de déblocage selon AVP Galaxy",
+          "value": 3,
+          "source_ids": [
+            "src-game-avp2010-multiplayer-skins"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-stalker",
+      "name": "Stalker — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Masque partiel; rang contradictoire 7 ou 9.",
+      "traits": [],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct. Rank 7 preferred in complementary guides; AVP Galaxy reports 9.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-hunter",
+      "name": "Hunter — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Design inspiré de Celtic.",
+      "traits": [
+        {
+          "label": "Rang de déblocage selon AVP Galaxy",
+          "value": 16,
+          "source_ids": [
+            "src-game-avp2010-multiplayer-skins"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-wolf",
+      "name": "Wolf — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Design inspiré du nettoyeur de Requiem.",
+      "traits": [
+        {
+          "label": "Rang de déblocage selon AVP Galaxy",
+          "value": 25,
+          "source_ids": [
+            "src-game-avp2010-multiplayer-skins"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-spartan",
+      "name": "Spartan — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Masque ornementé.",
+      "traits": [
+        {
+          "label": "Rang de déblocage selon AVP Galaxy",
+          "value": 31,
+          "source_ids": [
+            "src-game-avp2010-multiplayer-skins"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-lord",
+      "name": "Lord — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Masque ancestral de la campagne.",
+      "traits": [
+        {
+          "label": "Rang de déblocage selon AVP Galaxy",
+          "value": 37,
+          "source_ids": [
+            "src-game-avp2010-multiplayer-skins"
+          ],
+          "verification": "to_verify"
+        }
+      ],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-skin-alien",
+      "name": "Alien — AVP 2010",
+      "kind": "cosmetic",
+      "aliases": [
+        "Serpent Hunter",
+        "Alien Head Predator"
+      ],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-multiplayer-skins"
+      ],
+      "verification": "partial",
+      "summary": "Bonus de précommande, aussi appelé Serpent Hunter.",
+      "traits": [],
+      "visual_notes": [
+        "Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler."
+      ],
+      "notes": "Cosmétique multijoueur, pas un individu distinct.",
       "visual_fidelity_verified": false
     }
   ],
@@ -12349,6 +15694,51 @@
       "bibliographic_type": "original",
       "publication_status": "published",
       "origin": "licensed"
+    },
+    {
+      "id": "work-print-kenner-ambush",
+      "title": "Kenner Predator — Ambush Predator",
+      "year": 1994,
+      "medium": "toy",
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-collectibles-ambush"
+      ],
+      "verification": "to_verify",
+      "notes": "Référence commerciale secondaire ; emballage original à contrôler.",
+      "bibliographic_type": "original",
+      "publication_status": "published",
+      "origin": "licensed"
+    },
+    {
+      "id": "work-print-overkill",
+      "title": "Overkill: Witchblade / Aliens / The Darkness / Predator",
+      "year": 1999,
+      "medium": "comic",
+      "continuity": "dark_horse_top_cow_crossover",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "verification": "to_verify",
+      "notes": "Bibliographic lead; publication credits and dates require confirmation.",
+      "bibliographic_type": "original",
+      "publication_status": "published",
+      "origin": "licensed"
+    },
+    {
+      "id": "work-print-mindhunter",
+      "title": "Witchblade / Aliens / The Darkness / Predator: Mindhunter",
+      "year": 2000,
+      "medium": "comic",
+      "continuity": "dark_horse_top_cow_crossover",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "verification": "to_verify",
+      "notes": "Bibliographic lead; publication credits and dates require confirmation.",
+      "bibliographic_type": "original",
+      "publication_status": "published",
+      "origin": "licensed"
     }
   ],
   "sources": [
@@ -14138,6 +17528,123 @@
       "source_type": "project",
       "checked_at": "2026-12-05",
       "supports": "Présence des déclarations de la Bible de campagne dans ce fichier public au commit indiqué; les pages fandom et AvP Central qu’elle cite ne sont pas consultées ici. Pas une preuve indépendante du lore."
+    },
+    {
+      "id": "src-project-long-companions-v56",
+      "title": "La Longue Chasse — catalogue compagnons V56",
+      "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json",
+      "publisher": "darknigthmare/yautja-la-longue-chasse",
+      "source_type": "project",
+      "checked_at": "2026-12-16",
+      "supports": "Déclarations du catalogue, blob 8dfb056addeb132a08280e5d23a116bde78749db ; provenance locale, pas une preuve canonique."
+    },
+    {
+      "id": "src-project-long-biomask-editions-index",
+      "title": "Yautja_Base — index des éditions biomask de La Longue Chasse",
+      "url": "https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json",
+      "publisher": "darknigthmare",
+      "source_type": "project",
+      "checked_at": "2026-12-16",
+      "supports": "Références déclarées de modèles et vues locales; ne certifie pas les designs officiels."
+    },
+    {
+      "id": "src-project-hive-tcg-arsenal-crosswalk",
+      "title": "Yautja_Base — rapprochement arsenaux Hive et TCG",
+      "url": "https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json",
+      "publisher": "darknigthmare",
+      "source_type": "project",
+      "checked_at": "2026-12-16",
+      "supports": "Identifiants locaux communs et liens documentaires existants; ne certifie pas les caractéristiques des armes."
+    },
+    {
+      "id": "src-project-apex-catalog-index-20261216",
+      "title": "Yautja_Base — index Apex Hunt",
+      "url": "https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json",
+      "publisher": "darknigthmare",
+      "source_type": "project",
+      "checked_at": "2026-12-16",
+      "supports": "Références locales déclarées; aucune certification de fidélité film."
+    },
+    {
+      "id": "src-secondary-avpc-novel-hunters",
+      "title": "AVP Central — novel hunters",
+      "url": "https://www.avpcentral.com/predators-from-novels",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Identification documentaire de chasseurs des romans; source secondaire, non certification canonique."
+    },
+    {
+      "id": "src-secondary-avpc-incursion",
+      "title": "AVP Central — incursion",
+      "url": "https://www.avpcentral.com/predator-incursion",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Identification documentaire de chasseurs des romans; source secondaire, non certification canonique."
+    },
+    {
+      "id": "src-secondary-avpc-armageddon",
+      "title": "AVP Central — armageddon",
+      "url": "https://www.avpcentral.com/alien-vs-predator-armageddon",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Identification documentaire de chasseurs des romans; source secondaire, non certification canonique."
+    },
+    {
+      "id": "src-neca-clan-leader-official",
+      "title": "Closer Look: Predator Deluxe Clan Leader!",
+      "source_type": "official",
+      "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+      "supports": "Design, accessoires et hommage Kenner.",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "src-toyark-clan-leader-bio",
+      "title": "NECA Clan Leader Predator Bio",
+      "source_type": "secondary",
+      "url": "https://www.toyark.com/2016/09/28/neca-clan-leader-predator-bio-223075",
+      "supports": "Transcription de la biographie NECA.",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "src-collectibles-ambush",
+      "title": "Ambush Predator",
+      "source_type": "secondary",
+      "url": "https://collectibles.wiki/characters/ambush-predator/",
+      "supports": "Figurine Kenner 1994 et rapprochement de design Viper.",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "src-avpc-marvel-hunters",
+      "title": "Marvel Predators: Yautja Hunters From Marvel Comics",
+      "url": "https://www.avpcentral.com/marvel-predators",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Individual hunter profiles and descriptive identities."
+    },
+    {
+      "id": "src-avpc-bear-skull",
+      "title": "Bear Skull Predator",
+      "url": "https://www.avpcentral.com/bear-skull-predator",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Individual hunter profiles and descriptive identities."
+    },
+    {
+      "id": "src-avpc-comic-hunters",
+      "title": "Predators From Comics",
+      "url": "https://www.avpcentral.com/predators-from-the-comics",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Individual hunter profiles and descriptive identities."
+    },
+    {
+      "id": "src-game-avp2010-multiplayer-skins",
+      "title": "AvP (2010) Multiplayer Skins",
+      "url": "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/",
+      "publisher": "AVP Galaxy",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Eight Predator skins and screenshot links; Stalker rank 9 conflicts with multiple other guides reporting 7."
     }
   ],
   "coverage": [
@@ -16692,6 +20199,18 @@
         "src-film-kok"
       ],
       "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-phg-film-classic",
+      "from_id": "yautja-game-phg-class-captured",
+      "to_id": "yautja-film-classic",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party1",
+        "src-film-predators-wiki"
+      ],
+      "note": "Rapprochement documentaire de profil jouable et individu cinématographique. Pas de fusion biographique ni de certification visuelle."
     }
   ],
   "bindings": [

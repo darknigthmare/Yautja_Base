@@ -114,6 +114,8 @@ Une notice bibliographique ne vaut pas audit intégral de l’œuvre. Les éditi
 | `work-print-wolverine` | Predator vs. Wolverine | 2023 | published | verified_metadata | [Predator vs. Wolverine — recueil](https://www.marvel.com/comics/collection/110482/predator_vs_wolverine_2024_1) |
 | `work-print-xenogenesis-avp` | Aliens vs. Predator: Xenogenesis | 1999 | published | to_verify | [Aliens vs. Predator (comics)](https://en.wikipedia.org/wiki/Aliens_vs._Predator_(comics)) |
 | `work-print-xenogenesis-predator` | Predator: Xenogenesis | 1999 | published | to_verify | [Marvel Previews — Predator: The Original Years Omnibus Vol. 2](https://prhcomics.com/wp-content/uploads/2023/07/PREVIEWS2021023_FINAL_OCT_2023yjd.pdf) |
+| `work-print-overkill` | Overkill: Witchblade / Aliens / The Darkness / Predator | 1999 | published | to_verify | [Predators From Comics](https://www.avpcentral.com/predators-from-the-comics) |
+| `work-print-mindhunter` | Witchblade / Aliens / The Darkness / Predator: Mindhunter | 2000 | published | to_verify | [Predators From Comics](https://www.avpcentral.com/predators-from-the-comics) |
 
 ## fan_film
 
@@ -170,6 +172,7 @@ Une notice bibliographique ne vaut pas audit intégral de l’œuvre. Les éditi
 | `work-game-wildlands-predator` | Ghost Recon Wildlands — Predator challenge | 2017 | voir notice | verified_metadata | [Ghost Recon Wildlands — Predator challenge announcement](https://news.ubisoft.com/en-us/article/5bMAmXswrJeBLSlnoResJT/ghost-recon-wildlands-legendary-movie-monster-the-predator-coming-in-free-dlc) |
 | `work-project-apex-hunt` | Yautja : Apex Hunt — créations propres au projet | à vérifier | voir notice | verified_metadata | [darknigthmare/yautja-apex-hunt — src/data/YautjaLoreDatabase.js](https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js) |
 | `work-project-longue-chasse` | Yautja : La Longue Chasse — créations propres au projet | à vérifier | voir notice | verified_metadata | [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md) |
+| `work-project-hive-warriors` | Yautja Hive Warriors — créations propres au projet | à vérifier | voir notice | verified_metadata | [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json) |
 
 ## novel
 
@@ -220,6 +223,7 @@ Une notice bibliographique ne vaut pas audit intégral de l’œuvre. Les éditi
 | `work-print-neca13` | NECA Predator Series 13 — hommages Kenner | 2015 | published | verified_metadata | [NECA — Predator Series 13](https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13) |
 | `work-print-neca16` | NECA Predator Series 16 — hommages Kenner | 2016 | published | verified_metadata | [NECA — Predator Series 16](https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute) |
 | `work-print-neca18` | NECA Predator Series 18 — Dark Horse | 2018 | published | verified_metadata | [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) |
+| `work-print-kenner-ambush` | Kenner Predator — Ambush Predator | 1994 | published | to_verify | [Ambush Predator](https://collectibles.wiki/characters/ambush-predator/) |
 
 ## Notes d’édition et limites
 
@@ -398,4 +402,8 @@ Une notice bibliographique ne vaut pas audit intégral de l’œuvre. Les éditi
 - **Predator: Xenogenesis** (`work-print-xenogenesis-predator`) : #1–4; date de première édition à contrôler.
 - **Yautja : Apex Hunt — créations propres au projet** (`work-project-apex-hunt`) : Notice de provenance du jeu utilisateur, sans revendication de licence officielle.
 - **Yautja : La Longue Chasse — créations propres au projet** (`work-project-longue-chasse`) : Notice de provenance de la Bible de campagne du jeu utilisateur, sans revendication de licence officielle. Les éléments marqués « proposé » restent des propositions du projet.
+- **Yautja Hive Warriors — créations propres au projet** (`work-project-hive-warriors`) : Provenance du projet utilisateur, sans revendication canonique.
+- **Kenner Predator — Ambush Predator** (`work-print-kenner-ambush`) : Référence commerciale secondaire ; emballage original à contrôler.
+- **Overkill: Witchblade / Aliens / The Darkness / Predator** (`work-print-overkill`) : Bibliographic lead; publication credits and dates require confirmation.
+- **Witchblade / Aliens / The Darkness / Predator: Mindhunter** (`work-print-mindhunter`) : Bibliographic lead; publication credits and dates require confirmation.
 

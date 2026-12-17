@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "56c92bc4e1195e029b0d66a4a6b252dac441de5bcb053ef91edeac54f9efabc2",
+  "dataset_sha256": "91c3f9ef62b816f6c4d2f8f1026420a49d7ecbd5be13dd1638cd7aa57ce19989",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -187,13 +187,14 @@
         "work-film-predator-1987"
       ],
       "source_ids": [
-        "src-film-p87"
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Dispositif permettant au chasseur de se dissimuler.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Aucune durée, dépense d’énergie ou efficacité universelle n’est déduite du synopsis.",
+      "notes": "Aucune durée, dépense d’énergie ou efficacité universelle n’est déduite du synopsis. Références locales rapprochées : Hive cloak ; TCG item.yautja.cloak. Lien documentaire, caractéristiques locales non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -1114,13 +1115,14 @@
         "work-film-prey-2022"
       ],
       "source_ids": [
-        "src-film-prey-flintlock"
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Protection de bras utilisée pour dévier les flèches de Taabe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -1894,13 +1896,14 @@
         "work-game-avp-gold-2000"
       ],
       "source_ids": [
-        "src-game-classic-manual-archive"
+        "src-game-classic-manual-archive",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arme tirant des éclats métalliques.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Comportement décrit par le manuel de Classic; ne pas déduire la même règle pour AvP2 ou PHG.",
+      "notes": "Comportement décrit par le manuel de Classic; ne pas déduire la même règle pour AvP2 ou PHG. Rapprochement candidat Hive speargun / TCG item.yautja.speargun ; œuvre déclarée Predator 2 / AVP 1999 PC. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -2494,13 +2497,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-city116"
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Faucille mentionnée dans le rééquilibrage du patch 1.16.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive alpha_sickle / TCG item.yautja.alpha_sickle (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -2534,13 +2538,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-viking208"
+        "src-game-phg-viking208",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Hache introduite avec Viking.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive viking_axe / TCG item.yautja.viking_axe (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -2554,13 +2559,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-feral310"
+        "src-game-phg-feral310",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Piège déployable attesté par le patch 3.1.0.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive bear_trap / TCG item.yautja.bear_trap (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -2600,7 +2606,7 @@
       "summary": "Classe déblocable annoncée dans le patch 1.14.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Piste d’identité personnelle : Kaail ; à confirmer par la biographie officielle avant ajout comme alias validé.",
       "visual_fidelity_verified": false
     },
     {
@@ -2634,13 +2640,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-anubis"
+        "src-game-phg-anubis",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur présenté comme prédécesseur de Cleopatra dans ce DLC.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phganubis-anubis. Correspondance de classe uniquement; géométrie non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -2894,13 +2901,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-father"
+        "src-game-phg-father",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chef Elder de clan présenté comme strict partisan du Codex.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgfather-father-njohrr. Correspondance de classe uniquement; géométrie non certifiée. Piste d’identité personnelle : Njohrr ; à confirmer par la biographie officielle avant ajout comme alias validé.",
       "visual_fidelity_verified": false
     },
     {
@@ -2974,13 +2982,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-jotun"
+        "src-game-phg-jotun",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur brutal doté d’une prothèse remplaçant une main.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgjotun-jotun. Correspondance de classe uniquement; géométrie non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -3034,13 +3043,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-oni"
+        "src-game-phg-oni",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur furtif ayant conçu le Chain Whip.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées.",
+      "notes": "Profil de classe PHG; apparence et biographie du jeu ne remplacent pas la fiche de l’œuvre d’origine. Statistiques de version non importées. Adaptation biomask déclarée dans La Longue Chasse : phg-biomask-phgoni-oni. Correspondance de classe uniquement; géométrie non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -4034,13 +4044,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-exiled228"
+        "src-game-phg-exiled228",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Variante de War Club associée à Exiled.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Rapprochement candidat Hive pirate_hook / TCG item.yautja.pirate_hook ; œuvre déclarée Hunting Grounds. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -4394,13 +4405,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-samurai"
+        "src-game-phg-samurai",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arme introduite avec le DLC Samurai.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive katana / TCG item.yautja.katana (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -5214,13 +5226,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-city116"
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arme de mêlée mentionnée dans le patch 1.16.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive war_club / TCG item.yautja.war_club (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -5274,13 +5287,14 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-predator"
+        "src-game-phg-predator",
+        "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "verification": "verified",
       "summary": "Arc compact déployable.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Correspondance documentaire candidate Hive compound_bow / TCG item.yautja.compound_bow (œuvre et type concordants; modèle exact non certifié).",
       "visual_fidelity_verified": false
     },
     {
@@ -5356,13 +5370,14 @@
       ],
       "source_ids": [
         "src-print-neca-ahab-origin",
-        "src-print-neca-ahab"
+        "src-print-neca-ahab",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Vétéran du cycle Fire and Stone; sa variante Ultimate comporte cape et trophée d’Ingénieur.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Les accessoires et la tenue décrits proviennent de la déclinaison NECA; vérifier les pages BD pour chaque apparition.",
+      "notes": "Les accessoires et la tenue décrits proviennent de la déclinaison NECA; vérifier les pages BD pour chaque apparition. Référence de biomask local comics-ahab ; œuvre déclarée Predator : Fire and Stone. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -5486,7 +5501,8 @@
         "work-print-avp-original"
       ],
       "source_ids": [
-        "src-print-neca18"
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Chasseur de la BD AVP originale lié au parcours de Machiko.",
@@ -5494,7 +5510,7 @@
       "visual_notes": [
         "Contrôler les accessoires BD et les ajouts propres à la figurine séparément."
       ],
-      "notes": "",
+      "notes": " Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -5508,13 +5524,14 @@
         "work-print-neca13"
       ],
       "source_ids": [
-        "src-print-neca13"
+        "src-print-neca13",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-cracked-tusk. Rééditions conservées séparément; équivalence NECA non certifiée. Référence locale candidate comics-cracked-tusk (Predator : Life and Death). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -5549,13 +5566,14 @@
         "work-print-neca-bad-blood"
       ],
       "source_ids": [
-        "src-print-neca-bad-blood"
+        "src-print-neca-bad-blood",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Adversaire de Bad Blood repris dans le coffret NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Ne suffit pas à définir une police ou une caste universelle des Yautja.",
+      "notes": "Ne suffit pas à définir une police ou une caste universelle des Yautja. Référence locale candidate comics-enforcer-bad-blood (Predator : Bad Blood). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -5590,13 +5608,14 @@
         "work-print-neca-golden"
       ],
       "source_ids": [
-        "src-print-neca-golden"
+        "src-print-neca-golden",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Représentation du jeune Elder reliée par NECA au récit Predator: 1718.",
       "traits": [],
       "visual_notes": [],
-      "notes": "La version de l’histoire du pistolet doit être conservée par œuvre; pas de réconciliation automatique avec Prey.",
+      "notes": "La version de l’histoire du pistolet doit être conservée par œuvre; pas de réconciliation automatique avec Prey. Référence locale candidate comics-golden-angel-cover (Predator : 1718). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-golden-angel-planches-1718 (Predator: 1718 (A Decade of Dark Horse nº 1, 1996)). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -5610,13 +5629,14 @@
         "work-print-neca10"
       ],
       "source_ids": [
-        "src-print-neca10"
+        "src-print-neca10",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Candidat de famille Kenner Hive Wars Warrior : figure-kenner-hive-wars-warrior. Attribution exacte et différence entre figurine Kenner 1998 et hommage NECA à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -5631,13 +5651,14 @@
         "work-print-neca18"
       ],
       "source_ids": [
-        "src-print-neca18"
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Predator de Life and Death représenté par NECA avec masque et épée dorsale.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence de biomask local comics-hornhead ; œuvre déclarée Predator : Life and Death. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -5695,7 +5716,8 @@
         "work-print-neca-lasershot"
       ],
       "source_ids": [
-        "src-print-neca-lasershot"
+        "src-print-neca-lasershot",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Réinterprétation NECA du Lasershot Kenner.",
@@ -5710,7 +5732,7 @@
         }
       ],
       "visual_notes": [],
-      "notes": "L’intitulé Clan Leader vient de la présentation produit; aucune hiérarchie globale n’en est déduite.",
+      "notes": "L’intitulé Clan Leader vient de la présentation produit; aucune hiérarchie globale n’en est déduite. Famille Kenner candidate dans le catalogue local : figure-kenner-lasershot. Rééditions conservées séparément; équivalence NECA non certifiée. Ne pas fusionner automatiquement avec la référence générique Kenner Clan Leader (figure-kenner-clan-leader) : identité distincte ou apparentée à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -5724,13 +5746,14 @@
         "work-print-neca10"
       ],
       "source_ids": [
-        "src-print-neca10"
+        "src-print-neca10",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-lava-planet. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -5787,13 +5810,14 @@
       ],
       "source_ids": [
         "src-print-avp-essential",
-        "src-print-neca18"
+        "src-print-neca18",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Humaine au centre du cycle AVP original; elle gagne le respect de Broken Tusk et rejoint son groupe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja.",
+      "notes": "Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja. Référence locale candidate comics-machiko-three-world-war (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-machiko-war (Aliens vs. Predator: War). Association documentaire seulement; identité et continuité non fusionnées.",
       "visual_fidelity_verified": false
     },
     {
@@ -5827,13 +5851,14 @@
         "work-print-neca10"
       ],
       "source_ids": [
-        "src-print-neca10"
+        "src-print-neca10",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-nightstorm. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -5929,13 +5954,14 @@
         "work-print-neca13"
       ],
       "source_ids": [
-        "src-print-neca13"
+        "src-print-neca13",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-renegade-kb-1996, figure-kenner-renegade. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -6069,13 +6095,14 @@
         "work-print-neca13"
       ],
       "source_ids": [
-        "src-print-neca13"
+        "src-print-neca13",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-scavage-kb-1996, figure-kenner-scavage. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -6089,13 +6116,14 @@
         "work-print-spider-man"
       ],
       "source_ids": [
-        "src-print-spider-man"
+        "src-print-spider-man",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Predator présenté sans clan ni honneur dans Predator vs. Spider-Man.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Référence de biomask local comics-skinner ; œuvre déclarée Predator vs. Spider-Man. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
       "visual_fidelity_verified": false
     },
     {
@@ -6109,13 +6137,14 @@
         "work-print-neca16"
       ],
       "source_ids": [
-        "src-print-neca16"
+        "src-print-neca16",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-spiked-tail-kb-1996, figure-kenner-spiked-tail. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -6129,13 +6158,14 @@
         "work-print-neca16"
       ],
       "source_ids": [
-        "src-print-neca16"
+        "src-print-neca16",
+        "src-project-long-biomask-editions-index"
       ],
       "verification": "verified",
       "summary": "Design Kenner repris dans une série hommage NECA.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément.",
+      "notes": "Identité de produit sous licence; biographie et éventuelle occurrence en jeu à documenter séparément. Famille Kenner candidate dans le catalogue local : figure-kenner-stalker-kb-1996, figure-kenner-stalker. Rééditions conservées séparément; équivalence NECA non certifiée.",
       "visual_fidelity_verified": false
     },
     {
@@ -8899,6 +8929,51 @@
       "bibliographic_type": "original",
       "publication_status": "published",
       "origin": "licensed"
+    },
+    {
+      "id": "work-print-kenner-ambush",
+      "title": "Kenner Predator — Ambush Predator",
+      "year": 1994,
+      "medium": "toy",
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-collectibles-ambush"
+      ],
+      "verification": "to_verify",
+      "notes": "Référence commerciale secondaire ; emballage original à contrôler.",
+      "bibliographic_type": "original",
+      "publication_status": "published",
+      "origin": "licensed"
+    },
+    {
+      "id": "work-print-overkill",
+      "title": "Overkill: Witchblade / Aliens / The Darkness / Predator",
+      "year": 1999,
+      "medium": "comic",
+      "continuity": "dark_horse_top_cow_crossover",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "verification": "to_verify",
+      "notes": "Bibliographic lead; publication credits and dates require confirmation.",
+      "bibliographic_type": "original",
+      "publication_status": "published",
+      "origin": "licensed"
+    },
+    {
+      "id": "work-print-mindhunter",
+      "title": "Witchblade / Aliens / The Darkness / Predator: Mindhunter",
+      "year": 2000,
+      "medium": "comic",
+      "continuity": "dark_horse_top_cow_crossover",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "verification": "to_verify",
+      "notes": "Bibliographic lead; publication credits and dates require confirmation.",
+      "bibliographic_type": "original",
+      "publication_status": "published",
+      "origin": "licensed"
     }
   ],
   "sources": [
@@ -10382,6 +10457,40 @@
       "checked_at": "2026-11-06",
       "supports": "Quatre numéros et confrontation à Wolverine.",
       "retrieval_ref": "turn24search6"
+    },
+    {
+      "id": "src-project-long-biomask-editions-index",
+      "title": "Yautja_Base — index des éditions biomask de La Longue Chasse",
+      "url": "https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json",
+      "publisher": "darknigthmare",
+      "source_type": "project",
+      "checked_at": "2026-12-16",
+      "supports": "Références déclarées de modèles et vues locales; ne certifie pas les designs officiels."
+    },
+    {
+      "id": "src-project-hive-tcg-arsenal-crosswalk",
+      "title": "Yautja_Base — rapprochement arsenaux Hive et TCG",
+      "url": "https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json",
+      "publisher": "darknigthmare",
+      "source_type": "project",
+      "checked_at": "2026-12-16",
+      "supports": "Identifiants locaux communs et liens documentaires existants; ne certifie pas les caractéristiques des armes."
+    },
+    {
+      "id": "src-collectibles-ambush",
+      "title": "Ambush Predator",
+      "source_type": "secondary",
+      "url": "https://collectibles.wiki/characters/ambush-predator/",
+      "supports": "Figurine Kenner 1994 et rapprochement de design Viper.",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "src-avpc-comic-hunters",
+      "title": "Predators From Comics",
+      "url": "https://www.avpcentral.com/predators-from-the-comics",
+      "source_type": "secondary",
+      "checked_at": "2026-12-16",
+      "supports": "Individual hunter profiles and descriptive identities."
     }
   ],
   "coverage": [

@@ -1,4 +1,4 @@
-# vehicle — 10 références
+# vehicle — 21 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -12,9 +12,9 @@ Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
 Petit véhicule libéré vers la Terre à l’ouverture.
 
-**Notes** : Fonction d’insertion décrite par une source secondaire ; pilotage, capacité, réemploi et désignation de classe restent à vérifier.
+**Notes** : Fonction d’insertion décrite par une source secondaire ; pilotage, capacité, réemploi et désignation de classe restent à vérifier. Référence candidate Apex vehicle_jungle_dropcraft. Association documentaire; classe exacte et géométrie non certifiées.
 
-**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/)
+**Sources de la fiche** : [Jungle Hunter Predator (1987) — biography and equipment](https://www.avpgalaxy.net/predator/jungle-hunter/) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
 
 ## Vaisseau de l’ouverture de Predator
 
@@ -39,9 +39,9 @@ Vaisseau spatial lançant le petit véhicule vers la Terre.
 
 Lieu de la rencontre finale entre Harrigan et les chasseurs.
 
-**Notes** : Nom de classe, dimensions et propulsion non documentés.
+**Notes** : Nom de classe, dimensions et propulsion non documentés. Référence candidate Apex vehicle_city_clan_ship. Association documentaire; classe exacte et géométrie non certifiées.
 
-**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits)
+**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
 
 ## Power Loader — Capcom arcade
 
@@ -129,4 +129,147 @@ Vaisseau lié à Hashori et à la capture de Liliya.
 **Notes** : Apparition exacte par volume et plan intérieur à vérifier.
 
 **Sources de la fiche** : [Hashori: Widow Clan Hunter of the Rage War](https://www.avpcentral.com/hashori-predator)
+
+## Barge aux trophées Apex
+
+- **ID** : `yautja-project-apex-vehicle-apex-trophy-barge`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local vehicle_apex_trophy_barge. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Navette éclaireuse Apex
+
+- **ID** : `yautja-project-apex-vehicle-apex-scout-shuttle`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local vehicle_apex_scout_shuttle. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Intercepteur de clan Apex
+
+- **ID** : `yautja-project-apex-vehicle-apex-clan-interceptor`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local vehicle_apex_clan_interceptor. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Navette de confinement Apex
+
+- **ID** : `yautja-project-apex-vehicle-apex-cleaner-shuttle`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local vehicle_apex_cleaner_shuttle. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Transport de la planète-réserve
+
+- **ID** : `yautja-film-reference-vehicle-game-preserve-ship`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_game_preserve_ship. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Éclaireur du Feral
+
+- **ID** : `yautja-film-reference-vehicle-feral-scout`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_feral_scout. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Vaisseau du rite antarctique
+
+- **ID** : `yautja-film-reference-vehicle-avp-clan-ship`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · AVP — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_avp_clan_ship. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Appareil du nettoyeur Wolf
+
+- **ID** : `yautja-film-reference-vehicle-wolf-cleaner-ship`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · AVP — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_wolf_cleaner_ship. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — fiche officielle](https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Appareil du clan de Dek
+
+- **ID** : `yautja-film-reference-vehicle-badlands-clan-craft`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_badlands_clan_craft. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [Predator: Badlands — fiche officielle](https://www.20thcenturystudios.com/movies/predator-badlands) · [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/) · [Predator: Badlands streams exclusively on Disney+ February 12](https://press.disney.co.uk/news/predator-badlands-streams-exclusively-on-disney-february-12) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Appareil du Fugitive
+
+- **ID** : `yautja-film-reference-vehicle-fugitive-escape-craft`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · Predator — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_fugitive_escape_craft. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [The Predator — fiche officielle](https://www.20thcenturystudios.com/movies/the-predator) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Éclaireur Yautja écrasé
+
+- **ID** : `yautja-film-reference-vehicle-avpr-scout-wreck`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · AVP — cinéma
+- **Vérification** : to_verify
+
+Candidat de véhicule ou vaisseau référencé dans Apex Hunt.
+
+**Notes** : Référence locale vehicle_avpr_scout_wreck. Présence à l’écran, classe, état et distinction entre appareils à confirmer; aucune géométrie certifiée.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — fiche officielle](https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem) · [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
 

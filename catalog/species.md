@@ -1,4 +1,4 @@
-# species — 21 références
+# species — 29 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -36,9 +36,13 @@ Créature Alien intégrée à ce crossover indépendant.
 
 Deux créatures canines accompagnent la poursuite.
 
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Adaptation La Longue Chasse — compagnon V56 | Le catalogue local référence Chien yautja — The Predator (2018) sous l’identifiant user-preddog-2018. Cette adaptation ne certifie pas la morphologie du film. | to_verify | [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json) |
+
 **Notes** : Espèce, parenté avec les autres chiens de la franchise et taxonomie non établies.
 
-**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film)) · [La Longue Chasse — catalogue compagnons V56](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/companionCatalogueV56.json)
 
 ## Kalisk
 
@@ -269,4 +273,108 @@ Certaines formes issues de la faune locale peuvent voler.
 Sa fleur est exploitée par des cartels; nom scientifique non établi par la notice.
 
 **Sources de la fiche** : [Aliens vs. Predators: Rift War](https://titanbooks.com/70752-aliens-vs-predators-rift-war/)
+
+## Coureur de lianes — VARA-KESH
+
+- **ID** : `yautja-project-hive-ascension-vara-kesh-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale vara_kesh:herd ; monde vara_kesh. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Rampeur de vase — ESHRA
+
+- **ID** : `yautja-project-hive-ascension-eshra-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale eshra:herd ; monde eshra. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Coureur des canyons — KHARUUN
+
+- **ID** : `yautja-project-hive-ascension-kharuun-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale kharuun:herd ; monde kharuun. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Nuée des puits — TEREK-VA
+
+- **ID** : `yautja-project-hive-ascension-terek-va-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale terek_va:herd ; monde terek_va. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Rôdeur blanc — NERETH
+
+- **ID** : `yautja-project-hive-ascension-nereth-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale nereth:herd ; monde nereth. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Pince de récif — OSHARA
+
+- **ID** : `yautja-project-hive-ascension-oshara-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale oshara:herd ; monde oshara. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Lézard de cendre — RUKH TAL
+
+- **ID** : `yautja-project-hive-ascension-rukh-tal-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale rukh_tal:herd ; monde rukh_tal. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Charognard des rues — DHAROS
+
+- **ID** : `yautja-project-hive-ascension-dharos-herd`
+- **Œuvres** : Yautja Hive Warriors — créations propres au projet
+- **Provenance** : project_original · project-hive-warriors
+- **Vérification** : verified
+
+Faune originale déclarée dans Ascension, rôle herd.
+
+**Notes** : Référence locale dharos:herd ; monde dharos. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
+
+**Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
 

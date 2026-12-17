@@ -1,4 +1,4 @@
-# location — 36 références
+# location — 136 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -429,4 +429,1304 @@ Monde d’élevage où Machiko prend ses fonctions avant l’affrontement AVP.
 Cible d’un jeune Predator attiré par le vibranium.
 
 **Sources de la fiche** : [Predator vs. Black Panther (2024) #1](https://www.marvel.com/comics/issue/120985/predator_vs_black_panther_2024_1_variant/variant)
+
+## Nacre de Tarshek
+
+- **ID** : `yautja-project-longue-place-nacre-de-tarshek`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Voûte de Mirraz
+
+- **ID** : `yautja-project-longue-place-voute-de-mirraz`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Cuvette de Yshar
+
+- **ID** : `yautja-project-longue-place-cuvette-de-yshar`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Anneau de Vorn
+
+- **ID** : `yautja-project-longue-place-anneau-de-vorn`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Échine de Silar
+
+- **ID** : `yautja-project-longue-place-echine-de-silar`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Canyon de Khezu
+
+- **ID** : `yautja-project-longue-place-canyon-de-khezu`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Récif de Draven
+
+- **ID** : `yautja-project-longue-place-recif-de-draven`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Bassin de Qereth
+
+- **ID** : `yautja-project-longue-place-bassin-de-qereth`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Dôme de Hask
+
+- **ID** : `yautja-project-longue-place-dome-de-hask`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Delta de Vezz
+
+- **ID** : `yautja-project-longue-place-delta-de-vezz`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Miroir de Karr
+
+- **ID** : `yautja-project-longue-place-miroir-de-karr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Brèche d’Erish
+
+- **ID** : `yautja-project-longue-place-breche-d-erish`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Plateau de Dravak
+
+- **ID** : `yautja-project-longue-place-plateau-de-dravak`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Falaise de Neshuur
+
+- **ID** : `yautja-project-longue-place-falaise-de-neshuur`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Torsade de Malek
+
+- **ID** : `yautja-project-longue-place-torsade-de-malek`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Forêt de Vharra
+
+- **ID** : `yautja-project-longue-place-foret-de-vharra`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Phare de Jorun
+
+- **ID** : `yautja-project-longue-place-phare-de-jorun`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Cratère de Kelz
+
+- **ID** : `yautja-project-longue-place-cratere-de-kelz`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Marée de Suth
+
+- **ID** : `yautja-project-longue-place-maree-de-suth`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Grotte de Pesh
+
+- **ID** : `yautja-project-longue-place-grotte-de-pesh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Dorsale de Kelven
+
+- **ID** : `yautja-project-longue-place-dorsale-de-kelven`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Jardin de Noirsel
+
+- **ID** : `yautja-project-longue-place-jardin-de-noirsel`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Hublot d’Osra
+
+- **ID** : `yautja-project-longue-place-hublot-d-osra`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Baie de Vash
+
+- **ID** : `yautja-project-longue-place-baie-de-vash`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Sanctuaire d’Irril
+
+- **ID** : `yautja-project-longue-place-sanctuaire-d-irril`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Toundra de Nosh
+
+- **ID** : `yautja-project-longue-place-toundra-de-nosh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Sables de Tra’kesh
+
+- **ID** : `yautja-project-longue-place-sables-de-tra-kesh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Mangrove de Viss
+
+- **ID** : `yautja-project-longue-place-mangrove-de-viss`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Tour de Qath
+
+- **ID** : `yautja-project-longue-place-tour-de-qath`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Dunes de Peresh
+
+- **ID** : `yautja-project-longue-place-dunes-de-peresh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Rivage d’Ammal
+
+- **ID** : `yautja-project-longue-place-rivage-d-ammal`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Gouffre de Serha
+
+- **ID** : `yautja-project-longue-place-gouffre-de-serha`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Cordillère de Nahor
+
+- **ID** : `yautja-project-longue-place-cordillere-de-nahor`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Barrière d’Urz
+
+- **ID** : `yautja-project-longue-place-barriere-d-urz`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Puits d’Alrek
+
+- **ID** : `yautja-project-longue-place-puits-d-alrek`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Archipel de Khelen
+
+- **ID** : `yautja-project-longue-place-archipel-de-khelen`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Faille de Roza
+
+- **ID** : `yautja-project-longue-place-faille-de-roza`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Méandre de Charn
+
+- **ID** : `yautja-project-longue-place-meandre-de-charn`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Spires de Neth
+
+- **ID** : `yautja-project-longue-place-spires-de-neth`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Couronne de Sahr
+
+- **ID** : `yautja-project-longue-place-couronne-de-sahr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Plaine de Veld
+
+- **ID** : `yautja-project-longue-place-plaine-de-veld`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Défilé de Torrin
+
+- **ID** : `yautja-project-longue-place-defile-de-torrin`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Lac de Druz
+
+- **ID** : `yautja-project-longue-place-lac-de-druz`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Banquise de Vrekk
+
+- **ID** : `yautja-project-longue-place-banquise-de-vrekk`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Mer de Verre d’Orr
+
+- **ID** : `yautja-project-longue-place-mer-de-verre-d-orr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Hauts-fonds de Kresh
+
+- **ID** : `yautja-project-longue-place-hauts-fonds-de-kresh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Nuées d’Arnok
+
+- **ID** : `yautja-project-longue-place-nuees-d-arnok`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Mosaïque d’Yshel
+
+- **ID** : `yautja-project-longue-place-mosaique-d-yshel`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Fosse de Lhor
+
+- **ID** : `yautja-project-longue-place-fosse-de-lhor`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Terrasse de Kelth
+
+- **ID** : `yautja-project-longue-place-terrasse-de-kelth`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Géode de Marr
+
+- **ID** : `yautja-project-longue-place-geode-de-marr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Sillon de Hyss
+
+- **ID** : `yautja-project-longue-place-sillon-de-hyss`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Aiguilles de Trov
+
+- **ID** : `yautja-project-longue-place-aiguilles-de-trov`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Vallée de Qorin
+
+- **ID** : `yautja-project-longue-place-vallee-de-qorin`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Lambeau de Vesh
+
+- **ID** : `yautja-project-longue-place-lambeau-de-vesh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Côte de Zaal
+
+- **ID** : `yautja-project-longue-place-cote-de-zaal`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Champs de Kora
+
+- **ID** : `yautja-project-longue-place-champs-de-kora`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Plateforme de Nhrak
+
+- **ID** : `yautja-project-longue-place-plateforme-de-nhrak`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Oasis de Lurash
+
+- **ID** : `yautja-project-longue-place-oasis-de-lurash`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Ronce de Dareth
+
+- **ID** : `yautja-project-longue-place-ronce-de-dareth`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Écluse de Wesh
+
+- **ID** : `yautja-project-longue-place-ecluse-de-wesh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Névé de Paren
+
+- **ID** : `yautja-project-longue-place-neve-de-paren`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Bancs de Syrr
+
+- **ID** : `yautja-project-longue-place-bancs-de-syrr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Tuyère de Ralsh
+
+- **ID** : `yautja-project-longue-place-tuyere-de-ralsh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Obélisque d’Inrak
+
+- **ID** : `yautja-project-longue-place-obelisque-d-inrak`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Palmeraie de Vhekh
+
+- **ID** : `yautja-project-longue-place-palmeraie-de-vhekh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Fumées de Hazar
+
+- **ID** : `yautja-project-longue-place-fumees-de-hazar`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Dôme de Salren
+
+- **ID** : `yautja-project-longue-place-dome-de-salren`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Abysses de Qhel
+
+- **ID** : `yautja-project-longue-place-abysses-de-qhel`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Monticule de Vars
+
+- **ID** : `yautja-project-longue-place-monticule-de-vars`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Clairière d’Olth
+
+- **ID** : `yautja-project-longue-place-clairiere-d-olth`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Entonnoir de Hrezz
+
+- **ID** : `yautja-project-longue-place-entonnoir-de-hrezz`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Lit de Senn
+
+- **ID** : `yautja-project-longue-place-lit-de-senn`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Nid de Verrok
+
+- **ID** : `yautja-project-longue-place-nid-de-verrok`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Corniche de Kalzar
+
+- **ID** : `yautja-project-longue-place-corniche-de-kalzar`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Flaques d’Evrin
+
+- **ID** : `yautja-project-longue-place-flaques-d-evrin`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Marais de Jhett
+
+- **ID** : `yautja-project-longue-place-marais-de-jhett`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Scorie de Namr
+
+- **ID** : `yautja-project-longue-place-scorie-de-namr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Détroit de Norsh
+
+- **ID** : `yautja-project-longue-place-detroit-de-norsh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Doline de Zorr
+
+- **ID** : `yautja-project-longue-place-doline-de-zorr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Atoll de Kush
+
+- **ID** : `yautja-project-longue-place-atoll-de-kush`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Prismes de Xer
+
+- **ID** : `yautja-project-longue-place-prismes-de-xer`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Ravin de Mahr
+
+- **ID** : `yautja-project-longue-place-ravin-de-mahr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Forêt de Fersh
+
+- **ID** : `yautja-project-longue-place-foret-de-fersh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Étang de Kosh
+
+- **ID** : `yautja-project-longue-place-etang-de-kosh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Lames de Mersh
+
+- **ID** : `yautja-project-longue-place-lames-de-mersh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Étendue de Vaarn
+
+- **ID** : `yautja-project-longue-place-etendue-de-vaarn`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Vase de Rosh
+
+- **ID** : `yautja-project-longue-place-vase-de-rosh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Bouleau de Talar
+
+- **ID** : `yautja-project-longue-place-bouleau-de-talar`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Volcan de Yhr
+
+- **ID** : `yautja-project-longue-place-volcan-de-yhr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Fenêtre de Shar
+
+- **ID** : `yautja-project-longue-place-fenetre-de-shar`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Dépression de Jor
+
+- **ID** : `yautja-project-longue-place-depression-de-jor`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Longue Rampe de Vriss
+
+- **ID** : `yautja-project-longue-place-longue-rampe-de-vriss`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Pointe de Thel
+
+- **ID** : `yautja-project-longue-place-pointe-de-thel`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Chemin de Sayr
+
+- **ID** : `yautja-project-longue-place-chemin-de-sayr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Nœud de Qorv
+
+- **ID** : `yautja-project-longue-place-n-ud-de-qorv`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Dalle de Fekh
+
+- **ID** : `yautja-project-longue-place-dalle-de-fekh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Morne de Resh
+
+- **ID** : `yautja-project-longue-place-morne-de-resh`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Ruisseau d’Arren
+
+- **ID** : `yautja-project-longue-place-ruisseau-d-arren`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
+
+## Colline de Tsharr
+
+- **ID** : `yautja-project-longue-place-colline-de-tsharr`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Lieu original nommé dans le catalogue Clan Wars de La Longue Chasse.
+
+**Notes** : Nom attesté dans la liste du projet; décor déclaré non réalisé. Géographie et runtime non vérifiés.
+
+**Sources de la fiche** : [La Longue Chasse — lieux originaux Clan Wars V120](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/main/app/game/data/clanWarOriginalPlacesV120.json)
 

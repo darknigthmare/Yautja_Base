@@ -1,4 +1,4 @@
-# gameplay — 41 références
+# gameplay — 45 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -526,4 +526,56 @@ Option Predator multijoueur à faible santé.
 Défi historique face au Predator, jouable seul ou en coopération.
 
 **Sources de la fiche** : [Ghost Recon Wildlands — Predator challenge announcement](https://news.ubisoft.com/en-us/article/5bMAmXswrJeBLSlnoResJT/ghost-recon-wildlands-legendary-movie-monster-the-predator-coming-in-free-dlc)
+
+## Convoi de trophées Apex
+
+- **ID** : `yautja-project-apex-event-apex-trophy-convoy`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local event_apex_trophy_convoy. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Survol de navette Apex
+
+- **ID** : `yautja-project-apex-event-apex-shuttle-flyby`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local event_apex_shuttle_flyby. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Largage de conteneur Apex
+
+- **ID** : `yautja-project-apex-event-apex-supply-drop`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local event_apex_supply_drop. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Tempête thermique Apex
+
+- **ID** : `yautja-project-apex-event-apex-thermal-storm`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local event_apex_thermal_storm. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
 

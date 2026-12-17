@@ -213,7 +213,9 @@ Hunters avec lesquels Machiko facilite une alliance contre les Killers.
 
 Groupe de Predators employant des Xénomorphes comme armes dans Three World War.
 
-**Sources de la fiche** : [Aliens vs. Predator: Three World War](https://www.avpcentral.com/aliens-vs-predator-three-world-war)
+**Notes** :  Référence locale candidate comics-killer-clan (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées.
+
+**Sources de la fiche** : [Aliens vs. Predator: Three World War](https://www.avpcentral.com/aliens-vs-predator-three-world-war) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
 ## Meta-Predators
 

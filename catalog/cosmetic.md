@@ -1,4 +1,4 @@
-# cosmetic — 29 références
+# cosmetic — 49 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -373,7 +373,324 @@ Peinture de guerre.
 
 Variante de War Club associée à Exiled.
 
-**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.
+**Notes** : Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Rapprochement candidat Hive pirate_hook / TCG item.yautja.pirate_hook ; œuvre déclarée Hunting Grounds. Pour les œuvres différentes, rapprochement de famille uniquement, aucune identité affirmée.
 
-**Sources de la fiche** : [Patch Notes 2.28 — Exiled, night maps and masks](https://forum.predator.illfonic.com/t/patch-notes-2-28/24642)
+**Sources de la fiche** : [Patch Notes 2.28 — Exiled, night maps and masks](https://forum.predator.illfonic.com/t/patch-notes-2-28/24642) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+
+## Biomask concept · Requiem
+
+- **ID** : `yautja-project-longue-mask-concept-v133-requiem`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-requiem. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask concept · Nova
+
+- **ID** : `yautja-project-longue-mask-concept-v133-nova`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-nova. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask concept · Instinct
+
+- **ID** : `yautja-project-longue-mask-concept-v133-instinct`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-instinct. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask concept · Glypic
+
+- **ID** : `yautja-project-longue-mask-concept-v133-glypic`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-glypic. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask concept · Tyrant
+
+- **ID** : `yautja-project-longue-mask-concept-v133-tyrant`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-tyrant. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask concept · Warlord
+
+- **ID** : `yautja-project-longue-mask-concept-v133-warlord`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-warlord. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask concept · Paroxysm
+
+- **ID** : `yautja-project-longue-mask-concept-v133-paroxysm`
+- **Œuvres** : Yautja : La Longue Chasse — créations propres au projet
+- **Provenance** : project_original · project-longue-chasse
+- **Vérification** : verified
+
+Concept de biomask original déclaré dans La Longue Chasse V133.
+
+**Notes** : Identifiant local : concept-v133-paroxysm. Concept documentaire, réalisation et géométrie non certifiées.
+
+**Sources de la fiche** : [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask Anubis — PHG
+
+- **ID** : `yautja-game-phg-cosmetic-mask-anubis`
+- **Œuvres** : Predator: Hunting Grounds
+- **Provenance** : licensed · phg
+- **Vérification** : partial
+
+Référence de masque associée à la classe Anubis Predator — PHG dans les adaptations documentées du projet.
+
+**Notes** : Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-anubis.
+
+**Sources de la fiche** : [Patch Notes 3.2.0 — Anubis and Eye of Ra](https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask Father / Njohrr — PHG
+
+- **ID** : `yautja-game-phg-cosmetic-mask-father`
+- **Œuvres** : Predator: Hunting Grounds
+- **Provenance** : licensed · phg
+- **Vérification** : partial
+
+Référence de masque associée à la classe Father Predator — PHG dans les adaptations documentées du projet.
+
+**Notes** : Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-father.
+
+**Sources de la fiche** : [The Father Predator joins the hunt! — patch 3.7.0](https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask Jotun — PHG
+
+- **ID** : `yautja-game-phg-cosmetic-mask-jotun`
+- **Œuvres** : Predator: Hunting Grounds
+- **Provenance** : licensed · phg
+- **Vérification** : partial
+
+Référence de masque associée à la classe Jotun Predator — PHG dans les adaptations documentées du projet.
+
+**Notes** : Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-jotun.
+
+**Sources de la fiche** : [The Jotun Predator has arrived! — patch 3.6.0](https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Biomask Oni — PHG
+
+- **ID** : `yautja-game-phg-cosmetic-mask-oni`
+- **Œuvres** : Predator: Hunting Grounds
+- **Provenance** : licensed · phg
+- **Vérification** : partial
+
+Référence de masque associée à la classe Oni Predator — PHG dans les adaptations documentées du projet.
+
+**Notes** : Existence du modèle local documentée; identité exacte du cosmétique officiel, disponibilité séparée et géométrie à vérifier. Personnage associé : yautja-game-phg-class-oni.
+
+**Sources de la fiche** : [Oni Predator is here!](https://forum.predator.illfonic.com/t/oni-predator-is-here/36985) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Gardien ancestral Apex
+
+- **ID** : `yautja-project-apex-mask-apex-ancestral`
+- **Œuvres** : Yautja : Apex Hunt — créations propres au projet
+- **Provenance** : project_original · project-apex-hunt
+- **Vérification** : verified
+
+Création originale déclarée dans Apex Hunt.
+
+**Notes** : Identifiant local mask_apex_ancestral. Vérification documentaire uniquement.
+
+**Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
+
+## Dark — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-dark`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Masque classique; apparence initiale de campagne.
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Rang de déblocage selon AVP Galaxy | 0 | to_verify | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Claw — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-claw`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Armure corporelle plus légère.
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Rang de déblocage selon AVP Galaxy | 3 | to_verify | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Stalker — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-stalker`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Masque partiel; rang contradictoire 7 ou 9.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct. Rank 7 preferred in complementary guides; AVP Galaxy reports 9.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Hunter — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-hunter`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Design inspiré de Celtic.
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Rang de déblocage selon AVP Galaxy | 16 | to_verify | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Wolf — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-wolf`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Design inspiré du nettoyeur de Requiem.
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Rang de déblocage selon AVP Galaxy | 25 | to_verify | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Spartan — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-spartan`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Masque ornementé.
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Rang de déblocage selon AVP Galaxy | 31 | to_verify | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Lord — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-lord`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+
+Masque ancestral de la campagne.
+
+| Caractéristique | Valeur / constat | Vérification | Sources |
+|---|---|---|---|
+| Rang de déblocage selon AVP Galaxy | 37 | to_verify | [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/) |
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
+
+## Alien — AVP 2010
+
+- **ID** : `yautja-game-2010-skin-alien`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : partial
+- **Alias** : Serpent Hunter, Alien Head Predator
+
+Bonus de précommande, aussi appelé Serpent Hunter.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
+
+**Notes** : Cosmétique multijoueur, pas un individu distinct.
+
+**Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
 
