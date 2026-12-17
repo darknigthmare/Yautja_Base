@@ -1,0 +1,276 @@
+{
+  "base_blob": "57ba139459f0a3896d813dbb2b80a38c5ccd8776",
+  "rows": [
+    {
+      "work": "extinction",
+      "name": "Omni-viewer",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "extinction",
+      "name": "Killscreen Generator",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "extinction",
+      "name": "Warhead Swarm",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "extinction",
+      "name": "Dual Blazer",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "extinction",
+      "name": "Glory Strike",
+      "classification_note": "Check whether equipment, weapon upgrade or ability.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "primal-hunt",
+      "name": "Stasis field",
+      "classification_note": "Distinguish artifact effect from separate device.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "primal-hunt",
+      "name": "Ancient cloak",
+      "classification_note": "Distinguish artifact effect from separate device.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-evolution",
+      "name": "Medikit",
+      "classification_note": "Check film relationships and gameplay category.",
+      "matches": [
+        {
+          "id": "yautja-film-medicomp-1987",
+          "kind": "equipment",
+          "work_ids": [
+            "work-film-predator-1987"
+          ]
+        }
+      ],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-evolution",
+      "name": "Energy Recharger",
+      "classification_note": "Check film relationships and gameplay category.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-evolution",
+      "name": "Falconer drone",
+      "classification_note": "Check film relationships and gameplay category.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Target tagging",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Evidence removal device",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Cloak",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Tech vision",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Thermal vision",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "avp-requiem-psp",
+      "name": "Alien vision",
+      "classification_note": "Verify actual equipment versus mechanic.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "fortnite",
+      "name": "Hunter's Trophy",
+      "classification_note": "Cosmetic, temporary item and emote respectively; verify.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "fortnite",
+      "name": "Cloaking Device",
+      "classification_note": "Cosmetic, temporary item and emote respectively; verify.",
+      "matches": [],
+      "verification": "to_verify"
+    },
+    {
+      "work": "fortnite",
+      "name": "Bio-Helmet Online",
+      "classification_note": "Cosmetic, temporary item and emote respectively; verify.",
+      "matches": [
+        {
+          "id": "yautja-game-fortnite-biohelmet",
+          "kind": "animation",
+          "work_ids": [
+            "work-game-fortnite-predator"
+          ]
+        }
+      ],
+      "verification": "to_verify"
+    }
+  ],
+  "existing_equipment": [
+    {
+      "existing_id": "yautja-game-2010-lord-mask",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-charge-emitter",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-energy-sift",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-medicomp",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-vision-em",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-vision-predtech",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-vision-thermal",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-grappling-hook",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-medicomp",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-alien-vision",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-fire-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-medicomp",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-neuro-scan",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-plasma-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-pulse-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-sonic-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-thermal-vision",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-vocal-mimicry",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-phoenix-armor",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-shrine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-audio-analyzer",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-health-pak",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-spectrum",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-primal-artifact",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-wildlands-mask",
+      "action": "enrich_existing"
+    }
+  ],
+  "review": [
+    {
+      "id": "yautja-game-avp2-energy-sift",
+      "issue": "Earlier research used Energy Shifter; preserve existing ID and verify original label."
+    },
+    {
+      "id": "yautja-game-avp2-vision-predtech",
+      "issue": "Earlier research used infrared; verify original menu and avoid duplicate vision."
+    }
+  ],
+  "method": "Normalized exact name and alias; not semantic equivalence.",
+  "status": "research_only",
+  "visual_targets": [
+    "equipped device",
+    "activation",
+    "active effect",
+    "HUD",
+    "deactivation"
+  ],
+  "notes": "No external sources or visual assets inspected; preserve existing IDs."
+}
