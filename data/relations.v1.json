@@ -11879,6 +11879,140 @@
         "src-project-apex-catalog-index-20261216"
       ],
       "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
+    },
+    {
+      "id": "rel-lot261-dissolving-liquid-wolf",
+      "from_id": "yautja-film-dissolving-liquid-wolf",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-dual-plasmacasters-wolf",
+      "from_id": "yautja-film-dual-plasmacasters-wolf",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-razor-whip-wolf",
+      "from_id": "yautja-film-razor-whip-wolf",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-shuriken-wolf",
+      "from_id": "yautja-film-shuriken-wolf",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-reference-vehicle-wolf-cleaner-ship",
+      "from_id": "yautja-film-reference-vehicle-wolf-cleaner-ship",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr",
+        "src-project-apex-catalog-index-20261216",
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-falconer-drone",
+      "from_id": "yautja-film-falconer-drone",
+      "to_id": "yautja-film-falconer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-predators-wiki"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-reference-vehicle-feral-scout",
+      "from_id": "yautja-film-reference-vehicle-feral-scout",
+      "to_id": "yautja-film-feral",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey",
+        "src-project-apex-catalog-index-20261216",
+        "src-film-prey-flintlock",
+        "src-project-long-biomask-editions-index",
+        "src-avpg-prey-farzad"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-combistick-p2",
+      "from_id": "yautja-film-combistick-p2",
+      "to_id": "yautja-film-city-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-winston-p2"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-medicomp-1987",
+      "from_id": "yautja-film-medicomp-1987",
+      "to_id": "yautja-film-jungle-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-p87"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot261-cloak-1987",
+      "from_id": "yautja-film-cloak-1987",
+      "to_id": "yautja-film-jungle-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
     }
   ]
 }
