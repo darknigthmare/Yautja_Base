@@ -1,0 +1,640 @@
+{
+  "status": "existing_evidence_review",
+  "base_blob": "57ba139459f0a3896d813dbb2b80a38c5ccd8776",
+  "work_id": "work-game-avp-capcom-1994",
+  "existing": [
+    {
+      "id": "yautja-game-capcom-alien-stalker",
+      "kind": "species",
+      "summary": "Ennemi courant.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-alien-warrior",
+      "kind": "species",
+      "summary": "Ennemi courant.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-arachnoid",
+      "kind": "species",
+      "summary": "Adversaire Alien du jeu arcade.",
+      "source_ids": [
+        "src-game-capcom-neca-aliens"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-capcom-chestburster",
+      "kind": "species",
+      "summary": "Petite forme Alien.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-chrysalis",
+      "kind": "species",
+      "summary": "Adversaire Alien du jeu arcade.",
+      "source_ids": [
+        "src-game-capcom-neca-aliens"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-capcom-defender",
+      "kind": "species",
+      "summary": "Variante bloquant des attaques.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-dutch",
+      "kind": "character",
+      "summary": "Combattant jouable doté d’un bras cybernétique.",
+      "source_ids": [
+        "src-game-avp-arcade"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-facehugger",
+      "kind": "species",
+      "summary": "Parasite ennemi.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-hunter",
+      "kind": "character",
+      "summary": "L’un des deux Predators jouables.",
+      "source_ids": [
+        "src-game-avp-arcade"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-caster",
+      "kind": "weapon",
+      "summary": "Arme secondaire.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-dash-kick",
+      "kind": "animation",
+      "summary": "Attaque après déplacement rapide.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-polearm",
+      "kind": "weapon",
+      "summary": "Arme de mêlée.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-uppercut",
+      "kind": "animation",
+      "summary": "Mouvement offensif.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-wall-jump",
+      "kind": "animation",
+      "summary": "Déplacement depuis une paroi.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-infectoid",
+      "kind": "species",
+      "summary": "Humain infecté.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-linn",
+      "kind": "character",
+      "summary": "Lieutenant humaine jouable équipée d’une katana.",
+      "source_ids": [
+        "src-game-avp-arcade"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-mad-predator",
+      "kind": "character",
+      "summary": "Boss Predator.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-power-loader",
+      "kind": "vehicle",
+      "summary": "Adversaire mécanisé.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-pulse-rifle",
+      "kind": "weapon",
+      "summary": "Arme ramassable.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-queen",
+      "kind": "species",
+      "summary": "Boss reine.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-razor-claws",
+      "kind": "species",
+      "summary": "Adversaire Alien du jeu arcade.",
+      "source_ids": [
+        "src-game-capcom-neca-aliens"
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "yautja-game-capcom-rogue-marines",
+      "kind": "faction",
+      "summary": "Humains armés.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-smartgun",
+      "kind": "weapon",
+      "summary": "Arme ramassable.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-smasher",
+      "kind": "species",
+      "summary": "Variante chargeant sa cible.",
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-capcom-warrior",
+      "kind": "character",
+      "summary": "L’un des deux Predators jouables.",
+      "source_ids": [
+        "src-game-avp-arcade"
+      ],
+      "verification": "partial"
+    }
+  ],
+  "fighters": [
+    {
+      "parent_id": "yautja-game-capcom-hunter",
+      "capture_targets": [
+        {
+          "name": "idle",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "walk",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "dash",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "jump",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "landing",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "normal combo",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "air attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "throw",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "special attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "weapon attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "ranged attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "damage reaction",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "knockdown",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "recovery",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "victory",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        }
+      ]
+    },
+    {
+      "parent_id": "yautja-game-capcom-warrior",
+      "capture_targets": [
+        {
+          "name": "idle",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "walk",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "dash",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "jump",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "landing",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "normal combo",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "air attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "throw",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "special attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "weapon attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "ranged attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "damage reaction",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "knockdown",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "recovery",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "victory",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        }
+      ]
+    },
+    {
+      "parent_id": "yautja-game-capcom-mad-predator",
+      "capture_targets": [
+        {
+          "name": "idle",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "walk",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "dash",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "jump",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "landing",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "normal combo",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "air attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "throw",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "special attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "weapon attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "ranged attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "damage reaction",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "knockdown",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "recovery",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "victory",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        }
+      ]
+    },
+    {
+      "parent_id": "yautja-game-capcom-dutch",
+      "capture_targets": [
+        {
+          "name": "idle",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "walk",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "dash",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "jump",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "landing",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "normal combo",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "air attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "throw",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "special attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "weapon attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "ranged attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "damage reaction",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "knockdown",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "recovery",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "victory",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        }
+      ]
+    },
+    {
+      "parent_id": "yautja-game-capcom-linn",
+      "capture_targets": [
+        {
+          "name": "idle",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "walk",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "dash",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "jump",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "landing",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "normal combo",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "air attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "throw",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "special attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "weapon attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "ranged attack",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "damage reaction",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "knockdown",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "recovery",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        },
+        {
+          "name": "victory",
+          "status": "to_verify",
+          "note": "Conditional on actual game animation; not a confirmed move."
+        }
+      ]
+    }
+  ],
+  "source_leads": [
+    "https://gamefaqs.gamespot.com/arcade/583716-alien-vs-predator/faqs/41975",
+    "https://store.necaonline.com/blogs/news/shipping-this-week-it-accessory-set-and-alien-vs-predator-arcade-aliens-assortment-1"
+  ],
+  "priority": "Warrior and Mad Predator move attribution; separate arcade sprites from NECA figure designs.",
+  "notes": "Repository evidence only. No external sources reopened; capture targets conditional. No central changes."
+}
