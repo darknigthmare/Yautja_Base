@@ -12361,6 +12361,153 @@
         "src-film-kok-ending"
       ],
       "note": "Association narrative ou de production selon les fiches existantes; ne certifie pas la présence à l'écran des concepts."
+    },
+    {
+      "id": "rel-lot264-baxley-quinn",
+      "from_id": "yautja-film-baxley",
+      "to_id": "yautja-film-quinn",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Association au groupe de vétérans du récit."
+    },
+    {
+      "id": "rel-lot264-coyle-quinn",
+      "from_id": "yautja-film-coyle",
+      "to_id": "yautja-film-quinn",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Association au groupe de vétérans du récit."
+    },
+    {
+      "id": "rel-lot264-lynch-quinn",
+      "from_id": "yautja-film-lynch",
+      "to_id": "yautja-film-quinn",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Association au groupe de vétérans du récit."
+    },
+    {
+      "id": "rel-lot264-nebraska-quinn",
+      "from_id": "yautja-film-nebraska",
+      "to_id": "yautja-film-quinn",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Association au groupe de vétérans du récit."
+    },
+    {
+      "id": "rel-lot264-nettles-quinn",
+      "from_id": "yautja-film-nettles",
+      "to_id": "yautja-film-quinn",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Association au groupe de vétérans du récit."
+    },
+    {
+      "id": "rel-lot264-dallas-ricky",
+      "from_id": "yautja-film-dallas",
+      "to_id": "yautja-film-ricky",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lien fraternel dans le récit."
+    },
+    {
+      "id": "rel-lot264-kelly-gunnison",
+      "from_id": "yautja-film-kelly",
+      "to_id": "yautja-film-gunnison",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lieu du récit."
+    },
+    {
+      "id": "rel-lot264-dallas-gunnison",
+      "from_id": "yautja-film-dallas",
+      "to_id": "yautja-film-gunnison",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lieu du récit."
+    },
+    {
+      "id": "rel-lot264-ricky-gunnison",
+      "from_id": "yautja-film-ricky",
+      "to_id": "yautja-film-gunnison",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lieu du récit."
+    },
+    {
+      "id": "rel-lot264-sewers-avpr-gunnison",
+      "from_id": "yautja-film-sewers-avpr",
+      "to_id": "yautja-film-gunnison",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Localisation fictionnelle."
+    },
+    {
+      "id": "rel-lot264-predalien-wolf",
+      "from_id": "yautja-film-predalien",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki",
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Adversaires dans le récit."
+    },
+    {
+      "id": "rel-lot264-predalien-gunnison",
+      "from_id": "yautja-film-predalien",
+      "to_id": "yautja-film-gunnison",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lieu du récit."
+    },
+    {
+      "id": "rel-lot264-wolf-sewers-avpr",
+      "from_id": "yautja-film-wolf",
+      "to_id": "yautja-film-sewers-avpr",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index",
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lieu de confrontation."
     }
   ]
 }
