@@ -214,3 +214,20 @@ FL007 et FL006 : réévaluation d'une cible selon les indices disponibles ; ne p
 
 ## 37. Profil culturel de groupe
 Champs à renseigner : nature du groupe (clan, équipe, faction, coalition, groupe descriptif), continuité, membres attestés, autorité, territoire, règles de chasse, rites, alliances, rivalités, symboles, équipement collectif, sources et exceptions. Une valeur inconnue reste inconnue. Les affiliations nécessitent une preuve individuelle ; partager une œuvre ne suffit pas. Les profils originaux des jeux sont des extensions séparées.
+
+## 38. Rangs, titres et responsabilités : séparation documentaire
+
+| Terme | Nature à examiner | Limite |
+|---|---|---|
+| Young Blood | Stade de formation ou statut de chasse | Ne pas imposer un âge biologique |
+| Blooded | Reconnaissance initiatique | Critères variables selon le récit |
+| Elite | Qualification ou titre | Ne prouve pas une autorité politique |
+| Elder | Ancien ou titre honorifique | Ne prouve pas une fonction judiciaire |
+| Enforcer | Fonction de poursuite ou de justice | Ne constitue pas nécessairement un rang |
+| Bad Blood | Qualification de transgression | Ne constitue pas une espèce ni un rang |
+| Clan Leader | Autorité collective | Mode de succession à documenter |
+
+Ces termes sont des pistes documentaires, non une hiérarchie universelle attestée. Les classes de jeu et les titres commerciaux doivent rester séparés. Le Black God demeure une piste religieuse à instruire, sans attribution universelle.
+
+## 39. Profils de règles claniques — contrat de simulation original
+Chaque règle contient : identifiant stable, version, juridiction, déclencheur, conditions, exceptions, priorité, réponse possible, preuves requises et possibilité de recours. Les règles contradictoires sont évaluées selon la juridiction applicable ; une information inconnue ne devient pas une culpabilité. Les profils de chasse, de guerre et de vie civile sont distincts. Tests attendus : conflit de juridiction, ordre illégitime, erreur d'identification, changement de clan, rite reconnu par un clan mais non par un autre. Aucun de ces tests n'est déclaré exécuté.
