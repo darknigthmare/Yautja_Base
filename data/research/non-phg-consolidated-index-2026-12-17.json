@@ -1,0 +1,191 @@
+{
+  "status": "research_index",
+  "scope": "Games outside PHG",
+  "matrices": [
+    {
+      "path": "data/research/non-phg-central-reconciliation-check-2026-12-17.json",
+      "blob_sha": "def578dad955a1651b5ec1539d68c098c563c804",
+      "status": "control_report",
+      "collections": {
+        "duplicate_ids": 0,
+        "reports": 6
+      }
+    },
+    {
+      "path": "data/research/avp2010-skins-promotion-ready-2026-12-17.json",
+      "blob_sha": "5ce562f8f3d194504122e655d1966b2404d5737c",
+      "status": "staged_not_imported",
+      "collections": {
+        "entries": 8,
+        "discrepancies": 1
+      }
+    },
+    {
+      "path": "data/research/concrete-evolution-cosmetic-staging-2026-12-17.json",
+      "blob_sha": "369be408ea72132c93f7dbdfa0a8cf9adc1192ff",
+      "status": "candidate_not_imported",
+      "collections": {
+        "candidates": 13,
+        "collisions": 0,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-arsenal-central-name-check-2026-12-17.json",
+      "blob_sha": "83c0ffadfa9d8396bfc68a950d3f2fe9f4b74879",
+      "status": "control_report",
+      "collections": {
+        "rows": 34
+      }
+    },
+    {
+      "path": "data/research/concrete-jungle-upgrade-matrix-2026-12-17.json",
+      "blob_sha": "13a6c7682ecdbc43d7255502c4a761bf1eac548c",
+      "status": "research_only",
+      "collections": {
+        "upgrades": 14,
+        "attributes": 12,
+        "missing_parent_ids": 0
+      }
+    },
+    {
+      "path": "data/research/non-phg-technology-central-check-2026-12-17.json",
+      "blob_sha": "f3c249602635d7ad73c5b237efba3156ca7d754b",
+      "status": "research_only",
+      "collections": {
+        "rows": 19,
+        "existing_equipment": 25,
+        "review": 2,
+        "visual_targets": 5
+      }
+    },
+    {
+      "path": "data/research/non-phg-location-vehicle-central-check-2026-12-17.json",
+      "blob_sha": "32c88fa5a84c79825848fabea123d5d5eb936b34",
+      "status": "research_only",
+      "collections": {
+        "rows": 44,
+        "rules": 5
+      }
+    },
+    {
+      "path": "data/research/non-phg-bestiarum-central-check-2026-12-17.json",
+      "blob_sha": "2b648c1397328f1c9372f97cf73cc99a646e462c",
+      "status": "research_only",
+      "collections": {
+        "rows": 13,
+        "rules": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-character-secondary-audit-2026-12-17.json",
+      "blob_sha": "5dac38c2112ba3e22e6772fdc6507c7f68e3e2d2",
+      "status": "research_only",
+      "collections": {
+        "existing": 29,
+        "candidates": 24,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-enemy-archetypes-2026-12-17.json",
+      "blob_sha": "ce4b6fe3ac96ad1a93a5e102e1821f0d764ff758",
+      "status": "research_only",
+      "collections": {
+        "rows": 26,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-boss-encounter-audit-2026-12-17.json",
+      "blob_sha": "2f9f0a09760c545fe27959e8b55959cbb6f649a2",
+      "status": "research_only",
+      "collections": {
+        "rows": 17,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-animation-hud-vfx-sfx-audit-2026-12-17.json",
+      "blob_sha": "c232afabec014eed8d05ae5583ce790e8e416038",
+      "status": "research_only",
+      "collections": {
+        "existing": 13,
+        "rows": 33,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-projectile-vfx-sfx-matrix-2026-12-17.json",
+      "blob_sha": "1b855ff3b95a426e947336bb4ef847819d705892",
+      "status": "research_only",
+      "collections": {
+        "rows": 19,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-hud-ui-capture-matrix-2026-12-17.json",
+      "blob_sha": "f8bcfc34cb6eddaab888bfe6220d955b24d851bf",
+      "status": "research_only",
+      "collections": {
+        "rows": 39,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-cinematic-sequence-audit-2026-12-17.json",
+      "blob_sha": "8f1cac105d3310b9425c2becc52a7a8601bad552",
+      "status": "research_only",
+      "collections": {
+        "rows": 26,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-retro-platform-comparison-2026-12-17.json",
+      "blob_sha": "bbf70b38bb2309da7bc2c6cffff5db529ae0a4ab",
+      "status": "research_only",
+      "collections": {
+        "rows": 22,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-mobile-edition-audit-2026-12-17.json",
+      "blob_sha": "b376e18a01127014c40480892f4a1429f6b52506",
+      "status": "research_only",
+      "collections": {
+        "rows": 7,
+        "review": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-crossover-content-audit-2026-12-17.json",
+      "blob_sha": "d02b79e94428f4f16ef7b81be7fb849eeef7474f",
+      "status": "research_only",
+      "collections": {
+        "rows": 4,
+        "excluded_pending_license_review": 1,
+        "notes": 3
+      }
+    },
+    {
+      "path": "data/research/non-phg-prototype-vr-cut-content-audit-2026-12-17.json",
+      "blob_sha": "938e6de0b0f3f21025d8b61aa2e6f85852b21a38",
+      "status": "research_only",
+      "collections": {
+        "rows": 6,
+        "rules": 5
+      }
+    }
+  ],
+  "policy": "Counts overlap and must not be summed as unique entities. Staged records are not imported. Verify source evidence before promotion.",
+  "priorities": [
+    "Restore generated export synchronization",
+    "Validate and import AVP2010 skins",
+    "Verify Concrete Jungle and Evolution cosmetics",
+    "Verify remaining candidates by work and source",
+    "Collect original visual references"
+  ]
+}
