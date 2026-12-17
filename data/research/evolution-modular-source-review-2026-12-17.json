@@ -1,0 +1,101 @@
+{
+  "status": "partial",
+  "work_id": "work-game-avp-evolution",
+  "checked_at": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.avpgalaxy.net/website/interviews/angry-mob-games/",
+      "scope": "Developer confirms customization categories"
+    },
+    {
+      "url": "https://www.avpgalaxy.net/games/avp-evolution/review/",
+      "scope": "Matching set bonus and Falconer example"
+    },
+    {
+      "url": "https://avp.fandom.com/wiki/AVP%3A_Evolution",
+      "scope": "Named sets and components; secondary"
+    },
+    {
+      "url": "https://weyland.fandom.com/wiki/AVP%3A_Evolution",
+      "scope": "Secondary inventory corroboration"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Classic Set",
+      "components": [
+        "Classic Mask",
+        "Classic Armor",
+        "Plasma Cannon Classic"
+      ],
+      "set_ability": null,
+      "verification": "partial"
+    },
+    {
+      "name": "Wolf Set",
+      "components": [
+        "Wolf Mask",
+        "Wolf Armor",
+        "Plasma Cannon Wolf"
+      ],
+      "set_ability": "Camouflage sans consommation énergétique",
+      "verification": "partial"
+    },
+    {
+      "name": "Falconer Set",
+      "components": [
+        "Falconer Mask",
+        "Falconer Armor",
+        "Plasma Cannon Falconer"
+      ],
+      "set_ability": "Soutien aérien Falconer",
+      "verification": "partial"
+    },
+    {
+      "name": "Tracker Set",
+      "components": [
+        "Tracker Mask",
+        "Tracker Armor",
+        "Plasma Cannon Tracker"
+      ],
+      "set_ability": "Furtivité arrière et combos",
+      "verification": "partial"
+    },
+    {
+      "name": "Celtic Set",
+      "components": [
+        "Celtic Mask",
+        "Celtic Armor",
+        "Plasma Cannon Celtic"
+      ],
+      "set_ability": "Exécutions accélérées",
+      "verification": "partial"
+    },
+    {
+      "name": "Chopper Set",
+      "components": [
+        "Chopper Mask",
+        "Chopper Armor",
+        "Plasma Cannon Chopper"
+      ],
+      "set_ability": "Onde de choc et vision technologique",
+      "verification": "partial"
+    },
+    {
+      "name": "Berserker Set",
+      "components": [
+        "Berserker Mask",
+        "Berserker Armor",
+        "Plasma Cannon Berserker"
+      ],
+      "set_ability": "Régénération de santé",
+      "verification": "partial"
+    }
+  ],
+  "notes": [
+    "Set abilities are game-specific, not species lore.",
+    "Classic bonus not established in this review.",
+    "Secondary inventories may not be independent.",
+    "No original images inspected; no central import."
+  ]
+}
