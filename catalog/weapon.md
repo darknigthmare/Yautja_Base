@@ -1,4 +1,4 @@
-# weapon — 122 références
+# weapon — 123 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1735,4 +1735,21 @@ Arme candidate propre à cette adaptation.
 **Notes** : Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.
 
 **Sources de la fiche** : [Aliens vs. Predator: Requiem — release details](https://gamefaqs.gamespot.com/psp/942783-aliens-vs-predator-requiem/data)
+
+## Dual Blazer — avp-extinction
+
+- **ID** : `yautja-game-extinction-dual-blazer`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Candidat technologique propre à cette adaptation; classification provisoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Activation, effet et interface à documenter.
+
+**Notes** : Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
 

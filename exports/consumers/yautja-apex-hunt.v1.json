@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "f77c23e5428eebb8db66216b8114474602c0aedf968d433b70fd3a91315fdf94",
+  "dataset_sha256": "613988ac42fbe27a5afc8b54fea9110ee03792d6bd1408014c61a8de39aa9b08",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -14543,6 +14543,1523 @@
         "Modèle et effets à contrôler dans le jeu original."
       ],
       "notes": "Piste documentaire: requiem-psp-source-review-2026-12-17.json. Source centrale générale; preuve individuelle à confirmer.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-omni-viewer",
+      "name": "Omni-viewer — avp-extinction",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-killscreen-generator",
+      "name": "Killscreen Generator — avp-extinction",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-warhead-swarm",
+      "name": "Warhead Swarm — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-dual-blazer",
+      "name": "Dual Blazer — avp-extinction",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-extinction-glory-strike",
+      "name": "Glory Strike — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-primal-stasis-field",
+      "name": "Stasis field — avp2-primal-hunt",
+      "kind": "effect",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-primal-ancient-cloak",
+      "name": "Ancient cloak — avp2-primal-hunt",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp2-primal-hunt",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-medikit",
+      "name": "Medikit — avp-evolution",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-energy-recharger",
+      "name": "Energy Recharger — avp-evolution",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-falconer-drone",
+      "name": "Falconer drone — avp-evolution",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-target-tagging",
+      "name": "Target tagging — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-evidence-removal",
+      "name": "Evidence removal — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-cloak",
+      "name": "Cloak — avp-requiem-psp",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-tech-vision",
+      "name": "Tech vision — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-thermal-vision",
+      "name": "Thermal vision — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-requiem-alien-vision",
+      "name": "Alien vision — avp-requiem-psp",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-requiem-psp",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-hunter-s-trophy",
+      "name": "Hunter's Trophy — fortnite-predator",
+      "kind": "cosmetic",
+      "aliases": [],
+      "continuity": "fortnite-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-fortnite-cloaking-device",
+      "name": "Cloaking Device — fortnite-predator",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "fortnite-predator",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-fortnite-predator"
+      ],
+      "source_ids": [
+        "src-game-fortnite-predator"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat technologique propre à cette adaptation; classification provisoire.",
+      "traits": [],
+      "visual_notes": [
+        "Activation, effet et interface à documenter."
+      ],
+      "notes": "Piste du rapport non-phg-technology-recheck-903.json. Preuve individuelle et équivalence fonctionnelle à contrôler; Evidence removal ne présuppose pas un appareil distinct.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-rookie",
+      "name": "Rookie — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-tequila",
+      "name": "Tequila — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-katya",
+      "name": "Katya — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-karl-bishop-weyland",
+      "name": "Karl Bishop Weyland — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-specimen-6",
+      "name": "Specimen 6 — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-sergeant",
+      "name": "Sergeant — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-2010-character-gibson",
+      "name": "Gibson — avp2010",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-andrew-harrison",
+      "name": "Andrew Harrison — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-dunya",
+      "name": "Dunya — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-general-rykov",
+      "name": "General Rykov — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-dr-eisenberg",
+      "name": "Dr. Eisenberg — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-major-mccain",
+      "name": "Major McCain — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-avp2-character-tomiko",
+      "name": "Tomiko — avp2-2001",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-character-el-hongo",
+      "name": "El Hongo — concrete-jungle",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-character-baby-blew",
+      "name": "Baby Blew — concrete-jungle",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-character-jungle-hunter-protagonist",
+      "name": "Jungle Hunter protagonist — avp-evolution",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-character-super-predator-leader",
+      "name": "Super Predator leader — avp-evolution",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-evolution-character-alien-protagonist",
+      "name": "Alien protagonist — avp-evolution",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "avp-evolution",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution-story"
+      ],
+      "verification": "to_verify",
+      "summary": "Personnage candidat recensé dans l'audit secondaire; identité et rôle à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "Références du jeu original à collecter."
+      ],
+      "notes": "Source générale de l'œuvre, non preuve individuelle. Audit non-phg-character-secondary-audit-2026-12-17.json.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-capcom-1994-rogue-marine",
+      "name": "Rogue Marine — avp-capcom-1994",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-capcom-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-capcom-1994-power-loader-pilot",
+      "name": "Power Loader pilot — avp-capcom-1994",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-capcom-1994",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-gang-member",
+      "name": "Gang member — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-borgia-security-guard",
+      "name": "Borgia security guard — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-cyborg-soldier",
+      "name": "Cyborg soldier — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-police-officer",
+      "name": "Police officer — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-civilian",
+      "name": "Civilian — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-concrete-jungle-scientist",
+      "name": "Scientist — concrete-jungle",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "concrete-jungle",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-arsenal"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-colonial-marine",
+      "name": "Colonial Marine — avp2010",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-combat-android",
+      "name": "Combat android — avp2010",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-civilian-colonist",
+      "name": "Civilian colonist — avp2010",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-facehugger",
+      "name": "Facehugger — avp2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2010-alien-warrior",
+      "name": "Alien Warrior — avp2010",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2010",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-colonial-marine",
+      "name": "Colonial Marine — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-corporate-mercenary",
+      "name": "Corporate mercenary — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-combat-synthetic",
+      "name": "Combat synthetic — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-scientist",
+      "name": "Scientist — avp2-2001",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-predalien",
+      "name": "Predalien — avp2-2001",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp2-2001",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-marine-infantry",
+      "name": "Marine infantry — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-smartgunner",
+      "name": "Smartgunner — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-sentry-gun",
+      "name": "Sentry gun — avp-extinction",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-combat-synthetic",
+      "name": "Combat synthetic — avp-extinction",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-alien-runner",
+      "name": "Alien Runner — avp-extinction",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-alien-drone",
+      "name": "Alien Drone — avp-extinction",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-archetype-avp-extinction-alien-praetorian",
+      "name": "Alien Praetorian — avp-extinction",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "avp-extinction",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ],
+      "verification": "to_verify",
+      "summary": "Archétype candidat; appellation descriptive et présence à confirmer.",
+      "traits": [],
+      "visual_notes": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "notes": "Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.",
       "visual_fidelity_verified": false
     }
   ],

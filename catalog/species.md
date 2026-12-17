@@ -1,4 +1,4 @@
-# species — 29 références
+# species — 35 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -377,4 +377,148 @@ Faune originale déclarée dans Ascension, rôle herd.
 **Notes** : Référence locale dharos:herd ; monde dharos. Les clés herd/leader sont dérivées, non runtime; taxonomie et identité inter-mondes à vérifier.
 
 **Sources de la fiche** : [Hive Warriors — index Ascension](https://github.com/darknigthmare/Yautja_Base/blob/main/data/research/hive-ascension-index.20261216.json)
+
+## Facehugger — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-facehugger`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Alien Warrior — avp2010
+
+- **ID** : `yautja-game-archetype-avp2010-alien-warrior`
+- **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
+- **Provenance** : licensed · avp2010
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens vs. Predator (2010 video game)](https://avp.fandom.com/wiki/Aliens_vs._Predator_%282010_video_game%29)
+
+## Predalien — avp2-2001
+
+- **ID** : `yautja-game-archetype-avp2-2001-predalien`
+- **Œuvres** : Aliens versus Predator 2
+- **Provenance** : licensed · avp2-2001
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [Aliens versus Predator 2 — manual](https://manuals.plus/m/80b7f8b338cc0a93dfd1de5b751b4d6e271e91eed31f934119d52710179952f2)
+
+## Alien Runner — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-alien-runner`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Alien Drone — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-alien-drone`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
+
+## Alien Praetorian — avp-extinction
+
+- **ID** : `yautja-game-archetype-avp-extinction-alien-praetorian`
+- **Œuvres** : Aliens versus Predator: Extinction
+- **Provenance** : licensed · avp-extinction
+- **Vérification** : to_verify
+
+Archétype candidat; appellation descriptive et présence à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- full body
+- equipment
+- idle
+- movement
+- attack
+- hit reaction
+- defeat
+- audio
+
+**Notes** : Rapport non-phg-enemy-archetype-reconciliation-939.json. Source générale, preuve individuelle non établie; aucune hostilité présumée pour les civils.
+
+**Sources de la fiche** : [AvP Extinction: Predator Units & Upgrades Guide](https://www.avpgalaxy.net/games/avp-extinction/predators/)
 
