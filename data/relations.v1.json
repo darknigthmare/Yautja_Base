@@ -12013,6 +12013,202 @@
         "src-project-hive-tcg-arsenal-crosswalk"
       ],
       "note": "Association documentaire au chasseur; distinction concept de production et apparition finale à vérifier."
+    },
+    {
+      "id": "rel-lot262-billy-dutch",
+      "from_id": "yautja-film-billy",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Membre du groupe de Dutch; ne présume pas un lien hiérarchique identique."
+    },
+    {
+      "id": "rel-lot262-blain-dutch",
+      "from_id": "yautja-film-blain",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Membre du groupe de Dutch; ne présume pas un lien hiérarchique identique."
+    },
+    {
+      "id": "rel-lot262-dillon-dutch",
+      "from_id": "yautja-film-dillon",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Membre du groupe de Dutch; ne présume pas un lien hiérarchique identique."
+    },
+    {
+      "id": "rel-lot262-hawkins-dutch",
+      "from_id": "yautja-film-hawkins",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Membre du groupe de Dutch; ne présume pas un lien hiérarchique identique."
+    },
+    {
+      "id": "rel-lot262-mac-dutch",
+      "from_id": "yautja-film-mac",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Membre du groupe de Dutch; ne présume pas un lien hiérarchique identique."
+    },
+    {
+      "id": "rel-lot262-poncho-dutch",
+      "from_id": "yautja-film-poncho",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Membre du groupe de Dutch; ne présume pas un lien hiérarchique identique."
+    },
+    {
+      "id": "rel-lot262-anna-dutch",
+      "from_id": "yautja-film-anna",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87-wiki",
+        "src-film-p87"
+      ],
+      "note": "Personnages associés dans le récit."
+    },
+    {
+      "id": "rel-lot262-taabe-naru",
+      "from_id": "yautja-film-taabe",
+      "to_id": "yautja-film-naru",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "note": "Lien familial et narratif."
+    },
+    {
+      "id": "rel-lot262-naru-comanche-prey",
+      "from_id": "yautja-film-naru",
+      "to_id": "yautja-film-comanche-prey",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "note": "Appartenance communautaire."
+    },
+    {
+      "id": "rel-lot262-taabe-comanche-prey",
+      "from_id": "yautja-film-taabe",
+      "to_id": "yautja-film-comanche-prey",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey"
+      ],
+      "note": "Appartenance communautaire."
+    },
+    {
+      "id": "rel-lot262-rory-quinn",
+      "from_id": "yautja-film-rory",
+      "to_id": "yautja-film-quinn",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Lien père-fils."
+    },
+    {
+      "id": "rel-lot262-emily-rory",
+      "from_id": "yautja-film-emily",
+      "to_id": "yautja-film-rory",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p18-wiki"
+      ],
+      "note": "Lien mère-fils."
+    },
+    {
+      "id": "rel-lot262-molly-kelly",
+      "from_id": "yautja-film-molly",
+      "to_id": "yautja-film-kelly",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "note": "Lien mère-fille."
+    },
+    {
+      "id": "rel-lot262-kenji-kiyoshi",
+      "from_id": "yautja-film-kenji",
+      "to_id": "yautja-film-kiyoshi",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok-wiki"
+      ],
+      "note": "Lien fraternel."
+    },
+    {
+      "id": "rel-lot262-flintlock-prey-flintlock-p2",
+      "from_id": "yautja-film-flintlock-prey",
+      "to_id": "yautja-film-flintlock-p2",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-film-winston-p2"
+      ],
+      "note": "Rapprochement de l'objet narratif; continuité matérielle à vérifier."
+    },
+    {
+      "id": "rel-lot262-alien-avp-pyramid-avp",
+      "from_id": "yautja-film-alien-avp",
+      "to_id": "yautja-film-pyramid-avp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "note": "Présence dans le lieu du récit."
+    },
+    {
+      "id": "rel-lot262-pyramid-avp-bouvetoya",
+      "from_id": "yautja-film-pyramid-avp",
+      "to_id": "yautja-film-bouvetoya",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp",
+        "src-film-avp-plot"
+      ],
+      "note": "Association géographique dans la fiction."
     }
   ]
 }
