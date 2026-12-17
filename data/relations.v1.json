@@ -3106,6 +3106,94 @@
         "src-game-phg-emissary239"
       ],
       "note": "Association explicitement mentionnée dans le patch historique ; disponibilité actuelle non vérifiée."
+    },
+    {
+      "id": "relation-phg310-cosmetic-feral-predlocks",
+      "from_id": "yautja-game-phg-class-feral",
+      "to_id": "yautja-game-phg-cosmetic-feral-predlocks",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-mission-initialize-satellite-uplink",
+      "from_id": "yautja-game-phg-map-overgrowth",
+      "to_id": "yautja-game-phg-mission-initialize-satellite-uplink",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-mission-suspicious-cargo",
+      "from_id": "yautja-game-phg-map-airstrip",
+      "to_id": "yautja-game-phg-mission-suspicious-cargo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-mission-start-unlock-process",
+      "from_id": "yautja-game-phg-map-headquarters",
+      "to_id": "yautja-game-phg-mission-start-unlock-process",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-mission-the-cache",
+      "from_id": "yautja-game-phg-map-headquarters",
+      "to_id": "yautja-game-phg-mission-the-cache",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-mission-halted-shipment",
+      "from_id": "yautja-game-phg-map-backwater",
+      "to_id": "yautja-game-phg-mission-halted-shipment",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-mission-substation-sabotage",
+      "from_id": "yautja-game-phg-map-backwater",
+      "to_id": "yautja-game-phg-mission-substation-sabotage",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
+    },
+    {
+      "id": "relation-phg310-map-backwater-night",
+      "from_id": "yautja-game-phg-map-backwater",
+      "to_id": "yautja-game-phg-map-backwater-night",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "note": "Association explicitement nommée dans le patch 3.1.0."
     }
   ]
 }
