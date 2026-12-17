@@ -1,4 +1,4 @@
-# character — 403 références
+# character — 404 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -625,7 +625,7 @@ Personnage interprété par Dakota Beavers et identifié dans les photographies 
 
 Personnage lié à une séquence de réparation chez Weyland-Yutani.
 
-**Notes** : Identité et rôle narratif complet à recouper avec le film.
+**Notes** : Identité et rôle narratif complet à recouper avec le film. Pistes à confirmer : synthétique antagoniste, pilote du Super Power Loader (yautja-film-badlands-super-power-loader), conflit avec Abe dans une scène supprimée. Ne pas confondre montage final et suppléments. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -637,6 +637,8 @@ Personnage lié à une séquence de réparation chez Weyland-Yutani.
 - **Vérification** : verified
 
 Synthétique Weyland-Yutani privée de la partie inférieure du corps.
+
+**Notes** :  Pistes de modularité : partie supérieure et inférieure séparées, transport dorsal, reconnexion des jambes ; distinguer accessoires de figurine et équipement filmique. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -5381,6 +5383,7 @@ Candidat de documentation du film Prey.
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
+- **Alias** : Njohrr, Njhorr, Father Predator
 
 Piste documentaire du film Badlands; présence et appellation à confirmer.
 
@@ -5388,7 +5391,24 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier. Alias candidats issus du registre data/research/badlands-njohrr-scar-clan-leader-evidence.json ; confirmation indépendante requise.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Squirt
+
+- **ID** : `yautja-film-genna-squirt`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. Individu candidat de l'espèce Spray Snake.
+
+**Sources de la fiche** : [Genna — Spray Snake, Squirt](https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/)
 
