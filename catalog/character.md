@@ -1,4 +1,4 @@
-# character — 363 références
+# character — 371 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -4711,4 +4711,140 @@ Candidat de crossover, distinct de la continuité principale.
 **Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
 
 **Sources de la fiche** : [Ghost Recon Wildlands — Predator challenge announcement](https://news.ubisoft.com/en-us/article/5bMAmXswrJeBLSlnoResJT/ghost-recon-wildlands-legendary-movie-monster-the-predator-coming-in-free-dlc)
+
+## Dutch — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-dutch`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Predator — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-predator`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Dutch — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-dutch`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Predator — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-predator`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Mike Harrigan — Predator 2 — Mega Drive / Genesis
+
+- **ID** : `yautja-game-retro-genesis-mike-harrigan`
+- **Œuvres** : Predator 2 — Mega Drive / Genesis
+- **Provenance** : licensed · predator2-megadrive
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Predator — Predator 2 — Mega Drive / Genesis
+
+- **ID** : `yautja-game-retro-genesis-predator`
+- **Œuvres** : Predator 2 — Mega Drive / Genesis
+- **Provenance** : licensed · predator2-megadrive
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Mike Harrigan — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-mike-harrigan`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Predator — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-predator`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
 

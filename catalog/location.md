@@ -1,4 +1,4 @@
-# location — 173 références
+# location — 174 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -2358,4 +2358,21 @@ Candidat de localisation ou véhicule propre à cette adaptation.
 **Notes** : Verify original intro spelling. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
 
 **Sources de la fiche** : [Alien vs. Predator — Predator Hunter guide (2006)](https://gamefaqs.gamespot.com/arcade/583716-alien-vs-predator/faqs/41975)
+
+## Ethereal Zone — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-ethereal-zone`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
 
