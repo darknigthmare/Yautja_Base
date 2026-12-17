@@ -137,3 +137,21 @@ La reconnaissance de Lex dans AVP et de Harrigan dans Predator 2 fournit des pis
 
 ## 28. Cérémonies, fêtes et loisirs (design original)
 Calendriers locaux, commémorations, rassemblements de clans, concours d'artisanat, récits, jeux d'adresse, musique, échanges et repos. Chaque événement définit organisateur, participants, lieu, durée, signification et variantes. Participation facultative selon individu. Aucun nom de fête ou calendrier inventé n'est présenté comme attesté.
+
+## 29. Code d'honneur : matrice documentaire par œuvre
+| Cas à documenter | Œuvre | Source existante | Limite |
+|---|---|---|---|
+| Sélection de cibles et abandon d'une cible | Predator | src-film-p87 | Synopsis insuffisant pour établir les exceptions |
+| Reconnaissance d'un adversaire humain | Predator 2 | src-film-p2 | Contrôler la scène finale |
+| Initiation et reconnaissance de Lex | AVP | src-film-avp-plot | Distinguer initiation et alliance |
+| Accès mérité à l'équipement | Badlands | src-film-badlands-disney | Ne pas généraliser à tous les clans |
+| Poursuite d'un Bad Blood | Bad Blood | src-print-neca-bad-blood | Figurine insuffisante pour établir une procédure juridique |
+
+## 30. Chronologie culturelle et contradictions
+Chaque événement possède date diégétique si attestée, date de publication, continuité, acteurs, lieu, preuve et incertitude. Ne pas confondre ordre de sortie et histoire interne. Les récits Hish, Dark Horse, Marvel, films et crossovers gardent leurs propres chronologies. Une contradiction ouvre deux notices reliées, pas une réécriture arbitraire.
+
+## 31. Médecine et alimentation : protocole documentaire
+Séparer geste de soin observé, dispositif médical, effet apparent et mécanisme biologique hypothétique. Pour les aliments : organisme, partie consommée, préparation, contexte et source. Une scène isolée ne démontre ni régime exclusif ni besoin nutritionnel universel. Design original : soins, récupération, entretien des prothèses, approvisionnement et préférences individuelles, sans chiffres biologiques prétendument canoniques.
+
+## 32. Registre des preuves et exceptions
+Chaque assertion culturelle doit enregistrer un identifiant, une formulation limitée, une œuvre, une scène ou page à retrouver, une source, un statut, des contre-exemples éventuels et une portée. Statuts : observé, interprétation, secondaire, à vérifier, original. Priorité aux scènes et textes primaires. Les 75 notices V6 constituent un lot d'import à rapprocher, non une preuve déjà validée.
