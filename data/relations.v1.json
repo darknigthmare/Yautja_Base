@@ -3672,6 +3672,58 @@
         "src-avpg-badlands-ship-art"
       ],
       "note": "Association documentaire issue du lot197, à contrôler sur le film."
+    },
+    {
+      "id": "relation-lot202-yautja-film-biomask-killer-viking",
+      "from_id": "yautja-film-killer-viking",
+      "to_id": "yautja-film-biomask-killer-viking",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216",
+        "src-avpg-kok-farzad"
+      ],
+      "note": "Rapprochement documentaire ; adaptation PHG distincte du film, attribution et fidélité à contrôler."
+    },
+    {
+      "id": "relation-lot202-yautja-film-biomask-killer-samurai",
+      "from_id": "yautja-film-killer-samurai",
+      "to_id": "yautja-film-biomask-killer-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216",
+        "src-avpg-kok-farzad"
+      ],
+      "note": "Rapprochement documentaire ; adaptation PHG distincte du film, attribution et fidélité à contrôler."
+    },
+    {
+      "id": "relation-lot202-yautja-film-biomask-killer-pilot",
+      "from_id": "yautja-film-killer-pilot",
+      "to_id": "yautja-film-biomask-killer-pilot",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-kok",
+        "src-project-apex-catalog-index-20261216",
+        "src-avpg-kok-farzad"
+      ],
+      "note": "Rapprochement documentaire ; adaptation PHG distincte du film, attribution et fidélité à contrôler."
+    },
+    {
+      "id": "relation-lot202-yautja-game-phg-class-oni",
+      "from_id": "yautja-film-killer-samurai",
+      "to_id": "yautja-game-phg-class-oni",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-oni",
+        "src-project-long-biomask-editions-index",
+        "src-avpg-phg-oni-gallery"
+      ],
+      "note": "Rapprochement documentaire ; adaptation PHG distincte du film, attribution et fidélité à contrôler."
     }
   ]
 }
