@@ -1,4 +1,4 @@
-# weapon — 125 références
+# weapon — 137 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -1786,4 +1786,208 @@ Candidat de crossover, distinct de la continuité principale.
 **Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
 
 **Sources de la fiche** : [Call of Duty: Ghosts — Devastation](https://store.steampowered.com/app/259251/Call_of_Duty_Ghosts_Devastation/)
+
+## Rifle — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-rifle`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Grenades — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-grenades`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Blain minigun — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-blain-minigun`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Poncho grenade launcher — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-poncho-grenade-launcher`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Machinegun — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-machinegun`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Laser Rifle — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-laser-rifle`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Grenades — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-grenades`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Pistol — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-pistol`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Grenades — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-grenades`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Shotgun — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-shotgun`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Machine gun — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-machine-gun`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Rifle — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-rifle`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
 

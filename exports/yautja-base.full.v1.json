@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "f7068fc5443c8b4c12d16ede4d9b27ee6e5d5462fc5ff2a1c5b837b57f4339bc",
+  "dataset_sha256": "0f0a157aa9fca3e7d694e1b5c9ee69eee8776cfbd3eafef577030e9b45356ac1",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -22582,6 +22582,732 @@
         "Références originales à collecter."
       ],
       "notes": "Appellation descriptive, preuve individuelle non établie.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-dutch",
+      "name": "Dutch — Predator — ordinateurs 8/16 bits",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-predator",
+      "name": "Predator — Predator — ordinateurs 8/16 bits",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-rifle",
+      "name": "Rifle — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-grenades",
+      "name": "Grenades — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-blain-minigun",
+      "name": "Blain minigun — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-poncho-grenade-launcher",
+      "name": "Poncho grenade launcher — Predator — ordinateurs 8/16 bits",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-computer-infrared-targeting",
+      "name": "Infrared targeting — Predator — ordinateurs 8/16 bits",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-1987",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-dutch",
+      "name": "Dutch — Predator — NES",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-predator",
+      "name": "Predator — Predator — NES",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-machinegun",
+      "name": "Machinegun — Predator — NES",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-laser-rifle",
+      "name": "Laser Rifle — Predator — NES",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-grenades",
+      "name": "Grenades — Predator — NES",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-big-mode",
+      "name": "Big Mode — Predator — NES",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-ethereal-zone",
+      "name": "Ethereal Zone — Predator — NES",
+      "kind": "location",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-skull-shield",
+      "name": "Skull shield — Predator — NES",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-guerrillas",
+      "name": "Guerrillas — Predator — NES",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-scorpions",
+      "name": "Scorpions — Predator — NES",
+      "kind": "species",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-nes-rolling-rocks",
+      "name": "Rolling rocks — Predator — NES",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator-nes-1988",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 — Mega Drive / Genesis",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-predator",
+      "name": "Predator — Predator 2 — Mega Drive / Genesis",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-hostage-rescue",
+      "name": "Hostage rescue — Predator 2 — Mega Drive / Genesis",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-genesis-gang-members",
+      "name": "Gang members — Predator 2 — Mega Drive / Genesis",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-megadrive",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-megadrive"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-mike-harrigan",
+      "name": "Mike Harrigan — Predator 2 — Master System / Game Gear",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-predator",
+      "name": "Predator — Predator 2 — Master System / Game Gear",
+      "kind": "character",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-hostage-rescue",
+      "name": "Hostage rescue — Predator 2 — Master System / Game Gear",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-gang-members",
+      "name": "Gang members — Predator 2 — Master System / Game Gear",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-pistol",
+      "name": "Pistol — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-grenades",
+      "name": "Grenades — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-shotgun",
+      "name": "Shotgun — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-machine-gun",
+      "name": "Machine gun — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-rifle",
+      "name": "Rifle — Predator 2 — Master System / Game Gear",
+      "kind": "weapon",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-body-armor",
+      "name": "Body armor — Predator 2 — Master System / Game Gear",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-retro-sms-medkit",
+      "name": "Medkit — Predator 2 — Master System / Game Gear",
+      "kind": "equipment",
+      "aliases": [],
+      "continuity": "predator2-ms-gg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "verification": "to_verify",
+      "summary": "Candidat de contenu de cette adaptation rétro.",
+      "traits": [],
+      "visual_notes": [
+        "Sprite et référence de la plateforme à contrôler."
+      ],
+      "notes": "Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.",
       "visual_fidelity_verified": false
     }
   ],
