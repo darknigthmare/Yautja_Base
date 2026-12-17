@@ -1,0 +1,5387 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-domestic-state-001",
+      "object_ref": "human-draft-domestic-object-toys-001",
+      "binding_ref": "human-draft-domestic-interaction-link-001",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-002",
+      "object_ref": "human-draft-domestic-object-toys-002",
+      "binding_ref": "human-draft-domestic-interaction-link-002",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-003",
+      "object_ref": "human-draft-domestic-object-toys-003",
+      "binding_ref": "human-draft-domestic-interaction-link-004",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-004",
+      "object_ref": "human-draft-domestic-object-toys-004",
+      "binding_ref": "human-draft-domestic-interaction-link-039",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-005",
+      "object_ref": "human-draft-domestic-object-toys-005",
+      "binding_ref": "human-draft-domestic-interaction-link-005",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-006",
+      "object_ref": "human-draft-domestic-object-toys-006",
+      "binding_ref": "human-draft-domestic-interaction-link-006",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-007",
+      "object_ref": "human-draft-domestic-object-toys-007",
+      "binding_ref": "human-draft-domestic-interaction-link-040",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-008",
+      "object_ref": "human-draft-domestic-object-toys-008",
+      "binding_ref": "human-draft-domestic-interaction-link-041",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-009",
+      "object_ref": "human-draft-domestic-object-toys-009",
+      "binding_ref": "human-draft-domestic-interaction-link-042",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-010",
+      "object_ref": "human-draft-domestic-object-toys-010",
+      "binding_ref": "human-draft-domestic-interaction-link-003",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-011",
+      "object_ref": "human-draft-domestic-object-furniture-001",
+      "binding_ref": "human-draft-domestic-interaction-link-007",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-012",
+      "object_ref": "human-draft-domestic-object-furniture-002",
+      "binding_ref": "human-draft-domestic-interaction-link-008",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-013",
+      "object_ref": "human-draft-domestic-object-furniture-003",
+      "binding_ref": "human-draft-domestic-interaction-link-009",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-014",
+      "object_ref": "human-draft-domestic-object-furniture-004",
+      "binding_ref": "human-draft-domestic-interaction-link-010",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-015",
+      "object_ref": "human-draft-domestic-object-furniture-005",
+      "binding_ref": "human-draft-domestic-interaction-link-011",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-016",
+      "object_ref": "human-draft-domestic-object-furniture-006",
+      "binding_ref": "human-draft-domestic-interaction-link-012",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-017",
+      "object_ref": "human-draft-domestic-object-furniture-007",
+      "binding_ref": "human-draft-domestic-interaction-link-013",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-018",
+      "object_ref": "human-draft-domestic-object-furniture-008",
+      "binding_ref": "human-draft-domestic-interaction-link-014",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-019",
+      "object_ref": "human-draft-domestic-object-furniture-009",
+      "binding_ref": "human-draft-domestic-interaction-link-015",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-020",
+      "object_ref": "human-draft-domestic-object-furniture-010",
+      "binding_ref": "human-draft-domestic-interaction-link-043",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-021",
+      "object_ref": "human-draft-domestic-object-furniture-011",
+      "binding_ref": "human-draft-domestic-interaction-link-016",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-022",
+      "object_ref": "human-draft-domestic-object-furniture-012",
+      "binding_ref": "human-draft-domestic-interaction-link-017",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-023",
+      "object_ref": "human-draft-domestic-object-kitchen-001",
+      "binding_ref": "human-draft-domestic-interaction-link-018",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-024",
+      "object_ref": "human-draft-domestic-object-kitchen-002",
+      "binding_ref": "human-draft-domestic-interaction-link-019",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-025",
+      "object_ref": "human-draft-domestic-object-kitchen-003",
+      "binding_ref": "human-draft-domestic-interaction-link-020",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-026",
+      "object_ref": "human-draft-domestic-object-kitchen-004",
+      "binding_ref": "human-draft-domestic-interaction-link-021",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-027",
+      "object_ref": "human-draft-domestic-object-kitchen-005",
+      "binding_ref": "human-draft-domestic-interaction-link-022",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-028",
+      "object_ref": "human-draft-domestic-object-kitchen-006",
+      "binding_ref": "human-draft-domestic-interaction-link-023",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-029",
+      "object_ref": "human-draft-domestic-object-kitchen-007",
+      "binding_ref": "human-draft-domestic-interaction-link-024",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-030",
+      "object_ref": "human-draft-domestic-object-kitchen-008",
+      "binding_ref": "human-draft-domestic-interaction-link-025",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-031",
+      "object_ref": "human-draft-domestic-object-kitchen-009",
+      "binding_ref": "human-draft-domestic-interaction-link-026",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-032",
+      "object_ref": "human-draft-domestic-object-kitchen-010",
+      "binding_ref": "human-draft-domestic-interaction-link-044",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-033",
+      "object_ref": "human-draft-domestic-object-kitchen-011",
+      "binding_ref": "human-draft-domestic-interaction-link-045",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-034",
+      "object_ref": "human-draft-domestic-object-kitchen-012",
+      "binding_ref": "human-draft-domestic-interaction-link-027",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-035",
+      "object_ref": "human-draft-domestic-object-education-001",
+      "binding_ref": "human-draft-domestic-interaction-link-028",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-036",
+      "object_ref": "human-draft-domestic-object-education-002",
+      "binding_ref": "human-draft-domestic-interaction-link-029",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-037",
+      "object_ref": "human-draft-domestic-object-education-003",
+      "binding_ref": "human-draft-domestic-interaction-link-030",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-038",
+      "object_ref": "human-draft-domestic-object-education-004",
+      "binding_ref": "human-draft-domestic-interaction-link-046",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-039",
+      "object_ref": "human-draft-domestic-object-education-005",
+      "binding_ref": "human-draft-domestic-interaction-link-047",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-040",
+      "object_ref": "human-draft-domestic-object-education-006",
+      "binding_ref": "human-draft-domestic-interaction-link-031",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-041",
+      "object_ref": "human-draft-domestic-object-housekeeping-001",
+      "binding_ref": "human-draft-domestic-interaction-link-032",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-042",
+      "object_ref": "human-draft-domestic-object-housekeeping-002",
+      "binding_ref": "human-draft-domestic-interaction-link-048",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-043",
+      "object_ref": "human-draft-domestic-object-housekeeping-003",
+      "binding_ref": "human-draft-domestic-interaction-link-033",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-044",
+      "object_ref": "human-draft-domestic-object-housekeeping-004",
+      "binding_ref": "human-draft-domestic-interaction-link-049",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-045",
+      "object_ref": "human-draft-domestic-object-housekeeping-005",
+      "binding_ref": "human-draft-domestic-interaction-link-050",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-046",
+      "object_ref": "human-draft-domestic-object-housekeeping-006",
+      "binding_ref": "human-draft-domestic-interaction-link-051",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-047",
+      "object_ref": "human-draft-domestic-object-housekeeping-007",
+      "binding_ref": "human-draft-domestic-interaction-link-034",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "access",
+          "initial": "closed",
+          "states": [
+            "closed",
+            "open"
+          ],
+          "transitions": [
+            [
+              "closed",
+              "open",
+              "open"
+            ],
+            [
+              "open",
+              "closed",
+              "close"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-048",
+      "object_ref": "human-draft-domestic-object-housekeeping-008",
+      "binding_ref": "human-draft-domestic-interaction-link-052",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-049",
+      "object_ref": "human-draft-domestic-object-leisure-001",
+      "binding_ref": "human-draft-domestic-interaction-link-053",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-050",
+      "object_ref": "human-draft-domestic-object-leisure-002",
+      "binding_ref": "human-draft-domestic-interaction-link-054",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-051",
+      "object_ref": "human-draft-domestic-object-leisure-003",
+      "binding_ref": "human-draft-domestic-interaction-link-055",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-052",
+      "object_ref": "human-draft-domestic-object-leisure-004",
+      "binding_ref": "human-draft-domestic-interaction-link-056",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-053",
+      "object_ref": "human-draft-domestic-object-leisure-005",
+      "binding_ref": "human-draft-domestic-interaction-link-057",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-054",
+      "object_ref": "human-draft-domestic-object-leisure-006",
+      "binding_ref": "human-draft-domestic-interaction-link-058",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "initial": "off",
+          "states": [
+            "off",
+            "on"
+          ],
+          "transitions": [
+            [
+              "off",
+              "on",
+              "activate"
+            ],
+            [
+              "on",
+              "off",
+              "deactivate"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-055",
+      "object_ref": "human-draft-domestic-object-garden-001",
+      "binding_ref": "human-draft-domestic-interaction-link-036",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-056",
+      "object_ref": "human-draft-domestic-object-garden-002",
+      "binding_ref": "human-draft-domestic-interaction-link-035",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-057",
+      "object_ref": "human-draft-domestic-object-garden-003",
+      "binding_ref": "human-draft-domestic-interaction-link-037",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-058",
+      "object_ref": "human-draft-domestic-object-garden-004",
+      "binding_ref": "human-draft-domestic-interaction-link-059",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-059",
+      "object_ref": "human-draft-domestic-object-garden-005",
+      "binding_ref": "human-draft-domestic-interaction-link-060",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": 1,
+      "capacity_status": "provisional_single_interaction",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    },
+    {
+      "id": "human-draft-domestic-state-060",
+      "object_ref": "human-draft-domestic-object-garden-006",
+      "binding_ref": "human-draft-domestic-interaction-link-038",
+      "axes": [
+        {
+          "key": "condition",
+          "initial": "functional",
+          "states": [
+            "functional",
+            "worn",
+            "unavailable"
+          ],
+          "transitions": [
+            [
+              "functional",
+              "worn",
+              "wear_event"
+            ],
+            [
+              "worn",
+              "functional",
+              "maintenance_event"
+            ],
+            [
+              "functional",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "worn",
+              "unavailable",
+              "disable_event"
+            ],
+            [
+              "unavailable",
+              "functional",
+              "restore_event"
+            ]
+          ]
+        },
+        {
+          "key": "occupancy",
+          "initial": "free",
+          "states": [
+            "free",
+            "reserved",
+            "in_use"
+          ],
+          "transitions": [
+            [
+              "free",
+              "reserved",
+              "reserve"
+            ],
+            [
+              "reserved",
+              "in_use",
+              "begin"
+            ],
+            [
+              "reserved",
+              "free",
+              "cancel"
+            ],
+            [
+              "in_use",
+              "free",
+              "release"
+            ]
+          ]
+        }
+      ],
+      "capacity": null,
+      "capacity_status": "model_specific_review",
+      "guards": [
+        "condition_not_unavailable",
+        "accessibility_check",
+        "reservation_owner_check"
+      ],
+      "release_on_interrupt": true,
+      "anchor": null,
+      "status": "planned"
+    }
+  ],
+  "policy": "Independent game state axes; transition events and guards are declarative candidates, not implemented. Capacity and appliance-specific constraints require model review."
+}
