@@ -1,0 +1,1599 @@
+{
+  "status": "review_only",
+  "sources": [
+    {
+      "path": "hive-warriors-mapping-coverage-lot28",
+      "sha": "8df57a171368b6f39e6afe35ceeca4150ffb0b83"
+    },
+    {
+      "path": "hive-warriors-character-candidates-lot29",
+      "sha": "429282cf1b01a86c7b1e86bc8d5e264337c2bbac"
+    },
+    {
+      "path": "hive-warriors-character-candidates-lot30",
+      "sha": "d050d74b2a0b0435c868aef255ee666d68f8f9df"
+    },
+    {
+      "path": "hive-warriors-ambiguity-review-lot31",
+      "sha": "0e7abcff1e2cc1e92914c696768de802ed4eaed3"
+    },
+    {
+      "path": "hive-warriors-final-identity-review-lot32",
+      "sha": "3c0c15eee3e9ddf0d6f6f941fb0a15d49091adc8"
+    }
+  ],
+  "counts": {
+    "hive-characters existing_link": 7,
+    "hive-characters candidate_unique": 74,
+    "hive-characters candidate_multiple": 2,
+    "hive-characters unmatched": 1,
+    "hive-armory existing_link": 19,
+    "hive-armory unmatched": 17
+  },
+  "records": [
+    {
+      "local_id": "jungle_hunter",
+      "collection": "hive-characters",
+      "name": "JUNGLE HUNTER (1987)",
+      "targets": [
+        "yautja-film-jungle-hunter"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "wolf_predator",
+      "collection": "hive-characters",
+      "name": "WOLF PREDATOR (AVP REQUIEM)",
+      "targets": [
+        "yautja-film-wolf"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "alpha_predator",
+      "collection": "hive-characters",
+      "name": "ALPHA PREDATOR (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-alpha"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "feral_predator",
+      "collection": "hive-characters",
+      "name": "FERAL PREDATOR (PREY 2022)",
+      "targets": [
+        "yautja-film-feral"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "samurai_predator",
+      "collection": "hive-characters",
+      "name": "SAMURAI PREDATOR (PHG DLC)",
+      "targets": [
+        "yautja-game-phg-class-samurai"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "viking_predator",
+      "collection": "hive-characters",
+      "name": "VIKING PREDATOR (PHG DLC)",
+      "targets": [
+        "yautja-game-phg-class-viking"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "city_hunter",
+      "collection": "hive-characters",
+      "name": "CITY HUNTER (PREDATOR 2)",
+      "targets": [
+        "yautja-film-city-hunter"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "scar_predator",
+      "collection": "hive-characters",
+      "name": "SCAR PREDATOR (AVP 2004)",
+      "targets": [
+        "yautja-film-scar"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "celtic_predator",
+      "collection": "hive-characters",
+      "name": "CELTIC PREDATOR (AVP 2004)",
+      "targets": [
+        "yautja-film-celtic"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "chopper_predator",
+      "collection": "hive-characters",
+      "name": "CHOPPER PREDATOR (AVP 2004)",
+      "targets": [
+        "yautja-film-chopper"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "berserker_predator",
+      "collection": "hive-characters",
+      "name": "BERSERKER PREDATOR (PREDATORS 2010)",
+      "targets": [
+        "yautja-film-berserker"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "tracker_predator",
+      "collection": "hive-characters",
+      "name": "TRACKER PREDATOR (PREDATORS 2010)",
+      "targets": [
+        "yautja-film-tracker"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "falconer_predator",
+      "collection": "hive-characters",
+      "name": "FALCONER PREDATOR (PREDATORS 2010)",
+      "targets": [
+        "yautja-film-falconer"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "ahab_predator",
+      "collection": "hive-characters",
+      "name": "AHAB PREDATOR (FIRE AND STONE)",
+      "targets": [
+        "yautja-print-ahab"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "scarface_predator",
+      "collection": "hive-characters",
+      "name": "SCARFACE (CONCRETE JUNGLE 2005)",
+      "targets": [
+        "yautja-game-concrete-scarface"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "dek_predator",
+      "collection": "hive-characters",
+      "name": "DEK (PREDATOR: BADLANDS 2025)",
+      "targets": [
+        "yautja-film-dek"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "classic_predator",
+      "collection": "hive-characters",
+      "name": "CLASSIC PREDATOR (PREDATORS 2010)",
+      "targets": [
+        "yautja-film-classic"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "fugitive_predator",
+      "collection": "hive-characters",
+      "name": "FUGITIVE PREDATOR (THE PREDATOR 2018)",
+      "targets": [
+        "yautja-film-fugitive"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "greyback_elder_predator",
+      "collection": "hive-characters",
+      "name": "GREYBACK ELDER (PREDATOR 2 / 1718)",
+      "targets": [
+        "yautja-film-elder",
+        "yautja-print-golden-angel"
+      ],
+      "status": "candidate_multiple",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "elder_avp_predator",
+      "collection": "hive-characters",
+      "name": "ANTARCTIC ELDER (AVP 2004)",
+      "targets": [
+        "yautja-film-elder-avp"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "dark_predator",
+      "collection": "hive-characters",
+      "name": "DARK (ALIENS VS. PREDATOR 2010)",
+      "targets": [
+        "yautja-game-2010-dark"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "kok_pilot_predator",
+      "collection": "hive-characters",
+      "name": "AVIATOR HUNTER (KILLER OF KILLERS 2025)",
+      "targets": [
+        "yautja-film-killer-pilot"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "broken_tusk_predator",
+      "collection": "hive-characters",
+      "name": "BROKEN TUSK / DACHANDE (AVP 1989)",
+      "targets": [
+        "yautja-print-broken-tusk",
+        "yautja-print-dachande"
+      ],
+      "status": "candidate_multiple",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "enforcer_predator",
+      "collection": "hive-characters",
+      "name": "ENFORCER PREDATOR (BAD BLOOD)",
+      "targets": [
+        "yautja-print-enforcer"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "bad_blood_predator",
+      "collection": "hive-characters",
+      "name": "BAD BLOOD (DARK HORSE / NECA)",
+      "targets": [
+        "yautja-print-bad-blood"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "prince_predator",
+      "collection": "hive-characters",
+      "name": "PRINCE (AVP2 2001)",
+      "targets": [
+        "yautja-game-avp2-prince"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "upgrade_predator",
+      "collection": "hive-characters",
+      "name": "UPGRADE PREDATOR (THE PREDATOR 2018)",
+      "targets": [
+        "yautja-film-upgrade"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "kok_viking_hunter",
+      "collection": "hive-characters",
+      "name": "FJORD HUNTER 841 (KILLER OF KILLERS)",
+      "targets": [
+        "yautja-film-killer-viking"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "kok_samurai_hunter",
+      "collection": "hive-characters",
+      "name": "SENGOKU HUNTER 1609 (KILLER OF KILLERS)",
+      "targets": [
+        "yautja-film-killer-samurai"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "stalker_kenner_predator",
+      "collection": "hive-characters",
+      "name": "STALKER (HOMMAGE KENNER / NECA)",
+      "targets": [
+        "yautja-print-stalker"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "cleopatra_predator",
+      "collection": "hive-characters",
+      "name": "CLEOPATRA (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-cleopatra"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "anubis_predator",
+      "collection": "hive-characters",
+      "name": "ANUBIS (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-anubis"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "valkyrie_predator",
+      "collection": "hive-characters",
+      "name": "VALKYRIE (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-valkyrie"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "pirate_predator",
+      "collection": "hive-characters",
+      "name": "PIRATE (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-pirate"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "lord_predator",
+      "collection": "hive-characters",
+      "name": "LORD (AVP 2010 — BG-386)",
+      "targets": [
+        "yautja-game-2010-lord"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "big_mama_predator",
+      "collection": "hive-characters",
+      "name": "BIG MAMA (DEADLIEST OF THE SPECIES)",
+      "targets": [
+        "yautja-print-big-mama"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "bionic_predator",
+      "collection": "hive-characters",
+      "name": "BIONIC (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-bionic"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "emissary_predator",
+      "collection": "hive-characters",
+      "name": "EMISSARY (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-emissary"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "oni_predator",
+      "collection": "hive-characters",
+      "name": "ONI (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-oni"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "hornhead_predator",
+      "collection": "hive-characters",
+      "name": "HORNHEAD (LIFE AND DEATH)",
+      "targets": [
+        "yautja-print-hornhead"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "lasershot_predator",
+      "collection": "hive-characters",
+      "name": "LASERSHOT (HOMMAGE KENNER / NECA)",
+      "targets": [
+        "yautja-print-lasershot"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "capcom_warrior_predator",
+      "collection": "hive-characters",
+      "name": "PREDATOR WARRIOR (CAPCOM ARCADE 1994)",
+      "targets": [
+        "yautja-game-capcom-warrior"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "ancient_primal_predator",
+      "collection": "hive-characters",
+      "name": "ANCIENT PREDATOR (PRIMAL HUNT 2002)",
+      "targets": [
+        "yautja-game-primal-ancient"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "vanguard_extinction_predator",
+      "collection": "hive-characters",
+      "name": "VANGUARD (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-vanguard"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "blazer_extinction_predator",
+      "collection": "hive-characters",
+      "name": "MILITARY BLAZER (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-military-blazer"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "hydra_extinction_predator",
+      "collection": "hive-characters",
+      "name": "MILITARY HYDRA (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-military-hydra"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "amazon_predator",
+      "collection": "hive-characters",
+      "name": "AMAZON (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-amazon"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "witch_predator",
+      "collection": "hive-characters",
+      "name": "WITCH (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-witch"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "spartan_predator",
+      "collection": "hive-characters",
+      "name": "SPARTAN (AVP 2010 — BG-386)",
+      "targets": [
+        "yautja-game-2010-spartan"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "smiley_predator",
+      "collection": "hive-characters",
+      "name": "SMILEY (CIVILIZED BEASTS)",
+      "targets": [
+        "yautja-print-smiley"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "top_knot_predator",
+      "collection": "hive-characters",
+      "name": "TOP-KNOT (AVP: WAR / MACHIKO)",
+      "targets": [
+        "yautja-print-top-knot"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "exiled_predator",
+      "collection": "hive-characters",
+      "name": "EXILED (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-exiled"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "jotun_predator",
+      "collection": "hive-characters",
+      "name": "JOTUN (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-jotun"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "hive_wars_predator",
+      "collection": "hive-characters",
+      "name": "HIVE WARS (HOMMAGE KENNER / NECA)",
+      "targets": [
+        "yautja-print-hive-wars"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "long_spear_predator",
+      "collection": "hive-characters",
+      "name": "LONG SPEAR (CONCRETE JUNGLE 2005)",
+      "targets": [
+        "yautja-game-concrete-long-spear"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "swift_knife_predator",
+      "collection": "hive-characters",
+      "name": "SWIFT KNIFE (CONCRETE JUNGLE 2005)",
+      "targets": [
+        "yautja-game-concrete-swift-knife"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "gladiator_phg_predator",
+      "collection": "hive-characters",
+      "name": "GLADIATOR (HUNTING GROUNDS 2024)",
+      "targets": [
+        "yautja-game-phg-class-gladiator"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "capcom_hunter_predator",
+      "collection": "hive-characters",
+      "name": "PREDATOR HUNTER (CAPCOM ARCADE 1994)",
+      "targets": [
+        "yautja-game-capcom-hunter"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "nightstorm_predator",
+      "collection": "hive-characters",
+      "name": "NIGHTSTORM (HOMMAGE KENNER / NECA)",
+      "targets": [
+        "yautja-print-nightstorm"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "spear_master_extinction_predator",
+      "collection": "hive-characters",
+      "name": "SPEAR MASTER (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-spear-master"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "brawler_extinction_predator",
+      "collection": "hive-characters",
+      "name": "BRAWLER (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-brawler"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "disc_master_extinction_predator",
+      "collection": "hive-characters",
+      "name": "DISC MASTER (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-disc-master"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "stalker_extinction_predator",
+      "collection": "hive-characters",
+      "name": "STALKER (AVP: EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-stalker"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "exalted_phg_predator",
+      "collection": "hive-characters",
+      "name": "EXALTED (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-exalted"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "captured_phg_predator",
+      "collection": "hive-characters",
+      "name": "CAPTURED (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-captured"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "father_phg_predator",
+      "collection": "hive-characters",
+      "name": "FATHER ELDER (HUNTING GROUNDS)",
+      "targets": [
+        "yautja-game-phg-class-father"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "last_clan_gb_predator",
+      "collection": "hive-characters",
+      "name": "DERNIER DU CLAN (GAME BOY 1993)",
+      "targets": [
+        "yautja-game-gb-last-predator"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "jaguar_warrior_predator",
+      "collection": "hive-characters",
+      "name": "JEUNE GUERRIER (ATARI JAGUAR 1994)",
+      "targets": [
+        "yautja-game-jaguar-young-warrior"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "mkx_predator",
+      "collection": "hive-characters",
+      "name": "PREDATOR (MORTAL KOMBAT X)",
+      "targets": [
+        "yautja-game-mkx-guest"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30"
+      ]
+    },
+    {
+      "local_id": "kwei_predator",
+      "collection": "hive-characters",
+      "name": "KWEI (BADLANDS)",
+      "targets": [
+        "yautja-film-kwei"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "lava_planet_predator",
+      "collection": "hive-characters",
+      "name": "LAVA PLANET (KENNER / NECA)",
+      "targets": [
+        "yautja-print-lava-planet"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "viper_predator",
+      "collection": "hive-characters",
+      "name": "VIPER (KENNER / NECA)",
+      "targets": [
+        "yautja-print-viper"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "cracked_tusk_predator",
+      "collection": "hive-characters",
+      "name": "CRACKED TUSK (KENNER / NECA)",
+      "targets": [
+        "yautja-print-cracked-tusk"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "ghost_predator",
+      "collection": "hive-characters",
+      "name": "GHOST (KENNER / NECA)",
+      "targets": [
+        "yautja-print-ghost"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "scavage_predator",
+      "collection": "hive-characters",
+      "name": "SCAVAGE (KENNER / NECA)",
+      "targets": [
+        "yautja-print-scavage"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "spiked_tail_predator",
+      "collection": "hive-characters",
+      "name": "SPIKED TAIL (KENNER / NECA)",
+      "targets": [
+        "yautja-print-spiked-tail"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "extinction_hunter_predator",
+      "collection": "hive-characters",
+      "name": "HUNTER (AVP EXTINCTION)",
+      "targets": [
+        "yautja-game-extinction-hunter"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "hashori_predator",
+      "collection": "hive-characters",
+      "name": "HASHORI (WIDOW CLAN · RAGE WAR)",
+      "targets": [
+        "yautja-print-hashori"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "renegade_predator",
+      "collection": "hive-characters",
+      "name": "RENEGADE (KENNER / NECA)",
+      "targets": [
+        "yautja-print-renegade"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "shesh_kuk_predator",
+      "collection": "hive-characters",
+      "name": "SHESH-KUK (HISH-QU-TEN)",
+      "targets": [
+        "yautja-print-shesh-kuk"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "shorty_predator",
+      "collection": "hive-characters",
+      "name": "SHORTY / LAR’NIX’VA (AVP WAR)",
+      "targets": [
+        "yautja-print-shorty-war"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31"
+      ]
+    },
+    {
+      "local_id": "skinner_predator",
+      "collection": "hive-characters",
+      "name": "SKINNER (MARVEL · BAD BLOOD)",
+      "targets": [
+        "yautja-print-skinner"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "tichinde_predator",
+      "collection": "hive-characters",
+      "name": "TICHINDE (AVP PREY · MACHIKO)",
+      "targets": [
+        "yautja-print-tichinde"
+      ],
+      "status": "candidate_unique",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29"
+      ]
+    },
+    {
+      "local_id": "predator_archie_crossover",
+      "collection": "hive-characters",
+      "name": "CHASSEUR DE RIVERDALE (ARCHIE VS PREDATOR)",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28",
+        "hive-warriors-character-candidates-lot29",
+        "hive-warriors-character-candidates-lot30",
+        "hive-warriors-ambiguity-review-lot31",
+        "hive-warriors-final-identity-review-lot32"
+      ]
+    },
+    {
+      "local_id": "wristblades",
+      "collection": "hive-armory",
+      "name": "Dual Retractable Wristblades",
+      "targets": [
+        "yautja-film-wristblades-1987"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "single_scythe",
+      "collection": "hive-armory",
+      "name": "Extended Single Scythe Wristblade",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "super_cleaver",
+      "collection": "hive-armory",
+      "name": "Super Scythe Arm Cleaver",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "tri_maul",
+      "collection": "hive-armory",
+      "name": "Tri-Blade Maul",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "broadsword",
+      "collection": "hive-armory",
+      "name": "Ceremonial Yautja Broadsword",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "katana",
+      "collection": "hive-armory",
+      "name": "Samurai Yautja Katana",
+      "targets": [
+        "yautja-game-phg-katana"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "alpha_sickle",
+      "collection": "hive-armory",
+      "name": "Alpha Bone Sickle",
+      "targets": [
+        "yautja-game-phg-alpha-sickle"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "viking_axe",
+      "collection": "hive-armory",
+      "name": "Viking Battle Axe",
+      "targets": [
+        "yautja-game-phg-battle-axe"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "daggers",
+      "collection": "hive-armory",
+      "name": "Ceremonial Yautja Daggers",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "war_club",
+      "collection": "hive-armory",
+      "name": "Bone War Club",
+      "targets": [
+        "yautja-game-phg-war-club"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "feral_shield",
+      "collection": "hive-armory",
+      "name": "Feral Shield & Cut Blade",
+      "targets": [
+        "yautja-film-shield-prey"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "pirate_hook",
+      "collection": "hive-armory",
+      "name": "Pirate Arm Hook",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "combistick",
+      "collection": "hive-armory",
+      "name": "Telescopic Combistick Spear",
+      "targets": [
+        "yautja-film-combistick-p2"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "glaive",
+      "collection": "hive-armory",
+      "name": "Yautja Glaive Spear",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "smart_disc",
+      "collection": "hive-armory",
+      "name": "Smart-Disc Laser Rotor",
+      "targets": [
+        "yautja-film-smart-disc-p2"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "shuriken",
+      "collection": "hive-armory",
+      "name": "6-Blade Telescopic Shuriken",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "compound_bow",
+      "collection": "hive-armory",
+      "name": "Yautja Compound Bow",
+      "targets": [
+        "yautja-game-phg-yautja-bow"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "crossbow",
+      "collection": "hive-armory",
+      "name": "Feral Guided Bolt Launcher",
+      "targets": [
+        "yautja-film-boltgun-prey"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "speargun",
+      "collection": "hive-armory",
+      "name": "Laser Needle SpearGun",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "plasma_caster",
+      "collection": "hive-armory",
+      "name": "Shoulder Plasma Caster (Single)",
+      "targets": [
+        "yautja-film-plasmacaster-1987"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "dual_caster",
+      "collection": "hive-armory",
+      "name": "Dual Shoulder Plasma Cannons",
+      "targets": [
+        "yautja-film-dual-plasmacasters-wolf"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "plasma_pistol",
+      "collection": "hive-armory",
+      "name": "Handheld Plasma Pistol",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "gatling_plasma",
+      "collection": "hive-armory",
+      "name": "Gatling Plasma Heavy Cannon",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "burner_rifle",
+      "collection": "hive-armory",
+      "name": "Burner Plasma Rifle",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "plasma_whip",
+      "collection": "hive-armory",
+      "name": "Wolf Segmented Whip",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "netgun",
+      "collection": "hive-armory",
+      "name": "Razor-Wire Netgun",
+      "targets": [
+        "yautja-film-netgun"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "plasma_turret",
+      "collection": "hive-armory",
+      "name": "Plasma Deployable Sentry Turret",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "plasma_mines",
+      "collection": "hive-armory",
+      "name": "Proximity Plasma Trip-Mines",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "emp_mine",
+      "collection": "hive-armory",
+      "name": "Sonic EMP Disruption Mine",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "bear_trap",
+      "collection": "hive-armory",
+      "name": "Yautja Steel Bear Trap",
+      "targets": [
+        "yautja-game-phg-bear-trap"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "audio_lure",
+      "collection": "hive-armory",
+      "name": "Audio Lure & Voice Mimicry Module",
+      "targets": [],
+      "status": "unmatched",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "medicomp",
+      "collection": "hive-armory",
+      "name": "Medicomp Bio-Gel Injection Kit",
+      "targets": [
+        "yautja-film-medicomp-1987"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "acid_solvent",
+      "collection": "hive-armory",
+      "name": "Dissolving Blue Acid Solvent Flask",
+      "targets": [
+        "yautja-film-dissolving-liquid-wolf"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "cloak",
+      "collection": "hive-armory",
+      "name": "Active Camouflage Cloaking Device",
+      "targets": [
+        "yautja-film-cloak-1987"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "thermal_mask",
+      "collection": "hive-armory",
+      "name": "Thermal Multi-Vision Bio-Mask",
+      "targets": [
+        "yautja-film-biomask-1987"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    },
+    {
+      "local_id": "nuke_gauntlet",
+      "collection": "hive-armory",
+      "name": "Tactical Nuke Wrist Computer",
+      "targets": [
+        "yautja-film-self-destruct-1987"
+      ],
+      "status": "existing_link",
+      "evidence": [
+        "hive-warriors-mapping-coverage-lot28"
+      ]
+    }
+  ]
+}
