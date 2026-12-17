@@ -327,13 +327,14 @@
       ],
       "source_ids": [
         "src-film-prey-flintlock",
-        "src-project-hive-tcg-arsenal-crosswalk"
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-prey-production-notes-equipment"
       ],
       "verification": "partial",
       "summary": "Ses projectiles convergent vers la visée laser du masque.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Appellation candidate du scénario : Crossbolt ; ne pas fusionner avec la variante PHG. Voir data/research/prey-2022-production-script-review.json.",
+      "notes": "Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Appellation candidate du scénario : Crossbolt ; ne pas fusionner avec la variante PHG. Voir data/research/prey-2022-production-script-review.json. Production notes use cross bolts; distinction between projectile name and launcher name remains open. PHG Crossbolt Gun is separate.",
       "visual_fidelity_verified": false
     },
     {
@@ -2191,13 +2192,14 @@
       ],
       "source_ids": [
         "src-film-prey-flintlock",
-        "src-project-hive-tcg-arsenal-crosswalk"
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-prey-production-notes-equipment"
       ],
       "verification": "verified",
       "summary": "Protection de bras utilisée pour dévier les flèches de Taabe.",
       "traits": [],
       "visual_notes": [],
-      "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
+      "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Production notes reference shield; existing film identity retained.",
       "visual_fidelity_verified": false
     },
     {
@@ -26607,7 +26609,8 @@
         "work-film-prey-2022"
       ],
       "source_ids": [
-        "src-film-prey"
+        "src-film-prey",
+        "src-film-prey-production-notes-equipment"
       ],
       "verification": "to_verify",
       "summary": "Candidat de documentation du film Prey.",
@@ -26615,7 +26618,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. Appellation candidate du scénario : END sphere ; correspondance fonctionnelle à vérifier. Voir data/research/prey-2022-production-script-review.json.",
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. Appellation candidate du scénario : END sphere ; correspondance fonctionnelle à vérifier. Voir data/research/prey-2022-production-script-review.json. Net Ball is a candidate label from prior review; do not identify with E.N.D. without direct evidence. Earlier END sphere candidate remains unconfirmed.",
       "visual_fidelity_verified": false
     },
     {
@@ -26629,7 +26632,8 @@
         "work-film-prey-2022"
       ],
       "source_ids": [
-        "src-film-prey"
+        "src-film-prey",
+        "src-film-prey-production-notes-equipment"
       ],
       "verification": "to_verify",
       "summary": "Candidat de documentation du film Prey.",
@@ -26637,7 +26641,7 @@
       "visual_notes": [
         "Capture originale et contexte à rechercher."
       ],
-      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier.",
+      "notes": "Source générale; attribution, classification et correspondances interœuvres à vérifier. E.N.D. is a candidate production label; exact mapping and distinction from Net Ball require direct review.",
       "visual_fidelity_verified": false
     },
     {
