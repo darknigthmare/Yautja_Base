@@ -125,3 +125,15 @@ Les trophées observés dans Predator 2 et la reconnaissance de Lex dans AVP son
 
 ## 24. Éducation et traditions de chasse (design original)
 Formation progressive : orientation, observation, maîtrise des outils, sécurité, connaissance des proies, coopération, jugement éthique, autonomie. Un mentor évalue les compétences séparément du prestige. Spécialités : pisteur, explorateur, chasseur de réserve, spécialiste aquatique, pilote, diplomate de terrain. Chaque tradition possède un environnement, des règles, des outils, une méthode d'évaluation et des exceptions. Tests : apprenti refusant un défi, mentor remplacé, trophée contesté, souvenir contradictoire, blessure permanente et reconversion.
+
+## 25. Organisation des clans (design original)
+Un clan possède identité, territoire, membres, règles versionnées, ressources, archives et instances de décision. Modèles possibles : conseil d'anciens, chef élu, succession familiale, commandement collégial. Distinguer affiliation, parenté, alliance et citoyenneté. Les modèles ne constituent pas une taxonomie canonique.
+
+## 26. Traditions militaires (design original)
+Distinguer chasse individuelle, expédition collective, défense territoriale et guerre déclarée. Rôles : commandement, reconnaissance, soutien, logistique, évacuation et médiation. Moral, cohésion et discipline dépendent du contexte et des relations. Un ordre incompatible avec le code local peut être contesté. Les règles de chasse ne sont pas automatiquement les règles de guerre.
+
+## 27. Relations interespèces
+La reconnaissance de Lex dans AVP et de Harrigan dans Predator 2 fournit des pistes documentaires propres à ces œuvres. Design original : confiance individuelle, statut diplomatique, coopération temporaire, rivalité, dette, protection et négociation. Ne pas généraliser une rencontre à une politique universelle envers une espèce.
+
+## 28. Cérémonies, fêtes et loisirs (design original)
+Calendriers locaux, commémorations, rassemblements de clans, concours d'artisanat, récits, jeux d'adresse, musique, échanges et repos. Chaque événement définit organisateur, participants, lieu, durée, signification et variantes. Participation facultative selon individu. Aucun nom de fête ou calendrier inventé n'est présenté comme attesté.
