@@ -11807,6 +11807,78 @@
         "src-game-phg-city116"
       ],
       "note": "Association thématique ou équipement emblématique; exclusivité et compatibilité runtime non certifiées."
+    },
+    {
+      "id": "rel-lot260-mask-wolf",
+      "from_id": "yautja-film-biomask-wolf",
+      "to_id": "yautja-film-wolf",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
+    },
+    {
+      "id": "rel-lot260-mask-city-hunter",
+      "from_id": "yautja-film-biomask-city-hunter",
+      "to_id": "yautja-film-city-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
+    },
+    {
+      "id": "rel-lot260-mask-berserker",
+      "from_id": "yautja-film-biomask-berserker",
+      "to_id": "yautja-film-berserker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
+    },
+    {
+      "id": "rel-lot260-mask-falconer",
+      "from_id": "yautja-film-biomask-falconer",
+      "to_id": "yautja-film-falconer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-predators-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
+    },
+    {
+      "id": "rel-lot260-mask-celtic",
+      "from_id": "yautja-film-biomask-celtic",
+      "to_id": "yautja-film-celtic",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
+    },
+    {
+      "id": "rel-lot260-mask-chopper",
+      "from_id": "yautja-film-biomask-chopper",
+      "to_id": "yautja-film-chopper",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-wiki",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "note": "Biomask associé au personnage dans le catalogue film; fidélité géométrique non certifiée."
     }
   ]
 }
