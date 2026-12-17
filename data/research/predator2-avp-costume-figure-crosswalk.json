@@ -1,0 +1,291 @@
+{
+  "rows": [
+    {
+      "entity_id": "yautja-film-celtic",
+      "name": "Celtic",
+      "source_ids": [
+        "src-film-avp-wiki"
+      ],
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "mask_candidates": [
+        "yautja-film-biomask-celtic"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-film-chopper",
+      "name": "Chopper",
+      "source_ids": [
+        "src-film-avp-wiki"
+      ],
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "mask_candidates": [
+        "yautja-film-biomask-chopper"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-film-city-hunter",
+      "name": "City Hunter",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-film-biomask-city-hunter"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-film-elder",
+      "name": "Elder / Grayback",
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-film-biomask-elder"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-film-elder-avp",
+      "name": "Elder d’AVP",
+      "source_ids": [
+        "src-film-avp-plot"
+      ],
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "mask_candidates": [],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-film-scar",
+      "name": "Scar",
+      "source_ids": [
+        "src-film-avp-wiki"
+      ],
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "mask_candidates": [
+        "yautja-film-biomask-scar"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-boar",
+      "name": "Boar — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-boar"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-shaman",
+      "name": "Shaman — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-shaman"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-snake",
+      "name": "Snake — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-snake"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-guardian",
+      "name": "Guardian — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-guardian"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-stalker",
+      "name": "Stalker — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-stalker"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-warrior",
+      "name": "Warrior — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-warrior"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-armored",
+      "name": "Armored Lost — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-armored"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    },
+    {
+      "entity_id": "yautja-reference-lost-tribe-scout",
+      "name": "Scout — Lost Tribe",
+      "source_ids": [
+        "src-film-winston-p2",
+        "src-project-apex-catalog-index-20261216"
+      ],
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "mask_candidates": [
+        "yautja-reference-lost-tribe-mask-scout"
+      ],
+      "comparison_fields": [
+        "film_visible",
+        "production_prop",
+        "licensed_figure_addition",
+        "original_game_extension"
+      ],
+      "status": "pending_visual_comparison"
+    }
+  ],
+  "notes": "Existing catalog pointers only; no new external verification. Mask candidates are identifier matches, not proof of fit or appearance."
+}
