@@ -921,6 +921,94 @@
         "src-project-long-biomask-editions-index"
       ],
       "note": "Association historique CL011 ; ne constitue pas une règle universelle ni une preuve primaire."
+    },
+    {
+      "id": "relation-culture-greyback-trophy",
+      "from_id": "yautja-film-elder",
+      "to_id": "yautja-culture-candidate-trophy-recognition",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-harrigan-trophy",
+      "from_id": "yautja-film-harrigan",
+      "to_id": "yautja-culture-candidate-trophy-recognition",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p2"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-lex-recognition",
+      "from_id": "yautja-film-lex",
+      "to_id": "yautja-film-lex-recognition",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp-plot"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-scar-initiation",
+      "from_id": "yautja-film-scar",
+      "to_id": "yautja-film-initiation-avp",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-dek-equipment",
+      "from_id": "yautja-film-dek",
+      "to_id": "yautja-film-earned-equipment",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands-disney"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-jungle-selection",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-culture-candidate-selective-prey",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-jungle-sport",
+      "from_id": "yautja-film-jungle-hunter",
+      "to_id": "yautja-film-sport-hunt-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-p87"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
+    },
+    {
+      "id": "relation-culture-enforcer-justice",
+      "from_id": "yautja-print-enforcer",
+      "to_id": "yautja-culture-candidate-clan-justice",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-neca-bad-blood"
+      ],
+      "note": "Rapprochement documentaire dans une œuvre commune ; portée individuelle à confirmer."
     }
   ]
 }
