@@ -7,8 +7,8 @@
     "url": "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/",
     "publisher": "AVP Galaxy",
     "source_type": "secondary",
-    "checked_at": null,
-    "supports": "Candidate multiplayer skin inventory and rank labels; source requires direct recheck, Stalker rank disputed."
+    "checked_at": "2026-12-17",
+    "supports": "Eight Predator skins and screenshot links; Stalker rank 9 conflicts with multiple other guides reporting 7."
   },
   "entries": [
     {
@@ -255,5 +255,25 @@
       "source": "https://www.avpgalaxy.net/forum/index.php?topic=59583.0"
     }
   ],
-  "preorder_source": "https://www.avpgalaxy.net/forum/index.php?topic=26890.0"
+  "preorder_source": "https://www.avpgalaxy.net/forum/index.php?topic=26890.0",
+  "additional_evidence": [
+    {
+      "url": "https://avp.fandom.com/wiki/Aliens_vs._Predator_multiplayer_skins",
+      "stalker_rank": 7
+    },
+    {
+      "url": "https://avpunknown.com/games/2010/aliensvspredator",
+      "stalker_rank": 7
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j1PTSeKUhGU",
+      "stalker_rank": 7,
+      "note": "2010 video description, frames not inspected"
+    },
+    {
+      "url": "https://www.supercheats.com/playstation3/aliens-vs-predator/2469/unlock-skins/",
+      "stalker_rank": 7
+    }
+  ],
+  "source_review": "Eight names corroborated; rank 7 preferred for Stalker but discrepancy retained; no visual certification."
 }
