@@ -1,0 +1,41 @@
+{
+  "source": "catalog/character.md",
+  "source_blob": "3322ea306886ce54b03ae28fe98de4e87c5a512b",
+  "status": "research_only",
+  "records": [
+    {
+      "identity": "Dachande / Broken Tusk / Yeyinde",
+      "preferred_reference": "yautja-print-broken-tusk",
+      "related_reference": "yautja-print-dachande",
+      "relation": "adaptation_counterpart",
+      "status": "review_required",
+      "policy": "Group for search; retain both continuity-specific records and IDs."
+    },
+    {
+      "identity": "Golden Angel / Grayback",
+      "preferred_reference": "yautja-film-elder",
+      "related_reference": "yautja-print-golden-angel",
+      "relation": "licensed_younger_depiction",
+      "status": "review_required",
+      "policy": "Keep 1718 and Prey pistol narratives separate."
+    },
+    {
+      "identity": "Machiko Noguchi",
+      "preferred_reference": "yautja-print-machiko",
+      "relation": "species_guard",
+      "policy": "Human; Yautja equipment and licensed female Predator marketing do not change species."
+    },
+    {
+      "identity": "Ahab",
+      "preferred_reference": "yautja-print-ahab",
+      "relation": "edition_guard",
+      "policy": "Separate comic appearances from NECA accessories."
+    },
+    {
+      "identity": "Dark",
+      "preferred_reference": "yautja-game-2010-dark",
+      "relation": "alias_guard",
+      "policy": "Multiplayer skin naming is not proof of spoken campaign name."
+    }
+  ]
+}
