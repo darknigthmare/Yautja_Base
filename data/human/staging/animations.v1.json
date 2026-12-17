@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-animation-001",
+      "name": "Marcher",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-002",
+      "name": "Courir",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-003",
+      "name": "Trottiner",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-004",
+      "name": "Monter escalier",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-005",
+      "name": "Descendre escalier",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-006",
+      "name": "S'asseoir",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-007",
+      "name": "Se relever",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-008",
+      "name": "Nager",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-009",
+      "name": "Flotter",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-010",
+      "name": "Grimper échelle",
+      "family": "locomotion",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-011",
+      "name": "Dormir",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-012",
+      "name": "Se réveiller",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-013",
+      "name": "Manger",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-014",
+      "name": "Boire",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-015",
+      "name": "Lire",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-016",
+      "name": "Écrire",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-017",
+      "name": "Téléphoner",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-018",
+      "name": "Se laver les mains",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-019",
+      "name": "S'habiller",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-020",
+      "name": "Ranger",
+      "family": "daily",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-021",
+      "name": "Pêcher",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-022",
+      "name": "Trier poissons",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-023",
+      "name": "Porter caisse",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-024",
+      "name": "Balayer",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-025",
+      "name": "Jardiner",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-026",
+      "name": "Réparer moteur",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-027",
+      "name": "Examiner échantillon",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-028",
+      "name": "Utiliser terminal",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-029",
+      "name": "Cuisiner",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-030",
+      "name": "Servir repas",
+      "family": "work",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-031",
+      "name": "Saluer",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-032",
+      "name": "Discuter",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-033",
+      "name": "Écouter",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-034",
+      "name": "Applaudir",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-035",
+      "name": "Faire signe",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-036",
+      "name": "Rire",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-037",
+      "name": "Danser",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-038",
+      "name": "Remercier",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-039",
+      "name": "Montrer objet",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-040",
+      "name": "Échanger objet",
+      "family": "social",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-041",
+      "name": "Accompagner patient",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-042",
+      "name": "Pousser fauteuil",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-043",
+      "name": "Marcher avec canne",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-044",
+      "name": "Marcher avec béquilles",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-045",
+      "name": "Aider à se relever",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-046",
+      "name": "Examiner patient",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-047",
+      "name": "Poser bandage fictif",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-048",
+      "name": "Porter civière",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-049",
+      "name": "Se reposer",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-050",
+      "name": "Attendre consultation",
+      "family": "care",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-051",
+      "name": "Ouvrir porte",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-052",
+      "name": "Fermer porte",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-053",
+      "name": "Ouvrir fenêtre",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-054",
+      "name": "Tenir parapluie",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-055",
+      "name": "Se protéger du vent",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-056",
+      "name": "Entrer véhicule",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-057",
+      "name": "Sortir véhicule",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-058",
+      "name": "Conduire",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-059",
+      "name": "Ramer",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-060",
+      "name": "Embarquer",
+      "family": "environment",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-061",
+      "name": "Surprise",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-062",
+      "name": "Inquiétude",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-063",
+      "name": "Soulagement",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-064",
+      "name": "Observer anomalie",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-065",
+      "name": "Appeler assistance",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-066",
+      "name": "Se mettre à l'abri",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-067",
+      "name": "Attendre secours",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-068",
+      "name": "Reddition",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-069",
+      "name": "Reconnaissance",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    },
+    {
+      "id": "human-draft-animation-070",
+      "name": "Retrouvailles",
+      "family": "reaction",
+      "origin": "original_template",
+      "status": "planned",
+      "asset_ref": null,
+      "compatible_anatomy_refs": [],
+      "loop": null
+    }
+  ]
+}
