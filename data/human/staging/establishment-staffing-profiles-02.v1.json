@@ -1,0 +1,1211 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-establishment-staffing-025",
+      "establishment_ref": "human-draft-establishment-004",
+      "schedule_ref": "human-draft-establishment-schedule-004",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-commercant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-026",
+      "establishment_ref": "human-draft-establishment-007",
+      "schedule_ref": "human-draft-establishment-schedule-007",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-serveur",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-cuisinier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-027",
+      "establishment_ref": "human-draft-establishment-008",
+      "schedule_ref": "human-draft-establishment-schedule-008",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-serveur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-028",
+      "establishment_ref": "human-draft-establishment-009",
+      "schedule_ref": "human-draft-establishment-schedule-009",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-commercant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-029",
+      "establishment_ref": "human-draft-establishment-010",
+      "schedule_ref": "human-draft-establishment-schedule-010",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Ouvrier",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-logisticien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-030",
+      "establishment_ref": "human-draft-establishment-012",
+      "schedule_ref": "human-draft-establishment-schedule-012",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-eleveur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-031",
+      "establishment_ref": "human-draft-establishment-013",
+      "schedule_ref": "human-draft-establishment-schedule-013",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agriculteur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-032",
+      "establishment_ref": "human-draft-establishment-014",
+      "schedule_ref": "human-draft-establishment-schedule-014",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agriculteur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-033",
+      "establishment_ref": "human-draft-establishment-015",
+      "schedule_ref": "human-draft-establishment-schedule-015",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-botaniste",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-agriculteur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-034",
+      "establishment_ref": "human-draft-establishment-016",
+      "schedule_ref": "human-draft-establishment-schedule-016",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agriculteur",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-agent-administratif",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-035",
+      "establishment_ref": "human-draft-establishment-017",
+      "schedule_ref": "human-draft-establishment-schedule-017",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-bucheron",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-036",
+      "establishment_ref": "human-draft-establishment-018",
+      "schedule_ref": "human-draft-establishment-schedule-018",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-botaniste",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-037",
+      "establishment_ref": "human-draft-establishment-019",
+      "schedule_ref": "human-draft-establishment-schedule-019",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-eleveur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-038",
+      "establishment_ref": "human-draft-establishment-020",
+      "schedule_ref": "human-draft-establishment-schedule-020",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-meunier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-039",
+      "establishment_ref": "human-draft-establishment-024",
+      "schedule_ref": "human-draft-establishment-schedule-024",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-marin",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-040",
+      "establishment_ref": "human-draft-establishment-025",
+      "schedule_ref": "human-draft-establishment-schedule-025",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-capitaine",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-agent-administratif",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-041",
+      "establishment_ref": "human-draft-establishment-026",
+      "schedule_ref": "human-draft-establishment-schedule-026",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-plongeur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-042",
+      "establishment_ref": "human-draft-establishment-027",
+      "schedule_ref": "human-draft-establishment-schedule-027",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-capitaine",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-marin",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-043",
+      "establishment_ref": "human-draft-establishment-028",
+      "schedule_ref": "human-draft-establishment-schedule-028",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-logisticien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-044",
+      "establishment_ref": "human-draft-establishment-029",
+      "schedule_ref": "human-draft-establishment-schedule-029",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-poissonnier",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-docker",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-045",
+      "establishment_ref": "human-draft-establishment-030",
+      "schedule_ref": "human-draft-establishment-schedule-030",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-mecanicien-naval",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-046",
+      "establishment_ref": "human-draft-establishment-033",
+      "schedule_ref": "human-draft-establishment-schedule-033",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Technicien industriel",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-047",
+      "establishment_ref": "human-draft-establishment-034",
+      "schedule_ref": "human-draft-establishment-schedule-034",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-mineur",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-geologue",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-048",
+      "establishment_ref": "human-draft-establishment-035",
+      "schedule_ref": "human-draft-establishment-schedule-035",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-soudeur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-049",
+      "establishment_ref": "human-draft-establishment-036",
+      "schedule_ref": "human-draft-establishment-schedule-036",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-charpentier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-050",
+      "establishment_ref": "human-draft-establishment-037",
+      "schedule_ref": "human-draft-establishment-schedule-037",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-electricien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-051",
+      "establishment_ref": "human-draft-establishment-038",
+      "schedule_ref": "human-draft-establishment-schedule-038",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-roboticien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-052",
+      "establishment_ref": "human-draft-establishment-039",
+      "schedule_ref": "human-draft-establishment-schedule-039",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-d-entretien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-053",
+      "establishment_ref": "human-draft-establishment-040",
+      "schedule_ref": "human-draft-establishment-schedule-040",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-artisan",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-054",
+      "establishment_ref": "human-draft-establishment-042",
+      "schedule_ref": "human-draft-establishment-schedule-042",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-administratif",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-serveur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-055",
+      "establishment_ref": "human-draft-establishment-043",
+      "schedule_ref": "human-draft-establishment-schedule-043",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-d-entretien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-056",
+      "establishment_ref": "human-draft-establishment-044",
+      "schedule_ref": "human-draft-establishment-schedule-044",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-cuisinier",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-serveur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-057",
+      "establishment_ref": "human-draft-establishment-045",
+      "schedule_ref": "human-draft-establishment-schedule-045",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-guide-touristique",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-058",
+      "establishment_ref": "human-draft-establishment-046",
+      "schedule_ref": "human-draft-establishment-schedule-046",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-sauveteur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-059",
+      "establishment_ref": "human-draft-establishment-047",
+      "schedule_ref": "human-draft-establishment-schedule-047",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Masseur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-060",
+      "establishment_ref": "human-draft-establishment-048",
+      "schedule_ref": "human-draft-establishment-schedule-048",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-jardinier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-061",
+      "establishment_ref": "human-draft-establishment-049",
+      "schedule_ref": "human-draft-establishment-schedule-049",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-entraineur-sportif",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-062",
+      "establishment_ref": "human-draft-establishment-050",
+      "schedule_ref": "human-draft-establishment-schedule-050",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-administratif",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-063",
+      "establishment_ref": "human-draft-establishment-052",
+      "schedule_ref": "human-draft-establishment-schedule-052",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-medecin",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-infirmier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-064",
+      "establishment_ref": "human-draft-establishment-053",
+      "schedule_ref": "human-draft-establishment-schedule-053",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-pharmacien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-065",
+      "establishment_ref": "human-draft-establishment-056",
+      "schedule_ref": "human-draft-establishment-schedule-056",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-dentiste",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-066",
+      "establishment_ref": "human-draft-establishment-057",
+      "schedule_ref": "human-draft-establishment-schedule-057",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-biologiste",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-067",
+      "establishment_ref": "human-draft-establishment-059",
+      "schedule_ref": "human-draft-establishment-schedule-059",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-ambulancier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-068",
+      "establishment_ref": "human-draft-establishment-060",
+      "schedule_ref": "human-draft-establishment-schedule-060",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-infirmier",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-agent-d-entretien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-069",
+      "establishment_ref": "human-draft-establishment-061",
+      "schedule_ref": "human-draft-establishment-schedule-061",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-banquier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-070",
+      "establishment_ref": "human-draft-establishment-062",
+      "schedule_ref": "human-draft-establishment-schedule-062",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-administratif",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-071",
+      "establishment_ref": "human-draft-establishment-063",
+      "schedule_ref": "human-draft-establishment-schedule-063",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-facteur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-072",
+      "establishment_ref": "human-draft-establishment-064",
+      "schedule_ref": "human-draft-establishment-schedule-064",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-coiffeur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-073",
+      "establishment_ref": "human-draft-establishment-065",
+      "schedule_ref": "human-draft-establishment-schedule-065",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-d-entretien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-074",
+      "establishment_ref": "human-draft-establishment-067",
+      "schedule_ref": "human-draft-establishment-schedule-067",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-commercant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-075",
+      "establishment_ref": "human-draft-establishment-068",
+      "schedule_ref": "human-draft-establishment-schedule-068",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-mecanicien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-076",
+      "establishment_ref": "human-draft-establishment-069",
+      "schedule_ref": "human-draft-establishment-schedule-069",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-immobilier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-077",
+      "establishment_ref": "human-draft-establishment-070",
+      "schedule_ref": "human-draft-establishment-schedule-070",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-d-entretien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-078",
+      "establishment_ref": "human-draft-establishment-072",
+      "schedule_ref": "human-draft-establishment-schedule-072",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-enseignant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-079",
+      "establishment_ref": "human-draft-establishment-073",
+      "schedule_ref": "human-draft-establishment-schedule-073",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-enseignant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-080",
+      "establishment_ref": "human-draft-establishment-074",
+      "schedule_ref": "human-draft-establishment-schedule-074",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-enseignant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-081",
+      "establishment_ref": "human-draft-establishment-075",
+      "schedule_ref": "human-draft-establishment-schedule-075",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-bibliothecaire",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-082",
+      "establishment_ref": "human-draft-establishment-076",
+      "schedule_ref": "human-draft-establishment-schedule-076",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Conservateur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-083",
+      "establishment_ref": "human-draft-establishment-077",
+      "schedule_ref": "human-draft-establishment-schedule-077",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Projectionniste",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-084",
+      "establishment_ref": "human-draft-establishment-078",
+      "schedule_ref": "human-draft-establishment-schedule-078",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Acteur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-085",
+      "establishment_ref": "human-draft-establishment-079",
+      "schedule_ref": "human-draft-establishment-schedule-079",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-commercant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-086",
+      "establishment_ref": "human-draft-establishment-083",
+      "schedule_ref": "human-draft-establishment-schedule-083",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-gardien-de-prison",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-087",
+      "establishment_ref": "human-draft-establishment-084",
+      "schedule_ref": "human-draft-establishment-schedule-084",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-pompier",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-088",
+      "establishment_ref": "human-draft-establishment-086",
+      "schedule_ref": "human-draft-establishment-schedule-086",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-astronome",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-089",
+      "establishment_ref": "human-draft-establishment-087",
+      "schedule_ref": "human-draft-establishment-schedule-087",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Météorologue",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-090",
+      "establishment_ref": "human-draft-establishment-088",
+      "schedule_ref": "human-draft-establishment-schedule-088",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-medecin",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-agent-de-securite",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-091",
+      "establishment_ref": "human-draft-establishment-089",
+      "schedule_ref": "human-draft-establishment-schedule-089",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-instructeur-militaire",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-092",
+      "establishment_ref": "human-draft-establishment-090",
+      "schedule_ref": "human-draft-establishment-schedule-090",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-agent-de-securite",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-093",
+      "establishment_ref": "human-draft-establishment-091",
+      "schedule_ref": "human-draft-establishment-schedule-091",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-ingenieur-militaire",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-soudeur",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-094",
+      "establishment_ref": "human-draft-establishment-093",
+      "schedule_ref": "human-draft-establishment-schedule-093",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-chirurgien",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-roboticien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-095",
+      "establishment_ref": "human-draft-establishment-094",
+      "schedule_ref": "human-draft-establishment-schedule-094",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-roboticien",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-096",
+      "establishment_ref": "human-draft-establishment-095",
+      "schedule_ref": "human-draft-establishment-schedule-095",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-botaniste",
+          "headcount_candidate": null
+        },
+        {
+          "archetype_ref": "human-draft-geologue",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-097",
+      "establishment_ref": "human-draft-establishment-096",
+      "schedule_ref": "human-draft-establishment-schedule-096",
+      "role_candidates": [
+        {
+          "unresolved_role_name": "Technicien industriel",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-098",
+      "establishment_ref": "human-draft-establishment-098",
+      "schedule_ref": "human-draft-establishment-schedule-098",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-commercant",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-099",
+      "establishment_ref": "human-draft-establishment-099",
+      "schedule_ref": "human-draft-establishment-schedule-099",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-artisan",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-staffing-100",
+      "establishment_ref": "human-draft-establishment-100",
+      "schedule_ref": "human-draft-establishment-schedule-100",
+      "role_candidates": [
+        {
+          "archetype_ref": "human-draft-diplomate",
+          "headcount_candidate": null
+        }
+      ],
+      "assignment_policy": "contextual_optional",
+      "shift_assignment": null,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Candidate staffing roles only; unresolved names explicitly retained for reconciliation. Headcounts, species, era, qualifications and shift allocation require review."
+}
