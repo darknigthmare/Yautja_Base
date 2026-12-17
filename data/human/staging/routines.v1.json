@@ -1,0 +1,1182 @@
+{
+  "version": 1,
+  "status": "staging",
+  "note": "Illustrative daytime schedules, not mandatory; shift and leisure variants pending.",
+  "entries": [
+    {
+      "id": "human-draft-routine-001",
+      "name": "Pêcheur",
+      "archetype_ref": "human-draft-pecheur",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "fishing"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "fishing"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-002",
+      "name": "Agriculteur",
+      "archetype_ref": "human-draft-agriculteur",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "farming"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "farming"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-003",
+      "name": "Médecin",
+      "archetype_ref": "human-draft-medecin",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "care"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "care"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-004",
+      "name": "Infirmier",
+      "archetype_ref": "human-draft-infirmier",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "care"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "care"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-005",
+      "name": "Biologiste",
+      "archetype_ref": "human-draft-biologiste",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "research"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "research"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-006",
+      "name": "Mécanicien",
+      "archetype_ref": "human-draft-mecanicien",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "repair"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "repair"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-007",
+      "name": "Cuisinier",
+      "archetype_ref": "human-draft-cuisinier",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "cooking"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "cooking"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-008",
+      "name": "Serveur",
+      "archetype_ref": "human-draft-serveur",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "service"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "service"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-009",
+      "name": "Enseignant",
+      "archetype_ref": "human-draft-enseignant",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "teaching"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "teaching"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-010",
+      "name": "Docker",
+      "archetype_ref": "human-draft-docker",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "cargo"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "cargo"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-011",
+      "name": "Marin",
+      "archetype_ref": "human-draft-marin",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "navigation"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "navigation"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-012",
+      "name": "Commerçant",
+      "archetype_ref": "human-draft-commercant",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "trade"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "trade"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-013",
+      "name": "Mineur",
+      "archetype_ref": "human-draft-mineur",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "mining"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "mining"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-014",
+      "name": "Électricien",
+      "archetype_ref": "human-draft-electricien",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-015",
+      "name": "Journaliste",
+      "archetype_ref": "human-draft-journaliste",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "reporting"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "reporting"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-016",
+      "name": "Pilote civil",
+      "archetype_ref": "human-draft-pilote-civil",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "transport"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "transport"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-017",
+      "name": "Retraité",
+      "archetype_ref": "human-draft-retraite",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "leisure"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "leisure"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-018",
+      "name": "Touriste",
+      "archetype_ref": "human-draft-touriste",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "sightseeing"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "sightseeing"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-019",
+      "name": "Étudiant",
+      "archetype_ref": "human-draft-etudiant",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "study"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "study"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-020",
+      "name": "Agent de sécurité",
+      "archetype_ref": "human-draft-agent-de-securite",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "service"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "service"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-021",
+      "name": "Policier",
+      "archetype_ref": "human-draft-policier",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "service"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "service"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-022",
+      "name": "Fantassin",
+      "archetype_ref": "human-draft-fantassin",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "service"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "service"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-023",
+      "name": "Colon spatial",
+      "archetype_ref": "human-draft-colon-spatial",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "maintenance"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-024",
+      "name": "Archéologue",
+      "archetype_ref": "human-draft-archeologue",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "research"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "research"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    },
+    {
+      "id": "human-draft-routine-025",
+      "name": "Sage-femme",
+      "archetype_ref": "human-draft-sage-femme",
+      "origin": "original_template",
+      "status": "planned",
+      "schedule": [
+        {
+          "hour": 6,
+          "activity": "wake"
+        },
+        {
+          "hour": 7,
+          "activity": "breakfast"
+        },
+        {
+          "hour": 8,
+          "activity": "care"
+        },
+        {
+          "hour": 12,
+          "activity": "meal"
+        },
+        {
+          "hour": 13,
+          "activity": "care"
+        },
+        {
+          "hour": 17,
+          "activity": "personal_time"
+        },
+        {
+          "hour": 19,
+          "activity": "meal"
+        },
+        {
+          "hour": 22,
+          "activity": "sleep"
+        }
+      ],
+      "override_events": [
+        "emergency",
+        "health",
+        "weather",
+        "shift_change"
+      ]
+    }
+  ]
+}
