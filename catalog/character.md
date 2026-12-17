@@ -1,4 +1,4 @@
-# character — 363 références
+# character — 402 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -4711,4 +4711,667 @@ Candidat de crossover, distinct de la continuité principale.
 **Notes** : Source générale; disponibilité actuelle et preuve individuelle non établies.
 
 **Sources de la fiche** : [Ghost Recon Wildlands — Predator challenge announcement](https://news.ubisoft.com/en-us/article/5bMAmXswrJeBLSlnoResJT/ghost-recon-wildlands-legendary-movie-monster-the-predator-coming-in-free-dlc)
+
+## Dutch — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-dutch`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Predator — Predator — ordinateurs 8/16 bits
+
+- **ID** : `yautja-game-retro-computer-predator`
+- **Œuvres** : Predator — ordinateurs 8/16 bits
+- **Provenance** : licensed · predator-1987
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Dutch — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-dutch`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Predator — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-predator`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Mike Harrigan — Predator 2 — Mega Drive / Genesis
+
+- **ID** : `yautja-game-retro-genesis-mike-harrigan`
+- **Œuvres** : Predator 2 — Mega Drive / Genesis
+- **Provenance** : licensed · predator2-megadrive
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Predator — Predator 2 — Mega Drive / Genesis
+
+- **ID** : `yautja-game-retro-genesis-predator`
+- **Œuvres** : Predator 2 — Mega Drive / Genesis
+- **Provenance** : licensed · predator2-megadrive
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Mike Harrigan — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-mike-harrigan`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Predator — Predator 2 — Master System / Game Gear
+
+- **ID** : `yautja-game-retro-sms-predator`
+- **Œuvres** : Predator 2 — Master System / Game Gear
+- **Provenance** : licensed · predator2-ms-gg
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Master System uniquement; Game Gear non confirmé.
+
+**Sources de la fiche** : [Predator 2 Games (1990–1992)](https://www.avpgalaxy.net/games/predator-2/)
+
+## Mike Harrigan — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-mike-harrigan`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Predator — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-predator`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Jim Hopper — Predator 1987
+
+- **ID** : `yautja-film-p87-jim-hopper`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## General Phillips — Predator 1987
+
+- **ID** : `yautja-film-p87-general-phillips`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Danny Archuleta — Predator 2
+
+- **ID** : `yautja-film-p2-detail-danny-archuleta`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Peter Keyes — Predator 2
+
+- **ID** : `yautja-film-p2-detail-peter-keyes`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Garber — Predator 2
+
+- **ID** : `yautja-film-p2-detail-garber`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## King Willie — Predator 2
+
+- **ID** : `yautja-film-p2-detail-king-willie`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## El Scorpio — Predator 2
+
+- **ID** : `yautja-film-p2-detail-el-scorpio`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Maxwell Stafford — AVP 2004
+
+- **ID** : `yautja-film-avp04-maxwell-stafford`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Graeme Miller — AVP 2004
+
+- **ID** : `yautja-film-avp04-graeme-miller`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Mark Verheiden — AVP 2004
+
+- **ID** : `yautja-film-avp04-mark-verheiden`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Adele Rousseau — AVP 2004
+
+- **ID** : `yautja-film-avp04-adele-rousseau`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Grid — AVP 2004
+
+- **ID** : `yautja-film-avp04-grid`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Sheriff Morales — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-sheriff-morales`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Jesse — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-jesse`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Dale — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-dale`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Colonel Stevens — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-colonel-stevens`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Ms Yutani — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-ms-yutani`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Isabelle — Predators 2010
+
+- **ID** : `yautja-film-predators10-isabelle`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Nikolai — Predators 2010
+
+- **ID** : `yautja-film-predators10-nikolai`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Hanzo — Predators 2010
+
+- **ID** : `yautja-film-predators10-hanzo`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Mombasa — Predators 2010
+
+- **ID** : `yautja-film-predators10-mombasa`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Stans — Predators 2010
+
+- **ID** : `yautja-film-predators10-stans`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Edwin — Predators 2010
+
+- **ID** : `yautja-film-predators10-edwin`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Cuchillo — Predators 2010
+
+- **ID** : `yautja-film-predators10-cuchillo`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Noland — Predators 2010
+
+- **ID** : `yautja-film-predators10-noland`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Sean Keyes — The Predator 2018
+
+- **ID** : `yautja-film-p2018-sean-keyes`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Sapir — The Predator 2018
+
+- **ID** : `yautja-film-p2018-sapir`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Sarii — Prey 2022
+
+- **ID** : `yautja-film-prey22-sarii`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Raphael Adolini — Prey 2022
+
+- **ID** : `yautja-film-prey22-raphael-adolini`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 

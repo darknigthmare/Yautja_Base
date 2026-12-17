@@ -1,4 +1,4 @@
-# location — 173 références
+# location — 209 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -2358,4 +2358,616 @@ Candidat de localisation ou véhicule propre à cette adaptation.
 **Notes** : Verify original intro spelling. Source générale, preuve individuelle non établie; ne présuppose pas un lieu physique distinct.
 
 **Sources de la fiche** : [Alien vs. Predator — Predator Hunter guide (2006)](https://gamefaqs.gamespot.com/arcade/583716-alien-vs-predator/faqs/41975)
+
+## Ethereal Zone — Predator — NES
+
+- **ID** : `yautja-game-retro-nes-ethereal-zone`
+- **Œuvres** : Predator — NES
+- **Provenance** : licensed · predator-nes-1988
+- **Vérification** : to_verify
+
+Candidat de contenu de cette adaptation rétro.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Sprite et référence de la plateforme à contrôler.
+
+**Notes** : Piste du registre predator-retro-source-evidence-2026-12-17.json; non revérifiée directement pendant cet import. Ne pas extrapoler aux autres portages.
+
+**Sources de la fiche** : [Predator (video game)](https://en.wikipedia.org/wiki/Predator_%28video_game%29)
+
+## Colombian street fight — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-colombian-street-fight`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Vega penthouse — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-vega-penthouse`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Subway — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-subway`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Predator ship — Predator 2 computers
+
+- **ID** : `yautja-game-retro-p2pc-predator-ship`
+- **Œuvres** : Predator 2 — ordinateurs
+- **Provenance** : licensed · predator2-computers
+- **Vérification** : partial
+
+Contenu documenté dans Computer adaptation; détails par portage à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale par plateforme à collecter.
+
+**Notes** : Extrait documentaire consulté le 2026-12-17; libellé normalisé, pas de certification visuelle.
+
+**Sources de la fiche** : [Predator 2 video game adaptations](https://www.avpcentral.com/predator-2)
+
+## Camp de guérilleros — Predator 1987
+
+- **ID** : `yautja-film-p87-guerrilla-camp`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Élément candidat du film Predator (1987), à documenter individuellement.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture du film et références de production à rechercher.
+
+**Notes** : Source générale; preuve individuelle non contrôlée. Distinguer composant et équipement parent.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Briefing base — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-briefing-base`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Landing zone — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-landing-zone`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## River crossing — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-river-crossing`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Waterfall — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-waterfall`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Final duel clearing — Predator 1987
+
+- **ID** : `yautja-film-p87-detail-final-duel-clearing`
+- **Œuvres** : Predator
+- **Provenance** : licensed · Predator (1987)
+- **Vérification** : to_verify
+
+Candidat de documentation du film; présence et identité exactes à contrôler.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique et contexte à rechercher.
+
+**Notes** : Source générale; ne présuppose pas un équipement distinct ni une espèce précise.
+
+**Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
+
+## Subway — Predator 2
+
+- **ID** : `yautja-film-p2-detail-subway`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Slaughterhouse — Predator 2
+
+- **ID** : `yautja-film-p2-detail-slaughterhouse`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Trophy room — Predator 2
+
+- **ID** : `yautja-film-p2-detail-trophy-room`
+- **Œuvres** : Predator 2
+- **Provenance** : licensed · Predator 2
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predator 2.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; attribution et éventuelles correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Predator 2 — fiche officielle](https://www.20thcenturystudios.com/movies/predator-2)
+
+## Whaling station — AVP 2004
+
+- **ID** : `yautja-film-avp04-whaling-station`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Ice tunnel — AVP 2004
+
+- **ID** : `yautja-film-avp04-ice-tunnel`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Sacrificial chamber — AVP 2004
+
+- **ID** : `yautja-film-avp04-sacrificial-chamber`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Candidat de documentation du film AVP 2004.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; rapprochement interœuvres et identification exacte à vérifier.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Queen chamber — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-queen-chamber`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Plasmacaster chamber — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-plasmacaster-chamber`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Pyramid corridors — AVP 2004
+
+- **ID** : `yautja-film-avp04-pyramid-pyramid-corridors`
+- **Œuvres** : Alien vs. Predator
+- **Provenance** : licensed · Alien vs. Predator (2004)
+- **Vérification** : to_verify
+
+Piste documentaire liée à la pyramide et à son histoire.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
+
+## Hospital — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-hospital`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Power station — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-power-station`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Sporting goods store — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-sporting-goods-store`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Wolf homeworld chamber — AVP Requiem
+
+- **ID** : `yautja-film-avpr-detail-wolf-homeworld-chamber`
+- **Œuvres** : Aliens vs. Predator: Requiem
+- **Provenance** : licensed · Aliens vs. Predator: Requiem
+- **Vérification** : to_verify
+
+Piste documentaire du film Requiem.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; vérifier identité et recoupements avec les fiches existantes.
+
+**Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
+
+## Super Predator hunting camp — Predators 2010
+
+- **ID** : `yautja-film-predators10-super-predator-hunting-camp`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Abandoned drilling structure — Predators 2010
+
+- **ID** : `yautja-film-predators10-abandoned-drilling-structure`
+- **Œuvres** : Predators
+- **Provenance** : licensed · Predators (2010)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Predators.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+
+**Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
+
+## Stargazer laboratory — The Predator 2018
+
+- **ID** : `yautja-film-p2018-stargazer-laboratory`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## School — The Predator 2018
+
+- **ID** : `yautja-film-p2018-school`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Suburban neighborhood — The Predator 2018
+
+- **ID** : `yautja-film-p2018-suburban-neighborhood`
+- **Œuvres** : The Predator
+- **Provenance** : licensed · The Predator (2018)
+- **Vérification** : to_verify
+
+Candidat de documentation du film The Predator.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence filmique individuelle à collecter.
+
+**Notes** : Source générale; vérifier identité, présence et recoupements interœuvres.
+
+**Sources de la fiche** : [The Predator (film)](https://en.wikipedia.org/wiki/The_Predator_(film))
+
+## Trapper camp — Prey 2022
+
+- **ID** : `yautja-film-prey22-trapper-camp`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## River — Prey 2022
+
+- **ID** : `yautja-film-prey22-river`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Burnt forest — Prey 2022
+
+- **ID** : `yautja-film-prey22-burnt-forest`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+
+Candidat de documentation du film Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Capture originale et contexte à rechercher.
+
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+
+**Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
+
+## Viking settlement — Killer of Killers
+
+- **ID** : `yautja-film-kok25-viking-settlement`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : to_verify
+
+Piste documentaire du film animé; présence et dénomination à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence originale et contexte à rechercher.
+
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+
+**Sources de la fiche** : [Predator: Killer of Killers](https://en.wikipedia.org/wiki/Predator%3A_Killer_of_Killers)
+
+## Japanese castle — Killer of Killers
+
+- **ID** : `yautja-film-kok25-japanese-castle`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : to_verify
+
+Piste documentaire du film animé; présence et dénomination à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence originale et contexte à rechercher.
+
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+
+**Sources de la fiche** : [Predator: Killer of Killers](https://en.wikipedia.org/wiki/Predator%3A_Killer_of_Killers)
+
+## World War II airspace — Killer of Killers
+
+- **ID** : `yautja-film-kok25-world-war-ii-airspace`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : to_verify
+
+Piste documentaire du film animé; présence et dénomination à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence originale et contexte à rechercher.
+
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+
+**Sources de la fiche** : [Predator: Killer of Killers](https://en.wikipedia.org/wiki/Predator%3A_Killer_of_Killers)
+
+## Captive storage chamber — Killer of Killers
+
+- **ID** : `yautja-film-kok25-captive-storage-chamber`
+- **Œuvres** : Predator: Killer of Killers
+- **Provenance** : licensed · Predator: Killer of Killers
+- **Vérification** : to_verify
+
+Piste documentaire du film animé; présence et dénomination à confirmer.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence originale et contexte à rechercher.
+
+**Notes** : Source générale; rapprochement avec les parents existants à vérifier.
+
+**Sources de la fiche** : [Predator: Killer of Killers](https://en.wikipedia.org/wiki/Predator%3A_Killer_of_Killers)
 
