@@ -15084,6 +15084,181 @@
         "src-film-p18-wiki"
       ],
       "note": "Référence documentaire candidate; ni identité de modèle ni disponibilité en jeu confirmée."
+    },
+    {
+      "id": "rel-lot288-devlin-yautja-film-dutch",
+      "from_id": "yautja-print-devlin",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-stalking",
+        "src-film-p87"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-john-schaefer-yautja-film-dutch",
+      "from_id": "yautja-print-john-schaefer",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-marvel-omni1",
+        "src-print-theta-last",
+        "src-film-p87"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-mandy-yautja-print-jaya",
+      "from_id": "yautja-print-mandy",
+      "to_id": "yautja-print-jaya",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-hunters-announcement",
+        "src-print-hunters-story"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-enoch-yautja-print-jaya",
+      "from_id": "yautja-print-enoch",
+      "to_id": "yautja-print-jaya",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-hunters-announcement",
+        "src-print-hunters-story"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-john-gustat-yautja-print-rath",
+      "from_id": "yautja-print-john-gustat",
+      "to_id": "yautja-print-rath",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-south-china"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-candidate-south-china-hunter-yautja-print-rath",
+      "from_id": "yautja-print-candidate-south-china-hunter",
+      "to_id": "yautja-print-rath",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-south-china"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-candidate-wakanda-prince-yautja-print-marvel-king",
+      "from_id": "yautja-print-candidate-wakanda-prince",
+      "to_id": "yautja-print-marvel-king",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-black-panther",
+        "src-project-long-biomask-editions-index",
+        "src-avpc-marvel-hunters",
+        "src-print-marvel-kills"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-candidate-graveyard-yautja-print-candidate-wakanda-prince",
+      "from_id": "yautja-print-candidate-graveyard",
+      "to_id": "yautja-print-candidate-wakanda-prince",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-marvel-kills",
+        "src-avpc-marvel-hunters",
+        "src-print-black-panther",
+        "src-project-long-biomask-editions-index"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-candidate-graveyard-yautja-print-marvel-king",
+      "from_id": "yautja-print-candidate-graveyard",
+      "to_id": "yautja-print-marvel-king",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-marvel-kills",
+        "src-avpc-marvel-hunters"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-candidate-pig-iron-yautja-print-candidate-hook",
+      "from_id": "yautja-print-candidate-pig-iron",
+      "to_id": "yautja-print-candidate-hook",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-thicker"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-mal-rek-yautja-print-hish",
+      "from_id": "yautja-print-mal-rek",
+      "to_id": "yautja-print-hish",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh",
+        "src-print-midnight"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-heith-rek-yautja-print-hish",
+      "from_id": "yautja-print-heith-rek",
+      "to_id": "yautja-print-hish",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh",
+        "src-print-midnight"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-bet-karh-yautja-print-hish",
+      "from_id": "yautja-print-bet-karh",
+      "to_id": "yautja-print-hish",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh",
+        "src-print-midnight"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
+    },
+    {
+      "id": "rel-lot288-kaleps-sis-yautja-print-hish",
+      "from_id": "yautja-print-kaleps-sis",
+      "to_id": "yautja-print-hish",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-midnight",
+        "src-print-flesh"
+      ],
+      "note": "Association narrative ou terminologique issue des fiches historiques; continuités et identités distinctes, source primaire à confirmer."
     }
   ]
 }
