@@ -1,9 +1,9 @@
 {
   "counts": {
     "total": 94,
-    "unique": 76,
+    "unique": 78,
     "multiple": 1,
-    "unresolved": 17
+    "unresolved": 15
   },
   "records": [
     {
@@ -153,7 +153,10 @@
     {
       "historical_id": "EC051",
       "name": "Mega-City One Predator",
-      "candidates": []
+      "candidates": [
+        "yautja-print-candidate-mega-city-one"
+      ],
+      "method": "explicit_prior_import"
     },
     {
       "historical_id": "EC014",
@@ -380,7 +383,10 @@
     {
       "historical_id": "EC137",
       "name": "Chasseur de Rite of Passage",
-      "candidates": []
+      "candidates": [
+        "yautja-print-candidate-rite-passage-hunter"
+      ],
+      "method": "explicit_prior_import"
     },
     {
       "historical_id": "E5C003",
