@@ -1258,6 +1258,666 @@
         "src-film-badlands-disney"
       ],
       "note": "Observation individuelle à vérifier."
+    },
+    {
+      "id": "relation-phg114-1011-12-decoy",
+      "from_id": "yautja-game-phg-human-weapon-1011-12",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-1011-12-ruin",
+      "from_id": "yautja-game-phg-human-weapon-1011-12",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-1011-12-harm",
+      "from_id": "yautja-game-phg-human-weapon-1011-12",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-2xl-decoy",
+      "from_id": "yautja-game-phg-human-weapon-2xl",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-2xl-ruin",
+      "from_id": "yautja-game-phg-human-weapon-2xl",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-2xl-harm",
+      "from_id": "yautja-game-phg-human-weapon-2xl",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-grim-tech-19-decoy",
+      "from_id": "yautja-game-phg-human-weapon-grim-tech-19",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-grim-tech-19-ruin",
+      "from_id": "yautja-game-phg-human-weapon-grim-tech-19",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-grim-tech-19-harm",
+      "from_id": "yautja-game-phg-human-weapon-grim-tech-19",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-zr-55-decoy",
+      "from_id": "yautja-game-phg-human-weapon-zr-55",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-zr-55-ruin",
+      "from_id": "yautja-game-phg-human-weapon-zr-55",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-zr-55-harm",
+      "from_id": "yautja-game-phg-human-weapon-zr-55",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-7-06-decoy",
+      "from_id": "yautja-game-phg-human-weapon-7-06",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-7-06-ruin",
+      "from_id": "yautja-game-phg-human-weapon-7-06",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-7-06-harm",
+      "from_id": "yautja-game-phg-human-weapon-7-06",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-pdw-z-decoy",
+      "from_id": "yautja-game-phg-human-weapon-pdw-z",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-pdw-z-ruin",
+      "from_id": "yautja-game-phg-human-weapon-pdw-z",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-pdw-z-harm",
+      "from_id": "yautja-game-phg-human-weapon-pdw-z",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-cs-12-decoy",
+      "from_id": "yautja-game-phg-human-weapon-cs-12",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-cs-12-ruin",
+      "from_id": "yautja-game-phg-human-weapon-cs-12",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-cs-12-harm",
+      "from_id": "yautja-game-phg-human-weapon-cs-12",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-xdb-12-decoy",
+      "from_id": "yautja-game-phg-human-weapon-xdb-12",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-xdb-12-ruin",
+      "from_id": "yautja-game-phg-human-weapon-xdb-12",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-xdb-12-harm",
+      "from_id": "yautja-game-phg-human-weapon-xdb-12",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-djl-33-decoy",
+      "from_id": "yautja-game-phg-human-weapon-djl-33",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-djl-33-ruin",
+      "from_id": "yautja-game-phg-human-weapon-djl-33",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-djl-33-harm",
+      "from_id": "yautja-game-phg-human-weapon-djl-33",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-ar-w-decoy",
+      "from_id": "yautja-game-phg-human-weapon-ar-w",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-ar-w-ruin",
+      "from_id": "yautja-game-phg-human-weapon-ar-w",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-ar-w-harm",
+      "from_id": "yautja-game-phg-human-weapon-ar-w",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-qr-4-decoy",
+      "from_id": "yautja-game-phg-human-weapon-qr-4",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-qr-4-ruin",
+      "from_id": "yautja-game-phg-human-weapon-qr-4",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-qr-4-harm",
+      "from_id": "yautja-game-phg-human-weapon-qr-4",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-gosl-r-decoy",
+      "from_id": "yautja-game-phg-human-weapon-gosl-r",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-gosl-r-ruin",
+      "from_id": "yautja-game-phg-human-weapon-gosl-r",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-gosl-r-harm",
+      "from_id": "yautja-game-phg-human-weapon-gosl-r",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-g-row-decoy",
+      "from_id": "yautja-game-phg-human-weapon-g-row",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-g-row-ruin",
+      "from_id": "yautja-game-phg-human-weapon-g-row",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-g-row-harm",
+      "from_id": "yautja-game-phg-human-weapon-g-row",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-7en-decoy",
+      "from_id": "yautja-game-phg-human-weapon-7en",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-7en-ruin",
+      "from_id": "yautja-game-phg-human-weapon-7en",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-7en-harm",
+      "from_id": "yautja-game-phg-human-weapon-7en",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-sawz-50-decoy",
+      "from_id": "yautja-game-phg-human-weapon-sawz-50",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-sawz-50-ruin",
+      "from_id": "yautja-game-phg-human-weapon-sawz-50",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-sawz-50-harm",
+      "from_id": "yautja-game-phg-human-weapon-sawz-50",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-abr-z-decoy",
+      "from_id": "yautja-game-phg-human-weapon-abr-z",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-abr-z-ruin",
+      "from_id": "yautja-game-phg-human-weapon-abr-z",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-abr-z-harm",
+      "from_id": "yautja-game-phg-human-weapon-abr-z",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-rp-103-decoy",
+      "from_id": "yautja-game-phg-human-weapon-rp-103",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-rp-103-ruin",
+      "from_id": "yautja-game-phg-human-weapon-rp-103",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-rp-103-harm",
+      "from_id": "yautja-game-phg-human-weapon-rp-103",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-s-red-decoy",
+      "from_id": "yautja-game-phg-human-weapon-s-red",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-s-red-ruin",
+      "from_id": "yautja-game-phg-human-weapon-s-red",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-s-red-harm",
+      "from_id": "yautja-game-phg-human-weapon-s-red",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-d34-d-decoy",
+      "from_id": "yautja-game-phg-human-weapon-d34-d",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-d34-d-ruin",
+      "from_id": "yautja-game-phg-human-weapon-d34-d",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-d34-d-harm",
+      "from_id": "yautja-game-phg-human-weapon-d34-d",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-hammerhead-decoy",
+      "from_id": "yautja-game-phg-human-weapon-hammerhead",
+      "to_id": "yautja-game-phg-weapon-shader-decoy",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-hammerhead-ruin",
+      "from_id": "yautja-game-phg-human-weapon-hammerhead",
+      "to_id": "yautja-game-phg-weapon-shader-ruin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
+    },
+    {
+      "id": "relation-phg114-hammerhead-harm",
+      "from_id": "yautja-game-phg-human-weapon-hammerhead",
+      "to_id": "yautja-game-phg-weapon-shader-harm",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-alpha114"
+      ],
+      "note": "Compatibilité historique patch 1.14, reprise du chapitre 62 ; libellé et état actuel à vérifier."
     }
   ]
 }
