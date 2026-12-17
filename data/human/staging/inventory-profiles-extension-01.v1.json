@@ -1,0 +1,766 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-inventory-profiles-041",
+      "name": "Boulanger",
+      "family": "civil",
+      "archetype_ref": "human-draft-boulanger",
+      "equipment_refs": [
+        "human-draft-portable-items-003"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-042",
+      "name": "Libraire",
+      "family": "civil",
+      "archetype_ref": "human-draft-libraire",
+      "equipment_refs": [
+        "human-draft-portable-items-013"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-043",
+      "name": "Coiffeur",
+      "family": "civil",
+      "archetype_ref": "human-draft-coiffeur",
+      "equipment_refs": [
+        "human-draft-accessories-personal-009"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-044",
+      "name": "Livreur",
+      "family": "civil",
+      "archetype_ref": "human-draft-livreur",
+      "equipment_refs": [
+        "human-draft-accessories-professional-006"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-045",
+      "name": "Comptable",
+      "family": "civil",
+      "archetype_ref": "human-draft-comptable",
+      "equipment_refs": [
+        "human-draft-portable-items-012"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-046",
+      "name": "Fleuriste",
+      "family": "civil",
+      "archetype_ref": "human-draft-fleuriste",
+      "equipment_refs": [
+        "human-draft-portable-items-031"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-047",
+      "name": "Peintre en bâtiment",
+      "family": "civil",
+      "archetype_ref": "human-draft-peintre-en-batiment",
+      "equipment_refs": [
+        "human-draft-portable-items-030"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-048",
+      "name": "Plombier",
+      "family": "civil",
+      "archetype_ref": "human-draft-plombier",
+      "equipment_refs": [
+        "human-draft-portable-items-026"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-049",
+      "name": "Menuisier",
+      "family": "civil",
+      "archetype_ref": "human-draft-menuisier",
+      "equipment_refs": [
+        "human-draft-portable-items-024"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-050",
+      "name": "Guide touristique",
+      "family": "civil",
+      "archetype_ref": "human-draft-guide-touristique",
+      "equipment_refs": [
+        "human-draft-portable-items-006"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-051",
+      "name": "Aquaculteur",
+      "family": "maritime",
+      "archetype_ref": "human-draft-aquaculteur",
+      "equipment_refs": [
+        "human-draft-portable-items-034"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-052",
+      "name": "Ostréiculteur",
+      "family": "maritime",
+      "archetype_ref": "human-draft-ostreiculteur",
+      "equipment_refs": [
+        "human-draft-portable-items-033"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-053",
+      "name": "Pisciculteur",
+      "family": "maritime",
+      "archetype_ref": "human-draft-pisciculteur",
+      "equipment_refs": [
+        "human-draft-portable-items-035"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-054",
+      "name": "Gardien de phare",
+      "family": "maritime",
+      "archetype_ref": "human-draft-gardien-de-phare",
+      "equipment_refs": [
+        "human-draft-portable-items-004"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-055",
+      "name": "Hydrographe",
+      "family": "maritime",
+      "archetype_ref": "human-draft-hydrographe",
+      "equipment_refs": [
+        "human-draft-portable-items-006"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-056",
+      "name": "Skipper",
+      "family": "maritime",
+      "archetype_ref": "human-draft-skipper",
+      "equipment_refs": [
+        "human-draft-portable-items-007"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-057",
+      "name": "Matelot",
+      "family": "maritime",
+      "archetype_ref": "human-draft-matelot",
+      "equipment_refs": [
+        "human-draft-portable-items-022"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-058",
+      "name": "Gréeur",
+      "family": "maritime",
+      "archetype_ref": "human-draft-greeur",
+      "equipment_refs": [
+        "human-draft-portable-items-023"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-059",
+      "name": "Inspecteur maritime",
+      "family": "maritime",
+      "archetype_ref": "human-draft-inspecteur-maritime",
+      "equipment_refs": [
+        "human-draft-accessories-personal-009"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-060",
+      "name": "Capitaine de ferry",
+      "family": "maritime",
+      "archetype_ref": "human-draft-capitaine-de-ferry",
+      "equipment_refs": [
+        "human-draft-portable-items-010"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-061",
+      "name": "Dentiste",
+      "family": "medical",
+      "archetype_ref": "human-draft-dentiste",
+      "equipment_refs": [
+        "human-draft-accessories-personal-007"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-062",
+      "name": "Pharmacien",
+      "family": "medical",
+      "archetype_ref": "human-draft-pharmacien",
+      "equipment_refs": [
+        "human-draft-portable-items-011"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-063",
+      "name": "Ergothérapeute",
+      "family": "medical",
+      "archetype_ref": "human-draft-ergotherapeute",
+      "equipment_refs": [
+        "human-draft-accessories-personal-009"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-064",
+      "name": "Psychologue",
+      "family": "medical",
+      "archetype_ref": "human-draft-psychologue",
+      "equipment_refs": [
+        "human-draft-accessories-personal-009"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-065",
+      "name": "Aide-soignant",
+      "family": "medical",
+      "archetype_ref": "human-draft-aide-soignant",
+      "equipment_refs": [
+        "human-draft-accessories-professional-002"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-066",
+      "name": "Botaniste",
+      "family": "science",
+      "archetype_ref": "human-draft-botaniste",
+      "equipment_refs": [
+        "human-draft-portable-items-040"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-067",
+      "name": "Zoologiste",
+      "family": "science",
+      "archetype_ref": "human-draft-zoologiste",
+      "equipment_refs": [
+        "human-draft-portable-items-008"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-068",
+      "name": "Physicien",
+      "family": "science",
+      "archetype_ref": "human-draft-physicien",
+      "equipment_refs": [
+        "human-draft-portable-items-012"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-069",
+      "name": "Chimiste",
+      "family": "science",
+      "archetype_ref": "human-draft-chimiste",
+      "equipment_refs": [
+        "human-draft-portable-items-040"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-070",
+      "name": "Climatologue",
+      "family": "science",
+      "archetype_ref": "human-draft-climatologue",
+      "equipment_refs": [
+        "human-draft-portable-items-043"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-071",
+      "name": "Scribe antique",
+      "family": "historical",
+      "archetype_ref": "human-draft-scribe-antique",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-072",
+      "name": "Potier antique",
+      "family": "historical",
+      "archetype_ref": "human-draft-potier-antique",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-073",
+      "name": "Forgeron médiéval",
+      "family": "historical",
+      "archetype_ref": "human-draft-forgeron-medieval",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-074",
+      "name": "Moine copiste",
+      "family": "historical",
+      "archetype_ref": "human-draft-moine-copiste",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-075",
+      "name": "Pêcheur nordique",
+      "family": "historical",
+      "archetype_ref": "human-draft-pecheur-nordique",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-076",
+      "name": "Artisan nordique",
+      "family": "historical",
+      "archetype_ref": "human-draft-artisan-nordique",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-077",
+      "name": "Samouraï",
+      "family": "historical",
+      "archetype_ref": "human-draft-samourai",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-078",
+      "name": "Marchand japonais historique",
+      "family": "historical",
+      "archetype_ref": "human-draft-marchand-japonais-historique",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-079",
+      "name": "Cartographe maritime historique",
+      "family": "historical",
+      "archetype_ref": "human-draft-cartographe-maritime-historique",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-080",
+      "name": "Télégraphiste",
+      "family": "historical",
+      "archetype_ref": "human-draft-telegraphiste",
+      "equipment_refs": [],
+      "resolution_status": "pending_period_specific_items",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-081",
+      "name": "Technicien orbital",
+      "family": "future",
+      "archetype_ref": "human-draft-technicien-orbital",
+      "equipment_refs": [
+        "human-draft-portable-items-044"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-082",
+      "name": "Pilote de navette",
+      "family": "future",
+      "archetype_ref": "human-draft-pilote-de-navette",
+      "equipment_refs": [
+        "human-draft-portable-items-045"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-083",
+      "name": "Mineur extraterrestre",
+      "family": "future",
+      "archetype_ref": "human-draft-mineur-extraterrestre",
+      "equipment_refs": [
+        "human-draft-portable-items-005"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-084",
+      "name": "Agriculteur hydroponique",
+      "family": "future",
+      "archetype_ref": "human-draft-agriculteur-hydroponique",
+      "equipment_refs": [
+        "human-draft-portable-items-043"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-085",
+      "name": "Médecin colonial",
+      "family": "future",
+      "archetype_ref": "human-draft-medecin-colonial",
+      "equipment_refs": [
+        "human-draft-accessories-professional-002"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-086",
+      "name": "Technicien d'implants",
+      "family": "future",
+      "archetype_ref": "human-draft-technicien-d-implants",
+      "equipment_refs": [
+        "human-draft-portable-items-023"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-087",
+      "name": "Cartographe planétaire",
+      "family": "future",
+      "archetype_ref": "human-draft-cartographe-planetaire",
+      "equipment_refs": [
+        "human-draft-portable-items-044"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-088",
+      "name": "Astrobiologiste",
+      "family": "future",
+      "archetype_ref": "human-draft-astrobiologiste",
+      "equipment_refs": [
+        "human-draft-portable-items-040"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-089",
+      "name": "Gestionnaire de fret spatial",
+      "family": "future",
+      "archetype_ref": "human-draft-gestionnaire-de-fret-spatial",
+      "equipment_refs": [
+        "human-draft-portable-items-011"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-090",
+      "name": "Journaliste colonial",
+      "family": "future",
+      "archetype_ref": "human-draft-journaliste-colonial",
+      "equipment_refs": [
+        "human-draft-portable-items-009"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-091",
+      "name": "Gendarme",
+      "family": "security",
+      "archetype_ref": "human-draft-gendarme",
+      "equipment_refs": [
+        "human-draft-portable-items-010"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-092",
+      "name": "Policier maritime",
+      "family": "security",
+      "archetype_ref": "human-draft-policier-maritime",
+      "equipment_refs": [
+        "human-draft-portable-items-010"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-093",
+      "name": "Secouriste militaire",
+      "family": "security",
+      "archetype_ref": "human-draft-secouriste-militaire",
+      "equipment_refs": [
+        "human-draft-portable-items-020"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-094",
+      "name": "Officier de liaison",
+      "family": "security",
+      "archetype_ref": "human-draft-officier-de-liaison",
+      "equipment_refs": [
+        "human-draft-accessories-professional-010"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-095",
+      "name": "Réserviste",
+      "family": "security",
+      "archetype_ref": "human-draft-reserviste",
+      "equipment_refs": [
+        "human-draft-portable-items-001"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-096",
+      "name": "Spéléologue",
+      "family": "exploration",
+      "archetype_ref": "human-draft-speleologue",
+      "equipment_refs": [
+        "human-draft-portable-items-005"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-097",
+      "name": "Alpiniste",
+      "family": "exploration",
+      "archetype_ref": "human-draft-alpiniste",
+      "equipment_refs": [
+        "human-draft-portable-items-045"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-098",
+      "name": "Explorateur polaire",
+      "family": "exploration",
+      "archetype_ref": "human-draft-explorateur-polaire",
+      "equipment_refs": [
+        "human-draft-portable-items-002"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-099",
+      "name": "Navigateur solitaire",
+      "family": "exploration",
+      "archetype_ref": "human-draft-navigateur-solitaire",
+      "equipment_refs": [
+        "human-draft-portable-items-007"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-inventory-profiles-100",
+      "name": "Pèlerin contemporain",
+      "family": "exploration",
+      "archetype_ref": "human-draft-pelerin-contemporain",
+      "equipment_refs": [
+        "human-draft-portable-items-001"
+      ],
+      "resolution_status": "partial",
+      "origin": "original_template",
+      "status": "planned",
+      "automatic_hostility": false
+    }
+  ]
+}
