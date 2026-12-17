@@ -1,0 +1,123 @@
+{
+  "rows": [
+    {
+      "id": "yautja-film-predalien",
+      "name": "Predalien de Requiem",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-wiki"
+      ],
+      "verification": "partial",
+      "relation": "adaptation_comparison_candidate"
+    },
+    {
+      "id": "yautja-game-archetype-avp2-2001-predalien",
+      "name": "Predalien — avp2-2001",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ],
+      "verification": "to_verify",
+      "relation": "adaptation_comparison_candidate"
+    },
+    {
+      "id": "yautja-game-species-avp2010-predalien",
+      "name": "Predalien — avp2010",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ],
+      "verification": "to_verify",
+      "relation": "adaptation_comparison_candidate"
+    },
+    {
+      "id": "yautja-game-bestiarum-avp-evolution-predalien",
+      "name": "Predalien — avp-evolution",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ],
+      "verification": "to_verify",
+      "relation": "adaptation_comparison_candidate"
+    },
+    {
+      "id": "yautja-game-bestiarum-avp2-primal-hunt-predalien",
+      "name": "Predalien — avp2-primal-hunt",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ],
+      "verification": "to_verify",
+      "relation": "adaptation_comparison_candidate"
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "cranial silhouette",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "mandibles",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "dreadlock-like appendages",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "inner jaw",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "torso",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "dorsal structures",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "hands",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "legs",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "tail",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "pigmentation",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "locomotion",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "host origin",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "developmental stages",
+      "status": "pending_evidence"
+    },
+    {
+      "name": "reproductive biology",
+      "status": "pending_evidence"
+    }
+  ],
+  "notes": "Comparison checklist only. No external evidence checked this pass; do not infer shared biology or merge identities. Film nickname Chet requires source confirmation."
+}
