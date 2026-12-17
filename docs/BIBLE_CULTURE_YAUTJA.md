@@ -418,3 +418,12 @@ Sources existantes : `src-game-concrete-index`, `src-game-concrete-neca`, `src-g
 Le relevé du guide `src-game-concrete-walkthrough2` signale huit défis rituels et des récompenses de progression. Leur intitulé, leurs conditions et leur contenu doivent être vérifiés individuellement. Un défi bonus appelé rituel ne démontre pas à lui seul une cérémonie sociale canonique. Séparer le déblocage par objectif facultatif, la récompense mécanique et le rite narratif attesté. Les divergences signalées dans les récompenses des missions 15 et 17 restent ouvertes.
 
 Applications originales : défis de maîtrise, épreuves de clan, récompenses cosmétiques et progression statistique peuvent partager une interface mais doivent conserver des identifiants et des règles distinctes. Ne pas imposer les huit défis comme tradition universelle Yautja. Aucun nouveau contrôle externe dans ce lot.
+
+## 71. Parures, trophées et identité visuelle : distinction des usages
+
+Les personnalisations PHG (teintes, biomasks, predlocks, trophées et warpaints) constituent des options de jeu sous licence, pas une preuve automatique de rang, de clan ou de croyance. Les parures cinématographiques de Njohrr et du Grendel King doivent être étudiées dans leur contexte propre. Les homonymes cosmétiques recensés au lot230 restent distincts par emplacement et compatibilité.
+
+### Applications originales
+Chaque parure peut porter des métadonnées indépendantes : emplacement (épaule, dos, ceinture, tête, torse), matériau, provenance, fixation, encombrement, état, symbole, propriétaire et événement d'acquisition. Prévoir des ornements en os, crânes, bannières, pointes et plaques, sans les attribuer au canon sans source. Le rang et l'alignement ne sont jamais déduits uniquement du costume. Les trophées acquis en chasse, achetés, hérités ou offerts peuvent avoir des significations différentes selon le clan. Les règles de prestige, restrictions et réactions des PNJ sont des propositions originales à valider.
+
+Références internes : lots 197, 203, 230 et 231. Aucun nouveau contrôle externe dans ce lot.
