@@ -1,0 +1,23 @@
+{
+  "status": "historical_candidates",
+  "table": "03_Equipement_individuel",
+  "rows": 1787,
+  "unique_object_ids": 1670,
+  "owner_labels": 372,
+  "owner_match": 1590,
+  "object_match": 1787,
+  "both": 1590,
+  "categories": {
+    "weapon": 760,
+    "biomask": 342,
+    "technology": 215,
+    "armor": 214,
+    "equipment": 178,
+    "ship": 54,
+    "installation": 4,
+    "drone": 9,
+    "vehicle": 10,
+    "companion": 1
+  },
+  "policy": "Object ID lookup across five V6 object tables; owner matching by casefolded whitespace-normalized label; no identity or ownership certification."
+}
