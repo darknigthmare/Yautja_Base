@@ -1,0 +1,172 @@
+{
+  "status": "partial",
+  "catalog_checked": "catalog/equipment.md",
+  "matches": [
+    {
+      "existing_id": "yautja-game-2010-lord-mask",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-charge-emitter",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-energy-sift",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-medicomp",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-vision-em",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-vision-predtech",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-avp2-vision-thermal",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-grappling-hook",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-classic-medicomp",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-alien-vision",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-fire-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-medicomp",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-neuro-scan",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-plasma-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-pulse-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-sonic-mine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-thermal-vision",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-concrete-vocal-mimicry",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-phoenix-armor",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-extinction-shrine",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-audio-analyzer",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-health-pak",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-jaguar-spectrum",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-primal-artifact",
+      "action": "enrich_existing"
+    },
+    {
+      "existing_id": "yautja-game-wildlands-mask",
+      "action": "enrich_existing"
+    }
+  ],
+  "candidates": [
+    {
+      "work": "extinction",
+      "names": [
+        "Omni-viewer",
+        "Killscreen Generator",
+        "Warhead Swarm",
+        "Dual Blazer",
+        "Glory Strike"
+      ],
+      "note": "Check whether equipment, weapon upgrade or ability."
+    },
+    {
+      "work": "primal-hunt",
+      "names": [
+        "Stasis field",
+        "Ancient cloak"
+      ],
+      "note": "Distinguish artifact effect from separate device."
+    },
+    {
+      "work": "avp-evolution",
+      "names": [
+        "Medikit",
+        "Energy Recharger",
+        "Falconer drone"
+      ],
+      "note": "Check film relationships and gameplay category."
+    },
+    {
+      "work": "avp-requiem-psp",
+      "names": [
+        "Target tagging",
+        "Evidence removal device",
+        "Cloak",
+        "Tech vision",
+        "Thermal vision",
+        "Alien vision"
+      ],
+      "note": "Verify actual equipment versus mechanic."
+    },
+    {
+      "work": "fortnite",
+      "names": [
+        "Hunter's Trophy",
+        "Cloaking Device",
+        "Bio-Helmet Online"
+      ],
+      "note": "Cosmetic, temporary item and emote respectively; verify."
+    }
+  ],
+  "review": [
+    {
+      "id": "yautja-game-avp2-energy-sift",
+      "issue": "Earlier research used Energy Shifter; preserve existing ID and verify original label."
+    },
+    {
+      "id": "yautja-game-avp2-vision-predtech",
+      "issue": "Earlier research used infrared; verify original menu and avoid duplicate vision."
+    }
+  ],
+  "rules": [
+    "Check gameplay, cosmetic and weapon catalogs before assigning new IDs.",
+    "No generated exports changed.",
+    "No external source or image inspected in this pass."
+  ]
+}
