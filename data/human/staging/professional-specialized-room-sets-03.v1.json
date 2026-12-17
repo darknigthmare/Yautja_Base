@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-room-set-025",
+      "name": "Surface de vente",
+      "setting": "retail",
+      "era": "modern",
+      "environment": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-professional-object-retail-001"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-002"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-004"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-006"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-007"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-008"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-003"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-026",
+      "name": "Réception hôtelière",
+      "setting": "hospitality",
+      "era": "modern",
+      "environment": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-professional-object-hospitality-001"
+        },
+        {
+          "object_ref": "human-draft-professional-object-retail-002"
+        },
+        {
+          "object_ref": "human-draft-professional-object-hospitality-002"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-027",
+      "name": "Zone de production industrielle",
+      "setting": "industrial",
+      "era": "modern",
+      "environment": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-professional-object-industrial-006"
+        },
+        {
+          "object_ref": "human-draft-professional-object-industrial-007"
+        },
+        {
+          "object_ref": "human-draft-professional-object-industrial-008"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-028",
+      "name": "Quai de manutention portuaire",
+      "setting": "maritime",
+      "era": "modern",
+      "environment": "outdoor",
+      "objects": [
+        {
+          "object_ref": "human-draft-professional-object-maritime-001"
+        },
+        {
+          "object_ref": "human-draft-professional-object-maritime-002"
+        },
+        {
+          "object_ref": "human-draft-professional-object-maritime-003"
+        },
+        {
+          "object_ref": "human-draft-professional-object-maritime-004"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    },
+    {
+      "id": "human-draft-professional-room-set-029",
+      "name": "Poste de contrôle des accès",
+      "setting": "security",
+      "era": "modern",
+      "environment": "contextual",
+      "objects": [
+        {
+          "object_ref": "human-draft-professional-object-security-005"
+        },
+        {
+          "object_ref": "human-draft-professional-object-security-002"
+        },
+        {
+          "object_ref": "human-draft-professional-object-security-001"
+        },
+        {
+          "object_ref": "human-draft-professional-object-security-004"
+        }
+      ],
+      "status": "planned",
+      "layout_asset_ref": null,
+      "completeness": "partial_furnishing_candidate"
+    }
+  ],
+  "policy": "Partial fictional furnishing and outdoor zone candidates; layout, accessibility and runtime validation pending."
+}
