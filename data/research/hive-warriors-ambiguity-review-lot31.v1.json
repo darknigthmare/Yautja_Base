@@ -1,0 +1,372 @@
+{
+  "status": "review_only",
+  "source": "data/research/hive-warriors-character-candidates-lot30.v1.json",
+  "records": [
+    {
+      "local_id": "greyback_elder_predator",
+      "name": "GREYBACK ELDER (PREDATOR 2 / 1718)",
+      "class_tag": "ANCIEN DE LA TRIBU",
+      "icon": "hunter_greyback_1990",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "elder_avp_predator",
+      "name": "ANTARCTIC ELDER (AVP 2004)",
+      "class_tag": "HIÉRARQUE DU RITE",
+      "icon": "hunter_elder_avp_2004",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "kok_pilot_predator",
+      "name": "AVIATOR HUNTER (KILLER OF KILLERS 2025)",
+      "class_tag": "TRAQUEUR DU PACIFIQUE",
+      "icon": "hunter_kok_pilot_2025",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "broken_tusk_predator",
+      "name": "BROKEN TUSK / DACHANDE (AVP 1989)",
+      "class_tag": "MENTOR DE RYUSHI",
+      "icon": "hunter_broken_tusk_1989",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-print-broken-tusk",
+          "name": "Broken Tusk"
+        },
+        {
+          "id": "yautja-print-dachande",
+          "name": "Dachande / Yeyinde"
+        }
+      ],
+      "preferred_candidate": null,
+      "review_status": "unresolved_ambiguity"
+    },
+    {
+      "local_id": "enforcer_predator",
+      "name": "ENFORCER PREDATOR (BAD BLOOD)",
+      "class_tag": "ARBITRE DU CLAN",
+      "icon": "hunter_enforcer_dh",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-print-bad-blood",
+          "name": "Bad Blood — individu de la BD"
+        },
+        {
+          "id": "yautja-print-enforcer",
+          "name": "Enforcer — individu de Bad Blood"
+        }
+      ],
+      "preferred_candidate": "yautja-print-enforcer",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "bad_blood_predator",
+      "name": "BAD BLOOD (DARK HORSE / NECA)",
+      "class_tag": "RENÉGAT SANGLANT",
+      "icon": "hunter_bad_blood_dh",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-print-bad-blood",
+          "name": "Bad Blood — individu de la BD"
+        },
+        {
+          "id": "yautja-print-ghost",
+          "name": "Ghost Predator — Kenner/NECA"
+        },
+        {
+          "id": "yautja-print-stalker",
+          "name": "Stalker Predator — Kenner/NECA"
+        }
+      ],
+      "preferred_candidate": "yautja-print-bad-blood",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "kok_viking_hunter",
+      "name": "FJORD HUNTER 841 (KILLER OF KILLERS)",
+      "class_tag": "PILLARD BORÉAL 841",
+      "icon": "hunter_kok_viking_841",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "kok_samurai_hunter",
+      "name": "SENGOKU HUNTER 1609 (KILLER OF KILLERS)",
+      "class_tag": "OMBRE DE SENGOKU 1609",
+      "icon": "hunter_kok_samurai_1609",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "stalker_kenner_predator",
+      "name": "STALKER (HOMMAGE KENNER / NECA)",
+      "class_tag": "TRAQUEUR PHOSPHORESCENT",
+      "icon": "hunter_stalker_kenner",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-game-extinction-stalker",
+          "name": "Stalker — Extinction"
+        },
+        {
+          "id": "yautja-print-ghost",
+          "name": "Ghost Predator — Kenner/NECA"
+        },
+        {
+          "id": "yautja-print-stalker",
+          "name": "Stalker Predator — Kenner/NECA"
+        }
+      ],
+      "preferred_candidate": "yautja-print-stalker",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "lord_predator",
+      "name": "LORD (AVP 2010 — BG-386)",
+      "class_tag": "SEIGNEUR DU SARCOPHAGE",
+      "icon": "hunter_lord_2010",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-game-2010-dark",
+          "name": "Dark — AvP 2010"
+        },
+        {
+          "id": "yautja-game-2010-lord",
+          "name": "Lord — AvP 2010"
+        },
+        {
+          "id": "yautja-game-2010-spartan",
+          "name": "Spartan — AvP 2010"
+        }
+      ],
+      "preferred_candidate": "yautja-game-2010-lord",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "oni_predator",
+      "name": "ONI (HUNTING GROUNDS)",
+      "class_tag": "DÉMON DE GUERRE ONI",
+      "icon": "hunter_oni_phg",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "lasershot_predator",
+      "name": "LASERSHOT (HOMMAGE KENNER / NECA)",
+      "class_tag": "CHEF CYBER-VISEUR",
+      "icon": "hunter_lasershot_kenner",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-print-ghost",
+          "name": "Ghost Predator — Kenner/NECA"
+        },
+        {
+          "id": "yautja-print-stalker",
+          "name": "Stalker Predator — Kenner/NECA"
+        }
+      ],
+      "preferred_candidate": null,
+      "review_status": "unresolved_ambiguity"
+    },
+    {
+      "local_id": "spartan_predator",
+      "name": "SPARTAN (AVP 2010 — BG-386)",
+      "class_tag": "INSTRUCTEUR ÉLITE",
+      "icon": "hunter_spartan_2010",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-game-2010-dark",
+          "name": "Dark — AvP 2010"
+        },
+        {
+          "id": "yautja-game-2010-lord",
+          "name": "Lord — AvP 2010"
+        },
+        {
+          "id": "yautja-game-2010-spartan",
+          "name": "Spartan — AvP 2010"
+        }
+      ],
+      "preferred_candidate": "yautja-game-2010-spartan",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "capcom_hunter_predator",
+      "name": "PREDATOR HUNTER (CAPCOM ARCADE 1994)",
+      "class_tag": "CHASSEUR D’ARCADE 94",
+      "icon": "hunter_capcom_hunter",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-game-capcom-hunter",
+          "name": "Predator Hunter — Capcom arcade"
+        },
+        {
+          "id": "yautja-game-extinction-hunter",
+          "name": "Hunter — Extinction"
+        }
+      ],
+      "preferred_candidate": "yautja-game-capcom-hunter",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "stalker_extinction_predator",
+      "name": "STALKER (AVP: EXTINCTION)",
+      "class_tag": "TIREUR D’ÉLITE LV-742",
+      "icon": "hunter_stalker_ext",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-game-extinction-stalker",
+          "name": "Stalker — Extinction"
+        },
+        {
+          "id": "yautja-print-stalker",
+          "name": "Stalker Predator — Kenner/NECA"
+        }
+      ],
+      "preferred_candidate": "yautja-game-extinction-stalker",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "father_phg_predator",
+      "name": "FATHER ELDER (HUNTING GROUNDS)",
+      "class_tag": "PATRIARCHE DU CODEX",
+      "icon": "hunter_father_phg",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "last_clan_gb_predator",
+      "name": "DERNIER DU CLAN (GAME BOY 1993)",
+      "class_tag": "SURVIVANT D’ALPHA CENTAURI",
+      "icon": "hunter_last_clan_gb",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "jaguar_warrior_predator",
+      "name": "JEUNE GUERRIER (ATARI JAGUAR 1994)",
+      "class_tag": "INITIÉ DE CAMP GOLGOTHA",
+      "icon": "hunter_jaguar_1994",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    },
+    {
+      "local_id": "ghost_predator",
+      "name": "GHOST (KENNER / NECA)",
+      "class_tag": "SPECTRE CAMOUFLÉ",
+      "icon": "hunter_ghost_neca",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-print-ghost",
+          "name": "Ghost Predator — Kenner/NECA"
+        },
+        {
+          "id": "yautja-print-stalker",
+          "name": "Stalker Predator — Kenner/NECA"
+        }
+      ],
+      "preferred_candidate": "yautja-print-ghost",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "extinction_hunter_predator",
+      "name": "HUNTER (AVP EXTINCTION)",
+      "class_tag": "TIREUR D’ÉLITE LV-742",
+      "icon": "hunter_extinction_ranged",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-game-capcom-hunter",
+          "name": "Predator Hunter — Capcom arcade"
+        },
+        {
+          "id": "yautja-game-extinction-hunter",
+          "name": "Hunter — Extinction"
+        }
+      ],
+      "preferred_candidate": "yautja-game-extinction-hunter",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "shorty_predator",
+      "name": "SHORTY / LAR’NIX’VA (AVP WAR)",
+      "class_tag": "RIVAL DE MACHIKO",
+      "icon": "hunter_shorty_war",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [
+        {
+          "id": "yautja-print-shorty-hunters-planet",
+          "name": "Lar’nix’va / Shorty — version Hunter’s Planet"
+        },
+        {
+          "id": "yautja-print-shorty-war",
+          "name": "Shorty — version War"
+        }
+      ],
+      "preferred_candidate": "yautja-print-shorty-war",
+      "review_status": "continuity_preferred_candidate"
+    },
+    {
+      "local_id": "predator_archie_crossover",
+      "name": "CHASSEUR DE RIVERDALE (ARCHIE VS PREDATOR)",
+      "class_tag": "TRAQUEUR CROSSOVER",
+      "icon": "hunter_archie_crossover",
+      "collection": "hive-characters",
+      "targets": [],
+      "candidates": [],
+      "preferred_candidate": null,
+      "review_status": "unmatched"
+    }
+  ]
+}
