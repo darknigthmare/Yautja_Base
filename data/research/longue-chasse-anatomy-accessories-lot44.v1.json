@@ -1,0 +1,3808 @@
+{
+  "status": "review_only",
+  "source_blob": "b917a11c726f5954a11543020f998e74b4625b90",
+  "counts": {
+    "predlocks": {
+      "total": 17,
+      "needs_art": 17
+    },
+    "dreads-teinte": {
+      "total": 2,
+      "needs_art": 1
+    },
+    "peau-motif": {
+      "total": 9,
+      "needs_art": 4
+    },
+    "peau-teinte": {
+      "total": 11,
+      "needs_art": 10
+    },
+    "peinture": {
+      "total": 11,
+      "needs_art": 11
+    },
+    "visage": {
+      "total": 20,
+      "needs_art": 20
+    },
+    "prosthetique": {
+      "total": 3,
+      "needs_art": 3
+    },
+    "dos": {
+      "total": 15,
+      "needs_art": 15
+    },
+    "trophee": {
+      "total": 18,
+      "needs_art": 16
+    },
+    "main-alternative": {
+      "total": 13,
+      "needs_art": 13
+    },
+    "mandibules": {
+      "total": 2,
+      "needs_art": 2
+    },
+    "tete-alternative": {
+      "total": 12,
+      "needs_art": 12
+    },
+    "anatomie": {
+      "total": 13,
+      "needs_art": 13
+    },
+    "bras-gauche": {
+      "total": 3,
+      "needs_art": 3
+    },
+    "bras-droit": {
+      "total": 3,
+      "needs_art": 3
+    },
+    "dos-ornement": {
+      "total": 5,
+      "needs_art": 5
+    }
+  },
+  "records": [
+    {
+      "id": "predlocks-phg39-tank-meches-massives",
+      "versions": [
+        {
+          "variant_id": "predlocks-phg39-tank-meches-massives",
+          "part_slot": "predlocks",
+          "label": "Tank — mèches massives",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.39",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le patch ajoute explicitement les Predlocks Tank ; sprite des mèches non présent.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phg39-exiled-teinte-de-meches",
+      "versions": [
+        {
+          "variant_id": "predlocks-phg39-exiled-teinte-de-meches",
+          "part_slot": "predlocks",
+          "label": "Exiled — teinte de mèches",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.39",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Teinte PHG dédiée Exiled, ressource locale exacte non identifiée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phg32-mr-black-implantation-cranienne",
+      "versions": [
+        {
+          "variant_id": "predlocks-phg32-mr-black-implantation-cranienne",
+          "part_slot": "predlocks",
+          "label": "Mr. Black — implantation crânienne",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.32",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phg32-falconer-meches-de-chasse",
+      "versions": [
+        {
+          "variant_id": "predlocks-phg32-falconer-meches-de-chasse",
+          "part_slot": "predlocks",
+          "label": "Falconer — mèches de chasse",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.32",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phgbase-wolf-meches-longues",
+      "versions": [
+        {
+          "variant_id": "predlocks-phgbase-wolf-meches-longues",
+          "part_slot": "predlocks",
+          "label": "Wolf — mèches longues",
+          "medium": "jeu",
+          "origin": "Predator: Hunting Grounds · catalogue officiel IllFonic",
+          "source_url": "https://predator.illfonic.com/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phgsteam-feral-predlocks-courtes",
+      "versions": [
+        {
+          "variant_id": "predlocks-phgsteam-feral-predlocks-courtes",
+          "part_slot": "predlocks",
+          "label": "Feral — prédlocks courtes",
+          "medium": "jeu",
+          "origin": "Predator: Hunting Grounds · DLC (Steam)",
+          "source_url": "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phgjotun-jotun-dreadlocks-nordiques",
+      "versions": [
+        {
+          "variant_id": "predlocks-phgjotun-jotun-dreadlocks-nordiques",
+          "part_slot": "predlocks",
+          "label": "Jotun — dreadlocks nordiques",
+          "medium": "jeu",
+          "origin": "IllFonic · Jotun Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-phgoni-oni-dreads-de-furtivite",
+      "versions": [
+        {
+          "variant_id": "predlocks-phgoni-oni-dreads-de-furtivite",
+          "part_slot": "predlocks",
+          "label": "Oni — dreads de furtivité",
+          "medium": "jeu",
+          "origin": "IllFonic · Oni Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-necaother-elder-dreadlocks-vieillies",
+      "versions": [
+        {
+          "variant_id": "predlocks-necaother-elder-dreadlocks-vieillies",
+          "part_slot": "predlocks",
+          "label": "Elder — dreadlocks vieillies",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-necasnake-snake-dreadlocks-de-clan",
+      "versions": [
+        {
+          "variant_id": "predlocks-necasnake-snake-dreadlocks-de-clan",
+          "part_slot": "predlocks",
+          "label": "Snake — dreadlocks de clan",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Snake Predator",
+          "source_url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-necaother-shaman-arriere-sous-cape",
+      "versions": [
+        {
+          "variant_id": "predlocks-necaother-shaman-arriere-sous-cape",
+          "part_slot": "predlocks",
+          "label": "Shaman — arrière sous cape",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-necalaser-lasershot-cheveux-autour-de-loptique",
+      "versions": [
+        {
+          "variant_id": "predlocks-necalaser-lasershot-cheveux-autour-de-loptique",
+          "part_slot": "predlocks",
+          "label": "Lasershot — cheveux autour de l'optique",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Lasershot Predator (Kenner)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-necasamurai-samurai-coiffure-derriere-le-casque",
+      "versions": [
+        {
+          "variant_id": "predlocks-necasamurai-samurai-coiffure-derriere-le-casque",
+          "part_slot": "predlocks",
+          "label": "Samurai — coiffure derrière le casque",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Samurai Predator",
+          "source_url": "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "predlocks-necadek-dek-tresses-et-meches",
+      "versions": [
+        {
+          "variant_id": "predlocks-necadek-dek-tresses-et-meches",
+          "part_slot": "predlocks",
+          "label": "Dek — tresses et mèches",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Dek Bone Bison Armor",
+          "source_url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme de cheveux propre à la référence ; requiert une silhouette et des attaches arrière séparées.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dreads-teinte-phg39-exiled-predlocks-teintees",
+      "versions": [
+        {
+          "variant_id": "dreads-teinte-phg39-exiled-predlocks-teintees",
+          "part_slot": "dreads-teinte",
+          "label": "Exiled · prédlocks teintées",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.39",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg08-terror",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg08-terror",
+          "part_slot": "peau-motif",
+          "label": "Terror",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.08",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v127-terror",
+          "notes": "Étude de matière de peau locale V127/V129 déjà enregistrée, non certifiée UV/pixels 1:1. Le motif officiel par classe peut varier ; aucune nouvelle anatomie n'est créée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg08-slice",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg08-slice",
+          "part_slot": "peau-motif",
+          "label": "Slice",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.08",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v127-slice",
+          "notes": "Étude de matière de peau locale V127/V129 déjà enregistrée, non certifiée UV/pixels 1:1. Le motif officiel par classe peut varier ; aucune nouvelle anatomie n'est créée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg08-virus",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg08-virus",
+          "part_slot": "peau-motif",
+          "label": "Virus",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.08",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v127-virus",
+          "notes": "Étude de matière de peau locale V127/V129 déjà enregistrée, non certifiée UV/pixels 1:1. Le motif officiel par classe peut varier ; aucune nouvelle anatomie n'est créée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg39-aurora",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg39-aurora",
+          "part_slot": "peau-motif",
+          "label": "Aurora",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.39",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v127-aurora",
+          "notes": "Étude de matière de peau locale V127/V129 déjà enregistrée, non certifiée UV/pixels 1:1. Le motif officiel par classe peut varier ; aucune nouvelle anatomie n'est créée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg10-mottle",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg10-mottle",
+          "part_slot": "peau-motif",
+          "label": "Mottle",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 1.10",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Motif officiel nommé, souvent décliné par classe ; géométrie/UV et palette non fournies comme PNG 2D validé.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg10-raptor",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg10-raptor",
+          "part_slot": "peau-motif",
+          "label": "Raptor",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 1.10",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Motif officiel nommé, souvent décliné par classe ; géométrie/UV et palette non fournies comme PNG 2D validé.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg05-shatter",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg05-shatter",
+          "part_slot": "peau-motif",
+          "label": "Shatter",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Motif officiel nommé, souvent décliné par classe ; géométrie/UV et palette non fournies comme PNG 2D validé.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-motif-phg19-waves-gator",
+      "versions": [
+        {
+          "variant_id": "peau-motif-phg19-waves-gator",
+          "part_slot": "peau-motif",
+          "label": "Waves (Gator)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v129-gator_waves_skin",
+          "notes": "Étude de matière de peau locale V127/V129 déjà enregistrée, non certifiée UV/pixels 1:1. Le motif officiel par classe peut varier ; aucune nouvelle anatomie n'est créée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg10-ivy-default",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg10-ivy-default",
+          "part_slot": "peau-teinte",
+          "label": "Ivy (Default)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 1.10",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg10-hydra-raptor",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg10-hydra-raptor",
+          "part_slot": "peau-teinte",
+          "label": "Hydra (Raptor)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 1.10",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg08-mottle-grape",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg08-mottle-grape",
+          "part_slot": "peau-teinte",
+          "label": "Mottle Grape",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.08",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg08-mottle-dread",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg08-mottle-dread",
+          "part_slot": "peau-teinte",
+          "label": "Mottle Dread",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.08",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v129-mottle_dread_skin",
+          "notes": "Étude de matière de peau locale V127/V129 déjà enregistrée, non certifiée UV/pixels 1:1. Le motif officiel par classe peut varier ; aucune nouvelle anatomie n'est créée.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg05-mottle-ash",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg05-mottle-ash",
+          "part_slot": "peau-teinte",
+          "label": "Mottle Ash",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg05-raptor-putrid",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg05-raptor-putrid",
+          "part_slot": "peau-teinte",
+          "label": "Raptor Putrid",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg05-shatter-bleak",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg05-shatter-bleak",
+          "part_slot": "peau-teinte",
+          "label": "Shatter Bleak",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg05-shatter-tsunami",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg05-shatter-tsunami",
+          "part_slot": "peau-teinte",
+          "label": "Shatter Tsunami",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peau-teinte-phg19-waves-gator",
+      "versions": [
+        {
+          "variant_id": "peau-teinte-phg19-waves-gator",
+          "part_slot": "peau-teinte",
+          "label": "Waves Gator",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peinture-phg08-rise",
+      "versions": [
+        {
+          "variant_id": "peinture-phg08-rise",
+          "part_slot": "peinture",
+          "label": "Rise",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.08",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peinture-phg05-ire",
+      "versions": [
+        {
+          "variant_id": "peinture-phg05-ire",
+          "part_slot": "peinture",
+          "label": "Ire",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peinture-phg05-fury",
+      "versions": [
+        {
+          "variant_id": "peinture-phg05-fury",
+          "part_slot": "peinture",
+          "label": "Fury",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.05",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "peinture-phg32-cicatrices-de-biomask-phg",
+      "versions": [
+        {
+          "variant_id": "peinture-phg32-cicatrices-de-biomask-phg",
+          "part_slot": "peinture",
+          "label": "Cicatrices de biomask (PHG)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.32",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "PHG propose un slot Scar séparé ; ne pas confondre avec la sculpture physique du masque.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-necaother-boar-tete-decouverte",
+      "versions": [
+        {
+          "variant_id": "visage-necaother-boar-tete-decouverte",
+          "part_slot": "visage",
+          "label": "Boar — tête découverte",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-necaother-shaman-tete-decouverte",
+      "versions": [
+        {
+          "variant_id": "visage-necaother-shaman-tete-decouverte",
+          "part_slot": "visage",
+          "label": "Shaman — tête découverte",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-necasnake-snake-tete-decouverte",
+      "versions": [
+        {
+          "variant_id": "visage-necasnake-snake-tete-decouverte",
+          "part_slot": "visage",
+          "label": "Snake — tête découverte",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Snake Predator",
+          "source_url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-necasamurai-samurai-tete-decouverte",
+      "versions": [
+        {
+          "variant_id": "visage-necasamurai-samurai-tete-decouverte",
+          "part_slot": "visage",
+          "label": "Samurai — tête découverte",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Samurai Predator",
+          "source_url": "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-necajungle-jungle-hunter-tete-decouverte",
+      "versions": [
+        {
+          "variant_id": "visage-necajungle-jungle-hunter-tete-decouverte",
+          "part_slot": "visage",
+          "label": "Jungle Hunter — tête découverte",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Jungle Hunter (accessoires)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-restocks-of-the-ultimate-jungle-hunter-predator-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-necadek-dek-plaque-dexpression",
+      "versions": [
+        {
+          "variant_id": "visage-necadek-dek-plaque-dexpression",
+          "part_slot": "visage",
+          "label": "Dek — plaque d'expression",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Dek Bone Bison Armor",
+          "source_url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-phgsteam-feral-crane-sans-biomask",
+      "versions": [
+        {
+          "variant_id": "visage-phgsteam-feral-crane-sans-biomask",
+          "part_slot": "visage",
+          "label": "Feral — crâne sans biomask",
+          "medium": "jeu",
+          "origin": "Predator: Hunting Grounds · DLC (Steam)",
+          "source_url": "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-phgjotun-jotun-tete-et-mandibules",
+      "versions": [
+        {
+          "variant_id": "visage-phgjotun-jotun-tete-et-mandibules",
+          "part_slot": "visage",
+          "label": "Jotun — tête et mandibules",
+          "medium": "jeu",
+          "origin": "IllFonic · Jotun Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-phganubis-anubis-crane-yeux-et-mandibules",
+      "versions": [
+        {
+          "variant_id": "visage-phganubis-anubis-crane-yeux-et-mandibules",
+          "part_slot": "visage",
+          "label": "Anubis — crâne, yeux et mandibules",
+          "medium": "jeu",
+          "origin": "IllFonic · Anubis Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-phgbase-wolf-visage-blesse",
+      "versions": [
+        {
+          "variant_id": "visage-phgbase-wolf-visage-blesse",
+          "part_slot": "visage",
+          "label": "Wolf — visage blessé",
+          "medium": "jeu",
+          "origin": "Predator: Hunting Grounds · catalogue officiel IllFonic",
+          "source_url": "https://predator.illfonic.com/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "visage-phgfather-father-visage-dancien",
+      "versions": [
+        {
+          "variant_id": "visage-phgfather-father-visage-dancien",
+          "part_slot": "visage",
+          "label": "Father — visage d'Ancien",
+          "medium": "jeu",
+          "origin": "IllFonic · Father Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "prosthetique-phgsteam-bionic-augmentation-et-reparation",
+      "versions": [
+        {
+          "variant_id": "prosthetique-phgsteam-bionic-augmentation-et-reparation",
+          "part_slot": "prosthetique",
+          "label": "Bionic — augmentation et réparation",
+          "medium": "jeu",
+          "origin": "Predator: Hunting Grounds · DLC (Steam)",
+          "source_url": "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Silhouette Bionic officielle ; traitement par membre libre du jeu est une adaptation.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "prosthetique-phgjotun-jotun-main-cybernetique-de-remplacement",
+      "versions": [
+        {
+          "variant_id": "prosthetique-phgjotun-jotun-main-cybernetique-de-remplacement",
+          "part_slot": "prosthetique",
+          "label": "Jotun — main cybernétique de remplacement",
+          "medium": "jeu",
+          "origin": "IllFonic · Jotun Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "IllFonic atteste directement la prothèse d'une main perdue ; le côté n'est pas documenté ici.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "prosthetique-necalaser-lasershot-il-de-ciblage-led",
+      "versions": [
+        {
+          "variant_id": "prosthetique-necalaser-lasershot-il-de-ciblage-led",
+          "part_slot": "prosthetique",
+          "label": "Lasershot — œil de ciblage LED",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Lasershot Predator (Kenner)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA confirme l'œil LED ; figurine Kenner revisitée, pas un implant ophtalmique médical Yautja prouvé.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-necajungle-jungle-hunter-backpack-amovible",
+      "versions": [
+        {
+          "variant_id": "dos-necajungle-jungle-hunter-backpack-amovible",
+          "part_slot": "dos",
+          "label": "Jungle Hunter — backpack amovible",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Jungle Hunter (accessoires)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-restocks-of-the-ultimate-jungle-hunter-predator-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-necasnake-snake-dos-et-ratelier-de-trophees",
+      "versions": [
+        {
+          "variant_id": "dos-necasnake-snake-dos-et-ratelier-de-trophees",
+          "part_slot": "dos",
+          "label": "Snake — dos et râtelier de trophées",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Snake Predator",
+          "source_url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-necaother-shaman-cape-et-collier-osseux",
+      "versions": [
+        {
+          "variant_id": "dos-necaother-shaman-cape-et-collier-osseux",
+          "part_slot": "dos",
+          "label": "Shaman — cape et collier osseux",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-necadek-dek-harnais-bone-bison",
+      "versions": [
+        {
+          "variant_id": "dos-necadek-dek-harnais-bone-bison",
+          "part_slot": "dos",
+          "label": "Dek — harnais Bone Bison",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Dek Bone Bison Armor",
+          "source_url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-phgbase-wolf-harnais-de-chasse-xenomorphe",
+      "versions": [
+        {
+          "variant_id": "dos-phgbase-wolf-harnais-de-chasse-xenomorphe",
+          "part_slot": "dos",
+          "label": "Wolf — harnais de chasse Xénomorphe",
+          "medium": "jeu",
+          "origin": "Predator: Hunting Grounds · catalogue officiel IllFonic",
+          "source_url": "https://predator.illfonic.com/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-necasamurai-samurai-attaches-de-cuirasse-dorsale",
+      "versions": [
+        {
+          "variant_id": "dos-necasamurai-samurai-attaches-de-cuirasse-dorsale",
+          "part_slot": "dos",
+          "label": "Samurai — attaches de cuirasse dorsale",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Samurai Predator",
+          "source_url": "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-necalaser-lasershot-support-de-canon-dorsal",
+      "versions": [
+        {
+          "variant_id": "dos-necalaser-lasershot-support-de-canon-dorsal",
+          "part_slot": "dos",
+          "label": "Lasershot — support de canon dorsal",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Lasershot Predator (Kenner)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dos-phgfather-father-fixations-du-plastron-dancien",
+      "versions": [
+        {
+          "variant_id": "dos-phgfather-father-fixations-du-plastron-dancien",
+          "part_slot": "dos",
+          "label": "Father — fixations du plastron d'Ancien",
+          "medium": "jeu",
+          "origin": "IllFonic · Father Predator",
+          "source_url": "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necajungle-jungle-hunter-crane-et-colonne",
+      "versions": [
+        {
+          "variant_id": "trophee-necajungle-jungle-hunter-crane-et-colonne",
+          "part_slot": "trophee",
+          "label": "Jungle Hunter — crâne et colonne",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Jungle Hunter (accessoires)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-restocks-of-the-ultimate-jungle-hunter-predator-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reuse-module",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "skull-spine",
+          "notes": "Silhouette de trophée du jeu réutilisable, placement exact NECA non certifié.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necasnake-snake-crane-et-colonne",
+      "versions": [
+        {
+          "variant_id": "trophee-necasnake-snake-crane-et-colonne",
+          "part_slot": "trophee",
+          "label": "Snake — crâne et colonne",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Snake Predator",
+          "source_url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reuse-module",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "skull-spine",
+          "notes": "Représentation locale générique du crâne/colonne, non copie de figurine.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necaother-boar-collier-de-trophees",
+      "versions": [
+        {
+          "variant_id": "trophee-necaother-boar-collier-de-trophees",
+          "part_slot": "trophee",
+          "label": "Boar — collier de trophées",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necaother-shaman-crane-fendu",
+      "versions": [
+        {
+          "variant_id": "trophee-necaother-shaman-crane-fendu",
+          "part_slot": "trophee",
+          "label": "Shaman — crâne fendu",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necaother-shaman-collier-dos",
+      "versions": [
+        {
+          "variant_id": "trophee-necaother-shaman-collier-dos",
+          "part_slot": "trophee",
+          "label": "Shaman — collier d'os",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · catalogue des figurines NECA (secondaire)",
+          "source_url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-phg19-massacre-machete-phg",
+      "versions": [
+        {
+          "variant_id": "trophee-phg19-massacre-machete-phg",
+          "part_slot": "trophee",
+          "label": "Massacre Machete (PHG)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-phg19-russian-pernach-phg",
+      "versions": [
+        {
+          "variant_id": "trophee-phg19-russian-pernach-phg",
+          "part_slot": "trophee",
+          "label": "Russian Pernach (PHG)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-phg19-lorenas-amorcito-phg",
+      "versions": [
+        {
+          "variant_id": "trophee-phg19-lorenas-amorcito-phg",
+          "part_slot": "trophee",
+          "label": "Lorena's Amorcito (PHG)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necasamurai-samurai-sabre-honorifique",
+      "versions": [
+        {
+          "variant_id": "trophee-necasamurai-samurai-sabre-honorifique",
+          "part_slot": "trophee",
+          "label": "Samurai — sabre honorifique",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Samurai Predator",
+          "source_url": "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "trophee-necalaser-lasershot-griffes-amovibles",
+      "versions": [
+        {
+          "variant_id": "trophee-necalaser-lasershot-griffes-amovibles",
+          "part_slot": "trophee",
+          "label": "Lasershot — griffes amovibles",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Lasershot Predator (Kenner)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-lasershot-predator-8-cloth-new-nightmare-freddy-and-restocks-of-the-life-size-groot-flasher-gremlins-and-e-t-stunt-puppets-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence de média à décliner en véritable calque 2D avant fidélité 1:1.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-predator-1987-visage-jungle-hunter-mandibules-et-arcades",
+      "versions": [
+        {
+          "variant_id": "film-predator-1987-visage-jungle-hunter-mandibules-et-arcades",
+          "part_slot": "visage",
+          "label": "Jungle Hunter — mandibules et arcades",
+          "medium": "film",
+          "origin": "20th Century Studios · Predator (1987)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-predator-1987-dos-jungle-hunter-backpack-et-epaulieres",
+      "versions": [
+        {
+          "variant_id": "film-predator-1987-dos-jungle-hunter-backpack-et-epaulieres",
+          "part_slot": "dos",
+          "label": "Jungle Hunter — backpack et épaulières",
+          "medium": "film",
+          "origin": "20th Century Studios · Predator (1987)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-predators-2010-dos-falconer-module-associe-au-faucon",
+      "versions": [
+        {
+          "variant_id": "film-predators-2010-dos-falconer-module-associe-au-faucon",
+          "part_slot": "dos",
+          "label": "Falconer — module associé au faucon",
+          "medium": "film",
+          "origin": "20th Century Studios · Predators (2010)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predators",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-predators-2010-visage-classic-captive-tete-decouverte",
+      "versions": [
+        {
+          "variant_id": "film-predators-2010-visage-classic-captive-tete-decouverte",
+          "part_slot": "visage",
+          "label": "Classic Captive — tête découverte",
+          "medium": "film",
+          "origin": "20th Century Studios · Predators (2010)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predators",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-avp-2004-peinture-scar-marque-de-sang-acide",
+      "versions": [
+        {
+          "variant_id": "film-avp-2004-peinture-scar-marque-de-sang-acide",
+          "part_slot": "peinture",
+          "label": "Scar — marque de sang acide",
+          "medium": "film",
+          "origin": "20th Century Studios · Alien vs. Predator (2004)",
+          "source_url": "https://www.20thcenturystudios.com/movies/alien-vs-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-avp-2004-visage-ancien-visage-sans-biomask",
+      "versions": [
+        {
+          "variant_id": "film-avp-2004-visage-ancien-visage-sans-biomask",
+          "part_slot": "visage",
+          "label": "Ancien — visage sans biomask",
+          "medium": "film",
+          "origin": "20th Century Studios · Alien vs. Predator (2004)",
+          "source_url": "https://www.20thcenturystudios.com/movies/alien-vs-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-avpr-2007-visage-wolf-visage-endommage",
+      "versions": [
+        {
+          "variant_id": "film-avpr-2007-visage-wolf-visage-endommage",
+          "part_slot": "visage",
+          "label": "Wolf — visage endommagé",
+          "medium": "film",
+          "origin": "20th Century Studios · AVP Requiem (2007)",
+          "source_url": "https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-avpr-2007-dos-wolf-armure-dorsale-et-support",
+      "versions": [
+        {
+          "variant_id": "film-avpr-2007-dos-wolf-armure-dorsale-et-support",
+          "part_slot": "dos",
+          "label": "Wolf — armure dorsale et support",
+          "medium": "film",
+          "origin": "20th Century Studios · AVP Requiem (2007)",
+          "source_url": "https://www.20thcenturystudios.com/movies/aliens-vs-predator-requiem",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-predator-2018-visage-assassin-morphologie-augmentee",
+      "versions": [
+        {
+          "variant_id": "film-predator-2018-visage-assassin-morphologie-augmentee",
+          "part_slot": "visage",
+          "label": "Assassin — morphologie augmentée",
+          "medium": "film",
+          "origin": "20th Century Studios · The Predator (2018)",
+          "source_url": "https://www.20thcenturystudios.com/movies/the-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-predator-2018-dos-assassin-carapace-dorsale",
+      "versions": [
+        {
+          "variant_id": "film-predator-2018-dos-assassin-carapace-dorsale",
+          "part_slot": "dos",
+          "label": "Assassin — carapace dorsale",
+          "medium": "film",
+          "origin": "20th Century Studios · The Predator (2018)",
+          "source_url": "https://www.20thcenturystudios.com/movies/the-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-prey-2022-visage-feral-tete-et-mandibules",
+      "versions": [
+        {
+          "variant_id": "film-prey-2022-visage-feral-tete-et-mandibules",
+          "part_slot": "visage",
+          "label": "Feral — tête et mandibules",
+          "medium": "film",
+          "origin": "20th Century Studios · Prey (2022)",
+          "source_url": "https://www.20thcenturystudios.com/movies/prey",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-kok-2025-visage-warlord-morphologie-et-crete",
+      "versions": [
+        {
+          "variant_id": "film-kok-2025-visage-warlord-morphologie-et-crete",
+          "part_slot": "visage",
+          "label": "Warlord — morphologie et crête",
+          "medium": "film",
+          "origin": "20th Century Studios · Killer of Killers (2025)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predator-killer-of-killers",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-badlands-2025-visage-dek-traits-et-plaques-faciales",
+      "versions": [
+        {
+          "variant_id": "film-badlands-2025-visage-dek-traits-et-plaques-faciales",
+          "part_slot": "visage",
+          "label": "Dek — traits et plaques faciales",
+          "medium": "film",
+          "origin": "20th Century Studios · Predator: Badlands (2025)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predator-badlands/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "film-badlands-2025-dos-dek-harnais-et-equipements-dorsaux",
+      "versions": [
+        {
+          "variant_id": "film-badlands-2025-dos-dek-harnais-et-equipements-dorsaux",
+          "part_slot": "dos",
+          "label": "Dek — harnais et équipements dorsaux",
+          "medium": "film",
+          "origin": "20th Century Studios · Predator: Badlands (2025)",
+          "source_url": "https://www.20thcenturystudios.com/movies/predator-badlands/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Référence cinématographique à relever sur des plans précis (face, profil, dos) : aucun nouveau sprite validé n'est encore lié à ce choix.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-waves",
+      "versions": [
+        {
+          "variant_id": "official-v181-peinture-warpaint-phg-waves",
+          "part_slot": "peinture",
+          "label": "Warpaint PHG — Waves",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Warpaint officiel de biomask distinct des motifs de peau ; formes et UV exacts non intégrés, voir registre PHG V141.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-sun",
+      "versions": [
+        {
+          "variant_id": "official-v181-peinture-warpaint-phg-sun",
+          "part_slot": "peinture",
+          "label": "Warpaint PHG — Sun",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Warpaint officiel de biomask distinct des motifs de peau ; formes et UV exacts non intégrés, voir registre PHG V141.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-erode",
+      "versions": [
+        {
+          "variant_id": "official-v181-peinture-warpaint-phg-erode",
+          "part_slot": "peinture",
+          "label": "Warpaint PHG — Erode",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Warpaint officiel de biomask distinct des motifs de peau ; formes et UV exacts non intégrés, voir registre PHG V141.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-cortex",
+      "versions": [
+        {
+          "variant_id": "official-v181-peinture-warpaint-phg-cortex",
+          "part_slot": "peinture",
+          "label": "Warpaint PHG — Cortex",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Warpaint officiel de biomask distinct des motifs de peau ; formes et UV exacts non intégrés, voir registre PHG V141.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-retch",
+      "versions": [
+        {
+          "variant_id": "official-v181-peinture-warpaint-phg-retch",
+          "part_slot": "peinture",
+          "label": "Warpaint PHG — Retch",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Warpaint officiel de biomask distinct des motifs de peau ; formes et UV exacts non intégrés, voir registre PHG V141.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-attend",
+      "versions": [
+        {
+          "variant_id": "official-v181-peinture-warpaint-phg-attend",
+          "part_slot": "peinture",
+          "label": "Warpaint PHG — Attend",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.19",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Warpaint officiel de biomask distinct des motifs de peau ; formes et UV exacts non intégrés, voir registre PHG V141.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "official-v181-predlocks-exalted-implantation-des-dreadlocks",
+      "versions": [
+        {
+          "variant_id": "official-v181-predlocks-exalted-implantation-des-dreadlocks",
+          "part_slot": "predlocks",
+          "label": "Exalted — implantation des dreadlocks",
+          "medium": "jeu",
+          "origin": "IllFonic · Exalted Predator (2025)",
+          "source_url": "https://forum.predator.illfonic.com/t/exalted-predator-is-here/36265",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "L'étude de surface Exalted V113 existante ne reproduit pas la coiffure ni les mèches physiques.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "dreads-teinte-phg40-tank-surface-etude-v129",
+      "versions": [
+        {
+          "variant_id": "dreads-teinte-phg40-tank-surface-etude-v129",
+          "part_slot": "dreads-teinte",
+          "label": "Tank — étude de surface V129 (sans géométrie Tank)",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch 2.40 / étude V129 du dépôt",
+          "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-40/28174",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "etude-materiau-local",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "phg-study-v129-tank_predlock_surface",
+          "notes": "Matériau de la surface des mèches intégré localement, mais **pas** les dreadlocks Tank sculptées. Le style Tank complet reste reference-a-illustrer.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kwei-main-alternative-kwei-mains-alternatives",
+      "versions": [
+        {
+          "variant_id": "v182-kwei-main-alternative-kwei-mains-alternatives",
+          "part_slot": "main-alternative",
+          "label": "Kwei — mains alternatives",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Kwei (Badlands)",
+          "source_url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-kwei-predator-deks-brother-7-inch-scale-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le produit fournit des mains alternatives. Numéro de main/côté à confirmer en référence photographique. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-stone-mandibules-stone-heart-mandibules-interchangeables",
+      "versions": [
+        {
+          "variant_id": "v182-stone-mandibules-stone-heart-mandibules-interchangeables",
+          "part_slot": "mandibules",
+          "label": "Stone Heart — mandibules interchangeables",
+          "medium": "figurine",
+          "origin": "NECA · Stone Heart (Concrete Jungle)",
+          "source_url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mandibules alternatives pour expressions ; ne pas figer la bouche du cyborg. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-stone-tete-alternative-stone-heart-tete-illuminee-led",
+      "versions": [
+        {
+          "variant_id": "v182-stone-tete-alternative-stone-heart-tete-illuminee-led",
+          "part_slot": "tete-alternative",
+          "label": "Stone Heart — tête illuminée LED",
+          "medium": "figurine",
+          "origin": "NECA · Stone Heart (Concrete Jungle)",
+          "source_url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Système lumineux de tête attesté par NECA, pas un œil biologique supplémentaire. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-stone-main-alternative-stone-heart-mains-ouvertes-et-fermees",
+      "versions": [
+        {
+          "variant_id": "v182-stone-main-alternative-stone-heart-mains-ouvertes-et-fermees",
+          "part_slot": "main-alternative",
+          "label": "Stone Heart — mains ouvertes et fermées",
+          "medium": "figurine",
+          "origin": "NECA · Stone Heart (Concrete Jungle)",
+          "source_url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Variantes de mains ouvertes/poings de NECA. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-stone-anatomie-stone-heart-geometrie-de-cyborg-borgia",
+      "versions": [
+        {
+          "variant_id": "v182-stone-anatomie-stone-heart-geometrie-de-cyborg-borgia",
+          "part_slot": "anatomie",
+          "label": "Stone Heart — géométrie de cyborg Borgia",
+          "medium": "figurine",
+          "origin": "NECA · Stone Heart (Concrete Jungle)",
+          "source_url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Silhouette géante augmentée de Concrete Jungle ; cybernétique imposée par Borgia Industries, non une prothèse de clan standard. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-viper-bras-gauche-viper-gauntlet-lame-gauche",
+      "versions": [
+        {
+          "variant_id": "v182-viper-bras-gauche-viper-gauntlet-lame-gauche",
+          "part_slot": "bras-gauche",
+          "label": "Viper — gauntlet lame gauche",
+          "medium": "figurine",
+          "origin": "NECA · Viper Predator Series 12",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA confirme des wristblade gauntlets sur les DEUX avant-bras. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-viper-bras-droit-viper-gauntlet-lame-droit",
+      "versions": [
+        {
+          "variant_id": "v182-viper-bras-droit-viper-gauntlet-lame-droit",
+          "part_slot": "bras-droit",
+          "label": "Viper — gauntlet lame droit",
+          "medium": "figurine",
+          "origin": "NECA · Viper Predator Series 12",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deuxième support de lame, distinct des attaches du bras opposé. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-viper-main-alternative-viper-deux-jeux-de-mains",
+      "versions": [
+        {
+          "variant_id": "v182-viper-main-alternative-viper-deux-jeux-de-mains",
+          "part_slot": "main-alternative",
+          "label": "Viper — deux jeux de mains",
+          "medium": "figurine",
+          "origin": "NECA · Viper Predator Series 12",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux paires de mains interchangeables figurent sur la version fabricant. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-viper-anatomie-viper-silhouette-serpent-clan",
+      "versions": [
+        {
+          "variant_id": "v182-viper-anatomie-viper-silhouette-serpent-clan",
+          "part_slot": "anatomie",
+          "label": "Viper — silhouette Serpent Clan",
+          "medium": "figurine",
+          "origin": "NECA · Viper Predator Series 12",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Création originale NECA ayant l'accord de licence ; pas un design visible dans un film. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-clan-bras-gauche-clan-leader-tentacules-au-poignet-gauche",
+      "versions": [
+        {
+          "variant_id": "v182-clan-bras-gauche-clan-leader-tentacules-au-poignet-gauche",
+          "part_slot": "bras-gauche",
+          "label": "Clan Leader — tentacules au poignet gauche",
+          "medium": "figurine",
+          "origin": "NECA · Deluxe Clan Leader",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Montage alternatif annoncé aux poignets, segment articulable. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-clan-bras-droit-clan-leader-tentacules-au-poignet-droit",
+      "versions": [
+        {
+          "variant_id": "v182-clan-bras-droit-clan-leader-tentacules-au-poignet-droit",
+          "part_slot": "bras-droit",
+          "label": "Clan Leader — tentacules au poignet droit",
+          "medium": "figurine",
+          "origin": "NECA · Deluxe Clan Leader",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Montage opposé, à séparer de l'armure d'avant-bras. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-clan-anatomie-clan-leader-corpulence-geante-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-clan-anatomie-clan-leader-corpulence-geante-kenner",
+          "part_slot": "anatomie",
+          "label": "Clan Leader — corpulence géante Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Deluxe Clan Leader",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Silhouette 8,5 pouces de l'édition NECA à reproduire sans grossir le rig latéral existant. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-scarface-tete-alternative-scarface-deux-sculptures-de-tete",
+      "versions": [
+        {
+          "variant_id": "v182-scarface-tete-alternative-scarface-deux-sculptures-de-tete",
+          "part_slot": "tete-alternative",
+          "label": "Scarface — deux sculptures de tête",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Scarface (Concrete Jungle)",
+          "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-video-game-appearance-ultimate-scarface-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA confirme deux têtes interchangeables de la version vidéoludique. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kenner13-anatomie-renegade-silhouette-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-kenner13-anatomie-renegade-silhouette-kenner",
+          "part_slot": "anatomie",
+          "label": "Renegade — silhouette Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Series 13 Kenner tribute",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Reproduction du corps original de l'édition NECA Series 13. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kenner13-anatomie-cracked-tusk-corps-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-kenner13-anatomie-cracked-tusk-corps-kenner",
+          "part_slot": "anatomie",
+          "label": "Cracked Tusk — corps Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Series 13 Kenner tribute",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Silhouette originale modernisée, à séparer du porteur du masque. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kenner13-anatomie-scavage-corps-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-kenner13-anatomie-scavage-corps-kenner",
+          "part_slot": "anatomie",
+          "label": "Scavage — corps Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Series 13 Kenner tribute",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Morphologie unique, ne pas simuler par teinte de Super Predator. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kenner10-anatomie-lava-planet-corps-de-figurine-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-kenner10-anatomie-lava-planet-corps-de-figurine-kenner",
+          "part_slot": "anatomie",
+          "label": "Lava Planet — corps de figurine Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Series 10 Kenner tribute",
+          "source_url": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA décrit pour Lava Planet un corps spécifique (Series 10), sans attester d'armure/canon précis dans ce texte. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kenner10-anatomie-hive-wars-corps-de-figurine-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-kenner10-anatomie-hive-wars-corps-de-figurine-kenner",
+          "part_slot": "anatomie",
+          "label": "Hive Wars — corps de figurine Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Series 10 Kenner tribute",
+          "source_url": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA décrit pour Hive Wars un corps spécifique (Series 10), sans attester d'armure/canon précis dans ce texte. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-kenner10-anatomie-nightstorm-corps-de-figurine-kenner",
+      "versions": [
+        {
+          "variant_id": "v182-kenner10-anatomie-nightstorm-corps-de-figurine-kenner",
+          "part_slot": "anatomie",
+          "label": "Nightstorm — corps de figurine Kenner",
+          "medium": "figurine",
+          "origin": "NECA · Series 10 Kenner tribute",
+          "source_url": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA décrit pour Nightstorm un corps spécifique (Series 10), sans attester d'armure/canon précis dans ce texte. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-golden-tete-alternative-golden-angel-trois-tetes",
+      "versions": [
+        {
+          "variant_id": "v182-golden-tete-alternative-golden-angel-trois-tetes",
+          "part_slot": "tete-alternative",
+          "label": "Golden Angel — trois têtes",
+          "medium": "figurine",
+          "origin": "NECA · Golden Angel (Predator 1718)",
+          "source_url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Trois têtes alternatives de l'édition Predator: 1718. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-golden-main-alternative-golden-angel-mains-de-ceremonie",
+      "versions": [
+        {
+          "variant_id": "v182-golden-main-alternative-golden-angel-mains-de-ceremonie",
+          "part_slot": "main-alternative",
+          "label": "Golden Angel — mains de cérémonie",
+          "medium": "figurine",
+          "origin": "NECA · Golden Angel (Predator 1718)",
+          "source_url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains alternatives NECA ; conserver leur rôle dans les poses. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-golden-trophee-golden-angel-collier-de-trophees",
+      "versions": [
+        {
+          "variant_id": "v182-golden-trophee-golden-angel-collier-de-trophees",
+          "part_slot": "trophee",
+          "label": "Golden Angel — collier de trophées",
+          "medium": "figurine",
+          "origin": "NECA · Golden Angel (Predator 1718)",
+          "source_url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Collier de trophées distinct de la décoration générique. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-golden-dos-ornement-golden-angel-fourreau-dorsal",
+      "versions": [
+        {
+          "variant_id": "v182-golden-dos-ornement-golden-angel-fourreau-dorsal",
+          "part_slot": "dos-ornement",
+          "label": "Golden Angel — fourreau dorsal",
+          "medium": "figurine",
+          "origin": "NECA · Golden Angel (Predator 1718)",
+          "source_url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Fourreau de l'épée fixé au dos. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-badblood-tete-alternative-enforcer-nouvelle-tete-demasquee",
+      "versions": [
+        {
+          "variant_id": "v182-badblood-tete-alternative-enforcer-nouvelle-tete-demasquee",
+          "part_slot": "tete-alternative",
+          "label": "Enforcer — nouvelle tête démasquée",
+          "medium": "figurine",
+          "origin": "NECA · Bad Blood & Enforcer Ultimate 2-Pack",
+          "source_url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le set Ultimate propose une tête sans biomask pour Enforcer. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-arcade1994-anatomie-predator-warrior-silhouette-2d-arcade",
+      "versions": [
+        {
+          "variant_id": "v182-arcade1994-anatomie-predator-warrior-silhouette-2d-arcade",
+          "part_slot": "anatomie",
+          "label": "Predator Warrior — silhouette 2D arcade",
+          "medium": "jeu",
+          "origin": "Capcom · AVP arcade (1994) promotion",
+          "source_url": "https://flyers.arcade-museum.com/videogames/show/5025",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Personnage distinct de Hunter dans le beat'em up Capcom 1994, référence à produire en 1:1 arcade. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v182-arcade1994-anatomie-predator-hunter-silhouette-2d-arcade",
+      "versions": [
+        {
+          "variant_id": "v182-arcade1994-anatomie-predator-hunter-silhouette-2d-arcade",
+          "part_slot": "anatomie",
+          "label": "Predator Hunter — silhouette 2D arcade",
+          "medium": "jeu",
+          "origin": "Capcom · AVP arcade (1994) promotion",
+          "source_url": "https://flyers.arcade-museum.com/videogames/show/5025",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Personnage distinct de Warrior, conserver identité propre des sprites de combat originaux. Calque 2D et vues de référence non validés : ne pas substituer un faux sprite au modèle existant.",
+          "continuity_v183": "",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-ahab-dos-ornement-ahab-support-dorsal-pour-engineer-gun",
+      "versions": [
+        {
+          "variant_id": "v183-ahab-dos-ornement-ahab-support-dorsal-pour-engineer-gun",
+          "part_slot": "dos-ornement",
+          "label": "Ahab — support dorsal pour Engineer Gun",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Ahab Predator (Dark Horse)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA confirme que l'Engineer Gun peut être portée ou clipsée au dos Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "comic-expanded",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-ahab-trophee-ahab-crane-d-engineer",
+      "versions": [
+        {
+          "variant_id": "v183-ahab-trophee-ahab-crane-d-engineer",
+          "part_slot": "trophee",
+          "label": "Ahab — crâne d'Engineer",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Ahab Predator (Dark Horse)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Trophée Engineer crâne sculpté, différent d'un crâne humain Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "comic-expanded",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-ahab-bras-droit-ahab-gauntlet-droit-ultimate",
+      "versions": [
+        {
+          "variant_id": "v183-ahab-bras-droit-ahab-gauntlet-droit-ultimate",
+          "part_slot": "bras-droit",
+          "label": "Ahab — gauntlet droit Ultimate",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Ahab Predator (Dark Horse)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Nouveau gauntlet de bras droit, indépendant du droit universel Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "comic-expanded",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-ahab-main-alternative-ahab-mains-alternatives",
+      "versions": [
+        {
+          "variant_id": "v183-ahab-main-alternative-ahab-mains-alternatives",
+          "part_slot": "main-alternative",
+          "label": "Ahab — mains alternatives",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Ahab Predator (Dark Horse)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains de pose séparées Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "comic-expanded",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-city-tete-alternative-city-hunter-deux-tetes-interchangeables",
+      "versions": [
+        {
+          "variant_id": "v183-city-tete-alternative-city-hunter-deux-tetes-interchangeables",
+          "part_slot": "tete-alternative",
+          "label": "City Hunter — deux têtes interchangeables",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate City Hunter (Predator 2)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Une tête masquée et une alternative, géométrie et identité de la figurine Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-city-main-alternative-city-hunter-cinq-mains-alternatives",
+      "versions": [
+        {
+          "variant_id": "v183-city-main-alternative-city-hunter-cinq-mains-alternatives",
+          "part_slot": "main-alternative",
+          "label": "City Hunter — cinq mains alternatives",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate City Hunter (Predator 2)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Cinq mains de la figurine, poses de prise/de lancer Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-city-trophee-city-hunter-crane-ensanglante-avec-colonne",
+      "versions": [
+        {
+          "variant_id": "v183-city-trophee-city-hunter-crane-ensanglante-avec-colonne",
+          "part_slot": "trophee",
+          "label": "City Hunter — crâne ensanglanté avec colonne",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate City Hunter (Predator 2)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Trophée ensanglanté à séparer du crâne générique Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-fugitive-tete-alternative-fugitive-lab-escape-bouche-fermee-sans-masque",
+      "versions": [
+        {
+          "variant_id": "v183-fugitive-tete-alternative-fugitive-lab-escape-bouche-fermee-sans-masque",
+          "part_slot": "tete-alternative",
+          "label": "Fugitive Lab Escape — bouche fermée sans masque",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Fugitive Lab Escape",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Tête nouvelle à mandibules fermées Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-fugitive-main-alternative-fugitive-lab-escape-cinq-mains",
+      "versions": [
+        {
+          "variant_id": "v183-fugitive-main-alternative-fugitive-lab-escape-cinq-mains",
+          "part_slot": "main-alternative",
+          "label": "Fugitive Lab Escape — cinq mains",
+          "medium": "figurine",
+          "origin": "NECA · Ultimate Fugitive Lab Escape",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Cinq mains de pose Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-assassin-anatomie-assassin-carapace-blindee-exoskin",
+      "versions": [
+        {
+          "variant_id": "v183-assassin-anatomie-assassin-carapace-blindee-exoskin",
+          "part_slot": "anatomie",
+          "label": "Assassin — carapace blindée exoskin",
+          "medium": "figurine",
+          "origin": "NECA · Deluxe Armored Assassin (2018)",
+          "source_url": "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Forme blindée bio-ingénierie et non armure métallique portée Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-assassin-tete-alternative-assassin-deux-tetes",
+      "versions": [
+        {
+          "variant_id": "v183-assassin-tete-alternative-assassin-deux-tetes",
+          "part_slot": "tete-alternative",
+          "label": "Assassin — deux têtes",
+          "medium": "figurine",
+          "origin": "NECA · Deluxe Armored Assassin (2018)",
+          "source_url": "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux têtes de la version blindée de NECA Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-assassin-main-alternative-assassin-deux-jeux-de-mains",
+      "versions": [
+        {
+          "variant_id": "v183-assassin-main-alternative-assassin-deux-jeux-de-mains",
+          "part_slot": "main-alternative",
+          "label": "Assassin — deux jeux de mains",
+          "medium": "figurine",
+          "origin": "NECA · Deluxe Armored Assassin (2018)",
+          "source_url": "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux paires de mains interchangeables Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-film",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-emissary1-tete-alternative-emissary-1-tetes-masquee-et-demasquee",
+      "versions": [
+        {
+          "variant_id": "v183-emissary1-tete-alternative-emissary-1-tetes-masquee-et-demasquee",
+          "part_slot": "tete-alternative",
+          "label": "Emissary #1 — têtes masquée et démasquée",
+          "medium": "figurine",
+          "origin": "NECA · Emissary #1, deleted film material",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux sculptures de tête selon NECA, scènes supprimées Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-deleted",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-emissary1-main-alternative-emissary-1-deux-paires-de-mains",
+      "versions": [
+        {
+          "variant_id": "v183-emissary1-main-alternative-emissary-1-deux-paires-de-mains",
+          "part_slot": "main-alternative",
+          "label": "Emissary #1 — deux paires de mains",
+          "medium": "figurine",
+          "origin": "NECA · Emissary #1, deleted film material",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains de pose aux gants d'inspiration militaire Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-deleted",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-emissary2-tete-alternative-emissary-2-tetes-masquee-et-demasquee",
+      "versions": [
+        {
+          "variant_id": "v183-emissary2-tete-alternative-emissary-2-tetes-masquee-et-demasquee",
+          "part_slot": "tete-alternative",
+          "label": "Emissary #2 — têtes masquée et démasquée",
+          "medium": "figurine",
+          "origin": "NECA · Emissary #2, deleted film material",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux sculptures de tête selon NECA, scènes supprimées Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-deleted",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-emissary2-main-alternative-emissary-2-deux-paires-de-mains",
+      "versions": [
+        {
+          "variant_id": "v183-emissary2-main-alternative-emissary-2-deux-paires-de-mains",
+          "part_slot": "main-alternative",
+          "label": "Emissary #2 — deux paires de mains",
+          "medium": "figurine",
+          "origin": "NECA · Emissary #2, deleted film material",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains de pose aux gants d'inspiration militaire Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "screen-deleted",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-sinestro-tete-alternative-sinestro-corps-predator-deux-tetes",
+      "versions": [
+        {
+          "variant_id": "v183-sinestro-tete-alternative-sinestro-corps-predator-deux-tetes",
+          "part_slot": "tete-alternative",
+          "label": "Sinestro Corps Predator — deux têtes",
+          "medium": "figurine",
+          "origin": "NECA · DC/Dark Horse Sinestro Corps Predator",
+          "source_url": "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux sculptures de tête crossover (DC/Dark Horse) Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "crossover",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-sinestro-dos-ornement-sinestro-corps-predator-backpack-detachable",
+      "versions": [
+        {
+          "variant_id": "v183-sinestro-dos-ornement-sinestro-corps-predator-backpack-detachable",
+          "part_slot": "dos-ornement",
+          "label": "Sinestro Corps Predator — backpack détachable",
+          "medium": "figurine",
+          "origin": "NECA · DC/Dark Horse Sinestro Corps Predator",
+          "source_url": "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Sac dorsal amovible crossover Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "crossover",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v183-sinestro-main-alternative-sinestro-corps-predator-mains-alternatives",
+      "versions": [
+        {
+          "variant_id": "v183-sinestro-main-alternative-sinestro-corps-predator-mains-alternatives",
+          "part_slot": "main-alternative",
+          "label": "Sinestro Corps Predator — mains alternatives",
+          "medium": "figurine",
+          "origin": "NECA · DC/Dark Horse Sinestro Corps Predator",
+          "source_url": "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains interchangeables de la figurine Plaque source fabricant, asset 2D dédié et animation encore à produire et valider.",
+          "continuity_v183": "crossover",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v184-trophies-trophee-prehistoric-mace-trophee-phg",
+      "versions": [
+        {
+          "variant_id": "v184-trophies-trophee-prehistoric-mace-trophee-phg",
+          "part_slot": "trophee",
+          "label": "Prehistoric Mace — trophée PHG",
+          "medium": "jeu",
+          "origin": "IllFonic · Three New Trophies and Saber Mask Now Available (15/09/2021)",
+          "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Objet officiellement déblocable en tant que trophée cosmétique ; ce n'est pas une arme équipée par ce choix. Étude de référence : pas de modèle extrait, pas de sprite 1:1 validé.",
+          "continuity_v183": "licensed-game",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v184-trophies-trophee-prehistoric-knife-trophee-phg",
+      "versions": [
+        {
+          "variant_id": "v184-trophies-trophee-prehistoric-knife-trophee-phg",
+          "part_slot": "trophee",
+          "label": "Prehistoric Knife — trophée PHG",
+          "medium": "jeu",
+          "origin": "IllFonic · Three New Trophies and Saber Mask Now Available (15/09/2021)",
+          "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Objet officiellement déblocable en tant que trophée cosmétique ; ce n'est pas une arme équipée par ce choix. Étude de référence : pas de modèle extrait, pas de sprite 1:1 validé.",
+          "continuity_v183": "licensed-game",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v184-trophies-trophee-alien-hunter-s-trophy-trophee-phg",
+      "versions": [
+        {
+          "variant_id": "v184-trophies-trophee-alien-hunter-s-trophy-trophee-phg",
+          "part_slot": "trophee",
+          "label": "Alien Hunter’s Trophy — trophée PHG",
+          "medium": "jeu",
+          "origin": "IllFonic · Three New Trophies and Saber Mask Now Available (15/09/2021)",
+          "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Objet officiellement déblocable en tant que trophée cosmétique ; ce n'est pas une arme équipée par ce choix. Étude de référence : pas de modèle extrait, pas de sprite 1:1 validé.",
+          "continuity_v183": "licensed-game",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v184-feral-bras-gauche-feral-support-du-bouclier-sur-bras-gauche",
+      "versions": [
+        {
+          "variant_id": "v184-feral-bras-gauche-feral-support-du-bouclier-sur-bras-gauche",
+          "part_slot": "bras-gauche",
+          "label": "Feral — support du bouclier sur bras gauche",
+          "medium": "jeu",
+          "origin": "IllFonic · Patch Notes 3.00 : équipement Feral (2024)",
+          "source_url": "https://predator.illfonic.com/news/patch-notes-3-00/",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Ancrage gauche explicitement indiqué dans les patch notes 3.00 ; pas de symétrie arbitraire à droite. Étude de référence : pas de modèle extrait, pas de sprite 1:1 validé.",
+          "continuity_v183": "licensed-game",
+          "morphology_ref_v185": ""
+        }
+      ]
+    },
+    {
+      "id": "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+      "versions": [
+        {
+          "variant_id": "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+          "part_slot": "tete-alternative",
+          "label": "Spiked Tail — crête et pointes crâniennes",
+          "medium": "figurine",
+          "origin": "OAFE · examen détaillé Spiked Tail et tresse-masse",
+          "source_url": "https://www.oafe.net/yo/necapredkenst.php",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Sculpture de tête revue NECA, à distinguer des lames du masque. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "spiked-tail-kenner"
+        }
+      ]
+    },
+    {
+      "id": "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+      "versions": [
+        {
+          "variant_id": "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+          "part_slot": "predlocks",
+          "label": "Spiked Tail — dreadlocks en grosse tresse",
+          "medium": "figurine",
+          "origin": "OAFE · examen détaillé Spiked Tail et tresse-masse",
+          "source_url": "https://www.oafe.net/yo/necapredkenst.php",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "La queue apparente est une tresse de mèches, non une queue anatomique. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "spiked-tail-kenner"
+        }
+      ]
+    },
+    {
+      "id": "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+      "versions": [
+        {
+          "variant_id": "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+          "part_slot": "dos-ornement",
+          "label": "Spiked Tail — masse terminale fixée aux mèches",
+          "medium": "figurine",
+          "origin": "OAFE · examen détaillé Spiked Tail et tresse-masse",
+          "source_url": "https://www.oafe.net/yo/necapredkenst.php",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Masse articulée au bout de la coiffure, pas un membre ni une arme de gameplay validée. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "spiked-tail-kenner"
+        }
+      ]
+    },
+    {
+      "id": "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+      "versions": [
+        {
+          "variant_id": "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+          "part_slot": "visage",
+          "label": "Spiked Tail — masque respiratoire inférieur",
+          "medium": "figurine",
+          "origin": "OAFE · examen détaillé Spiked Tail et tresse-masse",
+          "source_url": "https://www.oafe.net/yo/necapredkenst.php",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Prothèse/masque couvrant le bas du visage, l'étendue des lésions naturelles n'est pas confirmée. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "spiked-tail-kenner"
+        }
+      ]
+    },
+    {
+      "id": "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine",
+      "versions": [
+        {
+          "variant_id": "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine",
+          "part_slot": "peau-motif",
+          "label": "Spiked Tail — motif dermique de la figurine",
+          "medium": "figurine",
+          "origin": "OAFE · examen détaillé Spiked Tail et tresse-masse",
+          "source_url": "https://www.oafe.net/yo/necapredkenst.php",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Motif photographique à reconstruire, UV/coloris non mesurés. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "spiked-tail-kenner"
+        }
+      ]
+    },
+    {
+      "id": "v185-hornhead-life-and-death-tete-alternative-hornhead-tete-demasquee-de-figurine",
+      "versions": [
+        {
+          "variant_id": "v185-hornhead-life-and-death-tete-alternative-hornhead-tete-demasquee-de-figurine",
+          "part_slot": "tete-alternative",
+          "label": "Hornhead — tête démasquée de figurine",
+          "medium": "figurine",
+          "origin": "NECA · Series 18 — Hornhead, Broken Tusk",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA fournit le biomask amovible ; origine et hérédité des cornes non certifiées par la fiche. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "hornhead-life-and-death"
+        }
+      ]
+    },
+    {
+      "id": "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+      "versions": [
+        {
+          "variant_id": "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+          "part_slot": "dos-ornement",
+          "label": "Hornhead — fourreau dorsal de l'épée",
+          "medium": "figurine",
+          "origin": "NECA · Series 18 — Hornhead, Broken Tusk",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Fourreau prévu pour ranger l'épée dans le dos selon NECA. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "hornhead-life-and-death"
+        }
+      ]
+    },
+    {
+      "id": "v185-alpha-neca-founder-main-alternative-alpha-trois-paires-de-mains",
+      "versions": [
+        {
+          "variant_id": "v185-alpha-neca-founder-main-alternative-alpha-trois-paires-de-mains",
+          "part_slot": "main-alternative",
+          "label": "Alpha — trois paires de mains",
+          "medium": "figurine",
+          "origin": "AvP Galaxy · reprise de la présentation NECA Alpha 100th",
+          "source_url": "https://www.avpgalaxy.net/2020/01/18/neca-officially-announces-the-ultimate-alpha-predator/",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains alternatives attestées par la présentation NECA. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "alpha-neca-founder"
+        }
+      ]
+    },
+    {
+      "id": "v185-feral-prey-screen-mandibules-feral-neca-mandibules-interchangeables",
+      "versions": [
+        {
+          "variant_id": "v185-feral-prey-screen-mandibules-feral-neca-mandibules-interchangeables",
+          "part_slot": "mandibules",
+          "label": "Feral NECA — mandibules interchangeables",
+          "medium": "figurine",
+          "origin": "NECA · Prey Ultimate Feral Predator",
+          "source_url": "https://store.necaonline.com/products/prey-7-action-figure-ultimate-feral-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Deux états de sculpture de mandibules, masque non déployé. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "feral-prey-screen"
+        }
+      ]
+    },
+    {
+      "id": "v185-feral-prey-screen-main-alternative-feral-neca-mains-de-pose",
+      "versions": [
+        {
+          "variant_id": "v185-feral-prey-screen-main-alternative-feral-neca-mains-de-pose",
+          "part_slot": "main-alternative",
+          "label": "Feral NECA — mains de pose",
+          "medium": "figurine",
+          "origin": "NECA · Prey Ultimate Feral Predator",
+          "source_url": "https://store.necaonline.com/products/prey-7-action-figure-ultimate-feral-predator",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Mains interchangeables avec accessoires de chasse. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "feral-prey-screen"
+        }
+      ]
+    },
+    {
+      "id": "v185-feral-prey-screen-dos-feral-camo-reveal-backpack-magnetique",
+      "versions": [
+        {
+          "variant_id": "v185-feral-prey-screen-dos-feral-camo-reveal-backpack-magnetique",
+          "part_slot": "dos",
+          "label": "Feral Camo Reveal — backpack magnétique",
+          "medium": "figurine",
+          "origin": "NECA · Feral Camo Reveal avec accessoires",
+          "source_url": "https://store.necaonline.com/products/prey-ultimate-camo-reveal-feral-predator-scale-action-figure-2024-con-exclusive",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Paquetage aimanté de la figurine, pas un organe dorsal. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "feral-prey-screen"
+        }
+      ]
+    },
+    {
+      "id": "v185-feral-prey-screen-trophee-feral-camo-reveal-tete-de-loup-et-colonne",
+      "versions": [
+        {
+          "variant_id": "v185-feral-prey-screen-trophee-feral-camo-reveal-tete-de-loup-et-colonne",
+          "part_slot": "trophee",
+          "label": "Feral Camo Reveal — tête de loup et colonne",
+          "medium": "figurine",
+          "origin": "NECA · Feral Camo Reveal avec accessoires",
+          "source_url": "https://store.necaonline.com/products/prey-ultimate-camo-reveal-feral-predator-scale-action-figure-2024-con-exclusive",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Trophée de loup porté et sculpté, distinct des têtes humaines. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "feral-prey-screen"
+        }
+      ]
+    },
+    {
+      "id": "v185-feral-prey-screen-peau-teinte-feral-camo-reveal-apparence-translucide",
+      "versions": [
+        {
+          "variant_id": "v185-feral-prey-screen-peau-teinte-feral-camo-reveal-apparence-translucide",
+          "part_slot": "peau-teinte",
+          "label": "Feral Camo Reveal — apparence translucide",
+          "medium": "figurine",
+          "origin": "NECA · Feral Camo Reveal avec accessoires",
+          "source_url": "https://store.necaonline.com/products/prey-ultimate-camo-reveal-feral-predator-scale-action-figure-2024-con-exclusive",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "État du camouflage optique ; pas une peau de nouvelle lignée biologique. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "feral-prey-screen"
+        }
+      ]
+    },
+    {
+      "id": "v185-stalker-kenner-glow-peau-teinte-stalker-neca-matiere-phosphorescente",
+      "versions": [
+        {
+          "variant_id": "v185-stalker-kenner-glow-peau-teinte-stalker-neca-matiere-phosphorescente",
+          "part_slot": "peau-teinte",
+          "label": "Stalker NECA — matière phosphorescente",
+          "medium": "figurine",
+          "origin": "NECA · Series 16 — Stalker phosphorescent",
+          "source_url": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "La figurine brille dans le noir ; ni génétique de race ni VFX natif certifié. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "stalker-kenner-glow"
+        }
+      ]
+    },
+    {
+      "id": "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine",
+      "versions": [
+        {
+          "variant_id": "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine",
+          "part_slot": "predlocks",
+          "label": "Stalker — dreadlocks translucides de la figurine",
+          "medium": "figurine",
+          "origin": "OAFE · détail figurine Stalker et clan de chasse nocturne",
+          "source_url": "https://www.oafe.net/yo/necapredkenstalk.php",
+          "source_level": "catalogue-secondaire",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Coiffure phosphorescente visible sur le jouet, pas un gabarit physique nouveau. Aucun sprite exact, pivot ou atlas 1:1 certifié pour ce segment.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "stalker-kenner-glow"
+        }
+      ]
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+      "versions": [
+        {
+          "variant_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+          "part_slot": "anatomie",
+          "label": "Wasp — silhouette de la figurine Series 11",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Wasp est décrit par NECA comme issu du fan-film Batman: Dead End ; sa forme de figurine doit être étudiée séparément de toute espèce supposée. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        },
+        {
+          "variant_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+          "part_slot": "anatomie",
+          "label": "Wasp — silhouette de la figurine Series 11",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Wasp est décrit par NECA comme issu du fan-film Batman: Dead End ; sa forme de figurine doit être étudiée séparément de toute espèce supposée. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        }
+      ]
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+      "versions": [
+        {
+          "variant_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+          "part_slot": "trophee",
+          "label": "Wasp — tête d’Alien fixée sur le staff",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le trophée est un élément de l'arme portée, pas nécessairement un trophée porté au dos ou un Xénomorphe vaincu dans un film canon. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        },
+        {
+          "variant_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+          "part_slot": "trophee",
+          "label": "Wasp — tête d’Alien fixée sur le staff",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le trophée est un élément de l'arme portée, pas nécessairement un trophée porté au dos ou un Xénomorphe vaincu dans un film canon. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        }
+      ]
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+      "versions": [
+        {
+          "variant_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+          "part_slot": "dos",
+          "label": "Armored Lost — nouveau backpack NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "La version Armored Combat reçoit un backpack propre ; support et canon devront être raccordés en vue arrière. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        },
+        {
+          "variant_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+          "part_slot": "dos",
+          "label": "Armored Lost — nouveau backpack NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "La version Armored Combat reçoit un backpack propre ; support et canon devront être raccordés en vue arrière. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        }
+      ]
+    }
+  ],
+  "morphologies": [
+    {
+      "profile_id": "classic-jungle-screen",
+      "label": "Classique • Jungle Hunter (1987)",
+      "class_type": "screen-family",
+      "existing_proxy_morph": "classic",
+      "origin": "film",
+      "source_urls": "https://www.20thcenturystudios.com/movies/predator",
+      "notes": "Silhouette film adulte ; les pièces ne sont pas certifiées 1:1.",
+      "missing_parts": "head-front-back | dreads-rear | backpack-film",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "super-berserker-screen",
+      "label": "Super Predator • Berserker (2010)",
+      "class_type": "screen-family",
+      "existing_proxy_morph": "super",
+      "origin": "film",
+      "source_urls": "https://www.20thcenturystudios.com/movies/predators",
+      "notes": "Gabarit lourd de Predators, pas une preuve que tout individu massif est un Super Predator.",
+      "missing_parts": "cranial-volume | mandibles | armor",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "feral-prey-screen",
+      "label": "Feral • Prey (2022)",
+      "class_type": "screen-individual",
+      "existing_proxy_morph": "feral",
+      "origin": "film",
+      "source_urls": "https://www.20thcenturystudios.com/movies/prey | https://store.necaonline.com/products/prey-7-action-figure-ultimate-feral-predator",
+      "notes": "Individu au crâne et aux proportions distincts ; le gabarit local Feral n'est qu'une approximation.",
+      "missing_parts": "unmasked-face | bone-mask | dread-roots | back",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "alpha-neca-founder",
+      "label": "Alpha • Premier Chasseur (NECA / PHG)",
+      "class_type": "licensed-founder",
+      "existing_proxy_morph": "classic",
+      "origin": "neca-phg",
+      "source_urls": "https://www.avpgalaxy.net/2020/01/18/neca-officially-announces-the-ultimate-alpha-predator/ | https://forum.predator.illfonic.com/t/patch-notes-1-14/12068",
+      "notes": "Alpha est un individu du récit NECA. L'armure insectoïde vient des Amengi, autre espèce.",
+      "missing_parts": "amengi-shell | mask | bone-gauntlets",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "spiked-tail-kenner",
+      "label": "Spiked Tail • Kenner / NECA Series 16",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute | https://www.oafe.net/yo/necapredkenst.php",
+      "notes": "Pas de queue biologique établie : longue tresse de dreadlocks avec masse suspendue.",
+      "missing_parts": "cranial-spikes | braided-dreads-mace | mask | facial-mechanics",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "hornhead-life-and-death",
+      "label": "Hornhead • Predator: Life & Death",
+      "class_type": "comic-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "comic-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+      "notes": "Individu des comics, masque amovible et épée au dos. Origine héréditaire des cornes non prouvée.",
+      "missing_parts": "head-mask | head-unmasked | sword | sheath",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "stalker-kenner-glow",
+      "label": "Stalker • Kenner / NECA Series 16",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute | https://www.oafe.net/yo/necapredkenstalk.php",
+      "notes": "Figurine phosphorescente ; ce trait visuel et l'histoire de clan ne prouvent pas une race.",
+      "missing_parts": "glow-surface | translucent-dreads | mask | folded-spears",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "ghost-kenner-series16",
+      "label": "Ghost • Kenner / NECA Series 16",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute",
+      "notes": "Costume et accessoires de Ghost, pas une espèce « Ghost ».",
+      "missing_parts": "head-mask | armor | rear-dreads",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "nightstorm-kenner",
+      "label": "Nightstorm • Kenner / NECA Series 10",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "super",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "notes": "Silhouette de figurine ; armure dorée ne suffit pas à confirmer une sous-espèce.",
+      "missing_parts": "mask | armor | dread-rear",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "clan-leader-kenner",
+      "label": "Clan Leader • Kenner / NECA",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "super",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+      "notes": "Tentacules d'équipement amovibles sur épaules OU poignets, pas membres biologiques.",
+      "missing_parts": "mask | shoulder-tentacles | wrist-tentacles | back",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "viper-serpent-clan",
+      "label": "Viper • Serpent Clan (NECA)",
+      "class_type": "licensed-figure-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "neca",
+      "source_urls": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+      "notes": "Deux gantelets à lames, un par bras ; individu et clan, pas espèce distincte.",
+      "missing_parts": "head-mask | two-gauntlets | dreads",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "bionic-phg",
+      "label": "Bionic • Predator: Hunting Grounds",
+      "class_type": "game-class",
+      "existing_proxy_morph": "classic",
+      "origin": "game",
+      "source_urls": "https://store.steampowered.com/app/1996830/Predator_Hunting_Grounds__Bionic_Predator_DLC_Pack/",
+      "notes": "Prothèses associées à des blessures graves, pas une race cyborg.",
+      "missing_parts": "face-mechanics | limbs | back-armor",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "stone-heart-borgia",
+      "label": "Stone Heart • Concrete Jungle",
+      "class_type": "game-individual",
+      "existing_proxy_morph": "super",
+      "origin": "game-neca",
+      "source_urls": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+      "notes": "Transformations imposées par Borgia Industries, pas morphologie naturelle.",
+      "missing_parts": "giant-cyber-skeleton | head-led | chest-led | back-led",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "broken-tusk-dachande",
+      "label": "Broken Tusk • Aliens vs. Predator",
+      "class_type": "comic-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "comic-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+      "notes": "Dachande, individu avec croc brisé ; ce n'est pas une race.",
+      "missing_parts": "head-scar | mask | blades",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "hive-wars-kenner",
+      "label": "Hive Wars • Kenner / NECA Series 10",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "notes": "Sculpture de figurine liée aux chasses Xénomorphes, sans preuve de sous-espèce.",
+      "missing_parts": "body | dreads | armor",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "lava-planet-kenner",
+      "label": "Lava Planet • Kenner / NECA Series 10",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "notes": "Le milieu volcanique d'un jouet n'est pas une preuve de race biologique thermophile.",
+      "missing_parts": "body | mask | armor",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "cracked-tusk-kenner",
+      "label": "Cracked Tusk • Kenner / NECA Series 13",
+      "class_type": "kenner-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "kenner-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13",
+      "notes": "Variante de jouet : croc/casque et lance, non hérédité démontrée.",
+      "missing_parts": "head-tusk | armor | spear",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "wasp-neca-dead-end",
+      "label": "Wasp Predator • Batman: Dead End / NECA",
+      "class_type": "licensed-figure-individual",
+      "existing_proxy_morph": "classic",
+      "origin": "fan-film-adapted-by-neca",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "notes": "Adaptation sous licence NECA du personnage issu du fan-film Batman: Dead End. Le staff avec tête de Xénomorphe empalée est un accessoire de figurine ; n'en faire ni espèce Wasp ni canon cinématographique Predator.",
+      "missing_parts": "wasp-unmasked-head | wasp-biomask | wasp-staff-alien-trophy | wasp-armor",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    },
+    {
+      "profile_id": "armored-lost-neca-variant",
+      "label": "Armored Lost • Predator 2 / NECA Series 11",
+      "class_type": "costume-variation",
+      "existing_proxy_morph": "classic",
+      "origin": "film-character-with-licensed-figure-armor",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "notes": "Variante Armored Combat du Lost Predator/Borg de la tribu de Predator 2 : nouveau masque, backpack, armure et armement dans l'édition NECA. C'est une configuration d'équipement, pas une race Armored Lost.",
+      "missing_parts": "armored-lost-mask | armored-lost-backpack | armored-lost-chest-plates | armored-lost-weaponry",
+      "asset_status": "reference-only-no-certified-1to1-rig",
+      "new_biological_species_verified": "false"
+    }
+  ],
+  "policy": "Existing inventory subset; morphology profiles do not establish biological species."
+}
