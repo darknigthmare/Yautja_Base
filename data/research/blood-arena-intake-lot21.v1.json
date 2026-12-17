@@ -1,0 +1,25 @@
+{
+  "repository": "darknigthmare/avp-blood-arena",
+  "source": "data/blood-arena.profiles.json",
+  "source_blob": "3f6e4857dd7fcdc14704f2a2fe8ef2b084521436",
+  "status": "research_only",
+  "records": [
+    {
+      "local_id": "yautja_reclaimer",
+      "name": "Chasseur de récupération",
+      "external_entity_id": "species.yautja",
+      "source_verification": "unverified_technical_reconstruction",
+      "classification": "original_provisional_profile",
+      "status": "review_required"
+    },
+    {
+      "local_id": "yautja_gatekeeper",
+      "name": "Gardien du passage",
+      "external_entity_id": "species.yautja",
+      "source_verification": "unverified_technical_reconstruction",
+      "classification": "original_provisional_profile",
+      "status": "review_required"
+    }
+  ],
+  "policy": "Keep sport stats in consumer; no private repository content imported."
+}
