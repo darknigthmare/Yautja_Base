@@ -1,0 +1,1255 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-alien-base-person-link-001",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.human.atarax-controller"
+      },
+      "name": "ATARAX Controller",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-047-atarax-controller"
+        }
+      ],
+      "profile_type": "human_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-002",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.human.colonial-raider"
+      },
+      "name": "Colonial Raider",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-046-colonial-raider"
+        }
+      ],
+      "profile_type": "human_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-003",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.human.cult-host"
+      },
+      "name": "Cult Host",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-048-cult-host"
+        }
+      ],
+      "profile_type": "human_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-004",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.human.seegson-security"
+      },
+      "name": "Seegson Security",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-045-seegson-security"
+        }
+      ],
+      "profile_type": "human_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-005",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.human.upp-vanguard"
+      },
+      "name": "UPP Vanguard",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-044-upp-vanguard"
+        }
+      ],
+      "profile_type": "human_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-006",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.human.weyland-yutani-commando"
+      },
+      "name": "Weyland-Yutani Commando",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-043-weyland-yutani-commando"
+        }
+      ],
+      "profile_type": "human_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-007",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.combat-synthetic"
+      },
+      "name": "Combat Synthetic",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-042-combat-synthetic"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-008",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.containment"
+      },
+      "name": "Containment",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "containment"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-009",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.detonator"
+      },
+      "name": "Detonator",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "detonator"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-010",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.enforcer"
+      },
+      "name": "Enforcer",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "enforcer"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-011",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.heavy"
+      },
+      "name": "Heavy",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "heavy"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-012",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.incinerator"
+      },
+      "name": "Incinerator",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "incinerator"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-013",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.sniper"
+      },
+      "name": "Sniper",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "sniper"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-014",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.trooper"
+      },
+      "name": "Trooper",
+      "category": "organism",
+      "source_classification": "game-roster-reference",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/afe2-roster-v110.js",
+          "blobSha": "c04329989b41777e84a987264ec79c6b227047ac",
+          "localId": "trooper"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-015",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "bio.synthetic.working-joe"
+      },
+      "name": "Working Joe",
+      "category": "organism",
+      "source_classification": "project-source",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "enemy-041-working-joe"
+        }
+      ],
+      "profile_type": "synthetic_roster_template",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-016",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.alan-decker"
+      },
+      "name": "Alan Decker",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-010-alan-decker"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-017-alan-decker"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-029-alan-decker"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-017",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.albrecht"
+      },
+      "name": "Albrecht",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-032-albrecht"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-018",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.alec"
+      },
+      "name": "Alec",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-037-alec"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-019",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.andrea-rollins"
+      },
+      "name": "Andrea Rollins",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-018-andrea-rollins"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-020",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.anne-jorden"
+      },
+      "name": "Anne Jorden",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-008-anne-jorden"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-016-anne-jorden"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-027-anne-jorden"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-021",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.chris-hooper"
+      },
+      "name": "Chris Hooper",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-007-chris-hooper"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-015-chris-hooper"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-028-chris-hooper"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-022",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.ellen-ripley"
+      },
+      "name": "Ellen Ripley",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-001-ellen-ripley"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-011-ellen-ripley"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-021-ellen-ripley"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-023",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.hannah"
+      },
+      "name": "Hannah",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-035-hannah"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-024",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.hope"
+      },
+      "name": "Hope",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-002-hope"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-022-hope"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-025",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.julie"
+      },
+      "name": "Julie",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-004-julie"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-034-julie"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-026",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.lorraine-hawkes"
+      },
+      "name": "Lorraine Hawkes",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-003-lorraine-hawkes"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-012-lorraine-hawkes"
+        },
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-023-lorraine-hawkes"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-027",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.maggie"
+      },
+      "name": "Maggie",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-041-maggie"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-028",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.mari"
+      },
+      "name": "Mari",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-036-mari"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-029",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.nass"
+      },
+      "name": "Nass",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-033-nass"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-030",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.rolly"
+      },
+      "name": "Rolly",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-039-rolly"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-031",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.russell-russ-jorden"
+      },
+      "name": "Russell « Russ » Jorden",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-009-russell-russ-jorden"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-032",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.sturgis"
+      },
+      "name": "Sturgis",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-038-sturgis"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-033",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.reference.ward"
+      },
+      "name": "Ward",
+      "category": "character",
+      "source_classification": "documentary-visual-intent-not-likeness-verified",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/personnel-drive-data-v123.js",
+          "blobSha": "54c8e1217ea2a7509db55578e81e049bd8c308ab",
+          "localId": "drive-v123-031-ward"
+        }
+      ],
+      "profile_type": "documentary_character_candidate",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-034",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.asha-mbaye"
+      },
+      "name": "Asha Mbaye",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-12-asha-mbaye"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-035",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.bishop-9"
+      },
+      "name": "BISHOP-9",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-05-bishop-9"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-036",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.cal-mercer"
+      },
+      "name": "Cal Mercer",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-16-cal-mercer"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-037",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.david-8r"
+      },
+      "name": "DAVID-8R",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-10-david-8r"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-038",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.echo-a"
+      },
+      "name": "ECHO-A",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-14-echo-a"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-039",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.idris-kwan"
+      },
+      "name": "Idris Kwan",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-03-idris-kwan"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-040",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.inez-harlow"
+      },
+      "name": "Inez Harlow",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-09-inez-harlow"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-041",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.jun-park"
+      },
+      "name": "Jun Park",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-11-jun-park"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-042",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.leila-s-rensen"
+      },
+      "name": "Leila Sørensen",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-15-leila-s-rensen"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-043",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.maksim-orlov"
+      },
+      "name": "Maksim Orlov",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-08-maksim-orlov"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-044",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.mara-vega"
+      },
+      "name": "Mara Vega",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-01-mara-vega"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-045",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.noor-okafor"
+      },
+      "name": "Noor Okafor",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-04-noor-okafor"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-046",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.pablo-reyes"
+      },
+      "name": "Pablo Reyes",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-13-pablo-reyes"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-047",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.rook"
+      },
+      "name": "Rook",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-06-rook"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-048",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.sanaa-doyle"
+      },
+      "name": "Sanaa Doyle",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-07-sanaa-doyle"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-alien-base-person-link-049",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "character.tantalus.tamsin-velez"
+      },
+      "name": "Tamsin Velez",
+      "category": "character",
+      "source_classification": "tantalus-original-character",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/aliens-tantalus-frontier",
+          "path": "src/content-core-v50.js",
+          "blobSha": "0c49f6b2f01a43ec6858f568056c629d1a9bc27c",
+          "localId": "crew-02-tamsin-velez"
+        }
+      ],
+      "profile_type": "project_original_character",
+      "status": "external_candidate",
+      "canon_verified": false,
+      "merge_allowed": false
+    }
+  ],
+  "policy": "Documentary references, original characters and roster templates remain distinct. Species of named characters requires review; no canon certification."
+}
