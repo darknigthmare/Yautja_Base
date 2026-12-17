@@ -5332,6 +5332,50 @@
         "src-game-concrete-walkthrough2"
       ],
       "note": "Adversaire associé au déblocage selon relevé lot219 ; ne présume pas sa présence dans le défi bonus."
+    },
+    {
+      "id": "relation-lot225-yautja-game-concrete-mission-03-serviteur-boss",
+      "from_id": "yautja-game-concrete-mission-03",
+      "to_id": "yautja-game-concrete-serviteur-boss",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Candidat issu du relevé lot219, association de déblocage à confirmer."
+    },
+    {
+      "id": "relation-lot225-yautja-game-concrete-ritual-1-serviteur-boss",
+      "from_id": "yautja-game-concrete-ritual-1",
+      "to_id": "yautja-game-concrete-serviteur-boss",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Candidat issu du relevé lot219, association de déblocage à confirmer."
+    },
+    {
+      "id": "relation-lot225-yautja-game-concrete-mission-07-mafia-enforcer",
+      "from_id": "yautja-game-concrete-mission-07",
+      "to_id": "yautja-game-concrete-mafia-enforcer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Candidat issu du relevé lot219, association de déblocage à confirmer."
+    },
+    {
+      "id": "relation-lot225-yautja-game-concrete-ritual-3-mafia-enforcer",
+      "from_id": "yautja-game-concrete-ritual-3",
+      "to_id": "yautja-game-concrete-mafia-enforcer",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Candidat issu du relevé lot219, association de déblocage à confirmer."
     }
   ]
 }
