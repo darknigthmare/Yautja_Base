@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "source_entity_id": "yautja-film-genna-bone-bison",
+      "component": "Bone Bison armor",
+      "relation": "derived_material_candidate",
+      "target_entity_id": null,
+      "source_url": "https://www.sideshow.com/collectibles/predator-dek-bone-bison-armor-and-bud-hot-toys-915532",
+      "status": "licensed_description_pending_film_confirmation"
+    },
+    {
+      "source_entity_id": "yautja-film-genna-bone-bison",
+      "component": "Bone Bison mask",
+      "relation": "derived_material_candidate",
+      "target_entity_id": "yautja-film-genna-bone-bison-mask",
+      "source_url": "https://www.sideshow.com/collectibles/predator-dek-bone-bison-armor-and-bud-hot-toys-915532",
+      "status": "licensed_description_pending_film_confirmation"
+    },
+    {
+      "source_entity_id": "yautja-film-genna-luna-bug",
+      "component": "Luna Bug fang wristblade",
+      "relation": "derived_material_candidate",
+      "target_entity_id": null,
+      "source_url": "https://www.sideshow.com/collectibles/predator-dek-bone-bison-armor-and-bud-hot-toys-915532",
+      "status": "licensed_description_pending_film_confirmation"
+    },
+    {
+      "source_entity_id": "yautja-film-genna-razor-grass",
+      "component": "Razor Grass whip",
+      "relation": "derived_material_candidate",
+      "target_entity_id": null,
+      "source_url": "https://www.sideshow.com/collectibles/predator-dek-bone-bison-armor-and-bud-hot-toys-915532",
+      "status": "licensed_description_pending_film_confirmation"
+    },
+    {
+      "source_entity_id": "yautja-film-genna-spray-snake",
+      "component": "Spray Snake Squirt",
+      "relation": "individual_species_candidate",
+      "target_entity_id": "yautja-film-genna-squirt",
+      "source_url": "https://www.sideshow.com/collectibles/predator-dek-bone-bison-armor-and-bud-hot-toys-915532",
+      "status": "licensed_description_pending_film_confirmation"
+    }
+  ],
+  "notes": "Derived from existing MMS873 ledger. No new external verification. Null target means equipment identity requires reconciliation; no crafting recipe or canon claim."
+}
