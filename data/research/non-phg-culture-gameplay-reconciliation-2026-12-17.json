@@ -1,0 +1,158 @@
+{
+  "status": "partial",
+  "catalogs_checked": [
+    "culture",
+    "gameplay",
+    "animation",
+    "effect"
+  ],
+  "matches": [
+    {
+      "id": "yautja-game-2010-trophy-ambush",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-avp2-crouch-leap",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-classic-cloak-weapons",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-classic-field-energy",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-extinction-honor-economy",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-ghosts-predator-form",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-jaguar-honor",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-primal-self-destruct",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-wildlands-challenge",
+      "category": "gameplay"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-dash-kick",
+      "category": "animation"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-uppercut",
+      "category": "animation"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-wall-jump",
+      "category": "animation"
+    },
+    {
+      "id": "yautja-game-fortnite-biohelmet",
+      "category": "animation"
+    }
+  ],
+  "culture_links": [
+    "yautja-culture-honor-code",
+    "yautja-culture-ranks",
+    "yautja-film-initiation-avp"
+  ],
+  "candidates": [
+    {
+      "work": "concrete-jungle",
+      "topics": [
+        "exile",
+        "redemption",
+        "ritual challenges",
+        "clan loyalty",
+        "cybernetic captivity"
+      ],
+      "classification": "narrative or gameplay; verify separately"
+    },
+    {
+      "work": "extinction",
+      "topics": [
+        "honor economy",
+        "military castes",
+        "recruitment shrine",
+        "rival clans"
+      ],
+      "classification": "RTS mechanics versus narrative"
+    },
+    {
+      "work": "requiem-psp",
+      "topics": [
+        "human kill penalties",
+        "target tagging",
+        "evidence removal",
+        "honor upgrades"
+      ]
+    },
+    {
+      "work": "gb-last-clan",
+      "topics": [
+        "clan vengeance",
+        "queen trophy",
+        "restoration of honor"
+      ]
+    },
+    {
+      "work": "avp2010",
+      "topics": [
+        "initiation trial",
+        "elder supervision",
+        "trophy hunting",
+        "ancient heritage"
+      ]
+    },
+    {
+      "work": "avp-evolution",
+      "topics": [
+        "honor points",
+        "set bonuses",
+        "rival clans"
+      ]
+    },
+    {
+      "work": "jaguar",
+      "topics": [
+        "honor unlocks",
+        "cloak penalties"
+      ]
+    }
+  ],
+  "visual_capture_targets": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "landing",
+    "climb",
+    "cloak transition",
+    "vision transition",
+    "weapon equip",
+    "weapon attack",
+    "healing",
+    "trophy claim",
+    "hit reaction",
+    "victory",
+    "HUD",
+    "projectile VFX",
+    "audio cues"
+  ],
+  "rules": [
+    "Existing IDs preserved.",
+    "Candidate topics are not new verified claims.",
+    "Separate narrative evidence, game rules and original project adaptations.",
+    "No external sources or visual assets inspected this pass.",
+    "No generated exports changed."
+  ]
+}
