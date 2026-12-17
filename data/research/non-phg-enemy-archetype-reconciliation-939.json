@@ -1,0 +1,493 @@
+{
+  "status": "research_only",
+  "base_blob": "99d1c58111fc645b21ead5621769bbcbbc045d34",
+  "rows": [
+    {
+      "work_id": "work-game-avp-capcom-1994",
+      "name": "Rogue Marine",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-capcom-1994",
+      "name": "Power Loader pilot",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-capcom-1994",
+      "name": "Infectoid",
+      "status": "to_verify",
+      "matches": [
+        {
+          "id": "yautja-game-capcom-infectoid",
+          "kind": "species",
+          "work_ids": [
+            "work-game-avp-capcom-1994"
+          ]
+        }
+      ],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": [
+        "yautja-game-capcom-infectoid"
+      ]
+    },
+    {
+      "work_id": "work-game-concrete-jungle",
+      "name": "Gang member",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-concrete-jungle",
+      "name": "Borgia security guard",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-concrete-jungle",
+      "name": "Cyborg soldier",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-concrete-jungle",
+      "name": "Police officer",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-concrete-jungle",
+      "name": "Civilian",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-concrete-jungle",
+      "name": "Scientist",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2010",
+      "name": "Colonial Marine",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2010",
+      "name": "Combat android",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2010",
+      "name": "Civilian colonist",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2010",
+      "name": "Facehugger",
+      "status": "to_verify",
+      "matches": [
+        {
+          "id": "yautja-game-capcom-facehugger",
+          "kind": "species",
+          "work_ids": [
+            "work-game-avp-capcom-1994"
+          ]
+        }
+      ],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2010",
+      "name": "Alien Warrior",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2-2001",
+      "name": "Colonial Marine",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2-2001",
+      "name": "Corporate mercenary",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2-2001",
+      "name": "Combat synthetic",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2-2001",
+      "name": "Scientist",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp2-2001",
+      "name": "Predalien",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Marine infantry",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Smartgunner",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Sentry gun",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "equipment",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Combat synthetic",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "gameplay",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Alien Runner",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Alien Drone",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": []
+    },
+    {
+      "work_id": "work-game-avp-extinction",
+      "name": "Alien Praetorian",
+      "status": "to_verify",
+      "matches": [],
+      "capture_targets": [
+        "full body",
+        "equipment",
+        "idle",
+        "movement",
+        "attack",
+        "hit reaction",
+        "defeat",
+        "audio"
+      ],
+      "classification": "species",
+      "current_matches": []
+    }
+  ],
+  "notes": "Descriptive labels only; verify original appearances before promotion. Civilian and scientist roles are not necessarily hostile."
+}
