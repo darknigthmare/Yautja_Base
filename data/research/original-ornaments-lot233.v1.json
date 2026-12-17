@@ -21,7 +21,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "shoulder_left",
+        "alternate": "shoulder_right",
+        "test": "check arm elevation",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-shoulder-2",
@@ -44,7 +58,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "shoulder_left",
+        "alternate": "shoulder_right",
+        "test": "check arm elevation",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-shoulder-3",
@@ -67,7 +95,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "shoulder_left",
+        "alternate": "shoulder_right",
+        "test": "check arm elevation",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-shoulder-4",
@@ -90,7 +132,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "shoulder_left",
+        "alternate": "shoulder_right",
+        "test": "check arm elevation",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-back-1",
@@ -113,7 +169,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "back_mount",
+        "test": "check plasmacaster and backpack clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-back-2",
@@ -136,7 +206,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "back_mount",
+        "test": "check plasmacaster and backpack clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-back-3",
@@ -159,7 +243,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "back_mount",
+        "test": "check plasmacaster and backpack clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-back-4",
@@ -182,7 +280,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "back_mount",
+        "test": "check plasmacaster and backpack clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-chest-1",
@@ -205,7 +317,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "sternum",
+        "alternate": "torso_harness",
+        "test": "check chest armor overlap",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-chest-2",
@@ -228,7 +354,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "sternum",
+        "alternate": "torso_harness",
+        "test": "check chest armor overlap",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-chest-3",
@@ -251,7 +391,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "sternum",
+        "alternate": "torso_harness",
+        "test": "check chest armor overlap",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-chest-4",
@@ -274,7 +428,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "sternum",
+        "alternate": "torso_harness",
+        "test": "check chest armor overlap",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-belt-1",
@@ -297,7 +465,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "pelvis",
+        "alternate": "belt_mount",
+        "test": "check leg motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-belt-2",
@@ -320,7 +502,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "pelvis",
+        "alternate": "belt_mount",
+        "test": "check leg motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-belt-3",
@@ -343,7 +539,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "pelvis",
+        "alternate": "belt_mount",
+        "test": "check leg motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-belt-4",
@@ -366,7 +576,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "pelvis",
+        "alternate": "belt_mount",
+        "test": "check leg motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-head-1",
@@ -389,7 +613,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "head",
+        "alternate": "dreadlock_root",
+        "test": "check biomask and mandible motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-head-2",
@@ -412,7 +650,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "head",
+        "alternate": "dreadlock_root",
+        "test": "check biomask and mandible motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-head-3",
@@ -435,7 +687,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "head",
+        "alternate": "dreadlock_root",
+        "test": "check biomask and mandible motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-head-4",
@@ -458,7 +724,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "head",
+        "alternate": "dreadlock_root",
+        "test": "check biomask and mandible motion",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-cape-1",
@@ -481,7 +761,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "shoulder_mount",
+        "test": "check cloth and weapon clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-cape-2",
@@ -504,7 +798,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "shoulder_mount",
+        "test": "check cloth and weapon clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-cape-3",
@@ -527,7 +835,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "shoulder_mount",
+        "test": "check cloth and weapon clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     },
     {
       "id": "original-ornament-cape-4",
@@ -550,7 +872,21 @@
         "Check existing project assets before master import",
         "No automatic honor or rank assignment",
         "Check armor and body compatibility"
-      ]
+      ],
+      "implementation_proposal": {
+        "anchor": "spine_upper",
+        "alternate": "shoulder_mount",
+        "test": "check cloth and weapon clearance",
+        "views": [
+          "front",
+          "side",
+          "rear",
+          "top_down"
+        ],
+        "separate_sprite": true,
+        "compatibility_status": "untested",
+        "material_variants_are_not_new_models": true
+      }
     }
   ],
   "notes": "Original design candidates, not licensed references or generated assets."
