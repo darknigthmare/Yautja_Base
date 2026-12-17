@@ -4012,6 +4012,193 @@
         "src-game-concrete-index"
       ],
       "note": "Association narrative au dossier Borgia ; fonction, période et lien juridique exact à vérifier."
+    },
+    {
+      "id": "relation-lot213-1-broken-face",
+      "from_id": "yautja-game-concrete-mission-01",
+      "to_id": "yautja-game-concrete-broken-face",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-2-ulysses",
+      "from_id": "yautja-game-concrete-mission-02",
+      "to_id": "yautja-game-concrete-ulysses",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-6-ulysses",
+      "from_id": "yautja-game-concrete-mission-06",
+      "to_id": "yautja-game-concrete-ulysses",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-7-ulysses",
+      "from_id": "yautja-game-concrete-mission-07",
+      "to_id": "yautja-game-concrete-ulysses",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-8-el-hongo",
+      "from_id": "yautja-game-concrete-mission-08",
+      "to_id": "yautja-game-concrete-el-hongo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-9-el-hongo",
+      "from_id": "yautja-game-concrete-mission-09",
+      "to_id": "yautja-game-concrete-el-hongo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-11-el-hongo",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-el-hongo",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-10-viktor",
+      "from_id": "yautja-game-concrete-mission-10",
+      "to_id": "yautja-game-concrete-viktor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-11-baby-blew",
+      "from_id": "yautja-game-concrete-mission-11",
+      "to_id": "yautja-game-concrete-baby-blew",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-17-ronin",
+      "from_id": "yautja-game-concrete-mission-17",
+      "to_id": "yautja-game-concrete-ronin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-6-dna-scanner",
+      "from_id": "yautja-game-concrete-mission-06",
+      "to_id": "yautja-game-concrete-dna-scanner",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-8-dna-scanner",
+      "from_id": "yautja-game-concrete-mission-08",
+      "to_id": "yautja-game-concrete-dna-scanner",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-6-emp-mine",
+      "from_id": "yautja-game-concrete-mission-06",
+      "to_id": "yautja-game-concrete-emp-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-12-emp-mine",
+      "from_id": "yautja-game-concrete-mission-12",
+      "to_id": "yautja-game-concrete-emp-mine",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-2-tech-scan",
+      "from_id": "yautja-game-concrete-mission-02",
+      "to_id": "yautja-game-concrete-tech-scan",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-10-group-machine-men",
+      "from_id": "yautja-game-concrete-mission-10",
+      "to_id": "yautja-game-concrete-group-machine-men",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
+    },
+    {
+      "id": "relation-lot213-13-group-monster-squad",
+      "from_id": "yautja-game-concrete-mission-13",
+      "to_id": "yautja-game-concrete-group-monster-squad",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ],
+      "note": "Association issue des notices du lot212 ; apparition exacte et caractère facultatif à contrôler dans le jeu."
     }
   ]
 }
