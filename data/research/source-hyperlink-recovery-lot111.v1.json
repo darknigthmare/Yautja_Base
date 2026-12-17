@@ -1,0 +1,12 @@
+{
+  "status": "historical_url_recovery",
+  "counts": {
+    "total": 600,
+    "recovered_legacy": 139,
+    "with_url": 600,
+    "distinct_urls": 559,
+    "duplicate_groups": 40
+  },
+  "method": "Read sheet37 XML hyperlink references and relationship targets from V6 XLSX; normalize scheme and host case, trailing path slash and fragment.",
+  "policy": "URLs recovered from workbook, not checked online; preserve historical source IDs."
+}
