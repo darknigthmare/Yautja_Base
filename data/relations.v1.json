@@ -3624,6 +3624,54 @@
         "src-avpg-prey-farzad"
       ],
       "note": "Association documentaire de production ; ne garantit pas la présence au montage final."
+    },
+    {
+      "id": "relation-lot198-yautja-film-badlands-njohrr-armor",
+      "from_id": "yautja-film-badlands-njohrr",
+      "to_id": "yautja-film-badlands-njohrr-armor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-badlands-father-weta"
+      ],
+      "note": "Association documentaire issue du lot197, à contrôler sur le film."
+    },
+    {
+      "id": "relation-lot198-yautja-film-badlands-restraint",
+      "from_id": "yautja-film-badlands-njohrr",
+      "to_id": "yautja-film-badlands-restraint",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-weapons-guide"
+      ],
+      "note": "Association documentaire issue du lot197, à contrôler sur le film."
+    },
+    {
+      "id": "relation-lot198-yautja-film-badlands-kwei-energy-shield",
+      "from_id": "yautja-film-kwei",
+      "to_id": "yautja-film-badlands-kwei-energy-shield",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-avpg-weapons-guide"
+      ],
+      "note": "Association documentaire issue du lot197, à contrôler sur le film."
+    },
+    {
+      "id": "relation-lot198-yautja-film-reference-vehicle-badlands-clan-craft",
+      "from_id": "yautja-film-kwei",
+      "to_id": "yautja-film-reference-vehicle-badlands-clan-craft",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-film-badlands",
+        "src-film-badlands-disney",
+        "src-film-badlands-stream",
+        "src-project-apex-catalog-index-20261216",
+        "src-avpg-badlands-ship-art"
+      ],
+      "note": "Association documentaire issue du lot197, à contrôler sur le film."
     }
   ]
 }
