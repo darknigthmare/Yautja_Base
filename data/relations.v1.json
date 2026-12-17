@@ -3261,6 +3261,281 @@
         "src-game-phg-anubis"
       ],
       "note": "Rapprochement équipement et classe d'origine ; ne prouve pas une exclusivité ni la compatibilité actuelle."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-action-hero",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-action-hero",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-efficient",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-efficient",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-flesh-ripper",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-flesh-ripper",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-gearhead",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-gearhead",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-multi-tasker",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-multi-tasker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-persistent",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-persistent",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-prepper",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-prepper",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-shuffler",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-shuffler",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-sludge-blood",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-sludge-blood",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-thick-skin",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-thick-skin",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-dexterous",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-dexterous",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-heavy-hitter",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-heavy-hitter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-double-time",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-double-time",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-pig-in-shit",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-pig-in-shit",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-yautja-s-bane",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-yautja-s-bane",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-tracker",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-tracker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-ice-cold",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-ice-cold",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-body-armor",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-body-armor",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-owlf-trained",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-owlf-trained",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-weapons-training",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-weapons-training",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-quick-release",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-quick-release",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-silent",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-silent",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-sixth-sense",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-sixth-sense",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-iron-lungs",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-iron-lungs",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
+    },
+    {
+      "id": "relation-phg-fireteam-perk-fireteam-fast-hands",
+      "from_id": "yautja-game-phg-faction-fireteam",
+      "to_id": "yautja-game-phg-perk-fireteam-fast-hands",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-perks-community"
+      ],
+      "note": "Classification documentaire Fireteam ; ne garantit pas accès par chaque classe."
     }
   ]
 }
