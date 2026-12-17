@@ -10581,6 +10581,95 @@
         "src-game-phg-exiled228"
       ],
       "note": "Rapprochement documentaire fonctionnel à confirmer selon version; ne constitue pas une règle de compatibilité."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-classic-combistick-yautja-film-combistick-p2",
+      "from_id": "yautja-game-phg-classic-combistick",
+      "to_id": "yautja-film-combistick-p2",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-classic-combistick-yautja-game-phg-combistick",
+      "from_id": "yautja-game-phg-classic-combistick",
+      "to_id": "yautja-game-phg-combistick",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-game-phg-predator",
+        "src-avpg-dedov-20200504"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-cloak-yautja-film-cloak-1987",
+      "from_id": "yautja-game-phg-cloak",
+      "to_id": "yautja-film-cloak-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-predator",
+        "src-film-p87",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-gear-predator-healing-kit-yautja-film-medicomp-1987",
+      "from_id": "yautja-game-phg-gear-predator-healing-kit",
+      "to_id": "yautja-film-medicomp-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-gear-predator",
+        "src-phg-gear-xenopedia",
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-system-thermal-vision-yautja-game-concrete-thermal-vision",
+      "from_id": "yautja-game-phg-system-thermal-vision",
+      "to_id": "yautja-game-concrete-thermal-vision",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about",
+        "src-game-concrete-arsenal"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-human-isabelle-yautja-game-phg-system-isabelle-tapes",
+      "from_id": "yautja-game-phg-human-isabelle",
+      "to_id": "yautja-game-phg-system-isabelle-tapes",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-isabelle",
+        "src-game-phg-cleopatra"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot254-yautja-game-phg-isabelle-steam-skin-yautja-game-phg-human-isabelle",
+      "from_id": "yautja-game-phg-isabelle-steam-skin",
+      "to_id": "yautja-game-phg-human-isabelle",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-exiled228",
+        "src-game-phg-isabelle"
+      ],
+      "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
     }
   ]
 }
