@@ -1,4 +1,4 @@
-# weapon — 162 références
+# weapon — 163 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -12,7 +12,7 @@ Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
 Ses projectiles convergent vers la visée laser du masque.
 
-**Notes** : Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
+**Notes** : Décrire le comportement observé ; ne pas inventer portée ou technologie interne. Candidat documentaire Hive crossbow / TCG item.yautja.crossbow ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Appellation candidate du scénario : Crossbolt ; ne pas fusionner avec la variante PHG. Voir data/research/prey-2022-production-script-review.json.
 
 **Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
 
@@ -2361,7 +2361,7 @@ Candidat de documentation du film Prey.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier. Appellation candidate du scénario : END sphere ; correspondance fonctionnelle à vérifier. Voir data/research/prey-2022-production-script-review.json.
 
 **Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 
@@ -2415,4 +2415,22 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 **Notes** : Source générale; rapprochement avec les parents existants à vérifier.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Cut Clamp — Prey
+
+- **ID** : `yautja-film-prey22-cut-clamp`
+- **Œuvres** : Prey
+- **Provenance** : licensed · Prey (2022)
+- **Vérification** : to_verify
+- **Alias** : Cut Clamp
+
+Dispositif sectionneur candidat identifié dans le registre du scénario de Prey.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Fonction, forme et présence au montage final à confirmer.
+
+**Notes** : Source candidate : data/research/prey-2022-production-script-review.json ; ne pas classer comme outil médical sans preuve. Contrôle nominal uniquement.
+
+**Sources de la fiche** : À documenter
 

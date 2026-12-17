@@ -1,4 +1,4 @@
-# equipment — 150 références
+# equipment — 151 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -52,7 +52,7 @@ Liquide utilisé pour supprimer des traces de Xénomorphes.
 
 Dispositif volant de reconnaissance.
 
-**Notes** : Autonomie, capteurs et protocole de commande restent à documenter.
+**Notes** : Autonomie, capteurs et protocole de commande restent à documenter. Audit à réaliser : état replié, déployé, vol, reconnaissance et interface avec le chasseur ; séparer les fonctions attestées des propositions de gameplay. Pistes non vérifiées dans cette passe.
 
 **Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film))
 
@@ -156,7 +156,7 @@ Interaction à documenter par observation de séquence.
 
 Dispositif de soin utilisé pour reconnecter les jambes.
 
-**Notes** : Fonction détaillée à relever dans la version finale du film.
+**Notes** : Fonction détaillée à relever dans la version finale du film. Pistes de documentation : interface de réparation, connexion mécanique, animation de reconnexion et état avant/après ; aucune géométrie certifiée. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -2053,7 +2053,7 @@ Candidat de documentation du film Prey.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier. Piste du scénario : alliage liquide de fermeture des plaies ; Cut Clamp à traiter séparément. Voir data/research/prey-2022-production-script-review.json.
 
 **Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 
@@ -2226,4 +2226,21 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 **Notes** : Source générale; rapprochement avec les parents existants à vérifier.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
+
+## Bone Bison mask
+
+- **ID** : `yautja-film-genna-bone-bison-mask`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
+
+**Sources de la fiche** : [Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask](https://www.avpgalaxy.net/predator/dek/)
 

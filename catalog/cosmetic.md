@@ -533,7 +533,7 @@ Création originale déclarée dans Apex Hunt.
 
 **Sources de la fiche** : [Yautja_Base — index Apex Hunt](https://github.com/darknigthmare/Yautja_Base/blob/a7e86ae4afdfc7c6edad58174f751c24af8ae60a/data/research/apex-catalog-index.20261216.json)
 
-## Dark — AVP 2010
+## Dark — Skin multijoueur AVP 2010
 
 - **ID** : `yautja-game-2010-skin-dark`
 - **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
@@ -550,7 +550,7 @@ Masque classique; apparence initiale de campagne.
 
 - Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
 
-**Notes** : Cosmétique multijoueur, pas un individu distinct.
+**Notes** : Cosmétique multijoueur, pas un individu distinct. Personnage de comparaison : yautja-game-2010-dark ; identités distinctes.
 
 **Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
 
@@ -634,7 +634,7 @@ Design inspiré du nettoyeur de Requiem.
 
 **Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
 
-## Spartan — AVP 2010
+## Spartan — Skin multijoueur AVP 2010
 
 - **ID** : `yautja-game-2010-skin-spartan`
 - **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
@@ -651,11 +651,11 @@ Masque ornementé.
 
 - Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
 
-**Notes** : Cosmétique multijoueur, pas un individu distinct.
+**Notes** : Cosmétique multijoueur, pas un individu distinct. Personnage de comparaison : yautja-game-2010-spartan ; identités distinctes.
 
 **Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
 
-## Lord — AVP 2010
+## Lord — Skin multijoueur AVP 2010
 
 - **ID** : `yautja-game-2010-skin-lord`
 - **Œuvres** : Aliens vs. Predator — Rebellion / SEGA
@@ -672,7 +672,7 @@ Masque ancestral de la campagne.
 
 - Deux captures par skin référencées dans le guide AVP Galaxy; angles à contrôler.
 
-**Notes** : Cosmétique multijoueur, pas un individu distinct.
+**Notes** : Cosmétique multijoueur, pas un individu distinct. Personnage de comparaison : yautja-game-2010-lord ; identités distinctes.
 
 **Sources de la fiche** : [AvP (2010) Multiplayer Skins](https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/)
 
