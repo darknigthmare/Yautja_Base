@@ -285,3 +285,9 @@ Distinguer dispositif respiratoire, biomask, atmosphère et physiologie. Le rebr
 
 ## 57. Appendices crâniens, coiffures et parures
 Jungle Hunter, Feral et Dek disposent de références individuelles provisoires. Distinguer appendice anatomique, coiffure, anneau, attache et accessoire amovible. Le terme dreadlocks décrit ici une apparence, non une composition biologique établie. Pour les jeux : identifiant par ensemble, implantation, longueur, pivots, collision avec épaules et biomask, mouvement secondaire et synchronisation des vues. Une variante de couleur ne crée pas une nouvelle identité. Les coiffures PHG doivent être relevées depuis le catalogue du jeu avant attribution de noms officiels. Tests graphiques non exécutés.
+
+## 58. Colonies et implantation hors du monde natal
+La notice E5C005 (yautja-print-candidate-andes-colony) est un rapprochement provisoire avec le crossover DC/AVP de 2007. Distinguer colonie permanente, avant-poste, refuge, réserve, campement et vaisseau stationné. Pour les jeux, documenter autonomie, ravitaillement, population, juridiction, communications et retour au clan ; ces mécanismes sont originaux. La localisation et la composition du groupe historique restent à vérifier.
+
+## 59. Inventaire cosmétique PHG — lacunes documentaires
+Le catalogue contient notamment Tank (predlocks), Cell, Hydra, Ivy, Slice, Terror et Virus (skins), Rise et PlayStation War Paint (peintures), ainsi que des masques et finitions d'armure. Les noms et catégories sont ceux du registre actuel, non une nouvelle vérification du jeu. Relever les coiffures manquantes depuis une source primaire, distinguer modèle, teinte, motif, déblocage et édition. Ne pas inventer de noms officiels. Les variantes de couleur restent liées à leur modèle de base.
