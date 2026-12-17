@@ -10670,6 +10670,154 @@
         "src-game-phg-isabelle"
       ],
       "note": "Rapprochement documentaire de famille ou personnage; identité visuelle et équivalence fonctionnelle non certifiées."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-human-dutch1987-yautja-film-dutch",
+      "from_id": "yautja-game-phg-human-dutch1987",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-dutch87",
+        "src-film-p87"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-human-dutch2025-yautja-film-dutch",
+      "from_id": "yautja-game-phg-human-dutch2025",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-dutch",
+        "src-avpg-alpha-dutch-20200619",
+        "src-film-p87"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-capcom-dutch-yautja-film-dutch",
+      "from_id": "yautja-game-capcom-dutch",
+      "to_id": "yautja-film-dutch",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-arcade",
+        "src-film-p87"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-system-dutch-tapes-yautja-game-phg-human-dutch2025",
+      "from_id": "yautja-game-phg-system-dutch-tapes",
+      "to_id": "yautja-game-phg-human-dutch2025",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-dutch",
+        "src-avpg-alpha-dutch-20200619"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-system-self-destruct-yautja-film-self-destruct-1987",
+      "from_id": "yautja-game-phg-system-self-destruct",
+      "to_id": "yautja-film-self-destruct-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-about",
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-primal-self-destruct-yautja-film-self-destruct-1987",
+      "from_id": "yautja-game-primal-self-destruct",
+      "to_id": "yautja-film-self-destruct-1987",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-primal",
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-achievement-predkour-master-yautja-game-phg-system-predkour",
+      "from_id": "yautja-game-phg-achievement-predkour-master",
+      "to_id": "yautja-game-phg-system-predkour",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-phg-avpg-achievements",
+        "src-phg-truetrophies-ps5",
+        "src-game-phg-excavation"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-cosmetic-dutch-knife-shader-green-viper-yautja-game-phg-human-weapon-dutch-knife",
+      "from_id": "yautja-game-phg-cosmetic-dutch-knife-shader-green-viper",
+      "to_id": "yautja-game-phg-human-weapon-dutch-knife",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239",
+        "src-game-phg-dutch"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-cosmetic-dutch-knife-shader-damascus-steel-yautja-game-phg-human-weapon-dutch-knife",
+      "from_id": "yautja-game-phg-cosmetic-dutch-knife-shader-damascus-steel",
+      "to_id": "yautja-game-phg-human-weapon-dutch-knife",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239",
+        "src-game-phg-dutch"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-cosmetic-dutch-knife-shader-shard-yautja-game-phg-human-weapon-dutch-knife",
+      "from_id": "yautja-game-phg-cosmetic-dutch-knife-shader-shard",
+      "to_id": "yautja-game-phg-human-weapon-dutch-knife",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239",
+        "src-game-phg-dutch"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-cosmetic-dutch-knife-shader-sunburst-yautja-game-phg-human-weapon-dutch-knife",
+      "from_id": "yautja-game-phg-cosmetic-dutch-knife-shader-sunburst",
+      "to_id": "yautja-game-phg-human-weapon-dutch-knife",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239",
+        "src-game-phg-dutch"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
+    },
+    {
+      "id": "rel-lot255-yautja-game-phg-cosmetic-dutch-knife-shader-violet-yautja-game-phg-human-weapon-dutch-knife",
+      "from_id": "yautja-game-phg-cosmetic-dutch-knife-shader-violet",
+      "to_id": "yautja-game-phg-human-weapon-dutch-knife",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-emissary239",
+        "src-game-phg-dutch"
+      ],
+      "note": "Rapprochement documentaire; incarnation, compatibilité et continuité propres à chaque fiche."
     }
   ]
 }
