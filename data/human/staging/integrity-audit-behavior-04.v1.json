@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "status": "audit",
+  "scope": [
+    "animations",
+    "routines",
+    "behaviors",
+    "personality-dimensions"
+  ],
+  "reference_registers": [
+    "archetypes",
+    "archetypes-extension-01",
+    "archetypes-extension-02",
+    "archetypes-extension-03",
+    "archetypes-gap-fixes",
+    "archetypes-gap-fixes-02"
+  ],
+  "counts": {
+    "entries": 161,
+    "unique_ids": 161,
+    "refs_checked": 25,
+    "animation_assets_missing": 70,
+    "behavior_implementations_missing": 50,
+    "distinct_schedule_patterns": 1
+  },
+  "duplicates": [],
+  "missing": [],
+  "badSchedules": [],
+  "badRanges": []
+}
