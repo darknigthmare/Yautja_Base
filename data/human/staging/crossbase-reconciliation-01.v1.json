@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "status": "staging",
+  "audit": {
+    "central_links": 232,
+    "external_links": 218,
+    "unique_central_refs": 232,
+    "unique_external_refs": 218,
+    "normalized_name_matches": 3,
+    "manual_additional_candidates": 8
+  },
+  "entries": [
+    {
+      "id": "human-draft-crossbase-relation-001",
+      "central_ref": "yautja-film-p87-detail-combat-knife",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.combat-knife"
+      },
+      "central_link_ref": "human-draft-central-equipment-link-011",
+      "external_link_ref": "human-draft-alien-base-equipment-link-009",
+      "relation_type": "generic_family_not_identity",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-002",
+      "central_ref": "yautja-game-2010-freyas-prospect",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "place.freya-s-prospect"
+      },
+      "central_link_ref": "human-draft-central-location-link-019",
+      "external_link_ref": "human-draft-alien-base-location-vehicle-link-007",
+      "relation_type": "same_location_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-003",
+      "central_ref": "yautja-print-ryushi",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "place.ryushi"
+      },
+      "central_link_ref": "human-draft-central-location-link-040",
+      "external_link_ref": "human-draft-alien-base-location-vehicle-link-027",
+      "relation_type": "same_location_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-004",
+      "central_ref": "yautja-film-weyland-yutani-badlands",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "faction.weyland-yutani"
+      },
+      "central_link_ref": "human-draft-central-faction-link-003",
+      "external_link_ref": "human-draft-alien-base-link-002",
+      "relation_type": "organization_continuity_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-005",
+      "central_ref": "yautja-game-capcom-pulse-rifle",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m41a-pulse-rifle"
+      },
+      "central_link_ref": "human-draft-central-equipment-link-003",
+      "external_link_ref": "human-draft-alien-base-equipment-link-039",
+      "relation_type": "weapon_family_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-006",
+      "central_ref": "yautja-game-capcom-smartgun",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "item.m56-smartgun"
+      },
+      "central_link_ref": "human-draft-central-equipment-link-004",
+      "external_link_ref": "human-draft-alien-base-equipment-link-045",
+      "relation_type": "weapon_family_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-007",
+      "central_ref": "yautja-game-capcom-power-loader",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.p-5000-powered-work-loader"
+      },
+      "central_link_ref": "human-draft-central-vehicle-link-001",
+      "external_link_ref": "human-draft-alien-base-location-vehicle-link-057",
+      "relation_type": "vehicle_family_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-008",
+      "central_ref": "yautja-game-vehicle-avp-evolution-power-loader",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.p-5000-powered-work-loader"
+      },
+      "central_link_ref": "human-draft-central-vehicle-link-007",
+      "external_link_ref": "human-draft-alien-base-location-vehicle-link-057",
+      "relation_type": "vehicle_family_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-009",
+      "central_ref": "yautja-game-vehicle-avp-evolution-dropship",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.ud-4l-cheyenne-dropship"
+      },
+      "central_link_ref": "human-draft-central-vehicle-link-008",
+      "external_link_ref": "human-draft-alien-base-link-020",
+      "relation_type": "vehicle_family_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-010",
+      "central_ref": "yautja-game-vehicle-avp-evolution-apc",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "vehicle.m577-armored-personnel-carrier"
+      },
+      "central_link_ref": "human-draft-central-vehicle-link-009",
+      "external_link_ref": "human-draft-alien-base-location-vehicle-link-048",
+      "relation_type": "vehicle_family_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    },
+    {
+      "id": "human-draft-crossbase-relation-011",
+      "central_ref": "yautja-game-location-avp-classic-fury-161",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+        "entity_id": "place.fiorina-161"
+      },
+      "central_link_ref": "human-draft-central-location-link-038",
+      "external_link_ref": "human-draft-alien-base-location-vehicle-link-006",
+      "relation_type": "same_location_candidate",
+      "status": "review_required",
+      "merge_allowed": false
+    }
+  ],
+  "policy": "Family resemblance is not identity. No deletion or automatic merge."
+}
