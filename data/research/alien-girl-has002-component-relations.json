@@ -1,0 +1,52 @@
+{
+  "character_id": "yautja-toy-alien-girl-has002",
+  "work_id": "work-toy-hot-toys-alien-girl-has002",
+  "relations": [
+    {
+      "target_id": "yautja-toy-alien-girl-has002-translucent-head-carapace",
+      "type": "commercial_anatomical_component",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-realistic-face-sculpt",
+      "type": "commercial_anatomical_component",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-caricature-face-sculpt",
+      "type": "commercial_anatomical_component",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-xenomorph-textured-body",
+      "type": "commercial_anatomical_component",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-articulated-tail",
+      "type": "commercial_anatomical_component",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-interchangeable-hands",
+      "type": "commercial_anatomical_component",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-cannon-blaster",
+      "type": "commercial_weapon",
+      "verification": "to_verify"
+    },
+    {
+      "target_id": "yautja-toy-alien-girl-has002-alien-queen-display-base",
+      "type": "display_accessory",
+      "verification": "to_verify"
+    }
+  ],
+  "cross_project": {
+    "target": "Alien_Base",
+    "status": "candidate",
+    "target_id": null
+  },
+  "notes": "Licensed artistic interpretation; no canonical species assignment."
+}
