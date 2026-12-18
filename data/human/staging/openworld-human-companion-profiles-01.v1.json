@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-companion-001",
+      "name": "Guide local",
+      "archetype_ref": "human-draft-habitant-rural",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-036",
+        "human-draft-interactions-013",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-002",
+      "name": "Explorateur compagnon",
+      "archetype_ref": "human-draft-explorateur",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-036",
+        "human-draft-interactions-037",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-003",
+      "name": "Interprète diplomatique",
+      "archetype_ref": "human-draft-diplomate",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-008",
+        "human-draft-interactions-021",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-004",
+      "name": "Scientifique associé",
+      "archetype_ref": "human-draft-biologiste",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-003",
+        "human-draft-interactions-036",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-005",
+      "name": "Archéologue associé",
+      "archetype_ref": "human-draft-archeologue",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-037",
+        "human-draft-interactions-036",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-006",
+      "name": "Artisan allié",
+      "archetype_ref": "human-draft-artisan",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-016",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-007",
+      "name": "Mécanicien compagnon",
+      "archetype_ref": "human-draft-mecanicien",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-036",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-008",
+      "name": "Médecin allié",
+      "archetype_ref": "human-draft-medecin",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-012",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-009",
+      "name": "Marin compagnon",
+      "archetype_ref": "human-draft-marin",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-036",
+        "human-draft-interactions-013",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-010",
+      "name": "Chasseur adulte honoré",
+      "archetype_ref": "human-draft-chasseur",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-026",
+        "human-draft-interactions-030",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-011",
+      "name": "Colon associé",
+      "archetype_ref": "human-draft-colon-spatial",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-036",
+        "human-draft-interactions-024",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-companion-012",
+      "name": "Sauveteur compagnon",
+      "archetype_ref": "human-draft-sauveteur",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-014",
+        "human-draft-interactions-040"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "automatic_recruitment": false,
+      "automatic_hostility": false,
+      "inventory_persistence_candidate": true,
+      "progression_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Voluntary adult companion role candidates; no automatic recruitment, coercion or tactical assignments. Consent, persistence and progression require runtime implementation."
+}
