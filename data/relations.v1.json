@@ -6075,6 +6075,94 @@
         "src-game-phg-community-stats2024"
       ],
       "note": "Association candidate issue du rapprochement historique lot 124; source non relue pendant ce lot."
+    },
+    {
+      "id": "relation-phg-armor-gold-elder",
+      "from_id": "yautja-game-phg-cosmetic-armor-gold",
+      "to_id": "yautja-game-phg-class-elder",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-gold-jungle-hunter-87",
+      "from_id": "yautja-game-phg-cosmetic-armor-gold",
+      "to_id": "yautja-game-phg-class-jungle-hunter-87",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-gold-alpha",
+      "from_id": "yautja-game-phg-cosmetic-armor-gold",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-platinum-elder",
+      "from_id": "yautja-game-phg-cosmetic-armor-platinum",
+      "to_id": "yautja-game-phg-class-elder",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-platinum-jungle-hunter-87",
+      "from_id": "yautja-game-phg-cosmetic-armor-platinum",
+      "to_id": "yautja-game-phg-class-jungle-hunter-87",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-platinum-alpha",
+      "from_id": "yautja-game-phg-cosmetic-armor-platinum",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-requiem-hunter",
+      "from_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-armor-paroxysm-hunter",
+      "from_id": "yautja-game-phg-cosmetic-armor-paroxysm",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-225"
+      ],
+      "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
     }
   ]
 }
