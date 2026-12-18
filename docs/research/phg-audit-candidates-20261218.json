@@ -2306,5 +2306,66 @@
       "Yautja biology"
     ],
     "notes": "Research topics are not assertions about individual recordings."
+  },
+  "visual_research": {
+    "status": "planning_only",
+    "certified_assets": 0,
+    "production_targets": [
+      {
+        "category": "animation",
+        "count": 872
+      },
+      {
+        "category": "environment",
+        "count": 1232
+      },
+      {
+        "category": "sfx",
+        "count": 562
+      },
+      {
+        "category": "hud_ui",
+        "count": 480
+      },
+      {
+        "category": "vfx",
+        "count": 398
+      }
+    ],
+    "reference_requirements": [
+      "source_url",
+      "game_version",
+      "platform",
+      "capture_timestamp",
+      "entity_id",
+      "view",
+      "variant",
+      "rights",
+      "verification"
+    ],
+    "views": [
+      "front",
+      "rear",
+      "left",
+      "right",
+      "three_quarter",
+      "top",
+      "first_person"
+    ],
+    "modular_parts": [
+      "head",
+      "mandibles",
+      "biomask",
+      "predlocks",
+      "torso",
+      "arms",
+      "legs",
+      "armor",
+      "gauntlets",
+      "backpack",
+      "plasma_caster",
+      "trophy"
+    ],
+    "notes": "Original production planning targets from prior audit, not measured PHG assets or confirmed missing official models. No source media redistributed."
   }
 }
