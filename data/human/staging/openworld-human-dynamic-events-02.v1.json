@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-dynamic-event-017",
+      "name": "Pause de service militaire",
+      "archetype_candidate_ref": "human-draft-fantassin",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-024",
+        "human-draft-behavior-017"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-018",
+      "name": "Accueil administratif militaire",
+      "archetype_candidate_ref": "human-draft-officier",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-005",
+        "human-draft-behavior-022"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-019",
+      "name": "Entretien de matériel",
+      "archetype_candidate_ref": "human-draft-ingenieur-militaire",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-019",
+        "human-draft-behavior-026"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-020",
+      "name": "Assistance médicale de terrain fictive",
+      "archetype_candidate_ref": "human-draft-medecin-militaire",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-029",
+        "human-draft-behavior-043"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-012"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-021",
+      "name": "Repos de pilote",
+      "archetype_candidate_ref": "human-draft-pilote-militaire",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-013",
+        "human-draft-behavior-024"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-022",
+      "name": "Échange de nouvelles",
+      "archetype_candidate_ref": "human-draft-operateur-radio",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-040",
+        "human-draft-behavior-008"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-009"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-023",
+      "name": "Retour de mission fictive",
+      "archetype_candidate_ref": "human-draft-eclaireur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-025",
+        "human-draft-behavior-039"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-024",
+      "name": "Rencontre avec un mercenaire adulte",
+      "archetype_candidate_ref": "human-draft-mercenaire",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-044",
+        "human-draft-behavior-042"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-021",
+        "human-draft-interactions-030"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-025",
+      "name": "Accueil au poste de sécurité",
+      "archetype_candidate_ref": "human-draft-agent-de-securite",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-005",
+        "human-draft-behavior-022"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-026",
+      "name": "Discussion avec un policier",
+      "archetype_candidate_ref": "human-draft-policier",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-040",
+        "human-draft-behavior-042"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-010"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-027",
+      "name": "Défi sportif volontaire adulte",
+      "archetype_candidate_ref": "human-draft-chasseur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-050",
+        "human-draft-behavior-044"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-030"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-028",
+      "name": "Cérémonie de reconnaissance",
+      "archetype_candidate_ref": "human-draft-officier",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-006",
+        "human-draft-behavior-009"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-027",
+        "human-draft-interactions-033"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional ambient military and security encounters, non-tactical activities and voluntary adult interactions only. No automatic hostility or hunt eligibility."
+}
