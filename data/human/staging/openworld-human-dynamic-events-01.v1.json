@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-dynamic-event-001",
+      "name": "Pêche côtière",
+      "archetype_candidate_ref": "human-draft-pecheur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-023",
+        "human-draft-behavior-024"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-002",
+      "name": "Promenade touristique",
+      "archetype_candidate_ref": "human-draft-touriste",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-016",
+        "human-draft-behavior-017"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001",
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-003",
+      "name": "Travaux agricoles",
+      "archetype_candidate_ref": "human-draft-agriculteur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-023",
+        "human-draft-behavior-026"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-004",
+      "name": "Observation scientifique",
+      "archetype_candidate_ref": "human-draft-biologiste",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-023",
+        "human-draft-behavior-031"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-021"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-005",
+      "name": "Exploration de ruines",
+      "archetype_candidate_ref": "human-draft-archeologue",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-040"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-036",
+        "human-draft-interactions-037"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-006",
+      "name": "Naufragé demandant assistance",
+      "archetype_candidate_ref": "human-draft-naufrage",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-014",
+        "human-draft-behavior-029"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-013"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-007",
+      "name": "Marin en escale",
+      "archetype_candidate_ref": "human-draft-marin",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-024",
+        "human-draft-behavior-017"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006",
+        "human-draft-interactions-016"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-008",
+      "name": "Artisan au travail",
+      "archetype_candidate_ref": "human-draft-artisan",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-023",
+        "human-draft-behavior-026"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-009",
+      "name": "Chasseur adulte rencontré",
+      "archetype_candidate_ref": "human-draft-chasseur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-044"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-026",
+        "human-draft-interactions-030"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-010",
+      "name": "Colon en déplacement",
+      "archetype_candidate_ref": "human-draft-colon-spatial",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-021",
+        "human-draft-behavior-030"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001",
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-011",
+      "name": "Rencontre diplomatique",
+      "archetype_candidate_ref": "human-draft-diplomate",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-042",
+        "human-draft-behavior-048"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-021",
+        "human-draft-interactions-024"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-012",
+      "name": "Explorateur coopératif",
+      "archetype_candidate_ref": "human-draft-explorateur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-041",
+        "human-draft-behavior-050"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-036"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-013",
+      "name": "Habitant en visite",
+      "archetype_candidate_ref": "human-draft-habitant-rural",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-007",
+        "human-draft-behavior-017"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-014",
+      "name": "Retraité en promenade",
+      "archetype_candidate_ref": "human-draft-retraite",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-016",
+        "human-draft-behavior-017"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-015",
+      "name": "Journaliste face à une anomalie",
+      "archetype_candidate_ref": "human-draft-journaliste",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-040"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-003"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-dynamic-event-016",
+      "name": "Sauveteur en intervention",
+      "archetype_candidate_ref": "human-draft-sauveteur",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-029",
+        "human-draft-behavior-035"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-014"
+      ],
+      "spawn_weight": null,
+      "location_ref": null,
+      "duration": null,
+      "persistence_candidate": true,
+      "automatic_hostility": false,
+      "protected_override": true,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional ambient and cooperative encounters; no automatic hostility or hunt eligibility. Spawn and location tuning pending."
+}
