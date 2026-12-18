@@ -1862,5 +1862,247 @@
     "Record head and body tint synchronization separately from PHG evidence.",
     "Require capture or official source for each class restriction."
   ],
-  "notes": "Historical associations from official patch 2.0 Part II, directly read 2026-12-18. Null pattern means parent not explicitly identified. CH90 is source spelling; mapping to City Hunter 97 entity needs review. No current availability or visual fidelity certified."
+  "notes": "Historical associations from official patch 2.0 Part II, directly read 2026-12-18. Null pattern means parent not explicitly identified. CH90 is source spelling; mapping to City Hunter 97 entity needs review. No current availability or visual fidelity certified.",
+  "specialization_compatibilities": [
+    {
+      "character": "Hunter",
+      "specialization": "Fervent",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Hunter",
+      "specialization": "Tactician",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Hunter",
+      "specialization": "Tracker",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Jungle Hunter 87",
+      "specialization": "Fervent",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Jungle Hunter 87",
+      "specialization": "Tactician",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Jungle Hunter 87",
+      "specialization": "Tracker",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Scout",
+      "specialization": "Ghost",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Scout",
+      "specialization": "Analytic",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Scout",
+      "specialization": "Disciplined",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Berserker",
+      "specialization": "Enraged",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Berserker",
+      "specialization": "Savage",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Berserker",
+      "specialization": "Brute",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Alpha",
+      "specialization": "Wrathful",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Alpha",
+      "specialization": "Warrior",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Alpha",
+      "specialization": "Assassin",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Elder",
+      "specialization": "Vicious",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Elder",
+      "specialization": "Stalker",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Elder",
+      "specialization": "Focused",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "City Hunter 97",
+      "specialization": "Tactician",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "City Hunter 97",
+      "specialization": "Analytic",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "City Hunter 97",
+      "specialization": "Focused",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Samurai",
+      "specialization": "Fervent",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Samurai",
+      "specialization": "Ghost",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Samurai",
+      "specialization": "Warrior",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Viking",
+      "specialization": "Enraged",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Viking",
+      "specialization": "Vicious",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Viking",
+      "specialization": "Wrathful",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Valkyrie",
+      "specialization": "Fervent",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Valkyrie",
+      "specialization": "Ghost",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    },
+    {
+      "character": "Valkyrie",
+      "specialization": "Savage",
+      "source_id": "src-game-phg-spec219",
+      "source_date": "2021-04-29",
+      "checked_at": "2026-12-18",
+      "scope": "historical_patch_2.19"
+    }
+  ]
 }
