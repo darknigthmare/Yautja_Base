@@ -1,0 +1,710 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Animation design review, not animation assets or verified licensed moves.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/customisation-anatomical-anchor-review.20261218.json",
+      "blob_sha": "e5147d73b63a8a20e72a0003b0598f127013a2e7"
+    },
+    {
+      "path": "data/research/customisation-perspective-sync-review.20261218.json",
+      "blob_sha": "305b125574fab6065ab5dc226d6502b7203616bb"
+    }
+  ],
+  "rows": [
+    {
+      "id": "animation-review-idle",
+      "family": "locomotion",
+      "operation": "idle",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-walk",
+      "family": "locomotion",
+      "operation": "walk",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-run",
+      "family": "locomotion",
+      "operation": "run",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-sprint",
+      "family": "locomotion",
+      "operation": "sprint",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-jump",
+      "family": "locomotion",
+      "operation": "jump",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-land",
+      "family": "locomotion",
+      "operation": "land",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-crouch",
+      "family": "locomotion",
+      "operation": "crouch",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-climb",
+      "family": "locomotion",
+      "operation": "climb",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-guard",
+      "family": "combat",
+      "operation": "guard",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-dodge",
+      "family": "combat",
+      "operation": "dodge",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-melee",
+      "family": "combat",
+      "operation": "melee",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-ranged",
+      "family": "combat",
+      "operation": "ranged",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-hit_reaction",
+      "family": "combat",
+      "operation": "hit_reaction",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-knockdown",
+      "family": "combat",
+      "operation": "knockdown",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-recover",
+      "family": "combat",
+      "operation": "recover",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-victory",
+      "family": "combat",
+      "operation": "victory",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-mask_on",
+      "family": "equipment",
+      "operation": "mask_on",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-mask_off",
+      "family": "equipment",
+      "operation": "mask_off",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-mask_drop",
+      "family": "equipment",
+      "operation": "mask_drop",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-mask_pickup",
+      "family": "equipment",
+      "operation": "mask_pickup",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-wristblade_extend",
+      "family": "equipment",
+      "operation": "wristblade_extend",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-wristblade_retract",
+      "family": "equipment",
+      "operation": "wristblade_retract",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-caster_deploy",
+      "family": "equipment",
+      "operation": "caster_deploy",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-caster_stow",
+      "family": "equipment",
+      "operation": "caster_stow",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-cloak_on",
+      "family": "technology",
+      "operation": "cloak_on",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-cloak_off",
+      "family": "technology",
+      "operation": "cloak_off",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-vision_switch",
+      "family": "technology",
+      "operation": "vision_switch",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-wrist_console",
+      "family": "technology",
+      "operation": "wrist_console",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-medicomp",
+      "family": "technology",
+      "operation": "medicomp",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-scanner",
+      "family": "technology",
+      "operation": "scanner",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-weapon_swap",
+      "family": "technology",
+      "operation": "weapon_swap",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-reload",
+      "family": "technology",
+      "operation": "reload",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-inspect",
+      "family": "trophy",
+      "operation": "inspect",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-collect",
+      "family": "trophy",
+      "operation": "collect",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-mount",
+      "family": "trophy",
+      "operation": "mount",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-unmount",
+      "family": "trophy",
+      "operation": "unmount",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-display",
+      "family": "trophy",
+      "operation": "display",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-carry",
+      "family": "trophy",
+      "operation": "carry",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-handover",
+      "family": "trophy",
+      "operation": "handover",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-store",
+      "family": "trophy",
+      "operation": "store",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-greet",
+      "family": "social",
+      "operation": "greet",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-bow",
+      "family": "social",
+      "operation": "bow",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-salute",
+      "family": "social",
+      "operation": "salute",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-sit",
+      "family": "social",
+      "operation": "sit",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-throne_idle",
+      "family": "social",
+      "operation": "throne_idle",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-ritual",
+      "family": "social",
+      "operation": "ritual",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-craft",
+      "family": "social",
+      "operation": "craft",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-repair",
+      "family": "social",
+      "operation": "repair",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-dread_sway",
+      "family": "secondary",
+      "operation": "dread_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-cape_sway",
+      "family": "secondary",
+      "operation": "cape_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-banner_sway",
+      "family": "secondary",
+      "operation": "banner_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-necklace_sway",
+      "family": "secondary",
+      "operation": "necklace_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-trophy_sway",
+      "family": "secondary",
+      "operation": "trophy_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-chain_sway",
+      "family": "secondary",
+      "operation": "chain_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-holster_sway",
+      "family": "secondary",
+      "operation": "holster_sway",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    },
+    {
+      "id": "animation-review-articulated_mount",
+      "family": "secondary",
+      "operation": "articulated_mount",
+      "origin": "project_original",
+      "status": "design_candidate",
+      "asset_ref": null,
+      "implemented": false,
+      "visual_fidelity_verified": false,
+      "runtime_export": false
+    }
+  ],
+  "profile_refs": [
+    "classic-jungle-screen",
+    "super-berserker-screen",
+    "feral-prey-screen",
+    "alpha-neca-founder",
+    "spiked-tail-kenner",
+    "hornhead-life-and-death",
+    "stalker-kenner-glow",
+    "ghost-kenner-series16",
+    "nightstorm-kenner",
+    "clan-leader-kenner",
+    "viper-serpent-clan",
+    "bionic-phg",
+    "stone-heart-borgia",
+    "broken-tusk-dachande",
+    "hive-wars-kenner",
+    "lava-planet-kenner",
+    "cracked-tusk-kenner",
+    "wasp-neca-dead-end",
+    "armored-lost-neca-variant"
+  ],
+  "views": [
+    "front",
+    "rear",
+    "side_left",
+    "side_right",
+    "fps_player",
+    "fps_enemy",
+    "top_down",
+    "three_quarter"
+  ],
+  "documentary_animation_refs": [
+    {
+      "id": "yautja-film-cave-duel",
+      "name": "Duel dans la grotte de cristal"
+    },
+    {
+      "id": "yautja-film-dek-mandibles",
+      "name": "Animation des mandibules de Dek"
+    },
+    {
+      "id": "yautja-film-kok-air-battle",
+      "name": "Combat aérien de Killer of Killers"
+    },
+    {
+      "id": "yautja-film-thia-rig",
+      "name": "Mécanique corporelle de Thia"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-dash-kick",
+      "name": "Dash Kick du Hunter — Capcom arcade"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-uppercut",
+      "name": "Uppercut du Hunter — Capcom arcade"
+    },
+    {
+      "id": "yautja-game-capcom-hunter-wall-jump",
+      "name": "Saut mural du Hunter — Capcom arcade"
+    },
+    {
+      "id": "yautja-game-fortnite-biohelmet",
+      "name": "Bio-helmet Online — Fortnite"
+    }
+  ],
+  "checks": [
+    "anchor_continuity",
+    "left_right_identity",
+    "equipment_state_continuity",
+    "collision_review",
+    "palette_continuity",
+    "secondary_motion_review"
+  ]
+}

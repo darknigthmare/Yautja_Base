@@ -1,0 +1,2702 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Residual inventory; no owner inferred from absence of a lexical match.",
+  "inputs": [
+    {
+      "path": "data/research/longue-chasse-customisation-index-lot38.v1.json",
+      "blob_sha": "b917a11c726f5954a11543020f998e74b4625b90"
+    },
+    {
+      "path": "data/research/customisation-subject-relations.20261218.json",
+      "blob_sha": "590892bf1171d229a6280a07ebcd89cbebb69265"
+    },
+    {
+      "path": "data/research/customisation-subject-candidates-batch02.20261218.json",
+      "blob_sha": "96dcfec68e36e950864ccf60783ac51defd65b22"
+    },
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    }
+  ],
+  "rows": [
+    {
+      "component_id": "biomask-necasnake-snake-lost-tribe",
+      "label": "Snake (Lost Tribe)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [
+        "yautja-reference-lost-tribe-snake"
+      ],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phgsteam-fugitive-2018",
+      "label": "Fugitive (2018)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-default-phg",
+      "label": "Default (PHG)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-eclipse",
+      "label": "Eclipse",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-immortal",
+      "label": "Immortal",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-inferno",
+      "label": "Inferno",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-journeyman",
+      "label": "Journeyman",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-nocturne",
+      "label": "Nocturne",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-phalanx",
+      "label": "Phalanx",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-plague",
+      "label": "Plague",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-phoenix",
+      "label": "Phoenix",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg10-prophet",
+      "label": "Prophet",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg14-wretch",
+      "label": "Wretch",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg14-haze",
+      "label": "Haze",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg14-rival",
+      "label": "Rival",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg28-salamander",
+      "label": "Salamander",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-28/24642"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg28-mors",
+      "label": "Mors",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-28/24642"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg28-foxtrot",
+      "label": "Foxtrot",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-28/24642"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phg40-tank",
+      "label": "Tank",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-40/28174"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-avp2010-lord-avp-2010",
+      "label": "Lord (AVP 2010)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [
+        "yautja-game-2010-lord"
+      ],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-avp2010-spartan-avp-2010",
+      "label": "Spartan (AVP 2010)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [
+        "yautja-game-2010-spartan"
+      ],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-avp2010-stalker-demi-masque-avp-2010",
+      "label": "Stalker demi-masque (AVP 2010)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-avp2010-serpent-alien-avp-2010-precommande",
+      "label": "Serpent / Alien (AVP 2010 précommande)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-avp2010-claw-avp-2010",
+      "label": "Claw (AVP 2010)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [
+        "yautja-game-2010-skin-claw"
+      ],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-necasamurai-samurai-phg-neca",
+      "label": "Samurai (PHG/NECA)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-necalost-warrior-lost-tribe",
+      "label": "Warrior (Lost Tribe)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [
+        "yautja-reference-lost-tribe-warrior"
+      ],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/174246983-predators-introducing-the-lost-tribe-from-our-series-6-action-figures"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-necalost-scout-lost-tribe",
+      "label": "Scout (Lost Tribe)",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [
+        "yautja-reference-lost-tribe-scout"
+      ],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/174246983-predators-introducing-the-lost-tribe-from-our-series-6-action-figures"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phganubis-anubis",
+      "label": "Anubis",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phgoni-oni",
+      "label": "Oni",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-phgjotun-jotun",
+      "label": "Jotun",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-phg39-tank-meches-massives",
+      "label": "Tank — mèches massives",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-phg39-exiled-teinte-de-meches",
+      "label": "Exiled — teinte de mèches",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-phg32-mr-black-implantation-cranienne",
+      "label": "Mr. Black — implantation crânienne",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-phgjotun-jotun-dreadlocks-nordiques",
+      "label": "Jotun — dreadlocks nordiques",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-phgoni-oni-dreads-de-furtivite",
+      "label": "Oni — dreads de furtivité",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-necasnake-snake-dreadlocks-de-clan",
+      "label": "Snake — dreadlocks de clan",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-necasamurai-samurai-coiffure-derriere-le-casque",
+      "label": "Samurai — coiffure derrière le casque",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "dreads-teinte-phg39-exiled-predlocks-teintees",
+      "label": "Exiled · prédlocks teintées",
+      "slot": "dreads-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg08-terror",
+      "label": "Terror",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg08-slice",
+      "label": "Slice",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg08-virus",
+      "label": "Virus",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg39-aurora",
+      "label": "Aurora",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg10-mottle",
+      "label": "Mottle",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg10-raptor",
+      "label": "Raptor",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg05-shatter",
+      "label": "Shatter",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-motif-phg19-waves-gator",
+      "label": "Waves (Gator)",
+      "slot": "peau-motif",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg10-ivy-default",
+      "label": "Ivy (Default)",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg10-hydra-raptor",
+      "label": "Hydra (Raptor)",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg08-mottle-grape",
+      "label": "Mottle Grape",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg08-mottle-dread",
+      "label": "Mottle Dread",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg05-mottle-ash",
+      "label": "Mottle Ash",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg05-raptor-putrid",
+      "label": "Raptor Putrid",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg05-shatter-bleak",
+      "label": "Shatter Bleak",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg05-shatter-tsunami",
+      "label": "Shatter Tsunami",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peau-teinte-phg19-waves-gator",
+      "label": "Waves Gator",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peinture-phg08-rise",
+      "label": "Rise",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-08/15883"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peinture-phg05-ire",
+      "label": "Ire",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peinture-phg05-fury",
+      "label": "Fury",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "peinture-phg32-cicatrices-de-biomask-phg",
+      "label": "Cicatrices de biomask (PHG)",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phgplaystation-obsidian",
+      "label": "Obsidian",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phgplaystation-platinum",
+      "label": "Platinum",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phgplaystation-gold",
+      "label": "Gold",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phgplaystation-crimson",
+      "label": "Crimson",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phgplaystation-sage",
+      "label": "Sage",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phg19-requiem",
+      "label": "Requiem",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phg19-nova",
+      "label": "Nova",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phg05-paroxysm",
+      "label": "Paroxysm",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phg05-tyrant",
+      "label": "Tyrant",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-teinte-phg05-warlord",
+      "label": "Warlord",
+      "slot": "armure-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg10-obsidian",
+      "label": "Obsidian",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phgplaystation-platinum",
+      "label": "Platinum",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phgplaystation-gold",
+      "label": "Gold",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://blog.playstation.com/2020/06/12/june-free-update-now-live-in-predator-hunting-grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-requiem",
+      "label": "Requiem",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-nova",
+      "label": "Nova",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-ogre",
+      "label": "Ogre",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-instinct",
+      "label": "Instinct",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-glypic",
+      "label": "Glypic",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-tyrant",
+      "label": "Tyrant",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-warlord",
+      "label": "Warlord",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "masque-teinte-phg19-paroxysm",
+      "label": "Paroxysm",
+      "slot": "masque-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgbase-youngblood-avp-armure-lourde",
+      "label": "Youngblood AVP — armure lourde",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgbase-super-predator-plaques-legeres",
+      "label": "Super Predator — plaques légères",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-necasamurai-samurai-plaques-laquees",
+      "label": "Samurai — plaques laquées",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgsteam-viking-bronze-et-fourrure",
+      "label": "Viking — bronze et fourrure",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgvalkyrie-valkyrie-plaques-nordiques",
+      "label": "Valkyrie — plaques nordiques",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgsteam-cleopatra-plaques-egyptiennes",
+      "label": "Cleopatra — plaques égyptiennes",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phganubis-anubis-casque-et-plastron",
+      "label": "Anubis — casque et plastron",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgsteam-exalted-silhouette-rituelle",
+      "label": "Exalted — silhouette rituelle",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgoni-oni-armure-furtive",
+      "label": "Oni — armure furtive",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgjotun-jotun-cuirasse-lourde",
+      "label": "Jotun — cuirasse lourde",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgfather-father-armure-dancien",
+      "label": "Father — armure d'Ancien",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phg39-exiled-tenue-de-clan",
+      "label": "Exiled — tenue de clan",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phg39-emissary-plaques-dinspiration-militaire",
+      "label": "Emissary — plaques d'inspiration militaire",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgsteam-gladiator-cuirasse",
+      "label": "Gladiator — cuirasse",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgbase-pirate-cuirasse-maritime",
+      "label": "Pirate — cuirasse maritime",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgbase-amazon-tenue-de-jungle",
+      "label": "Amazon — tenue de jungle",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-phgsteam-witch-silhouette-rituelle",
+      "label": "Witch — silhouette rituelle",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-avp2010-claw-protection-legere-avp-2010",
+      "label": "Claw — protection légère (AVP 2010)",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-avp2010-stalker-armure-minimaliste-avp-2010",
+      "label": "Stalker — armure minimaliste (AVP 2010)",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-avp2010-spartan-armure-dancien-avp-2010",
+      "label": "Spartan — armure d'Ancien (AVP 2010)",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-avp2010-lord-plaque-honorifique-avp-2010",
+      "label": "Lord — plaque honorifique (AVP 2010)",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/games/aliens-vs-predator-2010/multiplayer-skins/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-necaother-warrior-lost-tribe-armure-neca",
+      "label": "Warrior Lost Tribe — armure NECA",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-necasnake-snake-tete-decouverte",
+      "label": "Snake — tête découverte",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-necasamurai-samurai-tete-decouverte",
+      "label": "Samurai — tête découverte",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-phgjotun-jotun-tete-et-mandibules",
+      "label": "Jotun — tête et mandibules",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-phganubis-anubis-crane-yeux-et-mandibules",
+      "label": "Anubis — crâne, yeux et mandibules",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-phgfather-father-visage-dancien",
+      "label": "Father — visage d'Ancien",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "prosthetique-phgjotun-jotun-main-cybernetique-de-remplacement",
+      "label": "Jotun — main cybernétique de remplacement",
+      "slot": "prosthetique",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "dos-necasnake-snake-dos-et-ratelier-de-trophees",
+      "label": "Snake — dos et râtelier de trophées",
+      "slot": "dos",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "dos-necasamurai-samurai-attaches-de-cuirasse-dorsale",
+      "label": "Samurai — attaches de cuirasse dorsale",
+      "slot": "dos",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "dos-phgfather-father-fixations-du-plastron-dancien",
+      "label": "Father — fixations du plastron d'Ancien",
+      "slot": "dos",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "gauntlet-phgjotun-jotun-shock-gauntlet",
+      "label": "Jotun — Shock Gauntlet",
+      "slot": "gauntlet",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "gauntlet-phgoni-oni-systeme-de-furtivite",
+      "label": "Oni — système de furtivité",
+      "slot": "gauntlet",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "gauntlet-necasamurai-samurai-protections-davant-bras",
+      "label": "Samurai — protections d'avant-bras",
+      "slot": "gauntlet",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "plasmacaster-necasamurai-samurai-plasmacaster-articule",
+      "label": "Samurai — plasmacaster articulé",
+      "slot": "plasmacaster",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "plasmacaster-phg39-emissary-teinte-de-plasmacaster",
+      "label": "Emissary — teinte de plasmacaster",
+      "slot": "plasmacaster",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-39/27316"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "plasmacaster-phgjotun-jotun-kit-sans-plasma-avance",
+      "label": "Jotun — kit sans plasma avancé",
+      "slot": "plasmacaster",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-necasnake-snake-crane-et-colonne",
+      "label": "Snake — crâne et colonne",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-phg19-massacre-machete-phg",
+      "label": "Massacre Machete (PHG)",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-phg19-russian-pernach-phg",
+      "label": "Russian Pernach (PHG)",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-phg19-lorenas-amorcito-phg",
+      "label": "Lorena's Amorcito (PHG)",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-necasamurai-samurai-sabre-honorifique",
+      "label": "Samurai — sabre honorifique",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-necasnake-snake-faux-double-lame",
+      "label": "Snake — faux double lame",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-necaother-warrior-fleau-et-hache-neca",
+      "label": "Warrior — fléau et hache NECA",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-necasamurai-samurai-katana",
+      "label": "Samurai — katana",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-phgjotun-jotun-shock-gauntlet",
+      "label": "Jotun — Shock Gauntlet",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-phgoni-oni-chain-whip",
+      "label": "Oni — Chain Whip",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/oni-predator-is-here/36985"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-phganubis-anubis-eye-of-ra",
+      "label": "Anubis — Eye of Ra",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-phgfather-father-yautja-sword",
+      "label": "Father — Yautja Sword",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-phgvalkyrie-valkyrie-norse-hammer",
+      "label": "Valkyrie — Norse Hammer",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-predators-2010-visage-classic-captive-tete-decouverte",
+      "label": "Classic Captive — tête découverte",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/predators"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-avp-2004-visage-ancien-visage-sans-biomask",
+      "label": "Ancien — visage sans biomask",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/alien-vs-predator"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-predator-2018-armure-piece-fugitive-plaques-darmure",
+      "label": "Fugitive — plaques d'armure",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/the-predator"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-predator-2018-visage-assassin-morphologie-augmentee",
+      "label": "Assassin — morphologie augmentée",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/the-predator"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-predator-2018-dos-assassin-carapace-dorsale",
+      "label": "Assassin — carapace dorsale",
+      "slot": "dos",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/the-predator"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-kok-2025-biomask-chasseur-viking-masque",
+      "label": "Chasseur viking — masque",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/predator-killer-of-killers"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-kok-2025-biomask-chasseur-feodal-masque",
+      "label": "Chasseur féodal — masque",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/predator-killer-of-killers"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-kok-2025-visage-warlord-morphologie-et-crete",
+      "label": "Warlord — morphologie et crête",
+      "slot": "visage",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/predator-killer-of-killers"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-kok-2025-armure-piece-gardes-darene-protections",
+      "label": "Gardes d'arène — protections",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/predator-killer-of-killers"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-peinture-warpaint-phg-waves",
+      "label": "Warpaint PHG — Waves",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-peinture-warpaint-phg-sun",
+      "label": "Warpaint PHG — Sun",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-peinture-warpaint-phg-erode",
+      "label": "Warpaint PHG — Erode",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-peinture-warpaint-phg-cortex",
+      "label": "Warpaint PHG — Cortex",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-peinture-warpaint-phg-retch",
+      "label": "Warpaint PHG — Retch",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-peinture-warpaint-phg-attend",
+      "label": "Warpaint PHG — Attend",
+      "slot": "peinture",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-biomask-mr-black-forme-exacte-de-masque-phg",
+      "label": "Mr Black — forme exacte de masque PHG",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-biomask-saber-dutch-shoulder-pauldron-biomask-phg",
+      "label": "Saber (Dutch Shoulder Pauldron) — biomask PHG",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-arme-exalted-dual-swords",
+      "label": "Exalted — Dual Swords",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/exalted-predator-is-here/36265"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-arme-witch-drone",
+      "label": "Witch — drone",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/the-witch-predator-has-arrived/36352"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "official-v181-predlocks-exalted-implantation-des-dreadlocks",
+      "label": "Exalted — implantation des dreadlocks",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/exalted-predator-is-here/36265"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "dreads-teinte-phg40-tank-surface-etude-v129",
+      "label": "Tank — étude de surface V129 (sans géométrie Tank)",
+      "slot": "dreads-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/patch-notes-2-40/28174"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-anatomie-renegade-silhouette-kenner",
+      "label": "Renegade — silhouette Kenner",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-arme-renegade-armes-kenner-reinventees",
+      "label": "Renegade — armes Kenner réinventées",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-anatomie-cracked-tusk-corps-kenner",
+      "label": "Cracked Tusk — corps Kenner",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-arme-cracked-tusk-lance",
+      "label": "Cracked Tusk — lance",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-arme-secondaire-cracked-tusk-disque-de-lancer",
+      "label": "Cracked Tusk — disque de lancer",
+      "slot": "arme-secondaire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-anatomie-scavage-corps-kenner",
+      "label": "Scavage — corps Kenner",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner13-masque-accessoire-scavage-biomask-amovible",
+      "label": "Scavage — biomask amovible",
+      "slot": "masque-accessoire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner10-anatomie-lava-planet-corps-de-figurine-kenner",
+      "label": "Lava Planet — corps de figurine Kenner",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-kenner10-anatomie-hive-wars-corps-de-figurine-kenner",
+      "label": "Hive Wars — corps de figurine Kenner",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-avp2010-biomask-serpent-predator-masque-exclusif-de-precommande-avp-2010",
+      "label": "Serpent Predator — masque exclusif de précommande AVP 2010",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.xzone.cz/download/AVP_360_PREORDER_UK_lr.pdf"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-arcade1994-anatomie-predator-warrior-silhouette-2d-arcade",
+      "label": "Predator Warrior — silhouette 2D arcade",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://flyers.arcade-museum.com/videogames/show/5025"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-arcade1994-anatomie-predator-hunter-silhouette-2d-arcade",
+      "label": "Predator Hunter — silhouette 2D arcade",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://flyers.arcade-museum.com/videogames/show/5025"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-viking-battle-axe",
+      "label": "Viking — Battle Axe",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-valkyrie-norse-hammer",
+      "label": "Valkyrie — Norse Hammer",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-samurai-katana",
+      "label": "Samurai — Katana",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-exiled-hook",
+      "label": "Exiled — Hook",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-secondaire-cleopatra-skin-de-smart-disc",
+      "label": "Cleopatra — skin de Smart Disc",
+      "slot": "arme-secondaire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-fugitive-tete-alternative-fugitive-lab-escape-bouche-fermee-sans-masque",
+      "label": "Fugitive Lab Escape — bouche fermée sans masque",
+      "slot": "tete-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-fugitive-masque-accessoire-fugitive-lab-escape-masque-yeux-rouges-led",
+      "label": "Fugitive Lab Escape — masque yeux rouges LED",
+      "slot": "masque-accessoire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-fugitive-faceplates-fugitive-lab-escape-biomask-endommage",
+      "label": "Fugitive Lab Escape — biomask endommagé",
+      "slot": "faceplates",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-fugitive-main-alternative-fugitive-lab-escape-cinq-mains",
+      "label": "Fugitive Lab Escape — cinq mains",
+      "slot": "main-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-fugitive-arme-secondaire-fugitive-lab-escape-shuriken",
+      "label": "Fugitive Lab Escape — shuriken",
+      "slot": "arme-secondaire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-fugitive-arme-fugitive-lab-escape-rifle",
+      "label": "Fugitive Lab Escape — rifle",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-anatomie-assassin-carapace-blindee-exoskin",
+      "label": "Assassin — carapace blindée exoskin",
+      "slot": "anatomie",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-tete-alternative-assassin-deux-tetes",
+      "label": "Assassin — deux têtes",
+      "slot": "tete-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-main-alternative-assassin-deux-jeux-de-mains",
+      "label": "Assassin — deux jeux de mains",
+      "slot": "main-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-lames-poignet-assassin-wristblade-amovible",
+      "label": "Assassin — wristblade amovible",
+      "slot": "lames-poignet",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-gauntlet-assassin-wrist-cannon-amovible",
+      "label": "Assassin — wrist cannon amovible",
+      "slot": "gauntlet",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-plastron-assassin-cuirasse-biologique",
+      "label": "Assassin — cuirasse biologique",
+      "slot": "plastron",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-assassin-armure-dos-assassin-carapace-dorsale-blindee",
+      "label": "Assassin — carapace dorsale blindée",
+      "slot": "armure-dos",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary1-tete-alternative-emissary-1-tetes-masquee-et-demasquee",
+      "label": "Emissary #1 — têtes masquée et démasquée",
+      "slot": "tete-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary1-main-alternative-emissary-1-deux-paires-de-mains",
+      "label": "Emissary #1 — deux paires de mains",
+      "slot": "main-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary1-arme-emissary-1-rifle",
+      "label": "Emissary #1 — rifle",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary1-armure-piece-emissary-1-protections-de-terrain",
+      "label": "Emissary #1 — protections de terrain",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary2-tete-alternative-emissary-2-tetes-masquee-et-demasquee",
+      "label": "Emissary #2 — têtes masquée et démasquée",
+      "slot": "tete-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary2-main-alternative-emissary-2-deux-paires-de-mains",
+      "label": "Emissary #2 — deux paires de mains",
+      "slot": "main-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary2-arme-emissary-2-rifle",
+      "label": "Emissary #2 — rifle",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-emissary2-armure-piece-emissary-2-protections-de-terrain",
+      "label": "Emissary #2 — protections de terrain",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-tete-alternative-sinestro-corps-predator-deux-tetes",
+      "label": "Sinestro Corps Predator — deux têtes",
+      "slot": "tete-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-dos-ornement-sinestro-corps-predator-backpack-detachable",
+      "label": "Sinestro Corps Predator — backpack détachable",
+      "slot": "dos-ornement",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-main-alternative-sinestro-corps-predator-mains-alternatives",
+      "label": "Sinestro Corps Predator — mains alternatives",
+      "slot": "main-alternative",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-arme-sinestro-corps-predator-sword",
+      "label": "Sinestro Corps Predator — sword",
+      "slot": "arme",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-arme-secondaire-sinestro-corps-predator-spear",
+      "label": "Sinestro Corps Predator — spear",
+      "slot": "arme-secondaire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-gadget-sinestro-corps-predator-anneau-de-pouvoir",
+      "label": "Sinestro Corps Predator — anneau de pouvoir",
+      "slot": "gadget",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-sinestro-armure-piece-sinestro-corps-predator-armure-de-corps",
+      "label": "Sinestro Corps Predator — armure de Corps",
+      "slot": "armure-piece",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v184-masks-biomask-abyss-biomask-phg",
+      "label": "Abyss — biomask PHG",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/three-new-predator-masks-available/16768"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v184-masks-biomask-cyclone-biomask-phg",
+      "label": "Cyclone — biomask PHG",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/three-new-predator-masks-available/16768"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v184-masks-biomask-vapor-biomask-phg",
+      "label": "Vapor — biomask PHG",
+      "slot": "biomask",
+      "review_category": "mask_identity_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/three-new-predator-masks-available/16768"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v184-trophies-trophee-prehistoric-mace-trophee-phg",
+      "label": "Prehistoric Mace — trophée PHG",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v184-trophies-trophee-prehistoric-knife-trophee-phg",
+      "label": "Prehistoric Knife — trophée PHG",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v184-trophies-trophee-alien-hunter-s-trophy-trophee-phg",
+      "label": "Alien Hunter’s Trophy — trophée PHG",
+      "slot": "trophee",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-stalker-kenner-glow-peau-teinte-stalker-neca-matiere-phosphorescente",
+      "label": "Stalker NECA — matière phosphorescente",
+      "slot": "peau-teinte",
+      "review_category": "palette_or_pattern",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine",
+      "label": "Stalker — dreadlocks translucides de la figurine",
+      "slot": "predlocks",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenstalk.php"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-stalker-kenner-glow-masque-accessoire-stalker-kenner-biomask-amovible",
+      "label": "Stalker Kenner — biomask amovible",
+      "slot": "masque-accessoire",
+      "review_category": "component_scope_review",
+      "candidate_entity_ids": [],
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute"
+      ],
+      "subject_assignment": null,
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    }
+  ]
+}

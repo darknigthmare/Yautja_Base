@@ -1,0 +1,1962 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "input": {
+    "path": "data/works.v1.json",
+    "blob_sha": "f037027bb0a8da221abcdc0c2ca0f34cd4fdc969"
+  },
+  "policy": "No claim of full reading without primary access and complete coverage. Record issue, edition, page and panel or chapter for each observation.",
+  "rows": [
+    {
+      "work_id": "work-print-1718",
+      "title": "Predator: 1718",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-neca-golden",
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-aliens-fire",
+      "title": "Aliens: Fire and Stone",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-fire-stone",
+        "src-print-avp-fire-story"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-aliens-life",
+      "title": "Aliens: Life and Death",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-annual",
+      "title": "Aliens vs. Predator Annual",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-archie",
+      "title": "Archie vs. Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-archie"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-archie2",
+      "title": "Archie vs. Predator II",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-archie2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-armageddon",
+      "title": "Alien vs. Predator: Armageddon",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-armageddon"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-chained",
+      "title": "Aliens vs. Predator: Chained to Life and Death",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-film-novel",
+      "title": "Alien vs. Predator — novélisation du film",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-avp-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-fire",
+      "title": "Alien vs. Predator: Fire and Stone",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-fire-stone",
+        "src-print-avp-fire-story"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-hell-bent",
+      "title": "Aliens vs. Predator: Hell-Bent",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-leftys-revenge",
+      "title": "Aliens vs. Predator: Lefty’s Revenge",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-life",
+      "title": "Aliens vs. Predator: Life and Death",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-making",
+      "title": "AVP: Alien vs. Predator — livre de fabrication",
+      "medium": "reference_book",
+      "source_ids": [
+        "src-print-titan-catalog-refs"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-novel-omnibus",
+      "title": "The Complete Aliens vs. Predator Omnibus",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-old-secrets",
+      "title": "Aliens vs. Predator: Old Secrets",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-original",
+      "title": "Aliens vs. Predator — série originale",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-30",
+        "src-print-avp-essential"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-prologue",
+      "title": "Aliens vs. Predator — prologue Dark Horse Presents",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avp-pursuit",
+      "title": "Aliens vs. Predator: Pursuit",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-avpr-making",
+      "title": "Aliens vs. Predator Requiem: Inside the Monster Shop",
+      "medium": "reference_book",
+      "source_ids": [
+        "src-print-titan-catalog-refs"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-bad-blood",
+      "title": "Predator: Bad Blood",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-badlands-prequel",
+      "title": "Predator: Badlands — préquelle BD",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-badlands-prequel"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-batman-collected",
+      "title": "DC Comics/Dark Horse Comics: Batman vs. Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-batman1",
+      "title": "Batman versus Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-batman2",
+      "title": "Batman versus Predator II: Bloodmatch",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-batman3",
+      "title": "Batman versus Predator III: Blood Ties",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-big-game-comic",
+      "title": "Predator: Big Game",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-big-game-novel",
+      "title": "Predator: Big Game — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-black-panther",
+      "title": "Predator vs. Black Panther",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-black-panther"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-blood-feud",
+      "title": "Predator: Blood Feud",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-blood-time",
+      "title": "Aliens vs. Predator: Blood Time",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-bloodshed",
+      "title": "Predator: Bloodshed",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-bloodshed"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-bloody-sands",
+      "title": "Predator: The Bloody Sands of Time",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-booty",
+      "title": "Aliens vs. Predator: Booty",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-bump-night",
+      "title": "Predator: Bump in the Night",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dh-backlist"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-bw-blood",
+      "title": "Predator: Black, White & Blood",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-bw-blood-treasury",
+      "title": "Predator: Black, White & Blood — Treasury Edition",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-bw-blood"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-captive",
+      "title": "Predator: Captive",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-civilized-beasts",
+      "title": "Alien vs. Predator: Civilized Beasts",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-cold-war-comic",
+      "title": "Predator: Cold War",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-cold-war-novel",
+      "title": "Predator: Cold War — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-concrete-jungle-comic",
+      "title": "Predator / Predator: Concrete Jungle",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-concrete-jungle-novel",
+      "title": "Predator: Concrete Jungle — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-dark-river",
+      "title": "Predator: Dark River",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-deadliest",
+      "title": "Aliens/Predator: Deadliest of the Species",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-deadliest"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-deadspace",
+      "title": "Aliens vs. Predator: Deadspace",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-demons-gold",
+      "title": "Predator: Demon’s Gold",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dh-backlist"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-dredd1997",
+      "title": "Predator versus Judge Dredd",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dredd",
+        "src-print-dredd-1997"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-dredd2016",
+      "title": "Predator vs. Judge Dredd vs. Aliens: Splice and Dice",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dredd"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-duel",
+      "title": "Aliens vs. Predator: Duel",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-eternal",
+      "title": "Aliens vs. Predator: Eternal",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-final-life",
+      "title": "Prometheus: Life and Death — Final Conflict",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-flesh-blood",
+      "title": "Predator: Flesh and Blood",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-forever-midnight",
+      "title": "Predator: Forever Midnight",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-midnight"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-fourth-dimension",
+      "title": "Predator: Invaders from the Fourth Dimension",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-gods-truth",
+      "title": "Predator: God’s Truth",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hell-hot-water",
+      "title": "Predator: Hell & Hot Water",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hell-walkin",
+      "title": "Predator: Hell Come a-Walkin’",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-homeworld",
+      "title": "Predator: Homeworld",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunted-city",
+      "title": "Predator: The Hunted City",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunters",
+      "title": "Predator: Hunters",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunters-hunted",
+      "title": "The Predator: Hunters and Hunted",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-hunters-hunted"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunters-planet",
+      "title": "Aliens vs. Predator: Hunter’s Planet",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunters2",
+      "title": "Predator: Hunters II",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunters3",
+      "title": "Predator: Hunters III",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-hunting-heroes",
+      "title": "Hunting the Heroes: Predators Attack!",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-incursion",
+      "title": "Predator: Incursion",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-incursion"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-invasion",
+      "title": "Alien: Invasion",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-invasion"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-jla",
+      "title": "JLA versus Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-jla"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-jungle-tales",
+      "title": "Predator: Jungle Tales",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-kindred",
+      "title": "Predator: Kindred",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-magnus",
+      "title": "Predator versus Magnus, Robot Fighter",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-magnus"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-marvel-kills",
+      "title": "Predator Kills the Marvel Universe",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-kills"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-nemesis",
+      "title": "Predator: Nemesis",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-no-beast",
+      "title": "Predator: No Beast So Fierce",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dh-backlist"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-novel1987",
+      "title": "Predator — novélisation",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-pred-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-novel1990",
+      "title": "Predator 2 — novélisation",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-pred-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-novel2018",
+      "title": "The Predator — novélisation officielle",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-novel2018"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-omega-fire",
+      "title": "Prometheus: Fire and Stone — Omega",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-fire-stone",
+        "src-print-avp-fire-story"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-planet-apes",
+      "title": "Predator vs. the Planet of the Apes",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-planet-apes"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-pred-novel-omnibus",
+      "title": "The Complete Predator Omnibus",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predator-fire",
+      "title": "Predator: Fire and Stone",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-fire-stone",
+        "src-print-avp-fire-story"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predator-life",
+      "title": "Predator: Life and Death",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predator2-comic",
+      "title": "Predator 2 — adaptation BD",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predator2018-making",
+      "title": "The Predator: The Art and Making of the Film",
+      "medium": "reference_book",
+      "source_ids": [
+        "src-print-titan-catalog2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predators-adaptation",
+      "title": "Predators — Film Adaptation",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predators-beating",
+      "title": "Predators: Beating the Bullet",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predators-preserve",
+      "title": "Predators: Preserve the Game",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-predators2010",
+      "title": "Predators — série préquelle",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-prey-heavens",
+      "title": "Predator (2009) / Prey to the Heavens",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-prey-novel",
+      "title": "Aliens vs. Predator: Prey",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-pride-nghasa",
+      "title": "Predator: The Pride at Nghasa",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-primal",
+      "title": "Predator: Primal",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-prometheus-fire",
+      "title": "Prometheus: Fire and Stone",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-fire-stone",
+        "src-print-avp-fire-story"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-prometheus-life",
+      "title": "Prometheus: Life and Death",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-life-death"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-punisher",
+      "title": "Predator vs. Punisher",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-punisher"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-race-war",
+      "title": "Predator: Race War",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-rift-war",
+      "title": "Aliens vs. Predators: Rift War",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-rift-war"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-rite-passage",
+      "title": "Predator: Rite of Passage",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-sand-trap",
+      "title": "Alien vs. Predator: Sand Trap",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-south-china",
+      "title": "Predator: South China Sea",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-south-china"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-spider-man",
+      "title": "Predator vs. Spider-Man",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-spider-man"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-stalking",
+      "title": "Predator: Stalking Shadows",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-stalking"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-strange-roux",
+      "title": "Predator: Strange Roux",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni1"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-superman",
+      "title": "Superman vs. Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-superman"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-superman-batman",
+      "title": "Superman and Batman vs. Aliens and Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-superman-batman"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-tarzan",
+      "title": "Tarzan versus Predator: At the Earth’s Core",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-terminator",
+      "title": "Aliens vs. Predator vs. The Terminator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-the-web",
+      "title": "Aliens vs. Predator: The Web",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-theta-last",
+      "title": "Predator: The Last Hunt",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-theta-last"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-theta-saga",
+      "title": "Predator: The Theta Saga",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-theta-saga"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-theta2022",
+      "title": "Predator (2022) — Day of the Hunter",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-theta2022",
+        "src-print-theta-saga"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-theta2023",
+      "title": "Predator (2023) — The Preserve",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-theta2023",
+        "src-print-theta-saga"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-thicker",
+      "title": "Alien vs. Predator: Thicker Than Blood",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-thicker"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-three-world",
+      "title": "Aliens vs. Predator: Three World War",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-essential",
+        "src-print-three-world"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-thrill-hunt",
+      "title": "Alien vs. Predator: Thrill of the Hunt",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-trophies",
+      "title": "Aliens vs. Predator: Trophies",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-turnabout",
+      "title": "Predator: Turnabout",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-pred-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-two-witch",
+      "title": "Predator: Blood on Two-Witch Mesa",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-war-comic",
+      "title": "Aliens vs. Predator: War",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-essential",
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-war-novel",
+      "title": "Aliens vs. Predator: War — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-whoever-wins",
+      "title": "Alien vs. Predator: Whoever Wins… We Lose",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-wolverine",
+      "title": "Predator vs. Wolverine",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-wolverine"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-xenogenesis-avp",
+      "title": "Aliens vs. Predator: Xenogenesis",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-avp-comics-index"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-xenogenesis-predator",
+      "title": "Predator: Xenogenesis",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-omni2"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-overkill",
+      "title": "Overkill: Witchblade / Aliens / The Darkness / Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    },
+    {
+      "work_id": "work-print-mindhunter",
+      "title": "Witchblade / Aliens / The Darkness / Predator: Mindhunter",
+      "medium": "comic",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "primary_access": "not_established",
+      "coverage": {
+        "units_examined": 0,
+        "total_units": null,
+        "complete": false
+      },
+      "observations": []
+    }
+  ],
+  "legacy_leads": [
+    {
+      "legacy_id": "EI0272",
+      "label": "Lames implantées du Prince",
+      "status": "secondary_only"
+    },
+    {
+      "legacy_id": "EI0273",
+      "label": "Lance en vibranium du Prince",
+      "status": "secondary_only"
+    }
+  ],
+  "observation_fields": [
+    "work_id",
+    "edition",
+    "issue",
+    "chapter",
+    "page",
+    "panel",
+    "subject_ref",
+    "weapon_ref",
+    "observed_features",
+    "evidence_type",
+    "confidence",
+    "duplicate_review"
+  ]
+}

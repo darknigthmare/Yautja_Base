@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Manifest of review artifacts; not runtime export or canonical promotion.",
+  "files": [
+    {
+      "path": "data/research/customisation-consolidation-review.20261218.json",
+      "blob_sha": "6eafc4560aaf151b6e6abb21542aa141777b4189"
+    },
+    {
+      "path": "data/research/customisation-consolidation-decisions.20261218.json",
+      "blob_sha": "7172c6932e5aaf45db4a8e49d324b4b46496fb7f"
+    },
+    {
+      "path": "data/research/customisation-subject-relations.20261218.json",
+      "blob_sha": "590892bf1171d229a6280a07ebcd89cbebb69265"
+    },
+    {
+      "path": "data/research/customisation-subject-candidates-batch02.20261218.json",
+      "blob_sha": "96dcfec68e36e950864ccf60783ac51defd65b22"
+    },
+    {
+      "path": "data/research/customisation-residual-review-batch03.20261218.json",
+      "blob_sha": "f095d66c2cde88de71e71f916723058a6358b9b3"
+    },
+    {
+      "path": "data/research/customisation-manufacturer-consolidation.20261218.json",
+      "blob_sha": "0d7e92677e8c49cbda21243d96f8fc7d217c02ca"
+    },
+    {
+      "path": "data/research/customisation-manufacturer-classification.20261218.json",
+      "blob_sha": "89da3a50deb139264e005de0bf538fcb7f0881fe"
+    },
+    {
+      "path": "data/research/customisation-bilingual-family-review.20261218.json",
+      "blob_sha": "9f139b08ba78d298d0db584985489efaffcf7928"
+    },
+    {
+      "path": "data/research/customisation-manufacturer-gap-review.20261218.json",
+      "blob_sha": "8b065964a7bb585cdda8b01acab4d5ca34a99016"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    },
+    {
+      "path": "data/research/customisation-biological-trophy-mounts.20261218.json",
+      "blob_sha": "dd56d9243fe3e542605eb37a78685b96e0818ccd"
+    },
+    {
+      "path": "data/research/customisation-environment-trophy-supports.20261218.json",
+      "blob_sha": "8eb0cdd68005e886b560494563b2d149e2af1e5b"
+    },
+    {
+      "path": "data/research/customisation-vehicle-ornaments.20261218.json",
+      "blob_sha": "fb2958b74ded94d7b580682c46a629eb51c5c601"
+    },
+    {
+      "path": "data/research/customisation-clan-heraldry.20261218.json",
+      "blob_sha": "d8ee88de48f87092cf0063152eaf25e4293368de"
+    },
+    {
+      "path": "data/research/customisation-aging-state-templates.20261218.json",
+      "blob_sha": "a5cf2fa8eb08a03ba1456f4cd7c4dcfe6d7b95bb"
+    },
+    {
+      "path": "data/research/customisation-workshop-contract.20261218.json",
+      "blob_sha": "40f2c44ab7ff0ee6fab5dc029d3320766629bda6"
+    }
+  ],
+  "checks": {
+    "coverage_exact": true,
+    "art_refs": true,
+    "manufacturer_keys": true,
+    "family_refs": true,
+    "trophy_refs": true,
+    "workshop_counts": true
+  },
+  "counts": {
+    "components": 408,
+    "originals": 228,
+    "art_queue": 314,
+    "manufacturer_mentions": 377,
+    "portable_concepts": 66,
+    "trophy_templates": 10,
+    "environment_concepts": 48,
+    "vehicle_concepts": 36,
+    "heraldry_concepts": 36,
+    "state_templates": 48,
+    "workshop_operations": 30
+  },
+  "remaining": [
+    "manual semantic and visual review",
+    "repository full test suite",
+    "export schema integration",
+    "runtime consumer validation",
+    "merge approval"
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Research leads only. Candidate IDs may refer to other works; no identity equivalence or new licensed assertion.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/yautja-arsenal-gap-review.20261218.json",
+      "blob_sha": "b9f86ad5a67a50f1719fc354785b3a25f0c07568"
+    },
+    {
+      "path": "data/research/avp-2004-hunter-modular-index.json",
+      "blob_sha": "8b29ddce98ad1211eb885f6ad2c90b1b794b20ca"
+    }
+  ],
+  "existing_film_weapons": [
+    {
+      "id": "yautja-film-boltgun-prey",
+      "name": "Lance-projectiles du Feral",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-prey-production-notes-equipment"
+      ]
+    },
+    {
+      "id": "yautja-film-combistick-p2",
+      "name": "Combistick de Predator 2",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-dual-plasmacasters-wolf",
+      "name": "Double canon d’épaule de Wolf",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-flintlock-p2",
+      "name": "Pistolet à silex remis à Harrigan",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2"
+      ]
+    },
+    {
+      "id": "yautja-film-flintlock-prey",
+      "name": "Pistolet Adolini dans Prey",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock"
+      ]
+    },
+    {
+      "id": "yautja-film-netgun",
+      "name": "Lance-filet",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-plasmacaster-1987",
+      "name": "Canon d’épaule du chasseur de 1987",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-razor-whip-wolf",
+      "name": "Fouet de Wolf",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-shuriken-wolf",
+      "name": "Shuriken associé à Wolf",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-smart-disc-p2",
+      "name": "Smart disc de Predator 2",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-wristblades-1987",
+      "name": "Lames de poignet du chasseur de 1987",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-single-scythe",
+      "name": "Extended Single Scythe Wristblade",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-daggers",
+      "name": "Ceremonial Yautja Daggers",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990",
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-p2",
+        "src-film-avp",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-gatling-plasma",
+      "name": "Gatling Plasma Heavy Cannon",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-p2-detail-wristblades",
+      "name": "Wristblades — Predator 2",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ]
+    },
+    {
+      "id": "yautja-film-p2-detail-plasmacaster",
+      "name": "Plasmacaster — Predator 2",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-plasmacaster",
+      "name": "Plasmacaster — AVP 2004",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-shuriken",
+      "name": "Shuriken — AVP 2004",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-combistick",
+      "name": "Combistick — AVP 2004",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-wristblades",
+      "name": "Wristblades — AVP 2004",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-lex-improvised-spear",
+      "name": "Lex improvised spear — AVP 2004",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avpr-detail-wristblades",
+      "name": "Wristblades — AVP Requiem",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ]
+    },
+    {
+      "id": "yautja-film-avpr-detail-handheld-plasma-cannon",
+      "name": "Handheld plasma cannon — AVP Requiem",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ]
+    },
+    {
+      "id": "yautja-film-avpr-detail-laser-mines",
+      "name": "Laser mines — AVP Requiem",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ]
+    },
+    {
+      "id": "yautja-film-predators10-classic-predator-wristblades",
+      "name": "Classic Predator wristblades — Predators 2010",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ]
+    },
+    {
+      "id": "yautja-film-p2018-fugitive-wristblades",
+      "name": "Fugitive wristblades — The Predator 2018",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ]
+    },
+    {
+      "id": "yautja-film-p2018-upgrade-wristblades",
+      "name": "Upgrade wristblades — The Predator 2018",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ]
+    },
+    {
+      "id": "yautja-film-p2018-fugitive-plasmacaster",
+      "name": "Fugitive plasmacaster — The Predator 2018",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-wristblades",
+      "name": "Feral wristblades — Prey 2022",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-combistick",
+      "name": "Feral combistick — Prey 2022",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-net-projectile",
+      "name": "Feral net projectile — Prey 2022",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey",
+        "src-film-prey-production-notes-equipment"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-explosive-devices",
+      "name": "Feral explosive devices — Prey 2022",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey",
+        "src-film-prey-production-notes-equipment"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-folding-sword",
+      "name": "Folding sword — Badlands",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-detachable-wristblade",
+      "name": "Detachable wristblade — Badlands",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-cut-clamp",
+      "name": "Cut Clamp — Prey",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-script-cut-clamp",
+        "src-film-prey-production-notes-equipment",
+        "src-film-prey-director-cut-clamp"
+      ]
+    },
+    {
+      "id": "yautja-film-genna-luna-bug-fang-wristblade",
+      "name": "Luna Bug fang wristblade",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-genna-razor-grass-whip",
+      "name": "Razor Grass whip",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-cryo-grenades",
+      "name": "Cryo Grenades — Badlands",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-folding-bow",
+      "name": "Folding bow — Dek",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915076"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-shuriken",
+      "name": "Shuriken — Dek",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915076"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-shoulder-cannon",
+      "name": "Shoulder cannon — Dek",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915076"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-combistick",
+      "name": "Combistick — Dek",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "film-arsenal-review-1",
+      "work": "1987",
+      "subject": "Jungle Hunter",
+      "label": "autodestruction",
+      "kind": "equipment",
+      "candidate_ids": [
+        "yautja-film-self-destruct-1987",
+        "yautja-game-phg-system-self-destruct",
+        "yautja-game-primal-self-destruct",
+        "yautja-game-ghosts-crossover-self-destruct"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-2",
+      "work": "Predator 2",
+      "subject": "City Hunter",
+      "label": "lance-projectiles de poignet",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-film-boltgun-prey",
+        "yautja-film-prey22-feral-net-projectile",
+        "yautja-toy-prime1-spear-gun-projectile"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-3",
+      "work": "AVP 2004",
+      "subject": "Celtic",
+      "label": "lance-filet",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-film-netgun",
+        "yautja-game-avp2-netgun",
+        "yautja-game-phg-netgun",
+        "yautja-game-evolution-net-gun",
+        "yautja-game-evolution-double-net-gun",
+        "yautja-game-evolution-triple-net-gun"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-4",
+      "work": "AVP 2004",
+      "subject": "Chopper",
+      "label": "lames longues de bras",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-film-wristblades-1987",
+        "yautja-game-avp2-wristblades",
+        "yautja-game-classic-wristblades",
+        "yautja-game-concrete-wristblades",
+        "yautja-reference-arsenal-single-scythe",
+        "yautja-reference-arsenal-super-cleaver",
+        "yautja-game-evolution-lifescythe-razor-whip",
+        "yautja-game-2010-wristblades",
+        "yautja-game-requiem-wristblades",
+        "yautja-game-concrete-wristblades-upgrade-1",
+        "yautja-game-concrete-wristblades-upgrade-2",
+        "yautja-game-fortnite-crossover-yautja-wristblades",
+        "yautja-game-ghosts-crossover-wristblades",
+        "yautja-film-p2-detail-wristblades",
+        "yautja-film-avp04-wristblades",
+        "yautja-film-avpr-detail-wristblades",
+        "yautja-film-predators10-classic-predator-wristblades",
+        "yautja-film-p2018-fugitive-wristblades",
+        "yautja-film-p2018-upgrade-wristblades",
+        "yautja-film-prey22-feral-wristblades",
+        "yautja-film-badlands25-detachable-wristblade",
+        "yautja-film-genna-luna-bug-fang-wristblade",
+        "yautja-toy-machiko-mms74-wristblades",
+        "yautja-toy-prime1-prehensile-wristblades"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-5",
+      "work": "AVP 2004",
+      "subject": "Scar",
+      "label": "dague cérémonielle",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-game-concrete-swift-knife",
+        "yautja-game-phg-human-weapon-dutch-knife",
+        "yautja-reference-arsenal-daggers",
+        "yautja-film-p87-detail-combat-knife",
+        "yautja-toy-machiko-sideshow-ceremonial-knife"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-6",
+      "work": "AVP 2004",
+      "subject": "Scar",
+      "label": "lance improvisée pour Lex",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-film-avp04-lex-improvised-spear"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-7",
+      "work": "Predators",
+      "subject": "Berserker",
+      "label": "lame unique",
+      "kind": "weapon",
+      "candidate_ids": [],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-8",
+      "work": "Predators",
+      "subject": "Berserker",
+      "label": "canon d'épaule",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-game-evolution-plasmacaster-berserker"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-9",
+      "work": "Predators",
+      "subject": "Tracker",
+      "label": "canon d'épaule",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-game-evolution-plasmacaster-tracker"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-10",
+      "work": "Predators",
+      "subject": "Falconer",
+      "label": "lame de poignet",
+      "kind": "weapon",
+      "candidate_ids": [
+        "yautja-game-evolution-falconer-blades"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-11",
+      "work": "Predators",
+      "subject": "Falconer",
+      "label": "drone de reconnaissance",
+      "kind": "equipment",
+      "candidate_ids": [
+        "yautja-film-falconer-drone",
+        "yautja-game-evolution-falconer-drone"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-12",
+      "work": "The Predator",
+      "subject": "Fugitive",
+      "label": "lance-projectiles de poignet",
+      "kind": "weapon",
+      "candidate_ids": [],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-13",
+      "work": "Prey",
+      "subject": "Feral",
+      "label": "bouclier repliable",
+      "kind": "equipment",
+      "candidate_ids": [
+        "yautja-film-shield-prey",
+        "yautja-game-phg-feral-shield"
+      ],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-14",
+      "work": "Killer of Killers",
+      "subject": "Grendel",
+      "label": "armement lourd",
+      "kind": "weapon",
+      "candidate_ids": [],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-15",
+      "work": "Killer of Killers",
+      "subject": "Ronin",
+      "label": "épée",
+      "kind": "weapon",
+      "candidate_ids": [],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "id": "film-arsenal-review-16",
+      "work": "Killer of Killers",
+      "subject": "Baron",
+      "label": "armement aérien",
+      "kind": "weapon",
+      "candidate_ids": [],
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    }
+  ]
+}

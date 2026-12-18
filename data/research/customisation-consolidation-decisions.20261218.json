@@ -1,0 +1,2721 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "inputs": [
+    {
+      "path": "data/research/longue-chasse-customisation-index-lot38.v1.json",
+      "blob_sha": "b917a11c726f5954a11543020f998e74b4625b90"
+    },
+    {
+      "path": "data/research/customisation-consolidation-review.20261218.json",
+      "blob_sha": "6eafc4560aaf151b6e6abb21542aa141777b4189"
+    },
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/sources.v1.json",
+      "blob_sha": "1ed65c2fe70c68c7761097515d9241d921ef4f4a"
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+      "version_count": 2,
+      "differing_fields": [],
+      "decision": "collapse_identical_in_derived_view_only",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+          "part_slot": "anatomie",
+          "label": "Wasp — silhouette de la figurine Series 11",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Wasp est décrit par NECA comme issu du fan-film Batman: Dead End ; sa forme de figurine doit être étudiée séparément de toute espèce supposée. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        },
+        {
+          "variant_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+          "part_slot": "anatomie",
+          "label": "Wasp — silhouette de la figurine Series 11",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Wasp est décrit par NECA comme issu du fan-film Batman: Dead End ; sa forme de figurine doit être étudiée séparément de toute espèce supposée. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        }
+      ]
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+      "version_count": 2,
+      "differing_fields": [],
+      "decision": "collapse_identical_in_derived_view_only",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+          "part_slot": "arme",
+          "label": "Wasp — staff avec trophée de Xénomorphe",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA confirme un staff muni d’une tête d’Alien empalée. Il faut produire une hampe et une tête en pièces distinctes pour l'animation. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        },
+        {
+          "variant_id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+          "part_slot": "arme",
+          "label": "Wasp — staff avec trophée de Xénomorphe",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA confirme un staff muni d’une tête d’Alien empalée. Il faut produire une hampe et une tête en pièces distinctes pour l'animation. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        }
+      ]
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+      "version_count": 2,
+      "differing_fields": [],
+      "decision": "collapse_identical_in_derived_view_only",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+          "part_slot": "trophee",
+          "label": "Wasp — tête d’Alien fixée sur le staff",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le trophée est un élément de l'arme portée, pas nécessairement un trophée porté au dos ou un Xénomorphe vaincu dans un film canon. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        },
+        {
+          "variant_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+          "part_slot": "trophee",
+          "label": "Wasp — tête d’Alien fixée sur le staff",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le trophée est un élément de l'arme portée, pas nécessairement un trophée porté au dos ou un Xénomorphe vaincu dans un film canon. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "wasp-neca-dead-end"
+        }
+      ]
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "version_count": 2,
+      "differing_fields": [
+        "integration",
+        "existing_illustration",
+        "needs_new_art",
+        "material_or_native_id",
+        "notes"
+      ],
+      "decision": "retain_versions_pending_review",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+          "part_slot": "biomask",
+          "label": "Armored Lost — nouveau biomask NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reuse-module",
+          "existing_illustration": "local-existing",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "false",
+          "material_or_native_id": "mask-edition-archive-neca-armored-combat-lost-series-11-2013-archive-b",
+          "notes": "Face illustrée et équipable ; fidélité 1:1 non certifiée. Les sources, les vues reconstituées et les réserves artistiques sont détaillées dans le tiroir Masque.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        },
+        {
+          "variant_id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+          "part_slot": "biomask",
+          "label": "Armored Lost — nouveau biomask NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Le fabricant confirme un nouveau masque dans la tenue Armored Combat du Lost Predator. Il ne prouve pas une nouvelle anatomie de crâne. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        }
+      ]
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+      "version_count": 2,
+      "differing_fields": [],
+      "decision": "collapse_identical_in_derived_view_only",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+          "part_slot": "dos",
+          "label": "Armored Lost — nouveau backpack NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "La version Armored Combat reçoit un backpack propre ; support et canon devront être raccordés en vue arrière. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        },
+        {
+          "variant_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+          "part_slot": "dos",
+          "label": "Armored Lost — nouveau backpack NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "La version Armored Combat reçoit un backpack propre ; support et canon devront être raccordés en vue arrière. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        }
+      ]
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+      "version_count": 2,
+      "differing_fields": [],
+      "decision": "collapse_identical_in_derived_view_only",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+          "part_slot": "armure-piece",
+          "label": "Armored Lost — plaques et armure NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Nouvelle armure du Lost Predator ; il s'agit d'une configuration portée du même individu du Predator 2. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        },
+        {
+          "variant_id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+          "part_slot": "armure-piece",
+          "label": "Armored Lost — plaques et armure NECA",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "Nouvelle armure du Lost Predator ; il s'agit d'une configuration portée du même individu du Predator 2. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        }
+      ]
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+      "version_count": 2,
+      "differing_fields": [],
+      "decision": "collapse_identical_in_derived_view_only",
+      "merge_authorized": false,
+      "versions": [
+        {
+          "variant_id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+          "part_slot": "arme",
+          "label": "Armored Lost — armement Series 11 à préciser",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA mentionne de nouvelles armes mais ne les nomme pas dans ce descriptif ; exiger une capture détaillée avant de baptiser une arme. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        },
+        {
+          "variant_id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+          "part_slot": "arme",
+          "label": "Armored Lost — armement Series 11 à préciser",
+          "medium": "figurine",
+          "origin": "NECA · Predator Series 11 (Wasp & Armored Combat Lost)",
+          "source_url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+          "source_level": "editeur-ou-fabricant",
+          "integration": "reference-a-illustrer",
+          "existing_illustration": "not-illustrated",
+          "visual_certified_1to1": "false",
+          "needs_new_art": "true",
+          "material_or_native_id": "",
+          "notes": "NECA mentionne de nouvelles armes mais ne les nomme pas dans ce descriptif ; exiger une capture détaillée avant de baptiser une arme. Aucun sprite 1:1 de cette nouvelle pièce n'est disponible dans notre rig.",
+          "continuity_v183": "licensed-figure",
+          "morphology_ref_v185": "armored-lost-neca-variant"
+        }
+      ]
+    }
+  ],
+  "component_links": [
+    {
+      "component_id": "v185-hornhead-life-and-death-masque-accessoire-hornhead-biomask-amovible",
+      "entity_id": "yautja-toy-neca18-hornhead-mask",
+      "relationship": "comparison_candidate",
+      "status": "review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-arme-hornhead-epee-de-champion",
+      "entity_id": "yautja-toy-neca18-hornhead-sword",
+      "relationship": "comparison_candidate",
+      "status": "review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+      "entity_id": "yautja-toy-neca18-hornhead-back-sheath",
+      "relationship": "comparison_candidate",
+      "status": "review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "entity_id": "yautja-reference-lost-tribe-mask-armored",
+      "relationship": "comparison_candidate",
+      "status": "review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-dek-masque-accessoire-dek-masque-bone-bison-amovible",
+      "entity_id": "yautja-film-genna-bone-bison-mask",
+      "relationship": "comparison_candidate",
+      "status": "review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "armure-piece-necadek-dek-armure-bone-bison",
+      "entity_id": "yautja-film-genna-bone-bison-armor",
+      "relationship": "comparison_candidate",
+      "status": "review_required",
+      "merge_authorized": false
+    }
+  ],
+  "art_queue": [
+    {
+      "id": "predlocks-phg39-tank-meches-massives",
+      "slot": "predlocks",
+      "label": "Tank — mèches massives",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phg39-exiled-teinte-de-meches",
+      "slot": "predlocks",
+      "label": "Exiled — teinte de mèches",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phg32-mr-black-implantation-cranienne",
+      "slot": "predlocks",
+      "label": "Mr. Black — implantation crânienne",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phg32-falconer-meches-de-chasse",
+      "slot": "predlocks",
+      "label": "Falconer — mèches de chasse",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phgbase-wolf-meches-longues",
+      "slot": "predlocks",
+      "label": "Wolf — mèches longues",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phgsteam-feral-predlocks-courtes",
+      "slot": "predlocks",
+      "label": "Feral — prédlocks courtes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phgjotun-jotun-dreadlocks-nordiques",
+      "slot": "predlocks",
+      "label": "Jotun — dreadlocks nordiques",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-phgoni-oni-dreads-de-furtivite",
+      "slot": "predlocks",
+      "label": "Oni — dreads de furtivité",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-necaother-elder-dreadlocks-vieillies",
+      "slot": "predlocks",
+      "label": "Elder — dreadlocks vieillies",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-necasnake-snake-dreadlocks-de-clan",
+      "slot": "predlocks",
+      "label": "Snake — dreadlocks de clan",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-necaother-shaman-arriere-sous-cape",
+      "slot": "predlocks",
+      "label": "Shaman — arrière sous cape",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-necalaser-lasershot-cheveux-autour-de-loptique",
+      "slot": "predlocks",
+      "label": "Lasershot — cheveux autour de l'optique",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-necasamurai-samurai-coiffure-derriere-le-casque",
+      "slot": "predlocks",
+      "label": "Samurai — coiffure derrière le casque",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "predlocks-necadek-dek-tresses-et-meches",
+      "slot": "predlocks",
+      "label": "Dek — tresses et mèches",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dreads-teinte-phg39-exiled-predlocks-teintees",
+      "slot": "dreads-teinte",
+      "label": "Exiled · prédlocks teintées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-motif-phg10-mottle",
+      "slot": "peau-motif",
+      "label": "Mottle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-motif-phg10-raptor",
+      "slot": "peau-motif",
+      "label": "Raptor",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-motif-phg05-shatter",
+      "slot": "peau-motif",
+      "label": "Shatter",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg10-ivy-default",
+      "slot": "peau-teinte",
+      "label": "Ivy (Default)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg10-hydra-raptor",
+      "slot": "peau-teinte",
+      "label": "Hydra (Raptor)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg08-mottle-grape",
+      "slot": "peau-teinte",
+      "label": "Mottle Grape",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg05-mottle-ash",
+      "slot": "peau-teinte",
+      "label": "Mottle Ash",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg05-raptor-putrid",
+      "slot": "peau-teinte",
+      "label": "Raptor Putrid",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg05-shatter-bleak",
+      "slot": "peau-teinte",
+      "label": "Shatter Bleak",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg05-shatter-tsunami",
+      "slot": "peau-teinte",
+      "label": "Shatter Tsunami",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peau-teinte-phg19-waves-gator",
+      "slot": "peau-teinte",
+      "label": "Waves Gator",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peinture-phg08-rise",
+      "slot": "peinture",
+      "label": "Rise",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peinture-phg05-ire",
+      "slot": "peinture",
+      "label": "Ire",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peinture-phg05-fury",
+      "slot": "peinture",
+      "label": "Fury",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "peinture-phg32-cicatrices-de-biomask-phg",
+      "slot": "peinture",
+      "label": "Cicatrices de biomask (PHG)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-necasamurai-samurai-plaques-laquees",
+      "slot": "armure-piece",
+      "label": "Samurai — plaques laquées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgsteam-viking-bronze-et-fourrure",
+      "slot": "armure-piece",
+      "label": "Viking — bronze et fourrure",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgvalkyrie-valkyrie-plaques-nordiques",
+      "slot": "armure-piece",
+      "label": "Valkyrie — plaques nordiques",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgsteam-cleopatra-plaques-egyptiennes",
+      "slot": "armure-piece",
+      "label": "Cleopatra — plaques égyptiennes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phganubis-anubis-casque-et-plastron",
+      "slot": "armure-piece",
+      "label": "Anubis — casque et plastron",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgsteam-exalted-silhouette-rituelle",
+      "slot": "armure-piece",
+      "label": "Exalted — silhouette rituelle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgoni-oni-armure-furtive",
+      "slot": "armure-piece",
+      "label": "Oni — armure furtive",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgjotun-jotun-cuirasse-lourde",
+      "slot": "armure-piece",
+      "label": "Jotun — cuirasse lourde",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgfather-father-armure-dancien",
+      "slot": "armure-piece",
+      "label": "Father — armure d'Ancien",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phg39-exiled-tenue-de-clan",
+      "slot": "armure-piece",
+      "label": "Exiled — tenue de clan",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phg39-emissary-plaques-dinspiration-militaire",
+      "slot": "armure-piece",
+      "label": "Emissary — plaques d'inspiration militaire",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgsteam-bionic-corps-reconstruit",
+      "slot": "armure-piece",
+      "label": "Bionic — corps reconstruit",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgsteam-gladiator-cuirasse",
+      "slot": "armure-piece",
+      "label": "Gladiator — cuirasse",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgbase-pirate-cuirasse-maritime",
+      "slot": "armure-piece",
+      "label": "Pirate — cuirasse maritime",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgbase-amazon-tenue-de-jungle",
+      "slot": "armure-piece",
+      "label": "Amazon — tenue de jungle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-phgsteam-witch-silhouette-rituelle",
+      "slot": "armure-piece",
+      "label": "Witch — silhouette rituelle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-avp2010-claw-protection-legere-avp-2010",
+      "slot": "armure-piece",
+      "label": "Claw — protection légère (AVP 2010)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-avp2010-stalker-armure-minimaliste-avp-2010",
+      "slot": "armure-piece",
+      "label": "Stalker — armure minimaliste (AVP 2010)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-avp2010-spartan-armure-dancien-avp-2010",
+      "slot": "armure-piece",
+      "label": "Spartan — armure d'Ancien (AVP 2010)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-avp2010-lord-plaque-honorifique-avp-2010",
+      "slot": "armure-piece",
+      "label": "Lord — plaque honorifique (AVP 2010)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-necaother-shaman-cape-textile",
+      "slot": "armure-piece",
+      "label": "Shaman — cape textile",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-necaother-boar-plastron-amovible-neca",
+      "slot": "armure-piece",
+      "label": "Boar — plastron amovible NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-necaother-warrior-lost-tribe-armure-neca",
+      "slot": "armure-piece",
+      "label": "Warrior Lost Tribe — armure NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-necadek-dek-armure-bone-bison",
+      "slot": "armure-piece",
+      "label": "Dek — armure Bone Bison",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "armure-piece-necalaser-lasershot-cuirasse-kenner-neca",
+      "slot": "armure-piece",
+      "label": "Lasershot — cuirasse Kenner NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-necaother-boar-tete-decouverte",
+      "slot": "visage",
+      "label": "Boar — tête découverte",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-necaother-shaman-tete-decouverte",
+      "slot": "visage",
+      "label": "Shaman — tête découverte",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-necasnake-snake-tete-decouverte",
+      "slot": "visage",
+      "label": "Snake — tête découverte",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-necasamurai-samurai-tete-decouverte",
+      "slot": "visage",
+      "label": "Samurai — tête découverte",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-necajungle-jungle-hunter-tete-decouverte",
+      "slot": "visage",
+      "label": "Jungle Hunter — tête découverte",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-necadek-dek-plaque-dexpression",
+      "slot": "visage",
+      "label": "Dek — plaque d'expression",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-phgsteam-feral-crane-sans-biomask",
+      "slot": "visage",
+      "label": "Feral — crâne sans biomask",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-phgjotun-jotun-tete-et-mandibules",
+      "slot": "visage",
+      "label": "Jotun — tête et mandibules",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-phganubis-anubis-crane-yeux-et-mandibules",
+      "slot": "visage",
+      "label": "Anubis — crâne, yeux et mandibules",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-phgbase-wolf-visage-blesse",
+      "slot": "visage",
+      "label": "Wolf — visage blessé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "visage-phgfather-father-visage-dancien",
+      "slot": "visage",
+      "label": "Father — visage d'Ancien",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "prosthetique-phgsteam-bionic-augmentation-et-reparation",
+      "slot": "prosthetique",
+      "label": "Bionic — augmentation et réparation",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "prosthetique-phgjotun-jotun-main-cybernetique-de-remplacement",
+      "slot": "prosthetique",
+      "label": "Jotun — main cybernétique de remplacement",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "prosthetique-necalaser-lasershot-il-de-ciblage-led",
+      "slot": "prosthetique",
+      "label": "Lasershot — œil de ciblage LED",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-necajungle-jungle-hunter-backpack-amovible",
+      "slot": "dos",
+      "label": "Jungle Hunter — backpack amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-necasnake-snake-dos-et-ratelier-de-trophees",
+      "slot": "dos",
+      "label": "Snake — dos et râtelier de trophées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-necaother-shaman-cape-et-collier-osseux",
+      "slot": "dos",
+      "label": "Shaman — cape et collier osseux",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-necadek-dek-harnais-bone-bison",
+      "slot": "dos",
+      "label": "Dek — harnais Bone Bison",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-phgbase-wolf-harnais-de-chasse-xenomorphe",
+      "slot": "dos",
+      "label": "Wolf — harnais de chasse Xénomorphe",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-necasamurai-samurai-attaches-de-cuirasse-dorsale",
+      "slot": "dos",
+      "label": "Samurai — attaches de cuirasse dorsale",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-necalaser-lasershot-support-de-canon-dorsal",
+      "slot": "dos",
+      "label": "Lasershot — support de canon dorsal",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "dos-phgfather-father-fixations-du-plastron-dancien",
+      "slot": "dos",
+      "label": "Father — fixations du plastron d'Ancien",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-necajungle-jungle-hunter-gauntlet-ouvrant",
+      "slot": "gauntlet",
+      "label": "Jungle Hunter — gauntlet ouvrant",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-necalaser-lasershot-bouclier-de-poignet-detachable",
+      "slot": "gauntlet",
+      "label": "Lasershot — bouclier de poignet détachable",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-phgjotun-jotun-shock-gauntlet",
+      "slot": "gauntlet",
+      "label": "Jotun — Shock Gauntlet",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-phgoni-oni-systeme-de-furtivite",
+      "slot": "gauntlet",
+      "label": "Oni — système de furtivité",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-necasamurai-samurai-protections-davant-bras",
+      "slot": "gauntlet",
+      "label": "Samurai — protections d'avant-bras",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-phgbase-wolf-gauntlet-de-chasse-xenomorphe",
+      "slot": "gauntlet",
+      "label": "Wolf — gauntlet de chasse Xénomorphe",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "gauntlet-phgsteam-feral-avant-bras-et-mecanisme-de-bouclier",
+      "slot": "gauntlet",
+      "label": "Feral — avant-bras et mécanisme de bouclier",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-necajungle-jungle-hunter-canon-articule-blast",
+      "slot": "plasmacaster",
+      "label": "Jungle Hunter — canon articulé / blast",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-necasamurai-samurai-plasmacaster-articule",
+      "slot": "plasmacaster",
+      "label": "Samurai — plasmacaster articulé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-necalaser-lasershot-assault-cannon-et-cable-grappin",
+      "slot": "plasmacaster",
+      "label": "Lasershot — assault cannon et câble grappin",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-necaother-boar-canon-depaule-amovible",
+      "slot": "plasmacaster",
+      "label": "Boar — canon d'épaule amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-phgsteam-falconer-cannon-mount-et-articulations",
+      "slot": "plasmacaster",
+      "label": "Falconer — cannon mount et articulations",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-phg39-emissary-teinte-de-plasmacaster",
+      "slot": "plasmacaster",
+      "label": "Emissary — teinte de plasmacaster",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "plasmacaster-phgjotun-jotun-kit-sans-plasma-avance",
+      "slot": "plasmacaster",
+      "label": "Jotun — kit sans plasma avancé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-necaother-boar-collier-de-trophees",
+      "slot": "trophee",
+      "label": "Boar — collier de trophées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-necaother-shaman-crane-fendu",
+      "slot": "trophee",
+      "label": "Shaman — crâne fendu",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-necaother-shaman-collier-dos",
+      "slot": "trophee",
+      "label": "Shaman — collier d'os",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-phg19-massacre-machete-phg",
+      "slot": "trophee",
+      "label": "Massacre Machete (PHG)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-phg19-russian-pernach-phg",
+      "slot": "trophee",
+      "label": "Russian Pernach (PHG)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-phg19-lorenas-amorcito-phg",
+      "slot": "trophee",
+      "label": "Lorena's Amorcito (PHG)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-necasamurai-samurai-sabre-honorifique",
+      "slot": "trophee",
+      "label": "Samurai — sabre honorifique",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "trophee-necalaser-lasershot-griffes-amovibles",
+      "slot": "trophee",
+      "label": "Lasershot — griffes amovibles",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-necasnake-snake-faux-double-lame",
+      "slot": "arme",
+      "label": "Snake — faux double lame",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-necaother-warrior-fleau-et-hache-neca",
+      "slot": "arme",
+      "label": "Warrior — fléau et hache NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-necaother-shaman-baton-rituel",
+      "slot": "arme",
+      "label": "Shaman — bâton rituel",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-necasamurai-samurai-katana",
+      "slot": "arme",
+      "label": "Samurai — katana",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-phgjotun-jotun-shock-gauntlet",
+      "slot": "arme",
+      "label": "Jotun — Shock Gauntlet",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-phgoni-oni-chain-whip",
+      "slot": "arme",
+      "label": "Oni — Chain Whip",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-phganubis-anubis-eye-of-ra",
+      "slot": "arme",
+      "label": "Anubis — Eye of Ra",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-phgfather-father-yautja-sword",
+      "slot": "arme",
+      "label": "Father — Yautja Sword",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-phgvalkyrie-valkyrie-norse-hammer",
+      "slot": "arme",
+      "label": "Valkyrie — Norse Hammer",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-phgsteam-feral-equipement-special",
+      "slot": "arme",
+      "label": "Feral — équipement spécial",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-necalaser-lasershot-grappin-du-cannon",
+      "slot": "arme",
+      "label": "Lasershot — grappin du cannon",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "arme-necadek-neca-dek-fouet-de-razor-grass",
+      "slot": "arme",
+      "label": "NECA Dek — fouet de razor grass",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-1987-visage-jungle-hunter-mandibules-et-arcades",
+      "slot": "visage",
+      "label": "Jungle Hunter — mandibules et arcades",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-1987-dos-jungle-hunter-backpack-et-epaulieres",
+      "slot": "dos",
+      "label": "Jungle Hunter — backpack et épaulières",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-1987-plasmacaster-jungle-hunter-ancrages-de-larme",
+      "slot": "plasmacaster",
+      "label": "Jungle Hunter — ancrages de l'arme",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-1987-armure-piece-jungle-hunter-filet-et-plaques",
+      "slot": "armure-piece",
+      "label": "Jungle Hunter — filet et plaques",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predators-2010-dos-falconer-module-associe-au-faucon",
+      "slot": "dos",
+      "label": "Falconer — module associé au faucon",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predators-2010-armure-piece-berserker-plastron-et-epaules",
+      "slot": "armure-piece",
+      "label": "Berserker — plastron et épaules",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predators-2010-visage-classic-captive-tete-decouverte",
+      "slot": "visage",
+      "label": "Classic Captive — tête découverte",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avp-2004-armure-piece-celtic-plastron-depreuve",
+      "slot": "armure-piece",
+      "label": "Celtic — plastron d'épreuve",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avp-2004-armure-piece-chopper-lame-et-protection-de-bras",
+      "slot": "armure-piece",
+      "label": "Chopper — lame et protection de bras",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avp-2004-peinture-scar-marque-de-sang-acide",
+      "slot": "peinture",
+      "label": "Scar — marque de sang acide",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avp-2004-visage-ancien-visage-sans-biomask",
+      "slot": "visage",
+      "label": "Ancien — visage sans biomask",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avpr-2007-visage-wolf-visage-endommage",
+      "slot": "visage",
+      "label": "Wolf — visage endommagé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avpr-2007-dos-wolf-armure-dorsale-et-support",
+      "slot": "dos",
+      "label": "Wolf — armure dorsale et support",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-avpr-2007-gauntlet-wolf-outils-dextermination",
+      "slot": "gauntlet",
+      "label": "Wolf — outils d'extermination",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-2018-armure-piece-fugitive-plaques-darmure",
+      "slot": "armure-piece",
+      "label": "Fugitive — plaques d'armure",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-2018-visage-assassin-morphologie-augmentee",
+      "slot": "visage",
+      "label": "Assassin — morphologie augmentée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-predator-2018-dos-assassin-carapace-dorsale",
+      "slot": "dos",
+      "label": "Assassin — carapace dorsale",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-prey-2022-visage-feral-tete-et-mandibules",
+      "slot": "visage",
+      "label": "Feral — tête et mandibules",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-prey-2022-gauntlet-feral-bouclier-de-bras",
+      "slot": "gauntlet",
+      "label": "Feral — bouclier de bras",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-prey-2022-armure-piece-feral-cuir-et-os",
+      "slot": "armure-piece",
+      "label": "Feral — cuir et os",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-kok-2025-visage-warlord-morphologie-et-crete",
+      "slot": "visage",
+      "label": "Warlord — morphologie et crête",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-kok-2025-armure-piece-gardes-darene-protections",
+      "slot": "armure-piece",
+      "label": "Gardes d'arène — protections",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-badlands-2025-visage-dek-traits-et-plaques-faciales",
+      "slot": "visage",
+      "label": "Dek — traits et plaques faciales",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-badlands-2025-armure-piece-dek-armure-et-accessoires",
+      "slot": "armure-piece",
+      "label": "Dek — armure et accessoires",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "film-badlands-2025-dos-dek-harnais-et-equipements-dorsaux",
+      "slot": "dos",
+      "label": "Dek — harnais et équipements dorsaux",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-waves",
+      "slot": "peinture",
+      "label": "Warpaint PHG — Waves",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-sun",
+      "slot": "peinture",
+      "label": "Warpaint PHG — Sun",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-erode",
+      "slot": "peinture",
+      "label": "Warpaint PHG — Erode",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-cortex",
+      "slot": "peinture",
+      "label": "Warpaint PHG — Cortex",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-retch",
+      "slot": "peinture",
+      "label": "Warpaint PHG — Retch",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-peinture-warpaint-phg-attend",
+      "slot": "peinture",
+      "label": "Warpaint PHG — Attend",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-arme-exalted-dual-swords",
+      "slot": "arme",
+      "label": "Exalted — Dual Swords",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-arme-witch-drone",
+      "slot": "arme",
+      "label": "Witch — drone",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "official-v181-predlocks-exalted-implantation-des-dreadlocks",
+      "slot": "predlocks",
+      "label": "Exalted — implantation des dreadlocks",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-faceplates-kwei-plaques-d-expression-interchangeables",
+      "slot": "faceplates",
+      "label": "Kwei — plaques d'expression interchangeables",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-masque-accessoire-kwei-plaque-de-biomask-amovible",
+      "slot": "masque-accessoire",
+      "label": "Kwei — plaque de biomask amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-main-alternative-kwei-mains-alternatives",
+      "slot": "main-alternative",
+      "label": "Kwei — mains alternatives",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-arme-secondaire-kwei-epee-yautja-repliee",
+      "slot": "arme-secondaire",
+      "label": "Kwei — épée Yautja repliée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-arme-kwei-epee-yautja-deployee",
+      "slot": "arme",
+      "label": "Kwei — épée Yautja déployée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-gadget-kwei-jouet-yautja",
+      "slot": "gadget",
+      "label": "Kwei — jouet Yautja",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kwei-bouclier-kwei-bouclier",
+      "slot": "bouclier",
+      "label": "Kwei — bouclier",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-dek-gauntlet-dek-gauntlet-a-bec-de-vautour",
+      "slot": "gauntlet",
+      "label": "Dek — gauntlet à bec de vautour",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-dek-masque-accessoire-dek-masque-bone-bison-amovible",
+      "slot": "masque-accessoire",
+      "label": "Dek — masque Bone Bison amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-dek-faceplates-dek-plaques-d-expression",
+      "slot": "faceplates",
+      "label": "Dek — plaques d'expression",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-dek-arme-secondaire-dek-fouet-razor-grass-enroule",
+      "slot": "arme-secondaire",
+      "label": "Dek — fouet razor grass enroulé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-dek-arme-dek-fouet-razor-grass-deploye",
+      "slot": "arme",
+      "label": "Dek — fouet razor grass déployé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-dek-gadget-dek-squirt",
+      "slot": "gadget",
+      "label": "Dek — Squirt",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-mandibules-stone-heart-mandibules-interchangeables",
+      "slot": "mandibules",
+      "label": "Stone Heart — mandibules interchangeables",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-tete-alternative-stone-heart-tete-illuminee-led",
+      "slot": "tete-alternative",
+      "label": "Stone Heart — tête illuminée LED",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-plastron-stone-heart-plastron-lumineux",
+      "slot": "plastron",
+      "label": "Stone Heart — plastron lumineux",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-armure-dos-stone-heart-module-dorsal-lumineux",
+      "slot": "armure-dos",
+      "label": "Stone Heart — module dorsal lumineux",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-lames-poignet-stone-heart-blades-deployees-a-enficher",
+      "slot": "lames-poignet",
+      "label": "Stone Heart — blades déployées à enficher",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-main-alternative-stone-heart-mains-ouvertes-et-fermees",
+      "slot": "main-alternative",
+      "label": "Stone Heart — mains ouvertes et fermées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-stone-anatomie-stone-heart-geometrie-de-cyborg-borgia",
+      "slot": "anatomie",
+      "label": "Stone Heart — géométrie de cyborg Borgia",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-viper-bras-gauche-viper-gauntlet-lame-gauche",
+      "slot": "bras-gauche",
+      "label": "Viper — gauntlet lame gauche",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-viper-bras-droit-viper-gauntlet-lame-droit",
+      "slot": "bras-droit",
+      "label": "Viper — gauntlet lame droit",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-viper-masque-accessoire-viper-biomask-amovible",
+      "slot": "masque-accessoire",
+      "label": "Viper — biomask amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-viper-main-alternative-viper-deux-jeux-de-mains",
+      "slot": "main-alternative",
+      "label": "Viper — deux jeux de mains",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-viper-anatomie-viper-silhouette-serpent-clan",
+      "slot": "anatomie",
+      "label": "Viper — silhouette Serpent Clan",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-epaule-gauche-clan-leader-tentacules-fixables-a-l-epaule-gauche",
+      "slot": "epaule-gauche",
+      "label": "Clan Leader — tentacules fixables à l'épaule gauche",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-epaule-droite-clan-leader-tentacules-fixables-a-l-epaule-droite",
+      "slot": "epaule-droite",
+      "label": "Clan Leader — tentacules fixables à l'épaule droite",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-bras-gauche-clan-leader-tentacules-au-poignet-gauche",
+      "slot": "bras-gauche",
+      "label": "Clan Leader — tentacules au poignet gauche",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-bras-droit-clan-leader-tentacules-au-poignet-droit",
+      "slot": "bras-droit",
+      "label": "Clan Leader — tentacules au poignet droit",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-masque-accessoire-clan-leader-casque-amovible",
+      "slot": "masque-accessoire",
+      "label": "Clan Leader — casque amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-arme-clan-leader-baton-unique",
+      "slot": "arme",
+      "label": "Clan Leader — bâton unique",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-clan-anatomie-clan-leader-corpulence-geante-kenner",
+      "slot": "anatomie",
+      "label": "Clan Leader — corpulence géante Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-scarface-tete-alternative-scarface-deux-sculptures-de-tete",
+      "slot": "tete-alternative",
+      "label": "Scarface — deux sculptures de tête",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-scarface-arme-scarface-spear-gun",
+      "slot": "arme",
+      "label": "Scarface — Spear Gun",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-scarface-arme-secondaire-scarface-maul",
+      "slot": "arme-secondaire",
+      "label": "Scarface — Maul",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-anatomie-renegade-silhouette-kenner",
+      "slot": "anatomie",
+      "label": "Renegade — silhouette Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-arme-renegade-armes-kenner-reinventees",
+      "slot": "arme",
+      "label": "Renegade — armes Kenner réinventées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-anatomie-cracked-tusk-corps-kenner",
+      "slot": "anatomie",
+      "label": "Cracked Tusk — corps Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-arme-cracked-tusk-lance",
+      "slot": "arme",
+      "label": "Cracked Tusk — lance",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-arme-secondaire-cracked-tusk-disque-de-lancer",
+      "slot": "arme-secondaire",
+      "label": "Cracked Tusk — disque de lancer",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-anatomie-scavage-corps-kenner",
+      "slot": "anatomie",
+      "label": "Scavage — corps Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner13-masque-accessoire-scavage-biomask-amovible",
+      "slot": "masque-accessoire",
+      "label": "Scavage — biomask amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner10-anatomie-lava-planet-corps-de-figurine-kenner",
+      "slot": "anatomie",
+      "label": "Lava Planet — corps de figurine Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner10-anatomie-hive-wars-corps-de-figurine-kenner",
+      "slot": "anatomie",
+      "label": "Hive Wars — corps de figurine Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-kenner10-anatomie-nightstorm-corps-de-figurine-kenner",
+      "slot": "anatomie",
+      "label": "Nightstorm — corps de figurine Kenner",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-tete-alternative-golden-angel-trois-tetes",
+      "slot": "tete-alternative",
+      "label": "Golden Angel — trois têtes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-main-alternative-golden-angel-mains-de-ceremonie",
+      "slot": "main-alternative",
+      "label": "Golden Angel — mains de cérémonie",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-trophee-golden-angel-collier-de-trophees",
+      "slot": "trophee",
+      "label": "Golden Angel — collier de trophées",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-arme-secondaire-golden-angel-smart-disc",
+      "slot": "arme-secondaire",
+      "label": "Golden Angel — Smart Disc",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-plasmacaster-golden-angel-canon-d-epaule",
+      "slot": "plasmacaster",
+      "label": "Golden Angel — canon d'épaule",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-dos-ornement-golden-angel-fourreau-dorsal",
+      "slot": "dos-ornement",
+      "label": "Golden Angel — fourreau dorsal",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-arme-golden-angel-epee",
+      "slot": "arme",
+      "label": "Golden Angel — épée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-golden-gadget-golden-angel-pistolet-a-silex",
+      "slot": "gadget",
+      "label": "Golden Angel — pistolet à silex",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-badblood-masque-accessoire-bad-blood-nouvelle-tete-casquee",
+      "slot": "masque-accessoire",
+      "label": "Bad Blood — nouvelle tête casquée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-badblood-tete-alternative-enforcer-nouvelle-tete-demasquee",
+      "slot": "tete-alternative",
+      "label": "Enforcer — nouvelle tête démasquée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-badblood-armure-piece-bad-blood-armure-ultimate-revisee",
+      "slot": "armure-piece",
+      "label": "Bad Blood — armure Ultimate révisée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-badblood-armure-piece-enforcer-armure-ultimate-revisee",
+      "slot": "armure-piece",
+      "label": "Enforcer — armure Ultimate révisée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-arcade1994-anatomie-predator-warrior-silhouette-2d-arcade",
+      "slot": "anatomie",
+      "label": "Predator Warrior — silhouette 2D arcade",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-arcade1994-anatomie-predator-hunter-silhouette-2d-arcade",
+      "slot": "anatomie",
+      "label": "Predator Hunter — silhouette 2D arcade",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-arme-viking-battle-axe",
+      "slot": "arme",
+      "label": "Viking — Battle Axe",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-arme-valkyrie-norse-hammer",
+      "slot": "arme",
+      "label": "Valkyrie — Norse Hammer",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-arme-samurai-katana",
+      "slot": "arme",
+      "label": "Samurai — Katana",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-arme-secondaire-city-hunter-97-classic-combistick",
+      "slot": "arme-secondaire",
+      "label": "City Hunter '97 — Classic Combistick",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-gauntlet-city-hunter-97-wrist-launcher",
+      "slot": "gauntlet",
+      "label": "City Hunter '97 — Wrist Launcher",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-arme-exiled-hook",
+      "slot": "arme",
+      "label": "Exiled — Hook",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v182-illfonic-arme-secondaire-cleopatra-skin-de-smart-disc",
+      "slot": "arme-secondaire",
+      "label": "Cleopatra — skin de Smart Disc",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-arme-ahab-engineer-gun-tenue-en-main",
+      "slot": "arme",
+      "label": "Ahab — Engineer Gun (tenue en main)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-dos-ornement-ahab-support-dorsal-pour-engineer-gun",
+      "slot": "dos-ornement",
+      "label": "Ahab — support dorsal pour Engineer Gun",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-trophee-ahab-crane-d-engineer",
+      "slot": "trophee",
+      "label": "Ahab — crâne d'Engineer",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-armure-piece-ahab-pagne-et-jupe-d-armure",
+      "slot": "armure-piece",
+      "label": "Ahab — pagne et jupe d'armure",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-armure-piece-ahab-genouilleres-ultimate",
+      "slot": "armure-piece",
+      "label": "Ahab — genouillères Ultimate",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-bras-droit-ahab-gauntlet-droit-ultimate",
+      "slot": "bras-droit",
+      "label": "Ahab — gauntlet droit Ultimate",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-lames-poignet-ahab-gauntlet-a-2-lames",
+      "slot": "lames-poignet",
+      "label": "Ahab — gauntlet à 2 lames",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-arme-secondaire-ahab-gauntlet-a-3-lames",
+      "slot": "lames-poignet",
+      "label": "Ahab — gauntlet à 3 lames",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-armure-dos-ahab-cape-textile",
+      "slot": "armure-dos",
+      "label": "Ahab — cape textile",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-main-alternative-ahab-mains-alternatives",
+      "slot": "main-alternative",
+      "label": "Ahab — mains alternatives",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-ahab-gadget-ahab-spear",
+      "slot": "arme-secondaire",
+      "label": "Ahab — spear",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-tete-alternative-city-hunter-deux-tetes-interchangeables",
+      "slot": "tete-alternative",
+      "label": "City Hunter — deux têtes interchangeables",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-main-alternative-city-hunter-cinq-mains-alternatives",
+      "slot": "main-alternative",
+      "label": "City Hunter — cinq mains alternatives",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-trophee-city-hunter-crane-ensanglante-avec-colonne",
+      "slot": "trophee",
+      "label": "City Hunter — crâne ensanglanté avec colonne",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-gauntlet-city-hunter-gauntlet-ouvrant",
+      "slot": "gauntlet",
+      "label": "City Hunter — gauntlet ouvrant",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-gadget-city-hunter-lance-filet-amovible",
+      "slot": "gadget",
+      "label": "City Hunter — lance-filet amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-plasmacaster-city-hunter-effet-d-explosion-du-canon",
+      "slot": "plasmacaster",
+      "label": "City Hunter — effet d'explosion du canon",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-arme-secondaire-city-hunter-lance-repliee",
+      "slot": "arme-secondaire",
+      "label": "City Hunter — lance repliée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-arme-city-hunter-lance-deployee",
+      "slot": "arme",
+      "label": "City Hunter — lance déployée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-city-dos-city-hunter-smart-disc-a-accrocher",
+      "slot": "gadget",
+      "label": "City Hunter — Smart Disc (accessoire NECA)",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-fugitive-tete-alternative-fugitive-lab-escape-bouche-fermee-sans-masque",
+      "slot": "tete-alternative",
+      "label": "Fugitive Lab Escape — bouche fermée sans masque",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-fugitive-masque-accessoire-fugitive-lab-escape-masque-yeux-rouges-led",
+      "slot": "masque-accessoire",
+      "label": "Fugitive Lab Escape — masque yeux rouges LED",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-fugitive-faceplates-fugitive-lab-escape-biomask-endommage",
+      "slot": "faceplates",
+      "label": "Fugitive Lab Escape — biomask endommagé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-fugitive-main-alternative-fugitive-lab-escape-cinq-mains",
+      "slot": "main-alternative",
+      "label": "Fugitive Lab Escape — cinq mains",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-fugitive-arme-secondaire-fugitive-lab-escape-shuriken",
+      "slot": "arme-secondaire",
+      "label": "Fugitive Lab Escape — shuriken",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-fugitive-arme-fugitive-lab-escape-rifle",
+      "slot": "arme",
+      "label": "Fugitive Lab Escape — rifle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-anatomie-assassin-carapace-blindee-exoskin",
+      "slot": "anatomie",
+      "label": "Assassin — carapace blindée exoskin",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-tete-alternative-assassin-deux-tetes",
+      "slot": "tete-alternative",
+      "label": "Assassin — deux têtes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-main-alternative-assassin-deux-jeux-de-mains",
+      "slot": "main-alternative",
+      "label": "Assassin — deux jeux de mains",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-lames-poignet-assassin-wristblade-amovible",
+      "slot": "lames-poignet",
+      "label": "Assassin — wristblade amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-gauntlet-assassin-wrist-cannon-amovible",
+      "slot": "gauntlet",
+      "label": "Assassin — wrist cannon amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-plastron-assassin-cuirasse-biologique",
+      "slot": "plastron",
+      "label": "Assassin — cuirasse biologique",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-assassin-armure-dos-assassin-carapace-dorsale-blindee",
+      "slot": "armure-dos",
+      "label": "Assassin — carapace dorsale blindée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary1-tete-alternative-emissary-1-tetes-masquee-et-demasquee",
+      "slot": "tete-alternative",
+      "label": "Emissary #1 — têtes masquée et démasquée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary1-main-alternative-emissary-1-deux-paires-de-mains",
+      "slot": "main-alternative",
+      "label": "Emissary #1 — deux paires de mains",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary1-arme-emissary-1-rifle",
+      "slot": "arme",
+      "label": "Emissary #1 — rifle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary1-armure-piece-emissary-1-protections-de-terrain",
+      "slot": "armure-piece",
+      "label": "Emissary #1 — protections de terrain",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary2-tete-alternative-emissary-2-tetes-masquee-et-demasquee",
+      "slot": "tete-alternative",
+      "label": "Emissary #2 — têtes masquée et démasquée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary2-main-alternative-emissary-2-deux-paires-de-mains",
+      "slot": "main-alternative",
+      "label": "Emissary #2 — deux paires de mains",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary2-arme-emissary-2-rifle",
+      "slot": "arme",
+      "label": "Emissary #2 — rifle",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-emissary2-armure-piece-emissary-2-protections-de-terrain",
+      "slot": "armure-piece",
+      "label": "Emissary #2 — protections de terrain",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-tete-alternative-sinestro-corps-predator-deux-tetes",
+      "slot": "tete-alternative",
+      "label": "Sinestro Corps Predator — deux têtes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-dos-ornement-sinestro-corps-predator-backpack-detachable",
+      "slot": "dos-ornement",
+      "label": "Sinestro Corps Predator — backpack détachable",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-main-alternative-sinestro-corps-predator-mains-alternatives",
+      "slot": "main-alternative",
+      "label": "Sinestro Corps Predator — mains alternatives",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-arme-sinestro-corps-predator-sword",
+      "slot": "arme",
+      "label": "Sinestro Corps Predator — sword",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-arme-secondaire-sinestro-corps-predator-spear",
+      "slot": "arme-secondaire",
+      "label": "Sinestro Corps Predator — spear",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-gadget-sinestro-corps-predator-anneau-de-pouvoir",
+      "slot": "gadget",
+      "label": "Sinestro Corps Predator — anneau de pouvoir",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v183-sinestro-armure-piece-sinestro-corps-predator-armure-de-corps",
+      "slot": "armure-piece",
+      "label": "Sinestro Corps Predator — armure de Corps",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-trophies-trophee-prehistoric-mace-trophee-phg",
+      "slot": "trophee",
+      "label": "Prehistoric Mace — trophée PHG",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-trophies-trophee-prehistoric-knife-trophee-phg",
+      "slot": "trophee",
+      "label": "Prehistoric Knife — trophée PHG",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-trophies-trophee-alien-hunter-s-trophy-trophee-phg",
+      "slot": "trophee",
+      "label": "Alien Hunter’s Trophy — trophée PHG",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-feral-arme-feral-crossbolt-gun",
+      "slot": "arme",
+      "label": "Feral — Crossbolt Gun",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-feral-projectile-feral-crossbolt-arrow",
+      "slot": "projectile",
+      "label": "Feral — Crossbolt Arrow",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-feral-bouclier-feral-bouclier-replie",
+      "slot": "bouclier",
+      "label": "Feral — bouclier replié",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-feral-bouclier-feral-bouclier-deploye",
+      "slot": "bouclier",
+      "label": "Feral — bouclier déployé",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-feral-bras-gauche-feral-support-du-bouclier-sur-bras-gauche",
+      "slot": "bras-gauche",
+      "label": "Feral — support du bouclier sur bras gauche",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v184-feral-arme-secondaire-feral-feral-spear",
+      "slot": "arme-secondaire",
+      "label": "Feral — Feral Spear",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+      "slot": "tete-alternative",
+      "label": "Spiked Tail — crête et pointes crâniennes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-masque-accessoire-spiked-tail-biomask-orne-de-pointes",
+      "slot": "masque-accessoire",
+      "label": "Spiked Tail — biomask orné de pointes",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+      "slot": "predlocks",
+      "label": "Spiked Tail — dreadlocks en grosse tresse",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+      "slot": "dos-ornement",
+      "label": "Spiked Tail — masse terminale fixée aux mèches",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+      "slot": "visage",
+      "label": "Spiked Tail — masque respiratoire inférieur",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-armure-piece-spiked-tail-armure-de-jambe-a-pistons",
+      "slot": "armure-piece",
+      "label": "Spiked Tail — armure de jambe à pistons",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine",
+      "slot": "peau-motif",
+      "label": "Spiked Tail — motif dermique de la figurine",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-hornhead-life-and-death-tete-alternative-hornhead-tete-demasquee-de-figurine",
+      "slot": "tete-alternative",
+      "label": "Hornhead — tête démasquée de figurine",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-hornhead-life-and-death-masque-accessoire-hornhead-biomask-amovible",
+      "slot": "masque-accessoire",
+      "label": "Hornhead — biomask amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-hornhead-life-and-death-arme-hornhead-epee-de-champion",
+      "slot": "arme",
+      "label": "Hornhead — épée de champion",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+      "slot": "dos-ornement",
+      "label": "Hornhead — fourreau dorsal de l'épée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-masque-accessoire-alpha-biomask-a-silhouette-insectoide",
+      "slot": "masque-accessoire",
+      "label": "Alpha — biomask à silhouette insectoïde",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-plastron-alpha-plastron-organique-amengi",
+      "slot": "plastron",
+      "label": "Alpha — plastron organique Amengi",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-lames-poignet-alpha-lames-de-poignet-en-os",
+      "slot": "lames-poignet",
+      "label": "Alpha — lames de poignet en os",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-arme-alpha-staff-de-chasse",
+      "slot": "arme",
+      "label": "Alpha — staff de chasse",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-arme-secondaire-alpha-shuriken-osseux",
+      "slot": "arme-secondaire",
+      "label": "Alpha — shuriken osseux",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-gadget-alpha-hook-osseux",
+      "slot": "gadget",
+      "label": "Alpha — hook osseux",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-alpha-neca-founder-main-alternative-alpha-trois-paires-de-mains",
+      "slot": "main-alternative",
+      "label": "Alpha — trois paires de mains",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-mandibules-feral-neca-mandibules-interchangeables",
+      "slot": "mandibules",
+      "label": "Feral NECA — mandibules interchangeables",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-arme-feral-neca-spear-gun-distinct-du-plasmacaster",
+      "slot": "arme",
+      "label": "Feral NECA — spear gun distinct du plasmacaster",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-arme-secondaire-feral-neca-lance-repliee",
+      "slot": "arme-secondaire",
+      "label": "Feral NECA — lance repliée",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-masque-accessoire-feral-neca-masque-osseux-detachable",
+      "slot": "masque-accessoire",
+      "label": "Feral NECA — masque osseux détachable",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-main-alternative-feral-neca-mains-de-pose",
+      "slot": "main-alternative",
+      "label": "Feral NECA — mains de pose",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-dos-feral-camo-reveal-backpack-magnetique",
+      "slot": "dos",
+      "label": "Feral Camo Reveal — backpack magnétique",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-trophee-feral-camo-reveal-tete-de-loup-et-colonne",
+      "slot": "trophee",
+      "label": "Feral Camo Reveal — tête de loup et colonne",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-peau-teinte-feral-camo-reveal-apparence-translucide",
+      "slot": "peau-teinte",
+      "label": "Feral Camo Reveal — apparence translucide",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-gadget-feral-camo-reveal-dispositif-medical",
+      "slot": "gadget",
+      "label": "Feral Camo Reveal — dispositif médical",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-feral-prey-screen-gauntlet-feral-camo-reveal-gauntlet-a-attaches",
+      "slot": "gauntlet",
+      "label": "Feral Camo Reveal — gauntlet à attaches",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-stalker-kenner-glow-peau-teinte-stalker-neca-matiere-phosphorescente",
+      "slot": "peau-teinte",
+      "label": "Stalker NECA — matière phosphorescente",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine",
+      "slot": "predlocks",
+      "label": "Stalker — dreadlocks translucides de la figurine",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-stalker-kenner-glow-masque-accessoire-stalker-kenner-biomask-amovible",
+      "slot": "masque-accessoire",
+      "label": "Stalker Kenner — biomask amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-ghost-kenner-series16-masque-accessoire-ghost-kenner-biomask-amovible",
+      "slot": "masque-accessoire",
+      "label": "Ghost Kenner — biomask amovible",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-ghost-kenner-series16-armure-piece-ghost-kenner-armure-sculptee-series-16",
+      "slot": "armure-piece",
+      "label": "Ghost Kenner — armure sculptée Series 16",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-nightstorm-kenner-masque-accessoire-nightstorm-biomask-series-10",
+      "slot": "masque-accessoire",
+      "label": "Nightstorm — biomask Series 10",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-nightstorm-kenner-armure-piece-nightstorm-armure-kenner-series-10",
+      "slot": "armure-piece",
+      "label": "Nightstorm — armure Kenner Series 10",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-broken-tusk-dachande-arme-broken-tusk-grande-lame-neca",
+      "slot": "arme",
+      "label": "Broken Tusk — grande lame NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v185-broken-tusk-dachande-arme-secondaire-broken-tusk-arme-a-feu-neca",
+      "slot": "arme-secondaire",
+      "label": "Broken Tusk — arme à feu NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+      "slot": "anatomie",
+      "label": "Wasp — silhouette de la figurine Series 11",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+      "slot": "arme",
+      "label": "Wasp — staff avec trophée de Xénomorphe",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+      "slot": "trophee",
+      "label": "Wasp — tête d’Alien fixée sur le staff",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "slot": "biomask",
+      "label": "Armored Lost — nouveau biomask NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+      "slot": "dos",
+      "label": "Armored Lost — nouveau backpack NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+      "slot": "armure-piece",
+      "label": "Armored Lost — plaques et armure NECA",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+      "slot": "arme",
+      "label": "Armored Lost — armement Series 11 à préciser",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "city-plasma-caster-reference",
+      "slot": "plasmacaster",
+      "label": "City Hunter — plasmacaster de Predator 2",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "city-neca-short-mount-study-v261-reference",
+      "slot": "plasmacaster",
+      "label": "City Hunter — étude du canon à support court",
+      "visual_fidelity_verified": false
+    }
+  ],
+  "source_queue": [
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-restocks-of-the-ultimate-jungle-hunter-predator-1",
+      "part_ids": [
+        "biomask-necajungle-jungle-hunter-1987",
+        "armure-piece-necajungle-jungle-hunter-plastron-classique",
+        "visage-necajungle-jungle-hunter-tete-decouverte",
+        "dos-necajungle-jungle-hunter-backpack-amovible",
+        "gauntlet-necajungle-jungle-hunter-gauntlet-ouvrant",
+        "plasmacaster-necajungle-jungle-hunter-canon-articule-blast",
+        "trophee-necajungle-jungle-hunter-crane-et-colonne"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/",
+      "part_ids": [
+        "biomask-phgsteam-feral-prey",
+        "biomask-phgsteam-fugitive-2018",
+        "predlocks-phgsteam-feral-predlocks-courtes",
+        "armure-piece-phgsteam-feral-cuir-os-et-peau",
+        "armure-piece-phgsteam-viking-bronze-et-fourrure",
+        "armure-piece-phgsteam-cleopatra-plaques-egyptiennes",
+        "armure-piece-phgsteam-exalted-silhouette-rituelle",
+        "armure-piece-phgsteam-bionic-corps-reconstruit",
+        "armure-piece-phgsteam-gladiator-cuirasse",
+        "armure-piece-phgsteam-witch-silhouette-rituelle",
+        "visage-phgsteam-feral-crane-sans-biomask",
+        "prosthetique-phgsteam-bionic-augmentation-et-reparation",
+        "gauntlet-phgsteam-feral-avant-bras-et-mecanisme-de-bouclier",
+        "plasmacaster-phgsteam-falconer-cannon-mount-et-articulations",
+        "arme-phgsteam-feral-equipement-special"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://www.avpgalaxy.net/merch/neca/predator/other/",
+      "part_ids": [
+        "biomask-necaother-boar-lost-tribe",
+        "biomask-necaother-shaman-lost-tribe",
+        "predlocks-necaother-elder-dreadlocks-vieillies",
+        "predlocks-necaother-shaman-arriere-sous-cape",
+        "armure-piece-necaother-shaman-cape-textile",
+        "armure-piece-necaother-boar-plastron-amovible-neca",
+        "armure-piece-necaother-warrior-lost-tribe-armure-neca",
+        "visage-necaother-boar-tete-decouverte",
+        "visage-necaother-shaman-tete-decouverte",
+        "dos-necaother-shaman-cape-et-collier-osseux",
+        "plasmacaster-necaother-boar-canon-depaule-amovible",
+        "trophee-necaother-boar-collier-de-trophees",
+        "trophee-necaother-shaman-crane-fendu",
+        "trophee-necaother-shaman-collier-dos",
+        "arme-necaother-warrior-fleau-et-hache-neca",
+        "arme-necaother-shaman-baton-rituel"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+      "part_ids": [
+        "biomask-necasnake-snake-lost-tribe",
+        "predlocks-necasnake-snake-dreadlocks-de-clan",
+        "visage-necasnake-snake-tete-decouverte",
+        "dos-necasnake-snake-dos-et-ratelier-de-trophees",
+        "trophee-necasnake-snake-crane-et-colonne",
+        "arme-necasnake-snake-faux-double-lame"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure",
+      "part_ids": [
+        "biomask-necadek-dek-entrainement",
+        "biomask-necadek-dek-bone-bison",
+        "predlocks-necadek-dek-tresses-et-meches",
+        "armure-piece-necadek-dek-armure-bone-bison",
+        "visage-necadek-dek-plaque-dexpression",
+        "dos-necadek-dek-harnais-bone-bison",
+        "arme-necadek-neca-dek-fouet-de-razor-grass",
+        "v182-dek-gauntlet-dek-gauntlet-a-bec-de-vautour",
+        "v182-dek-masque-accessoire-dek-masque-bone-bison-amovible",
+        "v182-dek-faceplates-dek-plaques-d-expression",
+        "v182-dek-arme-secondaire-dek-fouet-razor-grass-enroule",
+        "v182-dek-arme-dek-fouet-razor-grass-deploye",
+        "v182-dek-gadget-dek-squirt"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-1-10/9811",
+      "part_ids": [
+        "biomask-phg10-default-phg",
+        "biomask-phg10-eclipse",
+        "biomask-phg10-immortal",
+        "biomask-phg10-inferno",
+        "biomask-phg10-journeyman",
+        "biomask-phg10-nocturne",
+        "biomask-phg10-phalanx",
+        "biomask-phg10-plague",
+        "biomask-phg10-phoenix",
+        "biomask-phg10-prophet",
+        "peau-motif-phg10-mottle",
+        "peau-motif-phg10-raptor",
+        "peau-teinte-phg10-ivy-default",
+        "peau-teinte-phg10-hydra-raptor",
+        "masque-teinte-phg10-obsidian"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "part_ids": [
+        "biomask-phg14-wretch",
+        "biomask-phg14-haze",
+        "biomask-phg14-rival",
+        "armure-piece-phgvalkyrie-valkyrie-plaques-nordiques",
+        "arme-phgvalkyrie-valkyrie-norse-hammer"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-40/28174",
+      "part_ids": [
+        "biomask-phg40-tank",
+        "dreads-teinte-phg40-tank-surface-etude-v129"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-hunting-grounds-ultimate-samurai-predator-7-inch-scale-action-figure",
+      "part_ids": [
+        "biomask-necasamurai-samurai-phg-neca",
+        "predlocks-necasamurai-samurai-coiffure-derriere-le-casque",
+        "armure-piece-necasamurai-samurai-plaques-laquees",
+        "visage-necasamurai-samurai-tete-decouverte",
+        "dos-necasamurai-samurai-attaches-de-cuirasse-dorsale",
+        "gauntlet-necasamurai-samurai-protections-davant-bras",
+        "plasmacaster-necasamurai-samurai-plasmacaster-articule",
+        "trophee-necasamurai-samurai-sabre-honorifique",
+        "arme-necasamurai-samurai-katana"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/174246983-predators-introducing-the-lost-tribe-from-our-series-6-action-figures",
+      "part_ids": [
+        "biomask-necalost-warrior-lost-tribe",
+        "biomask-necalost-scout-lost-tribe"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-32/25524",
+      "part_ids": [
+        "predlocks-phg32-mr-black-implantation-cranienne",
+        "predlocks-phg32-falconer-meches-de-chasse",
+        "peinture-phg32-cicatrices-de-biomask-phg"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-05/14947",
+      "part_ids": [
+        "peau-motif-phg05-shatter",
+        "peau-teinte-phg05-mottle-ash",
+        "peau-teinte-phg05-raptor-putrid",
+        "peau-teinte-phg05-shatter-bleak",
+        "peau-teinte-phg05-shatter-tsunami",
+        "peinture-phg05-ire",
+        "peinture-phg05-fury",
+        "armure-teinte-phg05-paroxysm",
+        "armure-teinte-phg05-tyrant",
+        "armure-teinte-phg05-warlord"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-kwei-predator-deks-brother-7-inch-scale-action-figure",
+      "part_ids": [
+        "v182-kwei-faceplates-kwei-plaques-d-expression-interchangeables",
+        "v182-kwei-masque-accessoire-kwei-plaque-de-biomask-amovible",
+        "v182-kwei-main-alternative-kwei-mains-alternatives",
+        "v182-kwei-arme-secondaire-kwei-epee-yautja-repliee",
+        "v182-kwei-arme-kwei-epee-yautja-deployee",
+        "v182-kwei-gadget-kwei-jouet-yautja",
+        "v182-kwei-bouclier-kwei-bouclier"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+      "part_ids": [
+        "v182-stone-mandibules-stone-heart-mandibules-interchangeables",
+        "v182-stone-tete-alternative-stone-heart-tete-illuminee-led",
+        "v182-stone-plastron-stone-heart-plastron-lumineux",
+        "v182-stone-armure-dos-stone-heart-module-dorsal-lumineux",
+        "v182-stone-lames-poignet-stone-heart-blades-deployees-a-enficher",
+        "v182-stone-main-alternative-stone-heart-mains-ouvertes-et-fermees",
+        "v182-stone-anatomie-stone-heart-geometrie-de-cyborg-borgia"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+      "part_ids": [
+        "v182-viper-bras-gauche-viper-gauntlet-lame-gauche",
+        "v182-viper-bras-droit-viper-gauntlet-lame-droit",
+        "v182-viper-masque-accessoire-viper-biomask-amovible",
+        "v182-viper-main-alternative-viper-deux-jeux-de-mains",
+        "v182-viper-anatomie-viper-silhouette-serpent-clan"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "part_ids": [
+        "v182-kenner10-anatomie-lava-planet-corps-de-figurine-kenner",
+        "v182-kenner10-anatomie-hive-wars-corps-de-figurine-kenner",
+        "v182-kenner10-anatomie-nightstorm-corps-de-figurine-kenner",
+        "v185-nightstorm-kenner-masque-accessoire-nightstorm-biomask-series-10",
+        "v185-nightstorm-kenner-armure-piece-nightstorm-armure-kenner-series-10"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://www.xzone.cz/download/AVP_360_PREORDER_UK_lr.pdf",
+      "part_ids": [
+        "v182-avp2010-biomask-serpent-predator-masque-exclusif-de-precommande-avp-2010"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://flyers.arcade-museum.com/videogames/show/5025",
+      "part_ids": [
+        "v182-arcade1994-anatomie-predator-warrior-silhouette-2d-arcade",
+        "v182-arcade1994-anatomie-predator-hunter-silhouette-2d-arcade"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-2-ultimate-city-hunter-action-figure",
+      "part_ids": [
+        "v183-city-tete-alternative-city-hunter-deux-tetes-interchangeables",
+        "v183-city-main-alternative-city-hunter-cinq-mains-alternatives",
+        "v183-city-trophee-city-hunter-crane-ensanglante-avec-colonne",
+        "v183-city-gauntlet-city-hunter-gauntlet-ouvrant",
+        "v183-city-gadget-city-hunter-lance-filet-amovible",
+        "v183-city-plasmacaster-city-hunter-effet-d-explosion-du-canon",
+        "v183-city-arme-secondaire-city-hunter-lance-repliee",
+        "v183-city-arme-city-hunter-lance-deployee",
+        "v183-city-dos-city-hunter-smart-disc-a-accrocher"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-laurie-strode-ultimate-lab-escape-predator-karate-kid-assortment-and-tournament-2-pack-and-ultra-deluxe-crash-1",
+      "part_ids": [
+        "v183-fugitive-tete-alternative-fugitive-lab-escape-bouche-fermee-sans-masque",
+        "v183-fugitive-masque-accessoire-fugitive-lab-escape-masque-yeux-rouges-led",
+        "v183-fugitive-faceplates-fugitive-lab-escape-biomask-endommage",
+        "v183-fugitive-main-alternative-fugitive-lab-escape-cinq-mains",
+        "v183-fugitive-arme-secondaire-fugitive-lab-escape-shuriken",
+        "v183-fugitive-arme-fugitive-lab-escape-rifle"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-2018-deluxe-armored-assassin-predator-12-inch-action-figure",
+      "part_ids": [
+        "v183-assassin-anatomie-assassin-carapace-blindee-exoskin",
+        "v183-assassin-tete-alternative-assassin-deux-tetes",
+        "v183-assassin-main-alternative-assassin-deux-jeux-de-mains",
+        "v183-assassin-lames-poignet-assassin-wristblade-amovible",
+        "v183-assassin-gauntlet-assassin-wrist-cannon-amovible",
+        "v183-assassin-plastron-assassin-cuirasse-biologique",
+        "v183-assassin-armure-dos-assassin-carapace-dorsale-blindee"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-1-4-scale-tmnt-shredder-ultimate-emissary-predator-1-godzilla-king-of-the-monsters-mothra-and-ultimate-dancing-clown-pennywise",
+      "part_ids": [
+        "v183-emissary1-tete-alternative-emissary-1-tetes-masquee-et-demasquee",
+        "v183-emissary1-main-alternative-emissary-1-deux-paires-de-mains",
+        "v183-emissary1-arme-emissary-1-rifle",
+        "v183-emissary1-armure-piece-emissary-1-protections-de-terrain"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-emissary-predator-3",
+      "part_ids": [
+        "v183-emissary2-tete-alternative-emissary-2-tetes-masquee-et-demasquee",
+        "v183-emissary2-main-alternative-emissary-2-deux-paires-de-mains",
+        "v183-emissary2-arme-emissary-2-rifle",
+        "v183-emissary2-armure-piece-emissary-2-protections-de-terrain"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/nycc-2019-convention-exclusives-complete-roundup-and-pre-sale-details-1",
+      "part_ids": [
+        "v183-sinestro-tete-alternative-sinestro-corps-predator-deux-tetes",
+        "v183-sinestro-dos-ornement-sinestro-corps-predator-backpack-detachable",
+        "v183-sinestro-main-alternative-sinestro-corps-predator-mains-alternatives",
+        "v183-sinestro-arme-sinestro-corps-predator-sword",
+        "v183-sinestro-arme-secondaire-sinestro-corps-predator-spear",
+        "v183-sinestro-gadget-sinestro-corps-predator-anneau-de-pouvoir",
+        "v183-sinestro-armure-piece-sinestro-corps-predator-armure-de-corps"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/three-new-predator-masks-available/16768",
+      "part_ids": [
+        "v184-masks-biomask-abyss-biomask-phg",
+        "v184-masks-biomask-cyclone-biomask-phg",
+        "v184-masks-biomask-vapor-biomask-phg"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+      "part_ids": [
+        "v184-trophies-trophee-prehistoric-mace-trophee-phg",
+        "v184-trophies-trophee-prehistoric-knife-trophee-phg",
+        "v184-trophies-trophee-alien-hunter-s-trophy-trophee-phg"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://predator.illfonic.com/news/patch-notes-3-00/",
+      "part_ids": [
+        "v184-feral-arme-feral-crossbolt-gun",
+        "v184-feral-projectile-feral-crossbolt-arrow",
+        "v184-feral-bouclier-feral-bouclier-replie",
+        "v184-feral-bouclier-feral-bouclier-deploye",
+        "v184-feral-bras-gauche-feral-support-du-bouclier-sur-bras-gauche",
+        "v184-feral-arme-secondaire-feral-feral-spear"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://www.oafe.net/yo/necapredkenst.php",
+      "part_ids": [
+        "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+        "v185-spiked-tail-kenner-masque-accessoire-spiked-tail-biomask-orne-de-pointes",
+        "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+        "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+        "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+        "v185-spiked-tail-kenner-armure-piece-spiked-tail-armure-de-jambe-a-pistons",
+        "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://www.avpgalaxy.net/2020/01/18/neca-officially-announces-the-ultimate-alpha-predator/",
+      "part_ids": [
+        "v185-alpha-neca-founder-masque-accessoire-alpha-biomask-a-silhouette-insectoide",
+        "v185-alpha-neca-founder-plastron-alpha-plastron-organique-amengi",
+        "v185-alpha-neca-founder-lames-poignet-alpha-lames-de-poignet-en-os",
+        "v185-alpha-neca-founder-arme-alpha-staff-de-chasse",
+        "v185-alpha-neca-founder-arme-secondaire-alpha-shuriken-osseux",
+        "v185-alpha-neca-founder-gadget-alpha-hook-osseux",
+        "v185-alpha-neca-founder-main-alternative-alpha-trois-paires-de-mains"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/prey-7-action-figure-ultimate-feral-predator",
+      "part_ids": [
+        "v185-feral-prey-screen-mandibules-feral-neca-mandibules-interchangeables",
+        "v185-feral-prey-screen-arme-feral-neca-spear-gun-distinct-du-plasmacaster",
+        "v185-feral-prey-screen-arme-secondaire-feral-neca-lance-repliee",
+        "v185-feral-prey-screen-masque-accessoire-feral-neca-masque-osseux-detachable",
+        "v185-feral-prey-screen-main-alternative-feral-neca-mains-de-pose"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/prey-ultimate-camo-reveal-feral-predator-scale-action-figure-2024-con-exclusive",
+      "part_ids": [
+        "v185-feral-prey-screen-dos-feral-camo-reveal-backpack-magnetique",
+        "v185-feral-prey-screen-trophee-feral-camo-reveal-tete-de-loup-et-colonne",
+        "v185-feral-prey-screen-peau-teinte-feral-camo-reveal-apparence-translucide",
+        "v185-feral-prey-screen-gadget-feral-camo-reveal-dispositif-medical",
+        "v185-feral-prey-screen-gauntlet-feral-camo-reveal-gauntlet-a-attaches"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://www.oafe.net/yo/necapredkenstalk.php",
+      "part_ids": [
+        "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "part_ids": [
+        "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+        "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+        "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+        "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+        "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+        "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+        "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://www.sideshow.com/collectibles/predator-predator-2-plasmacaster-hollywood-collectibles-group-913348",
+      "part_ids": [
+        "city-plasma-caster-reference"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    },
+    {
+      "url": "https://store.necaonline.com/products/predator-7-scale-action-figure-ultimate-city-hunter",
+      "part_ids": [
+        "city-neca-short-mount-study-v261-reference"
+      ],
+      "central_url_match": false,
+      "status": "url_review_required"
+    }
+  ]
+}

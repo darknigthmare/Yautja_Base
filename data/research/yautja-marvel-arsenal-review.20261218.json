@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Work coverage gaps are not confirmed missing weapons. Leads require issue and panel evidence; no automatic canon promotion.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/works.v1.json",
+      "blob_sha": "f037027bb0a8da221abcdc0c2ca0f34cd4fdc969"
+    }
+  ],
+  "rows": [
+    {
+      "work_id": "work-print-black-panther",
+      "title": "Predator vs. Black Panther",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-wakanda-prince"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-bw-blood",
+      "title": "Predator: Black, White & Blood",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-hishinde",
+        "yautja-print-lucky-boy"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-marvel-kills",
+      "title": "Predator Kills the Marvel Universe",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-marvel-king",
+        "yautja-print-candidate-graveyard",
+        "yautja-print-candidate-predator-x",
+        "yautja-print-punisher"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-punisher",
+      "title": "Predator vs. Punisher",
+      "existing_weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-spider-man",
+      "title": "Predator vs. Spider-Man",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-skinner"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-theta-last",
+      "title": "Predator: The Last Hunt",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-john-schaefer",
+        "yautja-print-super-last",
+        "yautja-print-theta"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-theta2022",
+      "title": "Predator (2022) — Day of the Hunter",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-theta",
+        "yautja-print-candidate-three-mandibled"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-theta2023",
+      "title": "Predator (2023) — The Preserve",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-theta"
+      ],
+      "status": "issue_by_issue_review_required"
+    },
+    {
+      "work_id": "work-print-wolverine",
+      "title": "Predator vs. Wolverine",
+      "existing_weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-bear-skull"
+      ],
+      "status": "issue_by_issue_review_required"
+    }
+  ],
+  "leads": [
+    {
+      "id": "marvel-arsenal-lead-1",
+      "work_id": "work-print-black-panther",
+      "label": "lame dissimulée sous la peau",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-2",
+      "work_id": "work-print-black-panther",
+      "label": "bâton du seigneur",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-3",
+      "work_id": "work-print-black-panther",
+      "label": "armes des guerriers claniques",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-4",
+      "work_id": "work-print-spider-man",
+      "label": "épée du Skinner",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-5",
+      "work_id": "work-print-spider-man",
+      "label": "armes des trois chasseurs",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-6",
+      "work_id": "work-print-wolverine",
+      "label": "variantes historiques du chasseur",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-7",
+      "work_id": "work-print-marvel-kills",
+      "label": "arsenal de Graveyard",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-8",
+      "work_id": "work-print-punisher",
+      "label": "arsenal du chasseur",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-9",
+      "work_id": "work-print-bw-blood",
+      "label": "armes par récit",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-10",
+      "work_id": "work-print-theta2022",
+      "label": "armes des chasseurs",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-11",
+      "work_id": "work-print-theta2023",
+      "label": "armes des chasseurs",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    },
+    {
+      "id": "marvel-arsenal-lead-12",
+      "work_id": "work-print-theta-last",
+      "label": "armes des chasseurs",
+      "status": "to_verify",
+      "source_evidence": [],
+      "confirmed_missing": false
+    }
+  ]
+}

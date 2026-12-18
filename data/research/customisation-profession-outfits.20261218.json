@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Original occupational outfit presets, not licensed social roles or confirmed assets. Component labels are design candidates.",
+  "inputs": [
+    {
+      "path": "data/research/customisation-cultural-style-presets.20261218.json",
+      "blob_sha": "4aa6e31d9bf9512452e7439261a26f84fdfc9ace"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    },
+    {
+      "path": "data/research/originals-cross-project-index.20261216.json",
+      "blob_sha": "3fbea84f2f8a2f9529352890fbe34cadaaf92204"
+    }
+  ],
+  "rows": [
+    {
+      "id": "profession-outfit-smith",
+      "label": "Forgeron",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tablier renforcé",
+        "gants",
+        "ceinture à outils"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-merchant",
+      "label": "Marchand",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "manteau",
+        "sacoches",
+        "médaillon"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-healer",
+      "label": "Soigneur",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tunique",
+        "kit médical",
+        "brassard"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-archivist",
+      "label": "Archiviste",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "robe",
+        "tablette",
+        "sceau"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-guard",
+      "label": "Garde",
+      "style_ref": "style-review-military",
+      "proposed_components": [
+        "plastron",
+        "insigne",
+        "bouclier"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-enforcer",
+      "label": "Enforcer",
+      "style_ref": "style-review-military",
+      "proposed_components": [
+        "armure",
+        "insigne",
+        "harnais"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-noble",
+      "label": "Noble",
+      "style_ref": "style-review-royal",
+      "proposed_components": [
+        "cape",
+        "diadème",
+        "bijoux"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-pilot",
+      "label": "Pilote",
+      "style_ref": "style-review-technology",
+      "proposed_components": [
+        "combinaison",
+        "casque",
+        "interface"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-engineer",
+      "label": "Ingénieur",
+      "style_ref": "style-review-technology",
+      "proposed_components": [
+        "tenue technique",
+        "gants",
+        "outils"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-shaman",
+      "label": "Shaman",
+      "style_ref": "style-review-ritual",
+      "proposed_components": [
+        "robe",
+        "collier",
+        "reliques"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-breeder",
+      "label": "Éleveur",
+      "style_ref": "style-review-nomad",
+      "proposed_components": [
+        "harnais",
+        "gants",
+        "sacoche"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-hunter",
+      "label": "Chasseur",
+      "style_ref": "style-review-tribal",
+      "proposed_components": [
+        "armure",
+        "trophées",
+        "pagne"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-jeweler",
+      "label": "Bijoutier",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tablier",
+        "loupe",
+        "bracelets"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-maskmaker",
+      "label": "Fabricant de biomasks",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tablier",
+        "outils",
+        "visière"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-trophyartisan",
+      "label": "Artisan de trophées",
+      "style_ref": "style-review-ancestral",
+      "proposed_components": [
+        "tablier",
+        "gants",
+        "collier"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-diplomat",
+      "label": "Diplomate",
+      "style_ref": "style-review-royal",
+      "proposed_components": [
+        "manteau",
+        "sceau",
+        "insigne"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-scout",
+      "label": "Éclaireur",
+      "style_ref": "style-review-nomad",
+      "proposed_components": [
+        "cape légère",
+        "harnais",
+        "sacoche"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-outlaw",
+      "label": "Renégat",
+      "style_ref": "style-review-outlaw",
+      "proposed_components": [
+        "cape rapiécée",
+        "chaînes",
+        "trophées"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-trainer",
+      "label": "Mentor",
+      "style_ref": "style-review-ancestral",
+      "proposed_components": [
+        "armure ancienne",
+        "insigne",
+        "relique"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-laborer",
+      "label": "Manutentionnaire",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tenue renforcée",
+        "gants",
+        "ceinture"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-cook",
+      "label": "Cuisinier",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tablier",
+        "gants",
+        "ustensiles"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-farmer",
+      "label": "Cultivateur",
+      "style_ref": "style-review-civilian",
+      "proposed_components": [
+        "tunique",
+        "bottes",
+        "sacoche"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-shipwright",
+      "label": "Constructeur naval",
+      "style_ref": "style-review-technology",
+      "proposed_components": [
+        "combinaison",
+        "visière",
+        "outils"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "profession-outfit-courier",
+      "label": "Messager",
+      "style_ref": "style-review-nomad",
+      "proposed_components": [
+        "tenue légère",
+        "sacoche",
+        "fanion"
+      ],
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "asset_generated": false,
+      "runtime_export": false
+    }
+  ]
+}

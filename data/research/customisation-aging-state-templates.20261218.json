@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Original state templates, not new object identities. Lexical documentary candidates are not verified state mappings.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    },
+    {
+      "path": "data/research/customisation-biological-trophy-mounts.20261218.json",
+      "blob_sha": "dd56d9243fe3e542605eb37a78685b96e0818ccd"
+    },
+    {
+      "path": "data/research/customisation-clan-heraldry.20261218.json",
+      "blob_sha": "d8ee88de48f87092cf0063152eaf25e4293368de"
+    }
+  ],
+  "rows": [
+    {
+      "id": "customisation-state-wear-1",
+      "family": "wear",
+      "label": "rayures",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-wear-2",
+      "family": "wear",
+      "label": "abrasion",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-wear-3",
+      "family": "wear",
+      "label": "patine",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-wear-4",
+      "family": "wear",
+      "label": "décoloration",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-wear-5",
+      "family": "wear",
+      "label": "bosselure",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-wear-6",
+      "family": "wear",
+      "label": "fissure",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-damage-1",
+      "family": "damage",
+      "label": "plaque brisée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-damage-2",
+      "family": "damage",
+      "label": "optique endommagée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-damage-3",
+      "family": "damage",
+      "label": "attache rompue",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-damage-4",
+      "family": "damage",
+      "label": "tissu déchiré",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-damage-5",
+      "family": "damage",
+      "label": "trophée ébréché",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-damage-6",
+      "family": "damage",
+      "label": "gravure altérée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-repair-1",
+      "family": "repair",
+      "label": "rivets",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-repair-2",
+      "family": "repair",
+      "label": "agrafes",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-repair-3",
+      "family": "repair",
+      "label": "plaque rapportée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-repair-4",
+      "family": "repair",
+      "label": "couture",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-repair-5",
+      "family": "repair",
+      "label": "ligature",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-repair-6",
+      "family": "repair",
+      "label": "pièce remplacée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-environment-1",
+      "family": "environment",
+      "label": "poussière",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-environment-2",
+      "family": "environment",
+      "label": "boue",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-environment-3",
+      "family": "environment",
+      "label": "givre",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-environment-4",
+      "family": "environment",
+      "label": "cendre",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-environment-5",
+      "family": "environment",
+      "label": "oxydation",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-environment-6",
+      "family": "environment",
+      "label": "résidu acide fictif",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-biological-1",
+      "family": "biological",
+      "label": "os sec",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-biological-2",
+      "family": "biological",
+      "label": "os poli",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-biological-3",
+      "family": "biological",
+      "label": "fossilisation",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-biological-4",
+      "family": "biological",
+      "label": "carapace usée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-biological-5",
+      "family": "biological",
+      "label": "cuir craquelé",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-biological-6",
+      "family": "biological",
+      "label": "fibres décolorées",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-heritage-1",
+      "family": "heritage",
+      "label": "inscription commémorative",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-heritage-2",
+      "family": "heritage",
+      "label": "ancien emblème",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-heritage-3",
+      "family": "heritage",
+      "label": "marque de transmission",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-heritage-4",
+      "family": "heritage",
+      "label": "relique restaurée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-heritage-5",
+      "family": "heritage",
+      "label": "trophée hérité",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-heritage-6",
+      "family": "heritage",
+      "label": "insigne retiré",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-body-1",
+      "family": "body",
+      "label": "cicatrice",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-body-2",
+      "family": "body",
+      "label": "pigmentation vieillissante",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-body-3",
+      "family": "body",
+      "label": "dreadlock grise",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-body-4",
+      "family": "body",
+      "label": "mandibule ébréchée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-body-5",
+      "family": "body",
+      "label": "peinture effacée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-body-6",
+      "family": "body",
+      "label": "marque rituelle ancienne",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-technology-1",
+      "family": "technology",
+      "label": "émission intermittente",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-technology-2",
+      "family": "technology",
+      "label": "optique ternie",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-technology-3",
+      "family": "technology",
+      "label": "carénage réparé",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-technology-4",
+      "family": "technology",
+      "label": "interface remplacée",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-technology-5",
+      "family": "technology",
+      "label": "camouflage dégradé",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "customisation-state-technology-6",
+      "family": "technology",
+      "label": "connecteur usé",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "base_component_ref": null,
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    }
+  ],
+  "documentary_candidates": [
+    {
+      "id": "yautja-game-phg-system-mask-scars",
+      "name": "Cicatrices de masque — PHG",
+      "kind": "gameplay"
+    },
+    {
+      "id": "yautja-print-broken-tusk",
+      "name": "Broken Tusk",
+      "kind": "character"
+    },
+    {
+      "id": "yautja-print-cracked-tusk",
+      "name": "Cracked Tusk Predator",
+      "kind": "character"
+    },
+    {
+      "id": "yautja-toy-broken-tusk-xeno-chestplate",
+      "name": "Broken Tusk — Xenomorph motif chestplate",
+      "kind": "equipment"
+    },
+    {
+      "id": "yautja-toy-broken-tusk-burner",
+      "name": "Broken Tusk — Burner",
+      "kind": "weapon"
+    },
+    {
+      "id": "yautja-toy-broken-tusk-double-sword",
+      "name": "Broken Tusk — Double sword",
+      "kind": "weapon"
+    },
+    {
+      "id": "yautja-toy-machiko-mms74-mask",
+      "name": "She Predator Machiko — scarred biomask",
+      "kind": "equipment"
+    },
+    {
+      "id": "yautja-toy-neca18-broken-tusk-gauntlet-console",
+      "name": "Broken Tusk — gauntlet console (NECA)",
+      "kind": "equipment"
+    },
+    {
+      "id": "yautja-toy-neca18-broken-tusk-skeletal-trophy",
+      "name": "Broken Tusk — skeletal trophy (NECA)",
+      "kind": "equipment"
+    },
+    {
+      "id": "yautja-toy-neca18-broken-tusk-mask",
+      "name": "Broken Tusk — fixed mask (NECA)",
+      "kind": "equipment"
+    },
+    {
+      "id": "yautja-toy-hot-toys-samurai-corroded-broken-sword",
+      "name": "Samurai Predator AC01 — corroded broken sword",
+      "kind": "weapon"
+    }
+  ],
+  "proposed_instance_fields": [
+    "base_component_ref",
+    "instance_id",
+    "state_refs",
+    "condition",
+    "repair_history",
+    "owner_history",
+    "trophy_history",
+    "visual_overrides"
+  ],
+  "transition_candidates": [
+    {
+      "from": "intact",
+      "to": "worn",
+      "status": "not_implemented"
+    },
+    {
+      "from": "worn",
+      "to": "damaged",
+      "status": "not_implemented"
+    },
+    {
+      "from": "damaged",
+      "to": "repaired",
+      "status": "not_implemented"
+    },
+    {
+      "from": "repaired",
+      "to": "worn",
+      "status": "not_implemented"
+    },
+    {
+      "from": "intact",
+      "to": "inherited",
+      "status": "not_implemented"
+    },
+    {
+      "from": "repaired",
+      "to": "inherited",
+      "status": "not_implemented"
+    }
+  ]
+}

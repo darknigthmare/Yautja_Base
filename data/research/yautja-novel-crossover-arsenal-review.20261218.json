@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Direct work links only; absence is a coverage gap, not proof of missing weapon. Text-only descriptions must not be certified visually.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/works.v1.json",
+      "blob_sha": "f037027bb0a8da221abcdc0c2ca0f34cd4fdc969"
+    }
+  ],
+  "rows": [
+    {
+      "work_id": "work-print-archie",
+      "title": "Archie vs. Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-archie"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-archie2",
+      "title": "Archie vs. Predator II",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-archie2"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-armageddon",
+      "title": "Alien vs. Predator: Armageddon",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-armageddon"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-avp-film-novel",
+      "title": "Alien vs. Predator — novélisation du film",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-avp-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-avp-making",
+      "title": "AVP: Alien vs. Predator — livre de fabrication",
+      "medium": "reference_book",
+      "source_ids": [
+        "src-print-titan-catalog-refs"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-avp-novel-omnibus",
+      "title": "The Complete Aliens vs. Predator Omnibus",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-avpr-making",
+      "title": "Aliens vs. Predator Requiem: Inside the Monster Shop",
+      "medium": "reference_book",
+      "source_ids": [
+        "src-print-titan-catalog-refs"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-batman-collected",
+      "title": "DC Comics/Dark Horse Comics: Batman vs. Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-batman1",
+      "title": "Batman versus Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-batman2",
+      "title": "Batman versus Predator II: Bloodmatch",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-batman3",
+      "title": "Batman versus Predator III: Blood Ties",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-batman-collection"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-big-game-novel",
+      "title": "Predator: Big Game — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-black-panther",
+      "title": "Predator vs. Black Panther",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-black-panther"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-cold-war-novel",
+      "title": "Predator: Cold War — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-concrete-jungle-novel",
+      "title": "Predator: Concrete Jungle — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni",
+        "src-print-pred-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-dredd1997",
+      "title": "Predator versus Judge Dredd",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dredd",
+        "src-print-dredd-1997"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-dredd2016",
+      "title": "Predator vs. Judge Dredd vs. Aliens: Splice and Dice",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-dredd"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-flesh-blood",
+      "title": "Predator: Flesh and Blood",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-flesh"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-forever-midnight",
+      "title": "Predator: Forever Midnight",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-dh-backlist",
+        "src-print-midnight"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-hunters-hunted",
+      "title": "The Predator: Hunters and Hunted",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-hunters-hunted"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-hunters-planet",
+      "title": "Aliens vs. Predator: Hunter’s Planet",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-hunting-heroes",
+      "title": "Hunting the Heroes: Predators Attack!",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-incursion",
+      "title": "Predator: Incursion",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-incursion"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-invasion",
+      "title": "Alien: Invasion",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-invasion"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-jla",
+      "title": "JLA versus Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-jla"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-magnus",
+      "title": "Predator versus Magnus, Robot Fighter",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-magnus"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-marvel-kills",
+      "title": "Predator Kills the Marvel Universe",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-marvel-kills"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-novel1987",
+      "title": "Predator — novélisation",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-pred-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-novel1990",
+      "title": "Predator 2 — novélisation",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-pred-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-novel2018",
+      "title": "The Predator — novélisation officielle",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-novel2018"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-planet-apes",
+      "title": "Predator vs. the Planet of the Apes",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-planet-apes"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-pred-novel-omnibus",
+      "title": "The Complete Predator Omnibus",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-pred-omni"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-predator2018-making",
+      "title": "The Predator: The Art and Making of the Film",
+      "medium": "reference_book",
+      "source_ids": [
+        "src-print-titan-catalog2"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-prey-novel",
+      "title": "Aliens vs. Predator: Prey",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-punisher",
+      "title": "Predator vs. Punisher",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-punisher"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-rift-war",
+      "title": "Aliens vs. Predators: Rift War",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-rift-war"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-south-china",
+      "title": "Predator: South China Sea",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-south-china"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-spider-man",
+      "title": "Predator vs. Spider-Man",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-spider-man"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-stalking",
+      "title": "Predator: Stalking Shadows",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-stalking"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-superman",
+      "title": "Superman vs. Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-superman"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-superman-batman",
+      "title": "Superman and Batman vs. Aliens and Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-superman-batman"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-tarzan",
+      "title": "Tarzan versus Predator: At the Earth’s Core",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-terminator",
+      "title": "Aliens vs. Predator vs. The Terminator",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-pred-comics-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-turnabout",
+      "title": "Predator: Turnabout",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-pred-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-war-novel",
+      "title": "Aliens vs. Predator: War — roman",
+      "medium": "novel",
+      "source_ids": [
+        "src-print-titan-avp-omni",
+        "src-print-avp-novels-index"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-wolverine",
+      "title": "Predator vs. Wolverine",
+      "medium": "comic",
+      "source_ids": [
+        "src-print-wolverine"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-overkill",
+      "title": "Overkill: Witchblade / Aliens / The Darkness / Predator",
+      "medium": "comic",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    },
+    {
+      "work_id": "work-print-mindhunter",
+      "title": "Witchblade / Aliens / The Darkness / Predator: Mindhunter",
+      "medium": "comic",
+      "source_ids": [
+        "src-avpc-comic-hunters"
+      ],
+      "weapon_ids": [],
+      "status": "text_or_panel_review_required"
+    }
+  ],
+  "leads": [
+    {
+      "label": "Rage War trilogy military equipment",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "label": "South China Sea hunter arsenal",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "label": "Forever Midnight weapon descriptions",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "label": "Flesh and Blood equipment",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "label": "Batman crossover hunter weapons",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "label": "Superman crossover weapons",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    },
+    {
+      "label": "Technical guide terminology",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": []
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Generic original trophy templates; no species identification or licensed equivalence inferred. Mount combinations are candidates, not assets.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    },
+    {
+      "path": "data/research/predator-2-ship-trophy-extended-index.json",
+      "blob_sha": "4ba978af306eafbf13937cc0dbe5804260e8bef8"
+    },
+    {
+      "path": "data/research/genna-organic-equipment-relations.json",
+      "blob_sha": "acd2210c31fc953393909b09dd6c81b65d853871"
+    }
+  ],
+  "rows": [
+    {
+      "id": "bio-trophy-concept-skull",
+      "type": "skull",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [
+        "yautja-game-retro-nes-skull-shield",
+        "yautja-film-prey22-feral-trophy-skulls",
+        "yautja-toy-machiko-mms74-necklace",
+        "yautja-toy-machiko-mms74-display-base",
+        "yautja-toy-prime1-berserker-skull-set",
+        "yautja-toy-prime1-city-skull-spine",
+        "yautja-toy-prime1-big-game-cover-skull-net",
+        "yautja-toy-prime1-big-game-skull-pile-base",
+        "yautja-toy-prime1-big-game-skull-trophy"
+      ],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-mandible",
+      "type": "mandible",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [
+        "yautja-toy-hot-toys-samurai-interchangeable-mandibles"
+      ],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-tooth",
+      "type": "tooth",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-claw",
+      "type": "claw",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [
+        "yautja-game-2010-skin-claw"
+      ],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-horn",
+      "type": "horn",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-vertebra",
+      "type": "vertebra",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-rib",
+      "type": "rib",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-carapace",
+      "type": "carapace",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [
+        "yautja-toy-alien-girl-has002-translucent-head-carapace"
+      ],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-hide",
+      "type": "hide",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    },
+    {
+      "id": "bio-trophy-concept-shell",
+      "type": "shell",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "species_ref": null,
+      "source_entity_candidates": [],
+      "compatible_mount_family_candidates": [
+        "dorsal_spike",
+        "back_shield",
+        "pauldron",
+        "necklace",
+        "bandolier",
+        "banner"
+      ],
+      "visual_fidelity_verified": false,
+      "asset_generated": false
+    }
+  ],
+  "combinations": [
+    {
+      "trophy_ref": "bio-trophy-concept-skull",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-skull",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-skull",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-skull",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-skull",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-skull",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-mandible",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-mandible",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-mandible",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-mandible",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-mandible",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-mandible",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-tooth",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-tooth",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-tooth",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-tooth",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-tooth",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-tooth",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-claw",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-claw",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-claw",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-claw",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-claw",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-claw",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-horn",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-horn",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-horn",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-horn",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-horn",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-horn",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-vertebra",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-vertebra",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-vertebra",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-vertebra",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-vertebra",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-vertebra",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-rib",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-rib",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-rib",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-rib",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-rib",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-rib",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-carapace",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-carapace",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-carapace",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-carapace",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-carapace",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-carapace",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-hide",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-hide",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-hide",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-hide",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-hide",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-hide",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-shell",
+      "mount_family": "dorsal_spike",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-shell",
+      "mount_family": "back_shield",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-shell",
+      "mount_family": "pauldron",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-shell",
+      "mount_family": "necklace",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-shell",
+      "mount_family": "bandolier",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    },
+    {
+      "trophy_ref": "bio-trophy-concept-shell",
+      "mount_family": "banner",
+      "status": "compatibility_not_tested",
+      "runtime_export": false
+    }
+  ],
+  "documentary_references": {
+    "ship_trophy_rows": 39,
+    "genna_relation_rows": 5
+  }
+}

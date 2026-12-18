@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Workshop design contract only; no runtime implementation or asset certification.",
+  "inputs": [
+    {
+      "path": "data/research/customisation-aging-state-templates.20261218.json",
+      "blob_sha": "a5cf2fa8eb08a03ba1456f4cd7c4dcfe6d7b95bb"
+    },
+    {
+      "path": "data/research/customisation-biological-trophy-mounts.20261218.json",
+      "blob_sha": "dd56d9243fe3e542605eb37a78685b96e0818ccd"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    },
+    {
+      "path": "data/research/customisation-consolidation-review.20261218.json",
+      "blob_sha": "6eafc4560aaf151b6e6abb21542aa141777b4189"
+    }
+  ],
+  "rows": [
+    {
+      "id": "workshop-install",
+      "family": "assembly",
+      "operation": "install",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-detach",
+      "family": "assembly",
+      "operation": "detach",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-replace",
+      "family": "assembly",
+      "operation": "replace",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-adjust_anchor",
+      "family": "assembly",
+      "operation": "adjust_anchor",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-mirror_if_compatible",
+      "family": "assembly",
+      "operation": "mirror_if_compatible",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-preview",
+      "family": "assembly",
+      "operation": "preview",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-recolor",
+      "family": "finish",
+      "operation": "recolor",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-engrave",
+      "family": "finish",
+      "operation": "engrave",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-polish",
+      "family": "finish",
+      "operation": "polish",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-apply_pattern",
+      "family": "finish",
+      "operation": "apply_pattern",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-clean",
+      "family": "finish",
+      "operation": "clean",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-restore_finish",
+      "family": "finish",
+      "operation": "restore_finish",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-register_trophy",
+      "family": "trophy",
+      "operation": "register_trophy",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-mount_trophy",
+      "family": "trophy",
+      "operation": "mount_trophy",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-unmount_trophy",
+      "family": "trophy",
+      "operation": "unmount_trophy",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-change_support",
+      "family": "trophy",
+      "operation": "change_support",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-inspect_provenance",
+      "family": "trophy",
+      "operation": "inspect_provenance",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-display_trophy",
+      "family": "trophy",
+      "operation": "display_trophy",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-inspect_condition",
+      "family": "maintenance",
+      "operation": "inspect_condition",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-repair",
+      "family": "maintenance",
+      "operation": "repair",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-replace_damaged_part",
+      "family": "maintenance",
+      "operation": "replace_damaged_part",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-restore_relic",
+      "family": "maintenance",
+      "operation": "restore_relic",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-record_repair",
+      "family": "maintenance",
+      "operation": "record_repair",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-retire",
+      "family": "maintenance",
+      "operation": "retire",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-save_loadout",
+      "family": "configuration",
+      "operation": "save_loadout",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-duplicate_configuration",
+      "family": "configuration",
+      "operation": "duplicate_configuration",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-compare",
+      "family": "configuration",
+      "operation": "compare",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-restore_configuration",
+      "family": "configuration",
+      "operation": "restore_configuration",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-export_candidate",
+      "family": "configuration",
+      "operation": "export_candidate",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    },
+    {
+      "id": "workshop-validate_references",
+      "family": "configuration",
+      "operation": "validate_references",
+      "status": "design_candidate",
+      "origin": "project_original",
+      "implemented": false,
+      "requires_reference_validation": true,
+      "mutates_source_catalog": false
+    }
+  ],
+  "reference_counts": {
+    "components": 408,
+    "ornaments": 66,
+    "trophy_templates": 10,
+    "state_templates": 48
+  },
+  "configuration_fields": [
+    "configuration_id",
+    "owner_id",
+    "anatomy_profile_ref",
+    "component_instances",
+    "anchor_overrides",
+    "palette_refs",
+    "state_refs",
+    "trophy_instance_refs",
+    "revision",
+    "validation_status"
+  ],
+  "validation_rules": [
+    "unique_instance_ids",
+    "existing_component_refs",
+    "existing_state_refs",
+    "existing_trophy_refs",
+    "anchor_compatibility_pending_geometry_test",
+    "no_duplicate_trophy_instance_assignment",
+    "preserve_source_identity",
+    "no_runtime_export_without_approval"
+  ]
+}
