@@ -1,0 +1,37 @@
+{
+  "catalogues": [
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/location.md",
+      "blob": "44022a9acb9c971e21fc417c85fce48f9ce57fd3"
+    },
+    {
+      "path": "catalog/species.md",
+      "blob": "d4a9f090817142a66dcfe333f6730ea2926d5c53"
+    },
+    {
+      "path": "catalog/cosmetic.md",
+      "blob": "6a8a68187edcc7e8f227c242d32ab1b844daa6d1"
+    }
+  ],
+  "rows": [
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Crâne Alien de la salle des trophées",
+      "id": "yautja-film-trophy-alien-skull",
+      "excerpt": "## Crâne Alien de la salle des trophées\n\n- **ID** : `yautja-film-trophy-alien-skull`\n- **Œuvres** : Predator 2\n- **Provenance** : licensed · Predator 2\n- **Vérification** : verified\n\nTrophée conçu comme clin d’œil à Alien et au rapprochement AVP.\n\n**Sources de la fiche** : [Predator 2: Making the Predator Suits](https://www.stanwinstonschool.com/blog/predator-2-making-the-predator-suits)\n\n"
+    }
+  ],
+  "required_inventory_fields": [
+    "screen_reference",
+    "individual_prop_key",
+    "species_identity_evidence",
+    "geometry_views",
+    "display_support",
+    "existing_catalogue_id"
+  ],
+  "notes": "Existing text evidence only. No skull count or species attribution inferred without frame evidence."
+}
