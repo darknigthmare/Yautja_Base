@@ -2195,6 +2195,10 @@ Candidat de documentation du film AVP 2004.
 
 **Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
 
+**Complément de recherche biologique (à vérifier)** : Piste à vérifier sur le film : arme improvisée de Lex utilisant une partie de queue de Xenomorphe. La composition et les points d'assemblage exacts restent à documenter. Ne pas généraliser ces matériaux à toutes les armes ou armures AVP.
+
+**Registre complémentaire** : [Audit des équipements dérivés](../data/research/xenomorph-derived-equipment-audit-01.json)
+
 ## Wristblades — AVP Requiem
 
 - **ID** : `yautja-film-avpr-detail-wristblades`
