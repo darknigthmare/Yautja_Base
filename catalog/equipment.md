@@ -1823,6 +1823,10 @@ Candidat de documentation du film AVP 2004.
 
 **Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
 
+**Complément de recherche biologique (à vérifier)** : Piste à vérifier sur le film : tête de Xenomorphe utilisée comme bouclier par Lex, préparée par Scar. Distinguer enveloppe crânienne, prise et éventuelles fixations; leur géométrie exacte reste à documenter. Ne pas généraliser ces matériaux à toutes les armes ou armures AVP.
+
+**Registre complémentaire** : [Audit des équipements dérivés](../data/research/xenomorph-derived-equipment-audit-01.json)
+
 ## Ancient Yautja statues — AVP 2004
 
 - **ID** : `yautja-film-avp04-pyramid-ancient-yautja-statues`
