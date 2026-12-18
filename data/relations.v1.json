@@ -5316,6 +5316,50 @@
         "src-game-phg-exiled228"
       ],
       "note": "Association historique explicitement documentée par le patch 2.28."
+    },
+    {
+      "id": "relation-phg-audio-isabelle-1",
+      "from_id": "yautja-game-phg-audio-isabelle-1",
+      "to_id": "yautja-game-phg-system-isabelle-tapes",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-cleopatra"
+      ],
+      "note": "Rattachement à la collection documentée; index provisoire."
+    },
+    {
+      "id": "relation-phg-audio-isabelle-2",
+      "from_id": "yautja-game-phg-audio-isabelle-2",
+      "to_id": "yautja-game-phg-system-isabelle-tapes",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-cleopatra"
+      ],
+      "note": "Rattachement à la collection documentée; index provisoire."
+    },
+    {
+      "id": "relation-phg-audio-isabelle-3",
+      "from_id": "yautja-game-phg-audio-isabelle-3",
+      "to_id": "yautja-game-phg-system-isabelle-tapes",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-cleopatra"
+      ],
+      "note": "Rattachement à la collection documentée; index provisoire."
+    },
+    {
+      "id": "relation-phg-audio-isabelle-4",
+      "from_id": "yautja-game-phg-audio-isabelle-4",
+      "to_id": "yautja-game-phg-system-isabelle-tapes",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-cleopatra"
+      ],
+      "note": "Rattachement à la collection documentée; index provisoire."
     }
   ]
 }
