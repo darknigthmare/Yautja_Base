@@ -1,0 +1,3573 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Existing weapon inventory includes non-Yautja weapons. Leads are unverified research tasks, not new licensed assertions.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/customisation-manufacturer-gap-review.20261218.json",
+      "blob_sha": "8b065964a7bb585cdda8b01acab4d5ca34a99016"
+    },
+    {
+      "path": "data/research/customisation-manufacturer-classification.20261218.json",
+      "blob_sha": "89da3a50deb139264e005de0bf538fcb7f0881fe"
+    }
+  ],
+  "existing": [
+    {
+      "id": "yautja-film-boltgun-prey",
+      "name": "Lance-projectiles du Feral",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock",
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-prey-production-notes-equipment"
+      ]
+    },
+    {
+      "id": "yautja-film-combistick-p2",
+      "name": "Combistick de Predator 2",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-dual-plasmacasters-wolf",
+      "name": "Double canon d’épaule de Wolf",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-flintlock-p2",
+      "name": "Pistolet à silex remis à Harrigan",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2"
+      ]
+    },
+    {
+      "id": "yautja-film-flintlock-prey",
+      "name": "Pistolet Adolini dans Prey",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock"
+      ]
+    },
+    {
+      "id": "yautja-film-netgun",
+      "name": "Lance-filet",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-plasmacaster-1987",
+      "name": "Canon d’épaule du chasseur de 1987",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-razor-whip-wolf",
+      "name": "Fouet de Wolf",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-shuriken-wolf",
+      "name": "Shuriken associé à Wolf",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-supp-wolf-toy",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-smart-disc-p2",
+      "name": "Smart disc de Predator 2",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-weapons-p2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-film-wristblades-1987",
+      "name": "Lames de poignet du chasseur de 1987",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "source_ids": [
+        "src-film-supp-jungle",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-combistick",
+      "name": "Combistick — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-disc",
+      "name": "Disc — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-netgun",
+      "name": "Netgun — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-plasma-pistol",
+      "name": "Plasma Pistol — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-plasmacaster",
+      "name": "Plasmacaster — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-remote-bomb",
+      "name": "Remote Bomb — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-speargun",
+      "name": "Speargun — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-avp2-wristblades",
+      "name": "Wristblades — AvP2",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp2-2001"
+      ],
+      "source_ids": [
+        "src-game-avp2-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-capcom-hunter-caster",
+      "name": "Canon d’épaule du Hunter — Capcom arcade",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ]
+    },
+    {
+      "id": "yautja-game-capcom-hunter-polearm",
+      "name": "Arme d’hast du Hunter — Capcom arcade",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ]
+    },
+    {
+      "id": "yautja-game-capcom-pulse-rifle",
+      "name": "Pulse Rifle — Capcom arcade",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ]
+    },
+    {
+      "id": "yautja-game-capcom-smartgun",
+      "name": "Smartgun — Capcom arcade",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ]
+    },
+    {
+      "id": "yautja-game-classic-disc",
+      "name": "Disc — AvP Classic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-classic-plasma-pistol",
+      "name": "Plasma Pistol — AvP Classic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-classic-plasmacaster",
+      "name": "Plasmacaster — AvP Classic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-classic-speargun",
+      "name": "Speargun — AvP Classic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-classic-manual-archive",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-classic-wristblades",
+      "name": "Wristblades — AvP Classic",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-gold-2000"
+      ],
+      "source_ids": [
+        "src-game-avp-classic-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-combistick",
+      "name": "Combistick — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-glaive",
+      "name": "Glaive — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough2",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-maul",
+      "name": "Maul — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-plasmacaster",
+      "name": "Plasmacaster — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-smart-disc",
+      "name": "Smart Disc — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough2"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-speargun",
+      "name": "Spear Gun — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca"
+      ]
+    },
+    {
+      "id": "yautja-game-concrete-wristblades",
+      "name": "Wristblades — Concrete Jungle",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-walkthrough"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-bleeder-spears",
+      "name": "Bleeder Spears — Extinction",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-nanovibronic",
+      "name": "Nanovibronic Edge — Extinction",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-omni-caster",
+      "name": "Omni Caster — Extinction",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-plasma-glaive",
+      "name": "Plasma Glaive — Extinction",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-predgun",
+      "name": "PredGun — Extinction",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    },
+    {
+      "id": "yautja-game-jaguar-combistick",
+      "name": "Combi-Stick — Jaguar",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-jaguar-shoulder-cannon",
+      "name": "Shoulder Cannon — Jaguar",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-jaguar-smart-disk",
+      "name": "Smart Disk — Jaguar",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-jaguar-wrist-blade",
+      "name": "Wrist Blade — Jaguar",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "source_ids": [
+        "src-game-avp-jaguar-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-alpha-sickle",
+      "name": "Alpha Sickle — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-battle-axe",
+      "name": "Battle Axe — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-viking208",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-classic-combistick",
+      "name": "Classic Combistick — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-combistick",
+      "name": "Combi-Stick — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-crossbolt-gun",
+      "name": "Crossbolt Gun — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-dual-swords",
+      "name": "Dual Swords — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-exalted"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-elder-sword",
+      "name": "Elder Sword — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-eye-of-ra",
+      "name": "Eye of Ra — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-anubis"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-feral-spear",
+      "name": "Feral Spear — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-handheld-plasma",
+      "name": "Handheld Plasma Caster — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-anubis"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-b34s-t",
+      "name": "B34S-T — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-dutch-knife",
+      "name": "Couteau de Dutch — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-emp-mine",
+      "name": "EMP Mine — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-hammerhead",
+      "name": "QR5 Hammerhead — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-mercenary87",
+      "name": "Mercenary 87 — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch87"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-nrv-e",
+      "name": "NRV-E — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-pdl",
+      "name": "PDL — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-plasma-rifle",
+      "name": "Plasma Rifle OWLF — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-katana",
+      "name": "Predator Katana — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-samurai",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-netgun",
+      "name": "Net Gun — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-feral310"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-norse-hammer",
+      "name": "Norse Hammer — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-valkyrie"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-plasma-caster",
+      "name": "Plasma Caster — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-shock-gauntlet",
+      "name": "Shock Gauntlet — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-jotun"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-smart-disc",
+      "name": "Smart Disc — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-trident",
+      "name": "Trident — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-gladiator"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-war-club",
+      "name": "War Club — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-wrist-blades",
+      "name": "Wrist Blades — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-yautja-bow",
+      "name": "Yautja Bow — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-predator",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-phg-yautja-sword",
+      "name": "Yautja Sword — PHG",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-father"
+      ]
+    },
+    {
+      "id": "yautja-game-primal-energy-flechette",
+      "name": "Energy Flechette — Primal Hunt",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "source_ids": [
+        "src-game-avp-primal"
+      ]
+    },
+    {
+      "id": "yautja-print-ahab-engineer-gun",
+      "name": "Fusil d’Ingénieur — accessoire Ahab",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-neca-ahab"
+      ],
+      "source_ids": [
+        "src-print-neca-ahab"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-single-scythe",
+      "name": "Extended Single Scythe Wristblade",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-super-cleaver",
+      "name": "Super Scythe Arm Cleaver",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-concrete-jungle"
+      ],
+      "source_ids": [
+        "src-game-concrete-neca",
+        "src-game-concrete-index",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-broadsword",
+      "name": "Ceremonial Yautja Broadsword",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-daggers",
+      "name": "Ceremonial Yautja Daggers",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990",
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-p2",
+        "src-film-avp",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-gatling-plasma",
+      "name": "Gatling Plasma Heavy Cannon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-burner-rifle",
+      "name": "Burner Plasma Rifle",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-plasma-turret",
+      "name": "Plasma Deployable Sentry Turret",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-classic",
+      "name": "Classic Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-wolf",
+      "name": "Wolf Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-falconer",
+      "name": "Falconer Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-tracker",
+      "name": "Tracker Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-celtic",
+      "name": "Celtic Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-chopper",
+      "name": "Chopper Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-plasmacaster-berserker",
+      "name": "Berserker Plasma Cannon — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-novice-blades",
+      "name": "Novice Blades — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-tracker-blades",
+      "name": "Tracker Blades — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-falconer-blades",
+      "name": "Falconer Blades — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-yautja-blades",
+      "name": "Yautja Blades — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-long-blades",
+      "name": "Long Blades — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-inquisitor-combi-stick",
+      "name": "Inquisitor Combi Stick — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-executioner-combi-stick",
+      "name": "Executioner Combi Stick — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-autarch-combi-stick",
+      "name": "Autarch Combi Stick — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-shiucutter-razor-whip",
+      "name": "Shiucutter Razor Whip — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-lifescythe-razor-whip",
+      "name": "Lifescythe Razor Whip — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-praetorian-s-tip-razor-whip",
+      "name": "Praetorian's Tip Razor Whip — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-nanovibronic-disc",
+      "name": "Nanovibronic Disc — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-poli-nanovibronic-disc",
+      "name": "Poli Nanovibronic Disc — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-smart-disc",
+      "name": "Smart Disc — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-shuriken",
+      "name": "Shuriken — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-net-gun",
+      "name": "Net Gun — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-double-net-gun",
+      "name": "Double Net Gun — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-triple-net-gun",
+      "name": "Triple Net Gun — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-proximity-mines",
+      "name": "Proximity Mines — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-evolution-laser-traps",
+      "name": "Laser Traps — Evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "source_ids": [
+        "src-game-avp-evolution"
+      ]
+    },
+    {
+      "id": "yautja-game-2010-wristblades",
+      "name": "Wristblades — AVP 2010",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ]
+    },
+    {
+      "id": "yautja-game-2010-plasma-caster",
+      "name": "Plasma Caster — AVP 2010",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ]
+    },
+    {
+      "id": "yautja-game-2010-combi-stick",
+      "name": "Combi Stick — AVP 2010",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ]
+    },
+    {
+      "id": "yautja-game-2010-proximity-mines",
+      "name": "Proximity Mines — AVP 2010",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ]
+    },
+    {
+      "id": "yautja-game-2010-smart-disc",
+      "name": "Smart Disc — AVP 2010",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2010"
+      ],
+      "source_ids": [
+        "src-game-avp2010-index"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-wristblades",
+      "name": "Wristblades — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-shoulder-cannon",
+      "name": "Shoulder Cannon — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-dual-shoulder-cannons",
+      "name": "Dual Shoulder Cannons — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-combistick",
+      "name": "Combistick — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-shuriken",
+      "name": "Shuriken — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-smart-disk",
+      "name": "Smart Disk — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-hand-held-cannon",
+      "name": "Hand-Held Cannon — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-requiem-trip-mine",
+      "name": "Trip Mine — Requiem PSP",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-requiem-psp"
+      ],
+      "source_ids": [
+        "src-game-avp-requiem-psp"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-dual-blazer",
+      "name": "Dual Blazer — avp-extinction",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-extinction"
+      ],
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-ghosts-crossover-wristblades",
+      "name": "Wristblades — ghosts-predator",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-ghosts-predator"
+      ],
+      "source_ids": [
+        "src-game-ghosts-predator"
+      ]
+    },
+    {
+      "id": "yautja-game-ghosts-crossover-plasmacaster",
+      "name": "Plasmacaster — ghosts-predator",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-ghosts-predator"
+      ],
+      "source_ids": [
+        "src-game-ghosts-predator"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-computer-rifle",
+      "name": "Rifle — Predator — ordinateurs 8/16 bits",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-computer-grenades",
+      "name": "Grenades — Predator — ordinateurs 8/16 bits",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-computer-blain-minigun",
+      "name": "Blain minigun — Predator — ordinateurs 8/16 bits",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-computer-poncho-grenade-launcher",
+      "name": "Poncho grenade launcher — Predator — ordinateurs 8/16 bits",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-nes-machinegun",
+      "name": "Machinegun — Predator — NES",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-nes-laser-rifle",
+      "name": "Laser Rifle — Predator — NES",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-nes-grenades",
+      "name": "Grenades — Predator — NES",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-sms-pistol",
+      "name": "Pistol — Predator 2 — Master System / Game Gear",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-sms-grenades",
+      "name": "Grenades — Predator 2 — Master System / Game Gear",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-sms-shotgun",
+      "name": "Shotgun — Predator 2 — Master System / Game Gear",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-sms-machine-gun",
+      "name": "Machine gun — Predator 2 — Master System / Game Gear",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-sms-rifle",
+      "name": "Rifle — Predator 2 — Master System / Game Gear",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-p2pc-m-203-launcher",
+      "name": "M-203 launcher — Predator 2 computers",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-p2pc-assault-shotgun-mk1",
+      "name": "Assault Shotgun MK1 — Predator 2 computers",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-p2pc-shotgun-mk2",
+      "name": "Shotgun MK2 — Predator 2 computers",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-p2pc-rifle-mk3",
+      "name": "Rifle MK3 — Predator 2 computers",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ]
+    },
+    {
+      "id": "yautja-game-retro-p2pc-44-magnum-automatic",
+      "name": ".44 Magnum Automatic — Predator 2 computers",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ]
+    },
+    {
+      "id": "yautja-film-p2-detail-wristblades",
+      "name": "Wristblades — Predator 2",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ]
+    },
+    {
+      "id": "yautja-film-p2-detail-plasmacaster",
+      "name": "Plasmacaster — Predator 2",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-p2"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-plasmacaster",
+      "name": "Plasmacaster — AVP 2004",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-shuriken",
+      "name": "Shuriken — AVP 2004",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-combistick",
+      "name": "Combistick — AVP 2004",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-wristblades",
+      "name": "Wristblades — AVP 2004",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avp04-lex-improvised-spear",
+      "name": "Lex improvised spear — AVP 2004",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ]
+    },
+    {
+      "id": "yautja-film-avpr-detail-wristblades",
+      "name": "Wristblades — AVP Requiem",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ]
+    },
+    {
+      "id": "yautja-film-avpr-detail-handheld-plasma-cannon",
+      "name": "Handheld plasma cannon — AVP Requiem",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ]
+    },
+    {
+      "id": "yautja-film-avpr-detail-laser-mines",
+      "name": "Laser mines — AVP Requiem",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "source_ids": [
+        "src-film-avpr-faq",
+        "src-project-long-biomask-editions-index"
+      ]
+    },
+    {
+      "id": "yautja-film-predators10-classic-predator-wristblades",
+      "name": "Classic Predator wristblades — Predators 2010",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "source_ids": [
+        "src-film-predators"
+      ]
+    },
+    {
+      "id": "yautja-film-p2018-fugitive-wristblades",
+      "name": "Fugitive wristblades — The Predator 2018",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ]
+    },
+    {
+      "id": "yautja-film-p2018-upgrade-wristblades",
+      "name": "Upgrade wristblades — The Predator 2018",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ]
+    },
+    {
+      "id": "yautja-film-p2018-fugitive-plasmacaster",
+      "name": "Fugitive plasmacaster — The Predator 2018",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "source_ids": [
+        "src-film-p18-wiki"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-wristblades",
+      "name": "Feral wristblades — Prey 2022",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-combistick",
+      "name": "Feral combistick — Prey 2022",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-net-projectile",
+      "name": "Feral net projectile — Prey 2022",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey",
+        "src-film-prey-production-notes-equipment"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-feral-explosive-devices",
+      "name": "Feral explosive devices — Prey 2022",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey",
+        "src-film-prey-production-notes-equipment"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-folding-sword",
+      "name": "Folding sword — Badlands",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney",
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-detachable-wristblade",
+      "name": "Detachable wristblade — Badlands",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-film-badlands-disney"
+      ]
+    },
+    {
+      "id": "yautja-film-prey22-cut-clamp",
+      "name": "Cut Clamp — Prey",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-script-cut-clamp",
+        "src-film-prey-production-notes-equipment",
+        "src-film-prey-director-cut-clamp"
+      ]
+    },
+    {
+      "id": "yautja-film-genna-luna-bug-fang-wristblade",
+      "name": "Luna Bug fang wristblade",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-genna-razor-grass-whip",
+      "name": "Razor Grass whip",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-cryo-grenades",
+      "name": "Cryo Grenades — Badlands",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-folding-bow",
+      "name": "Folding bow — Dek",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915076"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-shuriken",
+      "name": "Shuriken — Dek",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915076"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-shoulder-cannon",
+      "name": "Shoulder cannon — Dek",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915076"
+      ]
+    },
+    {
+      "id": "yautja-film-badlands25-combistick",
+      "name": "Combistick — Dek",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-915532"
+      ]
+    },
+    {
+      "id": "yautja-toy-broken-tusk-burner",
+      "name": "Broken Tusk — Burner",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-broken-tusk-914875"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-914875"
+      ]
+    },
+    {
+      "id": "yautja-toy-broken-tusk-double-sword",
+      "name": "Broken Tusk — Double sword",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-broken-tusk-914875"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-914875"
+      ]
+    },
+    {
+      "id": "yautja-toy-machiko-mms74-shoulder-cannon",
+      "name": "She Predator Machiko — articulated shoulder cannon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-machiko-mms74"
+      ],
+      "source_ids": [
+        "src-toy-machiko-mms74-1",
+        "src-toy-machiko-mms74-2"
+      ]
+    },
+    {
+      "id": "yautja-toy-machiko-mms74-spear",
+      "name": "She Predator Machiko — extendable spear",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-machiko-mms74"
+      ],
+      "source_ids": [
+        "src-toy-machiko-mms74-1",
+        "src-toy-machiko-mms74-2"
+      ]
+    },
+    {
+      "id": "yautja-toy-machiko-mms74-shuriken",
+      "name": "She Predator Machiko — closed shuriken",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-machiko-mms74"
+      ],
+      "source_ids": [
+        "src-toy-machiko-mms74-1",
+        "src-toy-machiko-mms74-2"
+      ]
+    },
+    {
+      "id": "yautja-toy-machiko-mms74-wristblades",
+      "name": "She Predator Machiko — wrist blades",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-machiko-mms74"
+      ],
+      "source_ids": [
+        "src-toy-machiko-mms74-1",
+        "src-toy-machiko-mms74-2"
+      ]
+    },
+    {
+      "id": "yautja-toy-machiko-mms74-sword",
+      "name": "She Predator Machiko — sword and sheath",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-machiko-mms74"
+      ],
+      "source_ids": [
+        "src-toy-machiko-mms74-1",
+        "src-toy-machiko-mms74-2"
+      ]
+    },
+    {
+      "id": "yautja-toy-machiko-sideshow-ceremonial-knife",
+      "name": "Machiko — ceremonial Predator knife (Sideshow)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-sideshow-machiko-200251"
+      ],
+      "source_ids": [
+        "src-toy-machiko-sideshow-1",
+        "src-toy-machiko-sideshow-2",
+        "src-toy-machiko-sideshow-3",
+        "src-toy-machiko-sideshow-4"
+      ]
+    },
+    {
+      "id": "yautja-toy-neca18-hornhead-removable-blades",
+      "name": "Hornhead — four removable wrist gauntlet blades (NECA)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-neca18"
+      ],
+      "source_ids": [
+        "src-print-neca18",
+        "src-toy-neca-series18-2",
+        "src-toy-neca-series18-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-neca18-machiko-rifle",
+      "name": "Machiko Noguchi — rifle (NECA)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-neca18"
+      ],
+      "source_ids": [
+        "src-print-neca18",
+        "src-toy-neca-series18-2",
+        "src-toy-neca-series18-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-neca18-hornhead-sword",
+      "name": "Hornhead — sword (NECA)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-print-neca18"
+      ],
+      "source_ids": [
+        "src-print-neca18",
+        "src-toy-neca-series18-2",
+        "src-toy-neca-series18-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-hot-toys-samurai-left-shoulder-cannon",
+      "name": "Samurai Predator AC01 — left shoulder cannon",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-samurai-901696"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-901696"
+      ]
+    },
+    {
+      "id": "yautja-toy-hot-toys-samurai-corroded-broken-sword",
+      "name": "Samurai Predator AC01 — corroded broken sword",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-samurai-901696"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-901696"
+      ]
+    },
+    {
+      "id": "yautja-toy-hot-toys-samurai-metal-sword-and-sheath",
+      "name": "Samurai Predator AC01 — metal sword and sheath",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-samurai-901696"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-901696"
+      ]
+    },
+    {
+      "id": "yautja-toy-hot-toys-samurai-four-back-mounted-swords",
+      "name": "Samurai Predator AC01 — four back-mounted swords",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-samurai-901696"
+      ],
+      "source_ids": [
+        "src-toy-hot-toys-901696"
+      ]
+    },
+    {
+      "id": "yautja-toy-alien-girl-has002-cannon-blaster",
+      "name": "Alien Girl — cannon blaster",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-hot-toys-alien-girl-has002"
+      ],
+      "source_ids": [
+        "src-toy-alien-girl-has002-1",
+        "src-toy-alien-girl-has002-2",
+        "src-toy-alien-girl-has002-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-prime1-prehensile-wristblades",
+      "name": "Jungle Hunter — prehensile extended wristblades bonus (Prime 1)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-prime1-jungle-hunter"
+      ],
+      "source_ids": [
+        "src-toy-prime1-jungle-hunter-1",
+        "src-toy-prime1-jungle-hunter-2",
+        "src-toy-prime1-jungle-hunter-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-prime1-jungle-detachable-cannon",
+      "name": "Jungle Hunter — detachable plasma cannon (Prime 1)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-prime1-jungle-hunter"
+      ],
+      "source_ids": [
+        "src-toy-prime1-jungle-hunter-1",
+        "src-toy-prime1-jungle-hunter-2",
+        "src-toy-prime1-jungle-hunter-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-prime1-big-game-cover-combistick",
+      "name": "Big Game Cover Art — bonus combistick (Prime 1)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-prime1-big-game-cover-art"
+      ],
+      "source_ids": [
+        "src-toy-prime1-big-game-cover-art-1",
+        "src-toy-prime1-big-game-cover-art-2",
+        "src-toy-prime1-big-game-cover-art-3"
+      ]
+    },
+    {
+      "id": "yautja-toy-prime1-predator-killer-dual-cannons",
+      "name": "Predator Killer — dual shoulder cannons (Prime 1)",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-toy-prime1-predator-killer"
+      ],
+      "source_ids": [
+        "src-toy-prime1-predator-killer-1"
+      ]
+    }
+  ],
+  "manufacturer_gap_rows": [
+    {
+      "key": "data/research/hiya-component-inventory-01.json:0:4",
+      "label": "retracted spear",
+      "manufacturer": "hiya",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/hiya-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/hiya-component-inventory-01.json:0:5",
+      "label": "extended spear",
+      "manufacturer": "hiya",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/hiya-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/hiya-component-inventory-01.json:0:6",
+      "label": "disc",
+      "manufacturer": "hiya",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/hiya-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/hiya-component-inventory-01.json:1:1",
+      "label": "spear",
+      "manufacturer": "hiya",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/hiya-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/hiya-component-inventory-01.json:1:2",
+      "label": "short spear",
+      "manufacturer": "hiya",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/hiya-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/hiya-component-inventory-01.json:1:4",
+      "label": "dagger",
+      "manufacturer": "hiya",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/hiya-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/iron-studios-component-inventory-01.json:5:0",
+      "label": "wristblades",
+      "manufacturer": "iron-studios",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/iron-studios-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/iron-studios-component-inventory-01.json:6:0",
+      "label": "shoulder plasma caster",
+      "manufacturer": "iron-studios",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/iron-studios-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:0:0",
+      "label": "pulse cannon",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:1:0",
+      "label": "rocket launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:2:0",
+      "label": "twin blaster",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:2:2",
+      "label": "staff",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:4:0",
+      "label": "bola launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:4:2",
+      "label": "staff",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:5:0",
+      "label": "bola launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:5:2",
+      "label": "staff",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:6:1",
+      "label": "arm launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:6:2",
+      "label": "discs",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:7:1",
+      "label": "spear launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:7:2",
+      "label": "spear",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:9:0",
+      "label": "assault cannon",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:10:2",
+      "label": "disc",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:11:0",
+      "label": "battle gun",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:11:1",
+      "label": "hunting spear",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:12:0",
+      "label": "bola launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:13:0",
+      "label": "discs",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/kenner-component-inventory-01.json:14:0",
+      "label": "spear launcher",
+      "manufacturer": "kenner",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/kenner-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/mcfarlane-component-inventory-01.json:0:1",
+      "label": "posable shoulder cannon",
+      "manufacturer": "mcfarlane",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/mcfarlane-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/mcfarlane-component-inventory-01.json:0:2",
+      "label": "removable gun",
+      "manufacturer": "mcfarlane",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/mcfarlane-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/mcfarlane-component-inventory-01.json:0:4",
+      "label": "arm blades",
+      "manufacturer": "mcfarlane",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/mcfarlane-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/mcfarlane-component-inventory-01.json:0:5",
+      "label": "separate throwing star",
+      "manufacturer": "mcfarlane",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/mcfarlane-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/mcfarlane-component-inventory-01.json:0:7",
+      "label": "removable knife",
+      "manufacturer": "mcfarlane",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/mcfarlane-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/mezco-component-inventory-01.json:15:0",
+      "label": "retractable interchangeable wrist blades",
+      "manufacturer": "mezco",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/mezco-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-01.json:1:0",
+      "label": "spear",
+      "manufacturer": "neca",
+      "subject": "yautja-print-cracked-tusk",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-01.json:1:1",
+      "label": "throwing disc",
+      "manufacturer": "neca",
+      "subject": "yautja-print-cracked-tusk",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-01.json:6:1",
+      "label": "sword",
+      "manufacturer": "neca",
+      "subject": "yautja-print-hornhead",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-01.json:7:0",
+      "label": "gun",
+      "manufacturer": "neca",
+      "subject": "yautja-print-broken-tusk",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-01.json:7:1",
+      "label": "long bladed weapon",
+      "manufacturer": "neca",
+      "subject": "yautja-print-broken-tusk",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-01.json:8:2",
+      "label": "rifle",
+      "manufacturer": "neca",
+      "subject": "yautja-print-machiko",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:0:1",
+      "label": "spear gun",
+      "manufacturer": "neca",
+      "subject": "yautja-game-concrete-scarface",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:0:2",
+      "label": "maul",
+      "manufacturer": "neca",
+      "subject": "yautja-game-concrete-scarface",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:1:6",
+      "label": "Engineer gun",
+      "manufacturer": "neca",
+      "subject": "yautja-print-ahab",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:1:7",
+      "label": "spear",
+      "manufacturer": "neca",
+      "subject": "yautja-print-ahab",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:2:2",
+      "label": "spear staff",
+      "manufacturer": "neca",
+      "subject": "yautja-print-ahab",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:3:4",
+      "label": "assault cannon",
+      "manufacturer": "neca",
+      "subject": "yautja-print-lasershot",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:4:2",
+      "label": "staff",
+      "manufacturer": "neca",
+      "subject": "yautja-print-grand-elder",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:5:3",
+      "label": "smart disc",
+      "manufacturer": "neca",
+      "subject": "yautja-print-golden-angel",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:5:4",
+      "label": "shoulder cannon",
+      "manufacturer": "neca",
+      "subject": "yautja-print-golden-angel",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:5:5",
+      "label": "sword",
+      "manufacturer": "neca",
+      "subject": "yautja-print-golden-angel",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-02.json:5:7",
+      "label": "flintlock pistol",
+      "manufacturer": "neca",
+      "subject": "yautja-print-golden-angel",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:0:0",
+      "label": "sword",
+      "manufacturer": "neca",
+      "subject": "yautja-print-bad-blood",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:0:1",
+      "label": "spear",
+      "manufacturer": "neca",
+      "subject": "yautja-print-bad-blood",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:6:1",
+      "label": "pivoting cannons",
+      "manufacturer": "neca",
+      "subject": "yautja-print-blade-fighter",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:6:3",
+      "label": "detachable blades",
+      "manufacturer": "neca",
+      "subject": "yautja-print-blade-fighter",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:6:4",
+      "label": "removable wing guns",
+      "manufacturer": "neca",
+      "subject": "yautja-print-blade-fighter",
+      "category": "weapon",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/pcs-component-inventory-01.json:3:0",
+      "label": "shoulder cannon",
+      "manufacturer": "pcs",
+      "subject": "Jungle Hunter",
+      "category": "weapon",
+      "source_path": "data/research/pcs-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:0:4",
+      "label": "wristblade three extension states",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-jungle-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:1:6",
+      "label": "Combistick two states",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-city-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:1:8",
+      "label": "wristblade two states",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-city-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:1:9",
+      "label": "removable disc",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-city-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:1:11",
+      "label": "normal and damaged cannon",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-city-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:1:17",
+      "label": "net gun",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-city-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-01.json:1:18",
+      "label": "speargun projectile",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-city-hunter",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:0:3",
+      "label": "retracted and extended wristblade",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-berserker",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:0:4",
+      "label": "two cannon states",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-berserker",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:1:4",
+      "label": "two combistick states",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-wolf",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:1:5",
+      "label": "two wristblade states",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-wolf",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:1:9",
+      "label": "shuriken",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-wolf",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:1:10",
+      "label": "whip",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-wolf",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-02.json:1:11",
+      "label": "plasma pistol",
+      "manufacturer": "prime1",
+      "subject": "yautja-film-wolf",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-02.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:2",
+      "label": "extended plasma sword",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:3",
+      "label": "folded plasma sword",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:4",
+      "label": "retracted plasma sword",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:5",
+      "label": "combistick",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:6",
+      "label": "shuriken",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:7",
+      "label": "left wristblade",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:0:8",
+      "label": "plasma bow bonus",
+      "manufacturer": "prime1",
+      "subject": "Dek",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:1:2",
+      "label": "pulse rifle",
+      "manufacturer": "prime1",
+      "subject": "Thia",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:3:1",
+      "label": "separable combistick halves",
+      "manufacturer": "prime1",
+      "subject": "Feral",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:3:2",
+      "label": "extended combistick",
+      "manufacturer": "prime1",
+      "subject": "Feral",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:3:3",
+      "label": "bear trap",
+      "manufacturer": "prime1",
+      "subject": "Feral",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:3:4",
+      "label": "wristblades",
+      "manufacturer": "prime1",
+      "subject": "Feral",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:4:6",
+      "label": "harpoon",
+      "manufacturer": "prime1",
+      "subject": "Ahab",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:4:7",
+      "label": "Engineer rifle",
+      "manufacturer": "prime1",
+      "subject": "Ahab",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:4:9",
+      "label": "bonus smart disc",
+      "manufacturer": "prime1",
+      "subject": "Ahab",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:5:2",
+      "label": "drawn katana bonus",
+      "manufacturer": "prime1",
+      "subject": "Machiko",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/prime1-component-inventory-03.json:6:3",
+      "label": "three wristblade lengths",
+      "manufacturer": "prime1",
+      "subject": "Broken Tusk",
+      "category": "weapon",
+      "source_path": "data/research/prime1-component-inventory-03.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "data/research/sideshow-component-inventory-01.json:0:6",
+      "label": "leg net launcher",
+      "manufacturer": "sideshow",
+      "subject": "City Hunter",
+      "category": "weapon",
+      "source_path": "data/research/sideshow-component-inventory-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:3",
+      "label": "articulated shoulder cannon",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:4",
+      "label": "telescopic spear",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:6",
+      "label": "long forearm blades",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:7",
+      "label": "closed shuriken",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon_state",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:8",
+      "label": "open shuriken",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon_state",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:12",
+      "label": "six wrist blades of varying lengths",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon_geometry",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:902117:13",
+      "label": "net launcher",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-film-celtic",
+      "category": "weapon",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:914875:0",
+      "label": "burner",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-print-broken-tusk",
+      "category": "weapon",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:914875:1",
+      "label": "double sword separable into two",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-print-broken-tusk",
+      "category": "weapon_configuration",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "hot-toys:914875:2",
+      "label": "wristblades",
+      "manufacturer": "hot-toys",
+      "subject": "yautja-print-broken-tusk",
+      "category": "weapon",
+      "source_path": "data/research/hot-toys-component-classification-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "monsterarts:wolf:0",
+      "label": "dual shoulder cannons",
+      "manufacturer": "monsterarts",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/monsterarts-wolf-component-crosswalk-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "monsterarts:wolf:1",
+      "label": "shuriken",
+      "manufacturer": "monsterarts",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/monsterarts-wolf-component-crosswalk-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    },
+    {
+      "key": "monsterarts:wolf:2",
+      "label": "whip",
+      "manufacturer": "monsterarts",
+      "subject": null,
+      "category": "weapon",
+      "source_path": "data/research/monsterarts-wolf-component-crosswalk-01.json",
+      "status": "identity_and_source_review_required",
+      "confirmed_missing": false
+    }
+  ],
+  "additional_leads": [
+    {
+      "id": "arsenal-gap-lead-1",
+      "medium": "film",
+      "work": "Predator 1987",
+      "label": "Self-destruct device",
+      "kind": "equipment",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-2",
+      "medium": "film",
+      "work": "Predator 2",
+      "label": "Wrist-mounted dart launcher",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-3",
+      "medium": "film",
+      "work": "AVP 2004",
+      "label": "Celtic net launcher",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-4",
+      "medium": "film",
+      "work": "AVP 2004",
+      "label": "Chopper arm scythes",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-5",
+      "medium": "film",
+      "work": "Predators 2010",
+      "label": "Berserker single wrist blade",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-6",
+      "medium": "film",
+      "work": "Predators 2010",
+      "label": "Berserker shoulder cannon",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-7",
+      "medium": "film",
+      "work": "Predators 2010",
+      "label": "Tracker shoulder cannon",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-8",
+      "medium": "film",
+      "work": "Predators 2010",
+      "label": "Falconer wrist blade",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-9",
+      "medium": "film",
+      "work": "Prey",
+      "label": "Feral folding shield",
+      "kind": "equipment",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-10",
+      "medium": "animation",
+      "work": "Killer of Killers",
+      "label": "Grendel heavy melee equipment",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-11",
+      "medium": "animation",
+      "work": "Killer of Killers",
+      "label": "Ronin sword",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-12",
+      "medium": "animation",
+      "work": "Killer of Killers",
+      "label": "Baron aircraft armament",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-13",
+      "medium": "comic",
+      "work": "Predator vs Black Panther",
+      "label": "Concealed subdermal wristblade",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-14",
+      "medium": "comic",
+      "work": "Predator vs Black Panther",
+      "label": "Lord staff",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-15",
+      "medium": "comic",
+      "work": "Predator vs Spider-Man",
+      "label": "Skinner sword",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-16",
+      "medium": "game",
+      "work": "Concrete Jungle",
+      "label": "Weapon upgrade variants",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-17",
+      "medium": "game",
+      "work": "AVP Extinction",
+      "label": "Predator unit weapon upgrades",
+      "kind": "weapon",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "arsenal-gap-lead-18",
+      "medium": "game",
+      "work": "PHG",
+      "label": "Predator traps and throwable equipment",
+      "kind": "equipment",
+      "status": "to_verify",
+      "confirmed_missing": false,
+      "source_evidence": [],
+      "candidate_existing_ids": []
+    }
+  ]
+}
