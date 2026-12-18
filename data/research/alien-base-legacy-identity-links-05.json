@@ -1,0 +1,100 @@
+{
+  "target_repository": "darknigthmare/alien_base",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "local_blob_sha": "7903e52b38ccb6a9163a3f0dab07bba4e9987d8e",
+  "links": [
+    {
+      "local_id": "yautja-film-predalien",
+      "external_id": "bio.xenomorph.predalien",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-capcom-chestburster",
+      "external_id": "bio.xenomorph.chestburster",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-capcom-facehugger",
+      "external_id": "bio.xenomorph.facehugger",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-capcom-queen",
+      "external_id": "bio.xenomorph.queen",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2-2001-predalien",
+      "external_id": "bio.xenomorph.predalien",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-species-avp2010-predalien",
+      "external_id": "bio.xenomorph.predalien",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-species-avp2010-alien-queen",
+      "external_id": "bio.xenomorph.queen",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-species-avp2-2001-alien-queen",
+      "external_id": "bio.xenomorph.queen",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-species-avp-last-clan-1993-alien-queen",
+      "external_id": "bio.xenomorph.queen",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp-evolution-predalien",
+      "external_id": "bio.xenomorph.predalien",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp2-primal-hunt-predalien",
+      "external_id": "bio.xenomorph.predalien",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-film-avp04-alien-queen",
+      "external_id": "bio.xenomorph.queen",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-film-avp04-pyramid-xenomorph-egg",
+      "external_id": "bio.xenomorph.ovomorph",
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    }
+  ],
+  "notes": "Media-specific records preserved. Toy display and textured body excluded from biological identity links."
+}
