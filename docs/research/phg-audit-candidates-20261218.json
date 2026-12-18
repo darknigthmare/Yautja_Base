@@ -1,0 +1,905 @@
+{
+  "scope": "PHG audit research backlog; not canonical entities",
+  "baseline_sha256": "5b7f2d65cea9503b6704b4a1a970629bdf2114500ad09d6e7d8008b42a531123",
+  "baseline_count": 147,
+  "coverage": [
+    {
+      "id": "cov-game-phg-arsenal",
+      "work_id": "work-game-phg",
+      "area": "Armes Predator et variantes",
+      "status": "partial",
+      "remaining": [
+        "Inventorier toutes animations de sortie/rangement, combos, attaques alternatives, projectiles, effets et matériaux.",
+        "Séparer modèle, reskin, arme fonctionnellement différente et équilibrage par patch."
+      ]
+    },
+    {
+      "id": "cov-game-phg-classes",
+      "work_id": "work-game-phg",
+      "area": "Classes Predator et DLC",
+      "status": "partial",
+      "remaining": [
+        "31 profils repérés; contrôler menu de la version possédée, dates par plateforme et éventuels contenus retirés.",
+        "Relever spécialisations autorisées, équipement, masque par défaut et divergences film/PHG pour chaque classe."
+      ]
+    },
+    {
+      "id": "cov-game-phg-cosmetics",
+      "work_id": "work-game-phg",
+      "area": "Masques, peaux, predlocks, armures et trophées",
+      "status": "partial",
+      "remaining": [
+        "Familles seulement indexées, pas totalité des teintes ni compatibilités.",
+        "Construire une matrice depuis le menu de chaque version, avec captures séparées avant/arrière/côtés et niveaux de déblocage."
+      ]
+    },
+    {
+      "id": "cov-game-phg-fireteam",
+      "work_id": "work-game-phg",
+      "area": "Fireteam, PNJ et factions",
+      "status": "partial",
+      "remaining": [
+        "Compléter toutes armes humaines, accessoires, grenades, perks, spécialisations, voix et skins.",
+        "Documenter distinction classes de base, personnages DLC, agents génériques et PNJ de mission."
+      ]
+    },
+    {
+      "id": "cov-game-phg-gear",
+      "work_id": "work-game-phg",
+      "area": "Outils et équipement",
+      "status": "partial",
+      "remaining": [
+        "Compléter inventaire médical, leurres audio, détecteurs, équipements anciens et limites de port.",
+        "Valider chaque interaction sous eau, camouflage, surcharge, arbres et perte du biomask."
+      ]
+    },
+    {
+      "id": "cov-game-phg-maps",
+      "work_id": "work-game-phg",
+      "area": "Cartes et variantes",
+      "status": "partial",
+      "remaining": [
+        "Six cartes indexées; relever tous sous-lieux, traversées, perchoirs, alarmes, objectifs, extraction et variantes jour/nuit.",
+        "Derailed: compléter par source primaire ou capture."
+      ]
+    },
+    {
+      "id": "cov-game-phg-missions",
+      "work_id": "work-game-phg",
+      "area": "Toutes missions Fireteam",
+      "status": "partial",
+      "remaining": [
+        "Indexer chaque mission par carte, donneur, étapes, objets, lieux et branches.",
+        "Les publications de lancement signalent 12 missions Airstrip et 12 Headquarters, sans fournir leur catalogue complet."
+      ]
+    },
+    {
+      "id": "cov-game-phg-modes",
+      "work_id": "work-game-phg",
+      "area": "Modes, progression et options",
+      "status": "partial",
+      "remaining": [
+        "Hunt, Clash et Custom Private indexés; relever toutes conditions de victoire, paramètres, progression, monnaie et Field Lockers."
+      ]
+    },
+    {
+      "id": "cov-game-phg-perks",
+      "work_id": "work-game-phg",
+      "area": "Perks et spécialisations",
+      "status": "partial",
+      "remaining": [
+        "Quinze spécialisations historiques indexées; perks et affectations récentes non intégralement dépouillés.",
+        "Faire un relevé exhaustif en jeu avec version, plateforme et capture; ne pas importer des statistiques communautaires comme canon."
+      ]
+    },
+    {
+      "id": "cov-game-phg-tapes",
+      "work_id": "work-game-phg",
+      "area": "Enregistrements et chronologie",
+      "status": "partial",
+      "remaining": [
+        "Relever toutes bandes Dutch, Isabelle et OWLF, titres exacts, ordre, narrateur, dates intradiégétiques et minutages.",
+        "Les articles prouvent leur présence; aucune transcription complète ou chronologie détaillée n’est prétendue ici."
+      ]
+    },
+    {
+      "id": "cov-game-phg-versions",
+      "work_id": "work-game-phg",
+      "area": "Versions et preuves",
+      "status": "partial",
+      "remaining": [
+        "Comparer patch 3.7.0 aux plateformes actuelles sans déduire la date de sortie d’une réponse de forum.",
+        "Ne citer que les messages officiels: les réactions communautaires servent de pistes QA, pas de faits d’univers."
+      ]
+    },
+    {
+      "id": "cov-game-phg-visual",
+      "work_id": "work-game-phg",
+      "area": "Références visuelles, sons et animations",
+      "status": "partial",
+      "remaining": [
+        "Aucun sprite, modèle, texture ni audio original du jeu n’a été extrait ou joint.",
+        "Enregistrer des références autorisées avec version, scène, angle, échelle, matériau, état de camouflage et source; distinguer description de reproduction."
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "category": "biomask",
+      "name": "Ravager",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Arthos",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Vex",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Wretch",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Haze",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Rival",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Default",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Inferno",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Plague",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Phoenix",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Phalanx",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Nocturne",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-system-night-maps"
+      ]
+    },
+    {
+      "category": "biomask",
+      "name": "Immortal",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Saber",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Relic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Fray",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Vapor",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Tank",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-cosmetic-tank-predlocks"
+      ]
+    },
+    {
+      "category": "biomask",
+      "name": "Vagrant",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Detox",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Abyss",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Remnant",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Spider",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Cyclone",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Witch",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-class-witch"
+      ]
+    },
+    {
+      "category": "skin",
+      "name": "Classic",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-classic-combistick"
+      ]
+    },
+    {
+      "category": "skin",
+      "name": "Default",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Gator",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Mottle",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Raptor",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Shatter",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Thinner",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Thick",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Young Blood",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Alpha Type 2",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Elder Type 2",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Massacre Machete",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Russian Pernach",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Lorena’s Amorcito",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Broken Ancient Sword",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Indonesian Kris Dagger",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Gold Medal",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Unidentified Alien Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Prehistoric Mace",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Prehistoric Knife",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Alien Hunter’s Trophy",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "African Dagger",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Bobcat Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Coyote Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Flintlock Pistol",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Khopesh",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Nunchucks",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Ottoman Dagger",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Samurai Sword",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Spartan Spear",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Tomahawk",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Viking Axe",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Warhammer",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Western Revolver",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Wolf Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Brilliance Among Ruin",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Bug in the System",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Dirty Water",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Drug Blaze",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Exposure",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Fractured Bloodline",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Fuel Cutoff",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Safe and Sorry",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Solar Sabotage",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "The Drug Lord",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Toxic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Weapon Destruction",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Adrenal Boost",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Long Jump",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Clotted",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Down Range",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Fearless",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Impenetrable",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Energy Cell",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Modified Reserve",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Light Bender",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Large Pouch",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Medic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Fast Hands",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Trapper",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Height Advantage",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Branch Master",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Cooling Sync",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Dithered Lens",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Heated",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Observant",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Resourceful",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Protection",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Ironside",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Field Medic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Sniper",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Spotter",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Tracker",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-specialization-tracker"
+      ]
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Duelist",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Fanatic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Leader",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Deadly",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Overseer",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Amphibious",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Unleashed",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Reckless",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Double Time",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Yautja's Bane",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Thick Skin",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Quick Release",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Gearhead",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Double Time",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Fast Hands",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Dexterous",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Ice Cold",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Pig in Shit",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Silent",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Sixth Sense",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Heavy Hitter",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Weapons Training",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Action Hero",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Multitasker",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Iron Lungs",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Efficient",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Prepper",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Body Armor",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Sludge Blood",
+      "status": "to_verify",
+      "possible_existing": []
+    }
+  ],
+  "notes": [
+    "Candidate names from prior audit discussion, not independently source-certified in this commit.",
+    "Substring matches are review hints, not identity matches.",
+    "No generated exports modified."
+  ]
+}
