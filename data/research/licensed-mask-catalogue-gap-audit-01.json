@@ -1,0 +1,95 @@
+{
+  "notes": "Heading search only, not proof of absence across aliases or other files. Homonyms require review. No new canonical IDs.",
+  "catalogues": [
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/cosmetic.md",
+      "blob": "6a8a68187edcc7e8f227c242d32ab1b844daa6d1"
+    }
+  ],
+  "rows": [
+    {
+      "subject": "Scavage",
+      "matches": []
+    },
+    {
+      "subject": "Ghost",
+      "matches": []
+    },
+    {
+      "subject": "Spiked Tail",
+      "matches": []
+    },
+    {
+      "subject": "Stalker",
+      "matches": [
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Biomask — Stalker — Lost Tribe",
+          "id": "yautja-reference-lost-tribe-mask-stalker"
+        }
+      ]
+    },
+    {
+      "subject": "Hornhead",
+      "matches": []
+    },
+    {
+      "subject": "Machiko",
+      "matches": []
+    },
+    {
+      "subject": "Viper",
+      "matches": []
+    },
+    {
+      "subject": "Ahab",
+      "matches": []
+    },
+    {
+      "subject": "Lasershot",
+      "matches": []
+    },
+    {
+      "subject": "Clan Leader",
+      "matches": []
+    },
+    {
+      "subject": "Cracked Tusk",
+      "matches": []
+    },
+    {
+      "subject": "Lava Planet",
+      "matches": []
+    },
+    {
+      "subject": "Nightstorm",
+      "matches": []
+    },
+    {
+      "subject": "Gort",
+      "matches": []
+    },
+    {
+      "subject": "Ram",
+      "matches": []
+    },
+    {
+      "subject": "Bad Blood",
+      "matches": []
+    },
+    {
+      "subject": "Enforcer",
+      "matches": [
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Référence biomask — Gotham · Enforcer du fleuve",
+          "id": "yautja-print-mask-reference-gotham-enforcer-fleuve"
+        }
+      ]
+    }
+  ]
+}
