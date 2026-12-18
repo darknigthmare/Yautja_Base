@@ -10,12 +10,15 @@
       "entity_id": "bio.xenomorph.drone",
       "profile_ids": [],
       "yautja_candidates": [
-        "yautja-film-falconer-drone",
         "yautja-game-archetype-avp-extinction-alien-drone",
         "yautja-game-bestiarum-avp-evolution-drone"
       ],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [
+        "yautja-film-falconer-drone"
+      ],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "warrior",
@@ -27,11 +30,14 @@
         "yautja-game-bestiarum-avp-evolution-warrior",
         "yautja-game-bestiarum-avp-evolution-warrior-carved",
         "yautja-game-bestiarum-avp-evolution-resurrection-warrior",
-        "yautja-toy-prime1-ryushi-warrior-alien",
-        "yautja-toy-hiya-avp-warrior-revised-armor"
+        "yautja-toy-prime1-ryushi-warrior-alien"
       ],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [
+        "yautja-toy-hiya-avp-warrior-revised-armor"
+      ],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "runner",
@@ -45,7 +51,9 @@
         "yautja-game-bestiarum-avp-evolution-runner"
       ],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "crusher",
@@ -56,7 +64,9 @@
       ],
       "yautja_candidates": [],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "lurker",
@@ -66,7 +76,9 @@
       ],
       "yautja_candidates": [],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "spitter",
@@ -77,7 +89,9 @@
       ],
       "yautja_candidates": [],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "facehugger",
@@ -90,7 +104,9 @@
         "yautja-film-avp04-facehugger"
       ],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "chestburster",
@@ -100,7 +116,9 @@
         "yautja-film-avp04-pyramid-chestburster"
       ],
       "relation": "candidate_family_index",
-      "merge": false
+      "merge": false,
+      "excluded_false_matches": [],
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     },
     {
       "name": "raven",
@@ -108,11 +126,13 @@
       "profile_ids": [
         "profile.whw.extended.acm-raven"
       ],
-      "yautja_candidates": [
+      "yautja_candidates": [],
+      "relation": "work_profile_only",
+      "merge": false,
+      "excluded_false_matches": [
         "yautja-project-longue-place-recif-de-draven"
       ],
-      "relation": "work_profile_only",
-      "merge": false
+      "review": "Name and category reviewed; family candidate only, exact media identity pending."
     }
   ],
   "notes": "Local candidates matched by ID tokens only; manual media validation required. Not a Hiya product inventory; no commercial release implied."
