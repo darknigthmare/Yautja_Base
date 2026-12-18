@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-weapon-animation-reconciliation-001",
+      "weapon_ref": "human-draft-openworld-weapon-reference-015",
+      "weapon_name": "Blain minigun — Predator — ordinateurs 8/16 bits",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-019",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-005",
+        "human-draft-openworld-animation-06-ranged-006"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-001",
+        "human-draft-openworld-animation-08-heavy_special-002",
+        "human-draft-openworld-animation-08-heavy_special-003",
+        "human-draft-openworld-animation-08-heavy_special-004"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-weapon-animation-reconciliation-002",
+      "weapon_ref": "human-draft-openworld-weapon-reference-022",
+      "weapon_name": "Shotgun — Predator 2 — Master System / Game Gear",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-021",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-003",
+        "human-draft-openworld-animation-06-ranged-004"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-005",
+        "human-draft-openworld-animation-08-heavy_special-006"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-weapon-animation-reconciliation-003",
+      "weapon_ref": "human-draft-openworld-weapon-reference-026",
+      "weapon_name": "Assault Shotgun MK1 — Predator 2 computers",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-024",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-003",
+        "human-draft-openworld-animation-06-ranged-004"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-005",
+        "human-draft-openworld-animation-08-heavy_special-006"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-weapon-animation-reconciliation-004",
+      "weapon_ref": "human-draft-openworld-weapon-reference-027",
+      "weapon_name": "Shotgun MK2 — Predator 2 computers",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-025",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-003",
+        "human-draft-openworld-animation-06-ranged-004"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-005",
+        "human-draft-openworld-animation-08-heavy_special-006"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-weapon-animation-reconciliation-005",
+      "weapon_ref": "human-draft-openworld-alien-weapon-reference-007",
+      "weapon_name": "Shotgun",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-027",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-003",
+        "human-draft-openworld-animation-06-ranged-004"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-005",
+        "human-draft-openworld-animation-08-heavy_special-006"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-weapon-animation-reconciliation-006",
+      "weapon_ref": "human-draft-openworld-alien-weapon-reference-013",
+      "weapon_name": "Sniper Rifle",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-028",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-003",
+        "human-draft-openworld-animation-06-ranged-004"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-007",
+        "human-draft-openworld-animation-08-heavy_special-008"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-weapon-animation-reconciliation-007",
+      "weapon_ref": "human-draft-openworld-alien-weapon-reference-020",
+      "weapon_name": "Shotgun",
+      "previous_binding_ref": "human-draft-weapon-animation-binding-029",
+      "previous_animation_refs": [
+        "human-draft-openworld-animation-06-ranged-003",
+        "human-draft-openworld-animation-06-ranged-004"
+      ],
+      "proposed_animation_refs": [
+        "human-draft-openworld-animation-08-heavy_special-005",
+        "human-draft-openworld-animation-08-heavy_special-006"
+      ],
+      "decision": "proposed_specialization",
+      "supersession_approved": false,
+      "canon_animation_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Proposed visual specialization of existing bindings, preserving previous references. No automatic supersession or canon verification."
+}
