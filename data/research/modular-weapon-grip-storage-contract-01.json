@@ -1,0 +1,169 @@
+{
+  "source_path": "data/research/organic-equipment-subslot-contract-01.json",
+  "source_blob": "942e3475b9e19031f2dd22ee3de64f64981c2a79",
+  "rows": [
+    {
+      "id": "grip_left",
+      "parent": "gauntlet_left",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "grip_right",
+      "parent": "gauntlet_right",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "support_grip_left",
+      "parent": "gauntlet_left",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "support_grip_right",
+      "parent": "gauntlet_right",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "back_long_weapon",
+      "parent": "backpack",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "back_secondary_weapon",
+      "parent": "backpack",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "hip_holster_left",
+      "parent": "hip_left",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "hip_holster_right",
+      "parent": "hip_right",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "thigh_holster_left",
+      "parent": "thigh_left",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "thigh_holster_right",
+      "parent": "thigh_right",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "subdermal_left",
+      "parent": "gauntlet_left",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "subdermal_right",
+      "parent": "gauntlet_right",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "prosthetic_interface_left",
+      "parent": "prosthesis_left",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "prosthetic_interface_right",
+      "parent": "prosthesis_right",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "caster_articulation",
+      "parent": "caster_mount",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "id": "caster_stowed",
+      "parent": "caster_mount",
+      "scope": "original_gameplay_proposal",
+      "rig_validation": "pending",
+      "runtime_export": false
+    }
+  ],
+  "transitions": [
+    {
+      "from": "stowed",
+      "to": "held",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "held",
+      "to": "stowed",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "held",
+      "to": "deployed",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "deployed",
+      "to": "held",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "held",
+      "to": "dropped",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "dropped",
+      "to": "held",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "integrated_retracted",
+      "to": "integrated_deployed",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    },
+    {
+      "from": "integrated_deployed",
+      "to": "integrated_retracted",
+      "preserve_instance_id": true,
+      "requires_compatible_anchor": true
+    }
+  ],
+  "notes": "Roles are not physical bones. Two-handed support references same instance. Integrated states apply only to compatible models; no canon assertion."
+}
