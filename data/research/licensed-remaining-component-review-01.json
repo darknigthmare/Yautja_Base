@@ -1,0 +1,2076 @@
+{
+  "source_path": "data/research/licensed-component-semantic-review-02.json",
+  "source_blob": "cdb22eba67e8afaff19f270cef163e5e1a3af656",
+  "notes": "Review routing only, no individual identity resolution or external recheck.",
+  "total": 159,
+  "unique_keys": 159,
+  "rows": [
+    {
+      "key": "neca:18:yautja-print-broken-tusk:0",
+      "component": "gun",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:18:yautja-print-broken-tusk:1",
+      "component": "long bladed weapon",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-lasershot:4",
+      "component": "assault cannon",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:3",
+      "component": "retracted and extended wristblade",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:4",
+      "component": "two cannon states",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:9",
+      "component": "bonus smart disc",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:3",
+      "component": "three wristblade lengths",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mcfarlane:Celtic Predator:2",
+      "component": "removable gun",
+      "source_path": "data/research/mcfarlane-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Cracked Tusk:0",
+      "component": "pulse cannon",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Lava Planet:0",
+      "component": "rocket launcher",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Scavage dark green:0",
+      "component": "bola launcher",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Scavage light green:0",
+      "component": "bola launcher",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Spiked Tail:1",
+      "component": "arm launcher",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Lasershot:0",
+      "component": "assault cannon",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Renegade:0",
+      "component": "battle gun",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Scavage reissue:0",
+      "component": "bola launcher",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:17",
+      "component": "plasma discharge effect",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "weapon",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:902001:0",
+      "component": "head sculpt",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:901397:0",
+      "component": "head and body sculpt",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-scarface:0",
+      "component": "two alternate heads",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:golden-angel:0",
+      "component": "three alternate heads",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:3",
+      "component": "roaring portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PBPR-04LM:0",
+      "component": "closed mouth portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915087:0",
+      "component": "grid scars on head and shoulders",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915087:1",
+      "component": "green scar coloration",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915087:2",
+      "component": "alternate severed tail",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:DC71374:0",
+      "component": "raised tail",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:DC71374:1",
+      "component": "damaged tail",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:UPC699788713730:0",
+      "component": "interchangeable head",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:UPC699788713730:1",
+      "component": "interchangeable tail",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:9:1",
+      "component": "wounds",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "anatomy",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:902117:2",
+      "component": "six interchangeable hands",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:18:yautja-print-machiko:1",
+      "component": "alternate hands",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:12:yautja-print-viper:2",
+      "component": "two pairs of hands",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:10",
+      "component": "alternate hands",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-lasershot:5",
+      "component": "articulated alternate left claw hand",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:golden-angel:1",
+      "component": "alternate hands",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:City Hunter:2",
+      "component": "alternate hands",
+      "source_path": "data/research/hiya-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Active Camouflage Celtic:5",
+      "component": "hand parts",
+      "source_path": "data/research/hiya-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Jungle Hunter Battle Damage:2",
+      "component": "two hand parts",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:10",
+      "component": "open hands",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:11",
+      "component": "closed hands",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:4",
+      "component": "left hand alternatives",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:5",
+      "component": "right hand alternatives",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:7",
+      "component": "severed hand option",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:1",
+      "component": "three right hand options",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:2",
+      "component": "two left hand options",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:1",
+      "component": "four right hand options",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:3",
+      "component": "three downward arm hand options",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Machiko:0",
+      "component": "handgun",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Clan Leader:1",
+      "component": "staff or handheld weapon",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "iron-studios:618231959976:2",
+      "component": "empty right hand pose",
+      "source_path": "data/research/iron-studios-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915859:0",
+      "component": "victory pose",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:3",
+      "component": "left gripping hand",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:4",
+      "component": "right pointing hand",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:6",
+      "component": "posing hands (pair)",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:SV15:0",
+      "component": "severed Alien tail held in hand",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:4:2",
+      "component": "crouched pose",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:8:0",
+      "component": "crouched pose",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:10:8",
+      "component": "four alternate hands",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "pose",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300159:0",
+      "component": "patterned skin",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Stalker:3",
+      "component": "glow finish",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hcg:9458:2",
+      "component": "mottled skin",
+      "source_path": "data/research/hcg-component-crosswalk-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:DC71374:2",
+      "component": "phosphorescent blood finish",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:2:1",
+      "component": "green blood finish",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:3:0",
+      "component": "clear polystone finish",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:5:1",
+      "component": "battle-worn finish",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:9:2",
+      "component": "acid blood finish",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:10:7",
+      "component": "skin pattern",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "funko:6532:0",
+      "component": "metallic blue finish",
+      "source_path": "data/research/funko-component-inventory-01.json",
+      "review_family": "visual",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:902167:1",
+      "component": "display stand",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:914875:3",
+      "component": "base with xenomorph remains",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:City Hunter:0",
+      "component": "display base",
+      "source_path": "data/research/hiya-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:City Hunter:1",
+      "component": "base connector",
+      "source_path": "data/research/hiya-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Active Camouflage Celtic:0",
+      "component": "display stand",
+      "source_path": "data/research/hiya-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Jungle Hunter Battle Damage:0",
+      "component": "stand",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Chopper:0",
+      "component": "display base",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Scar:0",
+      "component": "display base",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:12",
+      "component": "jungle water base",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:19",
+      "component": "ship deck base",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:9",
+      "component": "game preserve base",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:13",
+      "component": "Warrior Alien themed base",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Thia:3",
+      "component": "bust stand",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:scene:1",
+      "component": "Genna razor grass base",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:10",
+      "component": "centipede base",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:4:3",
+      "component": "gargoyle rooftop base",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "display",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:902117:19",
+      "component": "skirt and belt",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:13:yautja-print-renegade:0",
+      "component": "Kenner-inspired weapon assortment (unspecified)",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:16:yautja-print-ghost:1",
+      "component": "character-specific accessories (unspecified)",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:16:yautja-print-spiked-tail:1",
+      "component": "character-specific accessories (unspecified)",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:16:yautja-print-stalker:1",
+      "component": "character-specific accessories (unspecified)",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:18:yautja-print-hornhead:2",
+      "component": "back sheath",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:18:yautja-print-machiko:2",
+      "component": "rifle",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:2",
+      "component": "skirt",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:5",
+      "component": "fabric cape",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:sdcc-2014-ahab:0",
+      "component": "removable backpack",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-lasershot:0",
+      "component": "LED targeting eye",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-lasershot:2",
+      "component": "detachable wrist shield",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:deluxe-clan-leader:0",
+      "component": "flexible tentacles with shoulder or wrist mounts",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:deluxe-clan-leader:2",
+      "component": "staff",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:golden-angel:6",
+      "component": "back sheath",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:bad-blood-deluxe:3",
+      "component": "piercings",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:hive-wars:0",
+      "component": "distinct body sculpt",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:hive-wars:1",
+      "component": "unspecified accessories",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:lava-planet:0",
+      "component": "distinct body sculpt",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:lava-planet:1",
+      "component": "unspecified accessories",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:nightstorm:0",
+      "component": "distinct body sculpt",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:nightstorm:1",
+      "component": "unspecified accessories",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Active Camouflage Celtic:3",
+      "component": "darts (translation uncertain)",
+      "source_path": "data/research/hiya-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Chopper:1",
+      "component": "unspecified accessories",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Scar:1",
+      "component": "unspecified accessories",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:6",
+      "component": "hinged wrist computer",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:9",
+      "component": "Jim Hopper dog tag",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:13",
+      "component": "satchels",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:14",
+      "component": "straps",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:5",
+      "component": "hinged wrist panel",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:2",
+      "component": "three left arm options",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:7",
+      "component": "heavy and light backpacks",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:8",
+      "component": "used and unused dissolving liquid vials",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:5",
+      "component": "combistick",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:6",
+      "component": "shuriken",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:8",
+      "component": "plasma bow bonus",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Thia:2",
+      "component": "pulse rifle",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:scene:0",
+      "component": "Bud sculpture",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-07DXS:Feral:3",
+      "component": "bear trap",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-07DXS:Feral:7",
+      "component": "cut clamp bonus",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:2",
+      "component": "fur kilt",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:3",
+      "component": "netting",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:4",
+      "component": "fabric cloak",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:5",
+      "component": "straps and buckles",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:6",
+      "component": "harpoon",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:8",
+      "component": "illuminated plasmacaster",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Machiko:1",
+      "component": "sheathed katana",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Machiko:2",
+      "component": "drawn katana bonus",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Machiko:3",
+      "component": "alternate sheath bonus",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:1",
+      "component": "combistick arm set",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:2",
+      "component": "dual swords arm set",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mcfarlane:Celtic Predator:6",
+      "component": "shin holster",
+      "source_path": "data/research/mcfarlane-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300159:1",
+      "component": "tribal clothing",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300159:3",
+      "component": "mesh bodysuit",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300159:4",
+      "component": "backpack",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Cracked Tusk:2",
+      "component": "weapon harness",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Lava Planet:2",
+      "component": "weapon harness",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Nightstorm:0",
+      "component": "twin blaster",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Nightstorm:2",
+      "component": "staff",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Scavage dark green:2",
+      "component": "staff",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Scavage light green:2",
+      "component": "staff",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Ambush:0",
+      "component": "invisibility-themed edition",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hcg:9458:3",
+      "component": "dreadlock bands",
+      "source_path": "data/research/hcg-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915859:4",
+      "component": "targeting sight",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:1",
+      "component": "interchangeable mouth inserts (2)",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:2",
+      "component": "fists (pair)",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:7",
+      "component": "reinforced torso plate",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:13",
+      "component": "belt",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:18",
+      "component": "backpack",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:5:0",
+      "component": "flintlock pistol",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:9:0",
+      "component": "chains",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:10:0",
+      "component": "flexible dreadlocks",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:10:1",
+      "component": "neck covering",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_family": "other",
+      "required_evidence": [
+        "individual source description",
+        "subject and edition identification",
+        "comparison against existing catalogue"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    }
+  ]
+}
