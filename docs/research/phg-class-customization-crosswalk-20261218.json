@@ -2104,5 +2104,224 @@
       "checked_at": "2026-12-18",
       "scope": "historical_patch_2.19"
     }
-  ]
+  ],
+  "patch_219_223_cosmetics": {
+    "checked_at": "2026-12-18",
+    "associations": [
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Scout",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Hunter",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Berserker",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "City Hunter 97",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Jungle Hunter 87",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Elder",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Samurai",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Nova",
+        "character": "Viking",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "armor",
+        "finish": "Requiem",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Nova",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Nova",
+        "character": "Samurai",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Requiem",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Requiem",
+        "character": "Samurai",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Ogre",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Instinct",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Glypic",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Tyrant",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Warlord",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "mask",
+        "finish": "Paroxysm",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "Alpha",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "Berserker",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "City Hunter 97",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "Elder",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "Hunter",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "Jungle Hunter 87",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "skin",
+        "finish": "Waves",
+        "character": "Scout",
+        "source_id": "src-game-phg-spec219",
+        "pattern": "Gator"
+      },
+      {
+        "category": "shader_unspecified",
+        "finish": "Platinum",
+        "character": "Elder",
+        "source_id": "src-game-phg-patch223",
+        "unlock_level": 100
+      },
+      {
+        "category": "shader_unspecified",
+        "finish": "Platinum",
+        "character": "Alpha",
+        "source_id": "src-game-phg-patch223",
+        "unlock_level": 100
+      },
+      {
+        "category": "shader_unspecified",
+        "finish": "Golden",
+        "character": "Elder",
+        "source_id": "src-game-phg-patch223",
+        "unlock_level": 150
+      },
+      {
+        "category": "shader_unspecified",
+        "finish": "Golden",
+        "character": "Alpha",
+        "source_id": "src-game-phg-patch223",
+        "unlock_level": 150
+      }
+    ],
+    "year1_early_access": {
+      "source_id": "src-game-phg-spec219",
+      "masks": [
+        "Mr Black",
+        "City Hunter Rebreather",
+        "Saber"
+      ],
+      "warpaints": [
+        "Waves",
+        "Sun",
+        "Erode",
+        "Cortex",
+        "Retch",
+        "Attend"
+      ]
+    },
+    "notes": "Official first and second posts reviewed. Waves warpaint and Gator tint are distinct; 2.23 does not specify shader target slot."
+  }
 }
