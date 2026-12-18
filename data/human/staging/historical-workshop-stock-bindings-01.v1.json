@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-workshop-stock-001",
+      "workshop_ref": "human-draft-historical-workshop-001",
+      "production_ref": "human-draft-historical-production-001",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-001",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-001",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-002",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-002",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-002",
+      "workshop_ref": "human-draft-historical-workshop-002",
+      "production_ref": "human-draft-historical-production-002",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-003",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-003",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-004",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-004",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-003",
+      "workshop_ref": "human-draft-historical-workshop-003",
+      "production_ref": "human-draft-historical-production-003",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-005",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-005",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-006",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-006",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-007",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-007",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-004",
+      "workshop_ref": "human-draft-historical-workshop-004",
+      "production_ref": "human-draft-historical-production-004",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-008",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-008",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-009",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-009",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-010",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-010",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-005",
+      "workshop_ref": "human-draft-historical-workshop-005",
+      "production_ref": "human-draft-historical-production-005",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-011",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-011",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-012",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-012",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-006",
+      "workshop_ref": "human-draft-historical-workshop-006",
+      "production_ref": "human-draft-historical-production-006",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-013",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-013",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-014",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-014",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-007",
+      "workshop_ref": "human-draft-historical-workshop-007",
+      "production_ref": "human-draft-historical-production-007",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-015",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-015",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-016",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-016",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-017",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-017",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-008",
+      "workshop_ref": "human-draft-historical-workshop-008",
+      "production_ref": "human-draft-historical-production-008",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-015",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-015",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-018",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-018",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-019",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-019",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-009",
+      "workshop_ref": "human-draft-historical-workshop-009",
+      "production_ref": "human-draft-historical-production-009",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-020",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-020",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-021",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-021",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-022",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-022",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-010",
+      "workshop_ref": "human-draft-historical-workshop-010",
+      "production_ref": "human-draft-historical-production-010",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-015",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-015",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-023",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-023",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-024",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-024",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-011",
+      "workshop_ref": "human-draft-historical-workshop-011",
+      "production_ref": "human-draft-historical-production-011",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-018",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-018",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-006",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-006",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-025",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-025",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-012",
+      "workshop_ref": "human-draft-historical-workshop-012",
+      "production_ref": "human-draft-historical-production-012",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-026",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-026",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-027",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-027",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-013",
+      "workshop_ref": "human-draft-historical-workshop-013",
+      "production_ref": "human-draft-historical-production-013",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-018",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-018",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-006",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-006",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-028",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-028",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-stock-014",
+      "workshop_ref": "human-draft-historical-workshop-014",
+      "production_ref": "human-draft-historical-production-014",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-029",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-029",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-030",
+          "flow": "input",
+          "stock_profile_ref": "human-draft-historical-resource-stock-030",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        },
+        {
+          "resource_ref": "human-draft-historical-resource-031",
+          "flow": "output",
+          "stock_profile_ref": "human-draft-historical-resource-stock-031",
+          "capacity": null,
+          "quantity": null,
+          "reorder_threshold": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Candidate input/output stock slots; capacities and quantities require balancing. Null stock references require reconciliation."
+}
