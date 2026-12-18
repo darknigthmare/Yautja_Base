@@ -6163,6 +6163,72 @@
         "src-game-phg-225"
       ],
       "note": "Compatibilité historique explicitement nommée dans le patch 2.25; état actuel non vérifié."
+    },
+    {
+      "id": "relation-phg-dlc-oni-chain-whip",
+      "from_id": "yautja-game-phg-chain-whip",
+      "to_id": "yautja-game-phg-class-oni",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-oni"
+      ],
+      "note": "Association de présentation DLC issue des fiches et sources existantes; ne signifie pas exclusivité de classe. Source non relue pendant ce lot."
+    },
+    {
+      "id": "relation-phg-dlc-witch-drone",
+      "from_id": "yautja-game-phg-drone",
+      "to_id": "yautja-game-phg-class-witch",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-witch"
+      ],
+      "note": "Association de présentation DLC issue des fiches et sources existantes; ne signifie pas exclusivité de classe. Source non relue pendant ce lot."
+    },
+    {
+      "id": "relation-phg-dlc-exalted-dual-swords",
+      "from_id": "yautja-game-phg-dual-swords",
+      "to_id": "yautja-game-phg-class-exalted",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-exalted"
+      ],
+      "note": "Association de présentation DLC issue des fiches et sources existantes; ne signifie pas exclusivité de classe. Source non relue pendant ce lot."
+    },
+    {
+      "id": "relation-phg-dlc-jotun-shock-gauntlet",
+      "from_id": "yautja-game-phg-shock-gauntlet",
+      "to_id": "yautja-game-phg-class-jotun",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-jotun"
+      ],
+      "note": "Association de présentation DLC issue des fiches et sources existantes; ne signifie pas exclusivité de classe. Source non relue pendant ce lot."
+    },
+    {
+      "id": "relation-phg-dlc-gladiator-trident",
+      "from_id": "yautja-game-phg-trident",
+      "to_id": "yautja-game-phg-class-gladiator",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-gladiator"
+      ],
+      "note": "Association de présentation DLC issue des fiches et sources existantes; ne signifie pas exclusivité de classe. Source non relue pendant ce lot."
+    },
+    {
+      "id": "relation-phg-dlc-father-yautja-sword",
+      "from_id": "yautja-game-phg-yautja-sword",
+      "to_id": "yautja-game-phg-class-father",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-father"
+      ],
+      "note": "Association de présentation DLC issue des fiches et sources existantes; ne signifie pas exclusivité de classe. Source non relue pendant ce lot."
     }
   ]
 }
