@@ -1,0 +1,3804 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "input": {
+    "path": "data/research/longue-chasse-customisation-index-lot38.v1.json",
+    "blob_sha": "b917a11c726f5954a11543020f998e74b4625b90"
+  },
+  "profiles": [
+    {
+      "profile_id": "classic-jungle-screen",
+      "label": "Classique • Jungle Hunter (1987)",
+      "source_urls": "https://www.20thcenturystudios.com/movies/predator",
+      "missing_parts": [
+        "head-front-back",
+        "dreads-rear",
+        "backpack-film"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "super-berserker-screen",
+      "label": "Super Predator • Berserker (2010)",
+      "source_urls": "https://www.20thcenturystudios.com/movies/predators",
+      "missing_parts": [
+        "cranial-volume",
+        "mandibles",
+        "armor"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "feral-prey-screen",
+      "label": "Feral • Prey (2022)",
+      "source_urls": "https://www.20thcenturystudios.com/movies/prey | https://store.necaonline.com/products/prey-7-action-figure-ultimate-feral-predator",
+      "missing_parts": [
+        "unmasked-face",
+        "bone-mask",
+        "dread-roots",
+        "back"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "alpha-neca-founder",
+      "label": "Alpha • Premier Chasseur (NECA / PHG)",
+      "source_urls": "https://www.avpgalaxy.net/2020/01/18/neca-officially-announces-the-ultimate-alpha-predator/ | https://forum.predator.illfonic.com/t/patch-notes-1-14/12068",
+      "missing_parts": [
+        "amengi-shell",
+        "mask",
+        "bone-gauntlets"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "spiked-tail-kenner",
+      "label": "Spiked Tail • Kenner / NECA Series 16",
+      "source_urls": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute | https://www.oafe.net/yo/necapredkenst.php",
+      "missing_parts": [
+        "cranial-spikes",
+        "braided-dreads-mace",
+        "mask",
+        "facial-mechanics"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "hornhead-life-and-death",
+      "label": "Hornhead • Predator: Life & Death",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+      "missing_parts": [
+        "head-mask",
+        "head-unmasked",
+        "sword",
+        "sheath"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "stalker-kenner-glow",
+      "label": "Stalker • Kenner / NECA Series 16",
+      "source_urls": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute | https://www.oafe.net/yo/necapredkenstalk.php",
+      "missing_parts": [
+        "glow-surface",
+        "translucent-dreads",
+        "mask",
+        "folded-spears"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "ghost-kenner-series16",
+      "label": "Ghost • Kenner / NECA Series 16",
+      "source_urls": "https://store.necaonline.com/blogs/news/closer-look-predator-series-16-action-figures-a-kenner-tribute",
+      "missing_parts": [
+        "head-mask",
+        "armor",
+        "rear-dreads"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "nightstorm-kenner",
+      "label": "Nightstorm • Kenner / NECA Series 10",
+      "source_urls": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "missing_parts": [
+        "mask",
+        "armor",
+        "dread-rear"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "clan-leader-kenner",
+      "label": "Clan Leader • Kenner / NECA",
+      "source_urls": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader",
+      "missing_parts": [
+        "mask",
+        "shoulder-tentacles",
+        "wrist-tentacles",
+        "back"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "viper-serpent-clan",
+      "label": "Viper • Serpent Clan (NECA)",
+      "source_urls": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-viper-predator-action-figure-from-series-12",
+      "missing_parts": [
+        "head-mask",
+        "two-gauntlets",
+        "dreads"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "bionic-phg",
+      "label": "Bionic • Predator: Hunting Grounds",
+      "source_urls": "https://store.steampowered.com/app/1996830/Predator_Hunting_Grounds__Bionic_Predator_DLC_Pack/",
+      "missing_parts": [
+        "face-mechanics",
+        "limbs",
+        "back-armor"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "stone-heart-borgia",
+      "label": "Stone Heart • Concrete Jungle",
+      "source_urls": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+      "missing_parts": [
+        "giant-cyber-skeleton",
+        "head-led",
+        "chest-led",
+        "back-led"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "broken-tusk-dachande",
+      "label": "Broken Tusk • Aliens vs. Predator",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1",
+      "missing_parts": [
+        "head-scar",
+        "mask",
+        "blades"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "hive-wars-kenner",
+      "label": "Hive Wars • Kenner / NECA Series 10",
+      "source_urls": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "missing_parts": [
+        "body",
+        "dreads",
+        "armor"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "lava-planet-kenner",
+      "label": "Lava Planet • Kenner / NECA Series 10",
+      "source_urls": "https://store.necaonline.com/blogs/news/174240327-closer-look-predators-series-10-action-figures",
+      "missing_parts": [
+        "body",
+        "mask",
+        "armor"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "cracked-tusk-kenner",
+      "label": "Cracked Tusk • Kenner / NECA Series 13",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-this-week-predator-7-scale-action-figures-series-13",
+      "missing_parts": [
+        "head-tusk",
+        "armor",
+        "spear"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "wasp-neca-dead-end",
+      "label": "Wasp Predator • Batman: Dead End / NECA",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "missing_parts": [
+        "wasp-unmasked-head",
+        "wasp-biomask",
+        "wasp-staff-alien-trophy",
+        "wasp-armor"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    },
+    {
+      "profile_id": "armored-lost-neca-variant",
+      "label": "Armored Lost • Predator 2 / NECA Series 11",
+      "source_urls": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "missing_parts": [
+        "armored-lost-mask",
+        "armored-lost-backpack",
+        "armored-lost-chest-plates",
+        "armored-lost-weaponry"
+      ],
+      "rig_certified": false,
+      "slot_checks": [
+        {
+          "slot": "biomask",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "predlocks",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dreads-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-motif",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peau-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "peinture",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-teinte",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-piece",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "visage",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "prosthetique",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gauntlet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plasmacaster",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "trophee",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "faceplates",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "masque-accessoire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "main-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "arme-secondaire",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "gadget",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bouclier",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "mandibules",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "tete-alternative",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "plastron",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "armure-dos",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "lames-poignet",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "anatomie",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "bras-droit",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-gauche",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "epaule-droite",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "dos-ornement",
+          "status": "geometry_test_required",
+          "compatible": null
+        },
+        {
+          "slot": "projectile",
+          "status": "geometry_test_required",
+          "compatible": null
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "component_id": "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-masque-accessoire-spiked-tail-biomask-orne-de-pointes",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-armure-piece-spiked-tail-armure-de-jambe-a-pistons",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine",
+      "profile_ref": "spiked-tail-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-tete-alternative-hornhead-tete-demasquee-de-figurine",
+      "profile_ref": "hornhead-life-and-death",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-masque-accessoire-hornhead-biomask-amovible",
+      "profile_ref": "hornhead-life-and-death",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-arme-hornhead-epee-de-champion",
+      "profile_ref": "hornhead-life-and-death",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+      "profile_ref": "hornhead-life-and-death",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-masque-accessoire-alpha-biomask-a-silhouette-insectoide",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-plastron-alpha-plastron-organique-amengi",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-lames-poignet-alpha-lames-de-poignet-en-os",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-arme-alpha-staff-de-chasse",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-arme-secondaire-alpha-shuriken-osseux",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-gadget-alpha-hook-osseux",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-alpha-neca-founder-main-alternative-alpha-trois-paires-de-mains",
+      "profile_ref": "alpha-neca-founder",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-mandibules-feral-neca-mandibules-interchangeables",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-arme-feral-neca-spear-gun-distinct-du-plasmacaster",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-arme-secondaire-feral-neca-lance-repliee",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-masque-accessoire-feral-neca-masque-osseux-detachable",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-main-alternative-feral-neca-mains-de-pose",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-dos-feral-camo-reveal-backpack-magnetique",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-trophee-feral-camo-reveal-tete-de-loup-et-colonne",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-peau-teinte-feral-camo-reveal-apparence-translucide",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-gadget-feral-camo-reveal-dispositif-medical",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-feral-prey-screen-gauntlet-feral-camo-reveal-gauntlet-a-attaches",
+      "profile_ref": "feral-prey-screen",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-stalker-kenner-glow-peau-teinte-stalker-neca-matiere-phosphorescente",
+      "profile_ref": "stalker-kenner-glow",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-stalker-kenner-glow-predlocks-stalker-dreadlocks-translucides-de-la-figurine",
+      "profile_ref": "stalker-kenner-glow",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-stalker-kenner-glow-masque-accessoire-stalker-kenner-biomask-amovible",
+      "profile_ref": "stalker-kenner-glow",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-ghost-kenner-series16-masque-accessoire-ghost-kenner-biomask-amovible",
+      "profile_ref": "ghost-kenner-series16",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-ghost-kenner-series16-armure-piece-ghost-kenner-armure-sculptee-series-16",
+      "profile_ref": "ghost-kenner-series16",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-nightstorm-kenner-masque-accessoire-nightstorm-biomask-series-10",
+      "profile_ref": "nightstorm-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-nightstorm-kenner-armure-piece-nightstorm-armure-kenner-series-10",
+      "profile_ref": "nightstorm-kenner",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-broken-tusk-dachande-arme-broken-tusk-grande-lame-neca",
+      "profile_ref": "broken-tusk-dachande",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v185-broken-tusk-dachande-arme-secondaire-broken-tusk-arme-a-feu-neca",
+      "profile_ref": "broken-tusk-dachande",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+      "profile_ref": "wasp-neca-dead-end",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+      "profile_ref": "wasp-neca-dead-end",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+      "profile_ref": "wasp-neca-dead-end",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+      "profile_ref": "wasp-neca-dead-end",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+      "profile_ref": "wasp-neca-dead-end",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+      "profile_ref": "wasp-neca-dead-end",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+      "profile_ref": "armored-lost-neca-variant",
+      "profile_exists": true,
+      "compatibility_verified": false
+    }
+  ],
+  "policy": "Slot checks are tasks, not compatibility claims; preserve source morphology references."
+}
