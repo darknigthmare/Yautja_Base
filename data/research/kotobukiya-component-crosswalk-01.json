@@ -1,0 +1,221 @@
+{
+  "source_path": "data/research/kotobukiya-component-inventory-01.json",
+  "source_blob": "171745128411d946daf446884434af9bb2da982c",
+  "notes": "No external recheck. Scar spear comparison only, not confirmed combistick geometry. City Hunter helmet link refers to depicted mask. Alien tail and head variants remain separate.",
+  "rows": [
+    {
+      "research_key": "kotobukiya:SV15:0",
+      "sku": "SV15",
+      "subject": "Scar",
+      "component": "severed Alien tail held in hand",
+      "source_urls": [
+        "https://toynewsi.com/263-11462",
+        "https://www.hlj.com/1-6-scale-artfx-scar-predator-painted-kit-kbysv-15",
+        "https://www.entertainmentearth.com/product/aliens-vs-predator-scar-predator-artfx-statue/dc71385"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:SV15:1",
+      "sku": "SV15",
+      "subject": "Scar",
+      "component": "ornate armor",
+      "source_urls": [
+        "https://toynewsi.com/263-11462",
+        "https://www.hlj.com/1-6-scale-artfx-scar-predator-painted-kit-kbysv-15",
+        "https://www.entertainmentearth.com/product/aliens-vs-predator-scar-predator-artfx-statue/dc71385"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "armor",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:SV15:2",
+      "sku": "SV15",
+      "subject": "Scar",
+      "component": "spear",
+      "source_urls": [
+        "https://toynewsi.com/263-11462",
+        "https://www.hlj.com/1-6-scale-artfx-scar-predator-painted-kit-kbysv-15",
+        "https://www.entertainmentearth.com/product/aliens-vs-predator-scar-predator-artfx-statue/dc71385"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "weapon",
+      "candidate_entity_id": "yautja-film-avp04-combistick",
+      "relation": "family_comparison_only"
+    },
+    {
+      "research_key": "kotobukiya:SV15:3",
+      "sku": "SV15",
+      "subject": "Scar",
+      "component": "masked head",
+      "source_urls": [
+        "https://toynewsi.com/263-11462",
+        "https://www.hlj.com/1-6-scale-artfx-scar-predator-painted-kit-kbysv-15",
+        "https://www.entertainmentearth.com/product/aliens-vs-predator-scar-predator-artfx-statue/dc71385"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:SV15:4",
+      "sku": "SV15",
+      "subject": "Scar",
+      "component": "unmasked head",
+      "source_urls": [
+        "https://toynewsi.com/263-11462",
+        "https://www.hlj.com/1-6-scale-artfx-scar-predator-painted-kit-kbysv-15",
+        "https://www.entertainmentearth.com/product/aliens-vs-predator-scar-predator-artfx-statue/dc71385"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:SV15:5",
+      "sku": "SV15",
+      "subject": "Scar",
+      "component": "connectable display base",
+      "source_urls": [
+        "https://toynewsi.com/263-11462",
+        "https://www.hlj.com/1-6-scale-artfx-scar-predator-painted-kit-kbysv-15",
+        "https://www.entertainmentearth.com/product/aliens-vs-predator-scar-predator-artfx-statue/dc71385"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "display",
+      "candidate_entity_id": null,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "kotobukiya:DC80558:0",
+      "sku": "DC80558",
+      "subject": "City Hunter",
+      "component": "helmet display configuration",
+      "source_urls": [
+        "https://www.entertainmentearth.com/product/kotobukiya-predator-12inch-statue/dc80558"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "mask",
+      "candidate_entity_id": "yautja-film-biomask-city-hunter",
+      "relation": "family_comparison_only"
+    },
+    {
+      "research_key": "kotobukiya:DC80558:1",
+      "sku": "DC80558",
+      "subject": "City Hunter",
+      "component": "unmasked display configuration",
+      "source_urls": [
+        "https://www.entertainmentearth.com/product/kotobukiya-predator-12inch-statue/dc80558"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:DC71374:0",
+      "sku": "DC71374",
+      "subject": "Warrior Alien",
+      "component": "raised tail",
+      "source_urls": [
+        "https://www.entertainmentearth.com/product/alien-vs-predator-warrior-alien-artfx-statue/dc71374",
+        "https://www.1999.co.jp/eng/10056498"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:DC71374:1",
+      "sku": "DC71374",
+      "subject": "Warrior Alien",
+      "component": "damaged tail",
+      "source_urls": [
+        "https://www.entertainmentearth.com/product/alien-vs-predator-warrior-alien-artfx-statue/dc71374",
+        "https://www.1999.co.jp/eng/10056498"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:DC71374:2",
+      "sku": "DC71374",
+      "subject": "Warrior Alien",
+      "component": "phosphorescent blood finish",
+      "source_urls": [
+        "https://www.entertainmentearth.com/product/alien-vs-predator-warrior-alien-artfx-statue/dc71374",
+        "https://www.1999.co.jp/eng/10056498"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "finish",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:DC71374:3",
+      "sku": "DC71374",
+      "subject": "Warrior Alien",
+      "component": "combined combat diorama",
+      "source_urls": [
+        "https://www.entertainmentearth.com/product/alien-vs-predator-warrior-alien-artfx-statue/dc71374",
+        "https://www.1999.co.jp/eng/10056498"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "display",
+      "candidate_entity_id": null,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "kotobukiya:UPC699788713730:0",
+      "sku": "UPC699788713730",
+      "subject": "Grid Alien",
+      "component": "interchangeable head",
+      "source_urls": [
+        "https://toynewsi.com/263-11473",
+        "https://toywiz.com/alien-vs-predator-artfx-grid-alien-115-inch-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "kotobukiya:UPC699788713730:1",
+      "sku": "UPC699788713730",
+      "subject": "Grid Alien",
+      "component": "interchangeable tail",
+      "source_urls": [
+        "https://toynewsi.com/263-11473",
+        "https://toywiz.com/alien-vs-predator-artfx-grid-alien-115-inch-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "category": "anatomy_or_pose",
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    }
+  ]
+}
