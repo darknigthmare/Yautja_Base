@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-memory-001",
+      "name": "Premier contact pacifique",
+      "encounter_ref": "human-draft-openworld-encounter-013",
+      "memory_axis": "relationship",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-002",
+      "name": "Assistance reçue",
+      "encounter_ref": "human-draft-openworld-encounter-014",
+      "memory_axis": "relationship",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-003",
+      "name": "Rencontre avec un allié",
+      "encounter_ref": "human-draft-openworld-encounter-015",
+      "memory_axis": "relationship",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-004",
+      "name": "Défi volontaire adulte",
+      "encounter_ref": "human-draft-openworld-encounter-016",
+      "memory_axis": "honor",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-005",
+      "name": "Reddition reconnue",
+      "encounter_ref": "human-draft-openworld-encounter-017",
+      "memory_axis": "honor",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-006",
+      "name": "Protection respectée",
+      "encounter_ref": "human-draft-openworld-encounter-018",
+      "memory_axis": "honor",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-007",
+      "name": "Objet extraterrestre découvert",
+      "encounter_ref": "human-draft-openworld-encounter-007",
+      "memory_axis": "observation",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-008",
+      "name": "Vaisseau aperçu",
+      "encounter_ref": "human-draft-openworld-encounter-008",
+      "memory_axis": "observation",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-009",
+      "name": "Observation incertaine",
+      "encounter_ref": "human-draft-openworld-encounter-002",
+      "memory_axis": "observation",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-010",
+      "name": "Souvenir d'alerte communautaire",
+      "encounter_ref": "human-draft-openworld-encounter-011",
+      "memory_axis": "community",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-011",
+      "name": "Retour au calme",
+      "encounter_ref": "human-draft-openworld-encounter-012",
+      "memory_axis": "community",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-memory-012",
+      "name": "Reprise des activités",
+      "encounter_ref": "human-draft-openworld-encounter-020",
+      "memory_axis": "routine",
+      "record_fields": [
+        "npc_id",
+        "event_id",
+        "world_time",
+        "observed_identity_ref",
+        "confidence",
+        "relationship_context"
+      ],
+      "identity_confirmation_required": true,
+      "persistence_candidate": "across_zone_visits",
+      "retention_duration": null,
+      "relationship_delta": null,
+      "community_sharing": "review_required",
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional NPC memory templates; uncertain observations remain uncertain, no automatic hostility, tracking or tactical inference. Persistence and relationship tuning pending."
+}
