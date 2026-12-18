@@ -1,0 +1,75 @@
+{
+  "target_repository": "darknigthmare/alien_base",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "local_blob_sha": "7903e52b38ccb6a9163a3f0dab07bba4e9987d8e",
+  "links": [
+    {
+      "local_id": "yautja-game-capcom-power-loader",
+      "external_candidates": [
+        "vehicle.p-5000-powered-work-loader",
+        "vehicle.combat-power-loader"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-capcom-pulse-rifle",
+      "external_candidates": [
+        "item.m41a-pulse-rifle"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-capcom-smartgun",
+      "external_candidates": [
+        "item.m56-smartgun"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2-2001-combat-synthetic",
+      "external_candidates": [
+        "bio.synthetic.combat-synthetic"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-archetype-avp-extinction-combat-synthetic",
+      "external_candidates": [
+        "bio.synthetic.combat-synthetic"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-vehicle-avp-evolution-power-loader",
+      "external_candidates": [
+        "vehicle.p-5000-powered-work-loader",
+        "vehicle.combat-power-loader"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-toy-prime1-thia-pulse-rifle",
+      "external_candidates": [
+        "item.m41a-pulse-rifle",
+        "item.m41a2-pulse-rifle"
+      ],
+      "relation": "comparison_only",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    }
+  ],
+  "notes": "No exact model equivalence established. Badlands Super Power Loader and Engineer gun excluded from automatic mapping. Marine roles require separate identity review."
+}
