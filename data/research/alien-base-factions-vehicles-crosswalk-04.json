@@ -1,0 +1,57 @@
+{
+  "target_repository": "darknigthmare/alien_base",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "local_blob_sha": "7903e52b38ccb6a9163a3f0dab07bba4e9987d8e",
+  "links": [
+    {
+      "local_id": "yautja-film-weyland-yutani-badlands",
+      "external_id": "faction.weyland-yutani",
+      "relation": "organization_context",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-toy-prime1-thia-uniform",
+      "external_id": "faction.weyland-yutani",
+      "relation": "uniform_affiliation",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2010-colonial-marine",
+      "external_id": "faction.uscm",
+      "relation": "role_affiliation",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2-2001-colonial-marine",
+      "external_id": "faction.uscm",
+      "relation": "role_affiliation",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2010-combat-android",
+      "external_id": "bio.synthetic.combat-synthetic",
+      "relation": "family_candidate",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    },
+    {
+      "local_id": "yautja-game-vehicle-avp-evolution-dropship",
+      "external_id": "vehicle.ud-4l-cheyenne-dropship",
+      "relation": "model_candidate",
+      "exact_identity_verified": false,
+      "preserve_local_id": true
+    }
+  ],
+  "unresolved": [
+    "yautja-film-weyland",
+    "yautja-game-2010-character-karl-bishop-weyland",
+    "yautja-film-avpr-detail-ms-yutani",
+    "yautja-print-ahab-engineer-gun"
+  ],
+  "notes": "Affiliation is not identity. Distinct Weyland individuals and Ms Yutani retained; exact Engineer weapon and dropship model pending."
+}
