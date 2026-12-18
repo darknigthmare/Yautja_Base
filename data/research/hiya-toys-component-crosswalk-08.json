@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "name": "Predalien AVPR",
+      "components": [
+        {
+          "component": "Predalien figure",
+          "target_id": "yautja-film-predalien",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "mandibles",
+          "target_id": "yautja-film-predalien",
+          "status": "anatomy_trait_review",
+          "merge": false,
+          "notes": "Anatomical trait of existing creature, not independent equipment."
+        },
+        {
+          "component": "dreadlocks",
+          "target_id": "yautja-film-predalien",
+          "status": "anatomy_trait_review",
+          "merge": false,
+          "notes": "Anatomical trait of existing creature, not independent equipment."
+        },
+        {
+          "component": "yellowish hide",
+          "target_id": "yautja-film-predalien",
+          "status": "anatomy_trait_review",
+          "merge": false,
+          "notes": "Anatomical trait of existing creature, not independent equipment."
+        },
+        {
+          "component": "cranial dome",
+          "target_id": "yautja-film-predalien",
+          "status": "anatomy_trait_review",
+          "merge": false,
+          "notes": "Anatomical trait of existing creature, not independent equipment."
+        },
+        {
+          "component": "thick elongated spiked tail",
+          "target_id": "yautja-film-predalien",
+          "status": "anatomy_trait_review",
+          "merge": false,
+          "notes": "Anatomical trait of existing creature, not independent equipment."
+        }
+      ]
+    },
+    {
+      "name": "Queen AVP",
+      "components": [
+        {
+          "component": "AVP queen figure",
+          "target_id": "yautja-film-avp04-alien-queen",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "stand",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Queen Aliens",
+      "components": [
+        {
+          "component": "Aliens queen figure",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false
+        },
+        {
+          "component": "base",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Queen AVP Battle Damaged",
+      "components": [
+        {
+          "component": "AVP queen figure",
+          "target_id": "yautja-film-avp04-alien-queen",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "battle damage paint",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "revised head sculpt and body details relative to earlier queen design",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Queen Cloned Resurrection",
+      "components": [
+        {
+          "component": "cloned queen figure",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false
+        },
+        {
+          "component": "stand",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    }
+  ],
+  "notes": "Anatomy traits are linked to Predalien without creating equipment entities. Aliens and Resurrection queen references require Alien Base verification; no cross-repository link asserted."
+}
