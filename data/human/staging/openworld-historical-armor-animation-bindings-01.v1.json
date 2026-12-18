@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-armor-animation-binding-001",
+      "armor_ref": "human-draft-historical-armor-antique-001",
+      "armor_name": "Casque corinthien",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-002",
+      "armor_ref": "human-draft-historical-armor-antique-002",
+      "armor_name": "Linothorax",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-003",
+      "armor_ref": "human-draft-historical-armor-antique-003",
+      "armor_name": "Cuirasse musculaire antique",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-004",
+      "armor_ref": "human-draft-historical-armor-antique-004",
+      "armor_name": "Cnémides grecques",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-007",
+        "human-draft-openworld-animation-armor-008"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-005",
+      "armor_ref": "human-draft-historical-armor-antique-005",
+      "armor_name": "Galea romaine",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-006",
+      "armor_ref": "human-draft-historical-armor-antique-006",
+      "armor_name": "Lorica segmentata",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-007",
+      "armor_ref": "human-draft-historical-armor-antique-007",
+      "armor_name": "Lorica hamata",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-008",
+      "armor_ref": "human-draft-historical-armor-antique-008",
+      "armor_name": "Lorica squamata",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-009",
+      "armor_ref": "human-draft-historical-armor-norse-001",
+      "armor_name": "Casque à lunettes nordique",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-010",
+      "armor_ref": "human-draft-historical-armor-norse-002",
+      "armor_name": "Cotte de mailles nordique",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-011",
+      "armor_ref": "human-draft-historical-armor-medieval-001",
+      "armor_name": "Heaume fermé médiéval",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-012",
+      "armor_ref": "human-draft-historical-armor-medieval-002",
+      "armor_name": "Bassinet",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-013",
+      "armor_ref": "human-draft-historical-armor-medieval-003",
+      "armor_name": "Salade médiévale",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-014",
+      "armor_ref": "human-draft-historical-armor-medieval-004",
+      "armor_name": "Gambison médiéval",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-015",
+      "armor_ref": "human-draft-historical-armor-medieval-005",
+      "armor_name": "Brigandine",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-016",
+      "armor_ref": "human-draft-historical-armor-medieval-006",
+      "armor_name": "Plastron médiéval",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-017",
+      "armor_ref": "human-draft-historical-armor-medieval-007",
+      "armor_name": "Spalières médiévales",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-003",
+        "human-draft-openworld-animation-armor-004"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-018",
+      "armor_ref": "human-draft-historical-armor-medieval-008",
+      "armor_name": "Canon d'avant-bras médiéval",
+      "animation_candidate_refs": [],
+      "binding_type": "unresolved",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-019",
+      "armor_ref": "human-draft-historical-armor-medieval-009",
+      "armor_name": "Gantelets articulés médiévaux",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-005",
+        "human-draft-openworld-animation-armor-006"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-020",
+      "armor_ref": "human-draft-historical-armor-medieval-010",
+      "armor_name": "Cuissots médiévaux",
+      "animation_candidate_refs": [],
+      "binding_type": "unresolved",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-021",
+      "armor_ref": "human-draft-historical-armor-medieval-011",
+      "armor_name": "Grèves médiévales",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-007",
+        "human-draft-openworld-animation-armor-008"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-022",
+      "armor_ref": "human-draft-historical-armor-medieval-012",
+      "armor_name": "Solerets médiévaux",
+      "animation_candidate_refs": [],
+      "binding_type": "unresolved",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-023",
+      "armor_ref": "human-draft-historical-armor-japanese-001",
+      "armor_name": "Kabuto",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-024",
+      "armor_ref": "human-draft-historical-armor-japanese-002",
+      "armor_name": "Menpō",
+      "animation_candidate_refs": [],
+      "binding_type": "unresolved",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-025",
+      "armor_ref": "human-draft-historical-armor-japanese-003",
+      "armor_name": "Dō japonais",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-026",
+      "armor_ref": "human-draft-historical-armor-japanese-004",
+      "armor_name": "Sode japonais",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-003",
+        "human-draft-openworld-animation-armor-004"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-027",
+      "armor_ref": "human-draft-historical-armor-japanese-005",
+      "armor_name": "Kote japonais",
+      "animation_candidate_refs": [],
+      "binding_type": "unresolved",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-028",
+      "armor_ref": "human-draft-historical-armor-japanese-006",
+      "armor_name": "Haidate",
+      "animation_candidate_refs": [],
+      "binding_type": "unresolved",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-029",
+      "armor_ref": "human-draft-historical-armor-japanese-007",
+      "armor_name": "Suneate",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-007",
+        "human-draft-openworld-animation-armor-008"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-030",
+      "armor_ref": "human-draft-historical-armor-other-001",
+      "armor_name": "Armure lamellaire chinoise",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-031",
+      "armor_ref": "human-draft-historical-armor-other-002",
+      "armor_name": "Casque lamellaire chinois",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-032",
+      "armor_ref": "human-draft-historical-armor-other-003",
+      "armor_name": "Ichcahuipilli mésoaméricain",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-033",
+      "armor_ref": "human-draft-historical-armor-other-004",
+      "armor_name": "Cotte de mailles indienne",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-034",
+      "armor_ref": "human-draft-historical-armor-other-005",
+      "armor_name": "Casque indo-persan",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-035",
+      "armor_ref": "human-draft-historical-armor-other-006",
+      "armor_name": "Cuirasse Renaissance",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-armor-001",
+        "human-draft-openworld-animation-armor-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-armor-animation-binding-036",
+      "armor_ref": "human-draft-historical-armor-other-007",
+      "armor_name": "Morion",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-helmet-001",
+        "human-draft-openworld-animation-helmet-002"
+      ],
+      "binding_type": "broad_visual_candidate",
+      "dedicated_animation_review_required": true,
+      "attachment_ref": null,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Broad visual equipment animation candidates only; flexible armor and rigid plates require separate rig review. Unresolved pieces intentionally left without links."
+}
