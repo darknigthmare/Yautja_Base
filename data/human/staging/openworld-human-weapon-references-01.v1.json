@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "status": "staging",
+  "source": "main:data/entities.v1.json",
+  "entries": [
+    {
+      "id": "human-draft-openworld-weapon-reference-001",
+      "canonical_ref": "yautja-film-flintlock-p2",
+      "name": "Pistolet à silex remis à Harrigan",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "source_ids": [
+        "src-film-winston-p2"
+      ],
+      "origin": "licensed",
+      "era_candidate": "historical",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-002",
+      "canonical_ref": "yautja-film-flintlock-prey",
+      "name": "Pistolet Adolini dans Prey",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "source_ids": [
+        "src-film-prey-flintlock"
+      ],
+      "origin": "licensed",
+      "era_candidate": "historical",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-003",
+      "canonical_ref": "yautja-game-capcom-pulse-rifle",
+      "name": "Pulse Rifle — Capcom arcade",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "origin": "licensed",
+      "era_candidate": "future",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-004",
+      "canonical_ref": "yautja-game-capcom-smartgun",
+      "name": "Smartgun — Capcom arcade",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "source_ids": [
+        "src-game-capcom-hunter-guide"
+      ],
+      "origin": "licensed",
+      "era_candidate": "future",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-005",
+      "canonical_ref": "yautja-game-phg-human-weapon-b34s-t",
+      "name": "B34S-T — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-006",
+      "canonical_ref": "yautja-game-phg-human-weapon-dutch-knife",
+      "name": "Couteau de Dutch — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-007",
+      "canonical_ref": "yautja-game-phg-human-weapon-emp-mine",
+      "name": "EMP Mine — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-008",
+      "canonical_ref": "yautja-game-phg-human-weapon-hammerhead",
+      "name": "QR5 Hammerhead — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-009",
+      "canonical_ref": "yautja-game-phg-human-weapon-mercenary87",
+      "name": "Mercenary 87 — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dutch87"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-010",
+      "canonical_ref": "yautja-game-phg-human-weapon-nrv-e",
+      "name": "NRV-E — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-011",
+      "canonical_ref": "yautja-game-phg-human-weapon-pdl",
+      "name": "PDL — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-012",
+      "canonical_ref": "yautja-game-phg-human-weapon-plasma-rifle",
+      "name": "Plasma Rifle OWLF — PHG",
+      "source_verification": "verified",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-013",
+      "canonical_ref": "yautja-game-retro-computer-rifle",
+      "name": "Rifle — Predator — ordinateurs 8/16 bits",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-014",
+      "canonical_ref": "yautja-game-retro-computer-grenades",
+      "name": "Grenades — Predator — ordinateurs 8/16 bits",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-015",
+      "canonical_ref": "yautja-game-retro-computer-blain-minigun",
+      "name": "Blain minigun — Predator — ordinateurs 8/16 bits",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-016",
+      "canonical_ref": "yautja-game-retro-computer-poncho-grenade-launcher",
+      "name": "Poncho grenade launcher — Predator — ordinateurs 8/16 bits",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-1987"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-017",
+      "canonical_ref": "yautja-game-retro-nes-machinegun",
+      "name": "Machinegun — Predator — NES",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-018",
+      "canonical_ref": "yautja-game-retro-nes-laser-rifle",
+      "name": "Laser Rifle — Predator — NES",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-019",
+      "canonical_ref": "yautja-game-retro-nes-grenades",
+      "name": "Grenades — Predator — NES",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator-nes-1988"
+      ],
+      "source_ids": [
+        "src-game-predator-classic-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-020",
+      "canonical_ref": "yautja-game-retro-sms-pistol",
+      "name": "Pistol — Predator 2 — Master System / Game Gear",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-021",
+      "canonical_ref": "yautja-game-retro-sms-grenades",
+      "name": "Grenades — Predator 2 — Master System / Game Gear",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-022",
+      "canonical_ref": "yautja-game-retro-sms-shotgun",
+      "name": "Shotgun — Predator 2 — Master System / Game Gear",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-023",
+      "canonical_ref": "yautja-game-retro-sms-machine-gun",
+      "name": "Machine gun — Predator 2 — Master System / Game Gear",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-024",
+      "canonical_ref": "yautja-game-retro-sms-rifle",
+      "name": "Rifle — Predator 2 — Master System / Game Gear",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-game-predator2-ms-gg"
+      ],
+      "source_ids": [
+        "src-game-predator2-index"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-025",
+      "canonical_ref": "yautja-game-retro-p2pc-m-203-launcher",
+      "name": "M-203 launcher — Predator 2 computers",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-026",
+      "canonical_ref": "yautja-game-retro-p2pc-assault-shotgun-mk1",
+      "name": "Assault Shotgun MK1 — Predator 2 computers",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-027",
+      "canonical_ref": "yautja-game-retro-p2pc-shotgun-mk2",
+      "name": "Shotgun MK2 — Predator 2 computers",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-028",
+      "canonical_ref": "yautja-game-retro-p2pc-rifle-mk3",
+      "name": "Rifle MK3 — Predator 2 computers",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-029",
+      "canonical_ref": "yautja-game-retro-p2pc-44-magnum-automatic",
+      "name": ".44 Magnum Automatic — Predator 2 computers",
+      "source_verification": "partial",
+      "work_ids": [
+        "work-game-predator2-computers"
+      ],
+      "source_ids": [
+        "src-game-predator2-amiga-manual"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-weapon-reference-030",
+      "canonical_ref": "yautja-film-avp04-lex-improvised-spear",
+      "name": "Lex improvised spear — AVP 2004",
+      "source_verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "source_ids": [
+        "src-film-avp"
+      ],
+      "origin": "licensed",
+      "era_candidate": "review_required",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "automatic_hostility": false
+    }
+  ],
+  "policy": "Existing central weapon references only; source continuity and human user compatibility require review. No new weapon entities or operational specifications."
+}
