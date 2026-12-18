@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Provisional organic equipment view manifest",
+  "description": "Research schema only; file existence, cross-view identity and coordinate conventions require separate validation.",
+  "type": "object",
+  "required": [
+    "piece_model_id",
+    "body_profile_id",
+    "view",
+    "anchor_id",
+    "status"
+  ],
+  "properties": {
+    "piece_model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "body_profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "view": {
+      "enum": [
+        "side_2d",
+        "top_down",
+        "first_person",
+        "enemy_first_person",
+        "rear",
+        "model_3d"
+      ]
+    },
+    "anchor_id": {
+      "enum": [
+        "dread_left.root",
+        "dread_left.mid",
+        "dread_left.tip",
+        "dread_right.root",
+        "dread_right.mid",
+        "dread_right.tip",
+        "dread_rear.root",
+        "dread_rear.mid",
+        "dread_rear.tip",
+        "jaw_guard.mandible_upper_left",
+        "jaw_guard.mandible_upper_right",
+        "jaw_guard.mandible_lower_left",
+        "jaw_guard.mandible_lower_right",
+        "foot_guard_left.ankle",
+        "foot_guard_left.heel",
+        "foot_guard_left.toe",
+        "shin_plate_left.knee",
+        "shin_plate_left.shin",
+        "shin_plate_left.leg_prosthesis",
+        "gauntlet_left.thumb",
+        "gauntlet_left.index",
+        "gauntlet_left.middle",
+        "gauntlet_left.ring",
+        "gauntlet_left.little",
+        "gauntlet_left.palm",
+        "hip_left.suspended_trophy",
+        "hip_left.pouch",
+        "hip_left.holster",
+        "trophy_spike_left.base",
+        "trophy_spike_left.shaft",
+        "trophy_spike_left.tip_trophy",
+        "foot_guard_right.ankle",
+        "foot_guard_right.heel",
+        "foot_guard_right.toe",
+        "shin_plate_right.knee",
+        "shin_plate_right.shin",
+        "shin_plate_right.leg_prosthesis",
+        "gauntlet_right.thumb",
+        "gauntlet_right.index",
+        "gauntlet_right.middle",
+        "gauntlet_right.ring",
+        "gauntlet_right.little",
+        "gauntlet_right.palm",
+        "hip_right.suspended_trophy",
+        "hip_right.pouch",
+        "hip_right.holster",
+        "trophy_spike_right.base",
+        "trophy_spike_right.shaft",
+        "trophy_spike_right.tip_trophy",
+        "back_trophy.mount",
+        "back_trophy.suspended_trophy",
+        "pendant.chain",
+        "pendant.ornament"
+      ]
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "validated",
+        "not_applicable"
+      ]
+    },
+    "asset_path": {
+      "type": "string"
+    },
+    "pivot": {
+      "type": "object",
+      "required": [
+        "x",
+        "y"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        }
+      }
+    },
+    "render_layer": {
+      "type": "integer"
+    },
+    "animations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "material_id": {
+      "type": "string"
+    },
+    "finish_id": {
+      "type": "string"
+    },
+    "damage_state": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "validated"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "asset_path",
+          "pivot",
+          "render_layer",
+          "animations"
+        ]
+      }
+    }
+  ]
+}
