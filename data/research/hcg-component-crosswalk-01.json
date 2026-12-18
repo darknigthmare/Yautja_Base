@@ -1,0 +1,169 @@
+{
+  "source_path": "data/research/hcg-component-classification-01.json",
+  "source_blob": "59db5cde91da905348a8d9eb8064ee5fddb8f75c",
+  "notes": "Trophy target exists in catalogue. No exact identity inferred; helmet model not established. Display scenery excluded from canon locations.",
+  "rows": [
+    {
+      "research_key": "hcg:9458:0",
+      "sku": "9458",
+      "aliases": [
+        "914704",
+        "WC9458",
+        "HCG9458"
+      ],
+      "subject": "Predator Life-Size Wall Sculpture",
+      "component": "armored arm",
+      "category": "armor",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-life-size-hollywood-collectibles-group-914704",
+        "https://blasters4masters.com/product/predator-life-size-wall-sculpture-predator-45-x-81-x-94-cm/",
+        "https://www.specfictionshop.com/collections/1-1-scale-collection/products/predator-life-size-wall-statue"
+      ],
+      "edition_size": null,
+      "edition_size_conflict": [
+        100,
+        500
+      ],
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "hcg:9458:1",
+      "sku": "9458",
+      "aliases": [
+        "914704",
+        "WC9458",
+        "HCG9458"
+      ],
+      "subject": "Predator Life-Size Wall Sculpture",
+      "component": "skull and spine trophy",
+      "category": "trophy",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-life-size-hollywood-collectibles-group-914704",
+        "https://blasters4masters.com/product/predator-life-size-wall-sculpture-predator-45-x-81-x-94-cm/",
+        "https://www.specfictionshop.com/collections/1-1-scale-collection/products/predator-life-size-wall-statue"
+      ],
+      "edition_size": null,
+      "edition_size_conflict": [
+        100,
+        500
+      ],
+      "candidate_entity_id": "yautja-film-p87-skull-spine-trophy",
+      "runtime_export": false,
+      "relation": "family_comparison_only"
+    },
+    {
+      "research_key": "hcg:9458:2",
+      "sku": "9458",
+      "aliases": [
+        "914704",
+        "WC9458",
+        "HCG9458"
+      ],
+      "subject": "Predator Life-Size Wall Sculpture",
+      "component": "mottled skin",
+      "category": "pigmentation",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-life-size-hollywood-collectibles-group-914704",
+        "https://blasters4masters.com/product/predator-life-size-wall-sculpture-predator-45-x-81-x-94-cm/",
+        "https://www.specfictionshop.com/collections/1-1-scale-collection/products/predator-life-size-wall-statue"
+      ],
+      "edition_size": null,
+      "edition_size_conflict": [
+        100,
+        500
+      ],
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "hcg:9458:3",
+      "sku": "9458",
+      "aliases": [
+        "914704",
+        "WC9458",
+        "HCG9458"
+      ],
+      "subject": "Predator Life-Size Wall Sculpture",
+      "component": "dreadlock bands",
+      "category": "cosmetic",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-life-size-hollywood-collectibles-group-914704",
+        "https://blasters4masters.com/product/predator-life-size-wall-sculpture-predator-45-x-81-x-94-cm/",
+        "https://www.specfictionshop.com/collections/1-1-scale-collection/products/predator-life-size-wall-statue"
+      ],
+      "edition_size": null,
+      "edition_size_conflict": [
+        100,
+        500
+      ],
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "hcg:9458:4",
+      "sku": "9458",
+      "aliases": [
+        "914704",
+        "WC9458",
+        "HCG9458"
+      ],
+      "subject": "Predator Life-Size Wall Sculpture",
+      "component": "stone-look display frame",
+      "category": "display",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-predator-life-size-hollywood-collectibles-group-914704",
+        "https://blasters4masters.com/product/predator-life-size-wall-sculpture-predator-45-x-81-x-94-cm/",
+        "https://www.specfictionshop.com/collections/1-1-scale-collection/products/predator-life-size-wall-statue"
+      ],
+      "edition_size": null,
+      "edition_size_conflict": [
+        100,
+        500
+      ],
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "hcg:9462:0",
+      "sku": "9462",
+      "aliases": [
+        "914418",
+        "WC9462"
+      ],
+      "subject": "Jungle Hunter Quarter Scale Statue",
+      "component": "jungle environment display",
+      "category": "display",
+      "source_urls": [
+        "https://www.sideshow.com/collectibles/predator-jungle-hunter-hollywood-collectibles-group-914418"
+      ],
+      "edition_size": 500,
+      "edition_size_conflict": null,
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "hcg:9437:0",
+      "sku": "9437",
+      "aliases": [
+        "WC9437"
+      ],
+      "subject": "Predator Bio Helmet Prop Replica",
+      "component": "bio helmet replica",
+      "category": "mask",
+      "source_urls": [
+        "https://www.entertainmentearth.com/s/hollywood-collectibles-group/predator/ch"
+      ],
+      "edition_size": 500,
+      "edition_size_conflict": null,
+      "candidate_entity_id": null,
+      "runtime_export": false,
+      "relation": "unresolved"
+    }
+  ]
+}
