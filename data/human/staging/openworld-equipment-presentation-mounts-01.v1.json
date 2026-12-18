@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-presentation-mount-001",
+      "presentation_ref": "human-draft-equipment-presentation-none",
+      "attachment_candidate_refs": [],
+      "placement_scope": "no_attachment",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-002",
+      "presentation_ref": "human-draft-equipment-presentation-tool",
+      "attachment_candidate_refs": [
+        "human-draft-attachment-points-020",
+        "human-draft-attachment-points-021"
+      ],
+      "placement_scope": "character",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-003",
+      "presentation_ref": "human-draft-equipment-presentation-replica",
+      "attachment_candidate_refs": [
+        "human-draft-attachment-points-020",
+        "human-draft-attachment-points-021",
+        "human-draft-attachment-points-011",
+        "human-draft-attachment-points-014",
+        "human-draft-attachment-points-015"
+      ],
+      "placement_scope": "character",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-004",
+      "presentation_ref": "human-draft-equipment-presentation-not_carried",
+      "attachment_candidate_refs": [],
+      "placement_scope": "external_inventory",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-005",
+      "presentation_ref": "human-draft-equipment-presentation-holstered",
+      "attachment_candidate_refs": [
+        "human-draft-attachment-points-009",
+        "human-draft-attachment-points-010",
+        "human-draft-attachment-points-011",
+        "human-draft-attachment-points-014",
+        "human-draft-attachment-points-015",
+        "human-draft-attachment-points-022",
+        "human-draft-attachment-points-023"
+      ],
+      "placement_scope": "character",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-006",
+      "presentation_ref": "human-draft-equipment-presentation-held",
+      "attachment_candidate_refs": [
+        "human-draft-attachment-points-020",
+        "human-draft-attachment-points-021"
+      ],
+      "placement_scope": "character",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-007",
+      "presentation_ref": "human-draft-equipment-presentation-active",
+      "attachment_candidate_refs": [
+        "human-draft-attachment-points-020",
+        "human-draft-attachment-points-021"
+      ],
+      "placement_scope": "character",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-008",
+      "presentation_ref": "human-draft-equipment-presentation-dropped",
+      "attachment_candidate_refs": [],
+      "placement_scope": "world_object",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-009",
+      "presentation_ref": "human-draft-equipment-presentation-disabled",
+      "attachment_candidate_refs": [
+        "human-draft-attachment-points-020",
+        "human-draft-attachment-points-021",
+        "human-draft-attachment-points-011",
+        "human-draft-attachment-points-014",
+        "human-draft-attachment-points-015"
+      ],
+      "placement_scope": "character",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-presentation-mount-010",
+      "presentation_ref": "human-draft-equipment-presentation-unknown",
+      "attachment_candidate_refs": [],
+      "placement_scope": "unresolved",
+      "views": [
+        {
+          "view": "side_left",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "side_right",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "front",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "rear",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "top_down",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        },
+        {
+          "view": "three_quarter",
+          "pivot": null,
+          "rotation": null,
+          "depth": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Visual game attachment candidates only; item geometry, handedness, animation and view compatibility pending. No automatic attachment or combat permission."
+}
