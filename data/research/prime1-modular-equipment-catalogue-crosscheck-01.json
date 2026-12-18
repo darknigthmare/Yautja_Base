@@ -1,0 +1,249 @@
+{
+  "source_path": "data/research/prime1-modular-equipment-evidence-queue-01.json",
+  "source_blob": "34351e1b112b17e7c1434940b73aca41809d4a6c",
+  "catalogues": [
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/weapon.md",
+      "blob": "735aa7173f98de894a7a71f6beea86acc39bfbfb"
+    },
+    {
+      "path": "catalog/cosmetic.md",
+      "blob": "6a8a68187edcc7e8f227c242d32ab1b844daa6d1"
+    }
+  ],
+  "notes": "Heading-level family comparisons only; no external verification or identity merges.",
+  "rows": [
+    {
+      "key": "prime1:MMPR-01DXS:6",
+      "component": "hinged wrist computer",
+      "subject": "yautja-film-jungle-hunter",
+      "source_url": "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "source_blob": "efaf0d4572ba0c19887df2f71676be77e9991e83",
+      "articulation_mentioned": true,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Ordinateur de poignet — Predator 1987",
+          "id": "yautja-film-p87-wrist-computer"
+        },
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Wrist computer — Predator 2",
+          "id": "yautja-film-p2-detail-wrist-computer"
+        },
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Wrist computer — AVP 2004",
+          "id": "yautja-film-avp04-wrist-computer"
+        },
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Wrist computer — AVP Requiem",
+          "id": "yautja-film-avpr-detail-wrist-computer"
+        },
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Classic Predator wrist computer — Predators 2010",
+          "id": "yautja-film-predators10-classic-predator-wrist-computer"
+        }
+      ],
+      "decision": "manual_comparison_required"
+    },
+    {
+      "key": "prime1:MMPR-01DXS:7",
+      "component": "Billy trophy",
+      "subject": "yautja-film-jungle-hunter",
+      "source_url": "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "source_blob": "efaf0d4572ba0c19887df2f71676be77e9991e83",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [],
+      "decision": "manual_comparison_required"
+    },
+    {
+      "key": "prime1:MMPR-02UT:0",
+      "component": "five alien skull trophies",
+      "subject": "yautja-film-city-hunter",
+      "source_url": "https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "source_blob": "efaf0d4572ba0c19887df2f71676be77e9991e83",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Crâne Alien de la salle des trophées",
+          "id": "yautja-film-trophy-alien-skull"
+        }
+      ],
+      "decision": "manual_comparison_required"
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:8",
+      "component": "plasma bow bonus",
+      "source_url": "https://www.prime1studio.com/prb-dek-and-thia/REMPR-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "source_blob": "5a65f21cb0be845ad8a6791d4e590ac9f262e72f",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [],
+      "decision": "manual_comparison_required"
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:9",
+      "component": "illuminated plasmacaster and gauntlet",
+      "source_url": "https://www.prime1studio.com/prb-dek-and-thia/REMPR-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "source_blob": "5a65f21cb0be845ad8a6791d4e590ac9f262e72f",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — AvP2",
+          "id": "yautja-game-avp2-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — AvP Classic",
+          "id": "yautja-game-classic-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — Concrete Jungle",
+          "id": "yautja-game-concrete-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Handheld Plasma Caster — PHG",
+          "id": "yautja-game-phg-handheld-plasma"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasma Caster — PHG",
+          "id": "yautja-game-phg-plasma-caster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasma Caster — AVP 2010",
+          "id": "yautja-game-2010-plasma-caster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — ghosts-predator",
+          "id": "yautja-game-ghosts-crossover-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — Predator 2",
+          "id": "yautja-film-p2-detail-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — AVP 2004",
+          "id": "yautja-film-avp04-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Fugitive plasmacaster — The Predator 2018",
+          "id": "yautja-film-p2018-fugitive-plasmacaster"
+        }
+      ],
+      "decision": "manual_comparison_required"
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:8",
+      "component": "illuminated plasmacaster",
+      "source_url": "https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "source_blob": "5a65f21cb0be845ad8a6791d4e590ac9f262e72f",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — AvP2",
+          "id": "yautja-game-avp2-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — AvP Classic",
+          "id": "yautja-game-classic-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — Concrete Jungle",
+          "id": "yautja-game-concrete-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Handheld Plasma Caster — PHG",
+          "id": "yautja-game-phg-handheld-plasma"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasma Caster — PHG",
+          "id": "yautja-game-phg-plasma-caster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasma Caster — AVP 2010",
+          "id": "yautja-game-2010-plasma-caster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — ghosts-predator",
+          "id": "yautja-game-ghosts-crossover-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — Predator 2",
+          "id": "yautja-film-p2-detail-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Plasmacaster — AVP 2004",
+          "id": "yautja-film-avp04-plasmacaster"
+        },
+        {
+          "path": "catalog/weapon.md",
+          "heading": "## Fugitive plasmacaster — The Predator 2018",
+          "id": "yautja-film-p2018-fugitive-plasmacaster"
+        }
+      ],
+      "decision": "manual_comparison_required"
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:5",
+      "component": "armor illumination",
+      "source_url": "https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "source_blob": "5a65f21cb0be845ad8a6791d4e590ac9f262e72f",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [],
+      "decision": "manual_comparison_required"
+    }
+  ]
+}
