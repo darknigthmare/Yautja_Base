@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Subject association only, not object identity or proof of film appearance. Licensed editions remain distinct. Wasp unresolved.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/longue-chasse-customisation-index-lot38.v1.json",
+      "blob_sha": "b917a11c726f5954a11543020f998e74b4625b90"
+    }
+  ],
+  "rows": [
+    {
+      "component_id": "biomask-phgbase-chopper-avp-2004",
+      "label": "Chopper (AVP 2004)",
+      "slot": "biomask",
+      "subject_label": "Chopper",
+      "subject_entity_id": "yautja-film-chopper",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "film-avp-2004-armure-piece-chopper-lame-et-protection-de-bras",
+      "label": "Chopper — lame et protection de bras",
+      "slot": "armure-piece",
+      "subject_label": "Chopper",
+      "subject_entity_id": "yautja-film-chopper",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.20thcenturystudios.com/movies/alien-vs-predator"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-necaother-shaman-lost-tribe",
+      "label": "Shaman (Lost Tribe)",
+      "slot": "biomask",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "predlocks-necaother-shaman-arriere-sous-cape",
+      "label": "Shaman — arrière sous cape",
+      "slot": "predlocks",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-necaother-shaman-cape-textile",
+      "label": "Shaman — cape textile",
+      "slot": "armure-piece",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-necaother-shaman-tete-decouverte",
+      "label": "Shaman — tête découverte",
+      "slot": "visage",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "dos-necaother-shaman-cape-et-collier-osseux",
+      "label": "Shaman — cape et collier osseux",
+      "slot": "dos",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-necaother-shaman-crane-fendu",
+      "label": "Shaman — crâne fendu",
+      "slot": "trophee",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-necaother-shaman-collier-dos",
+      "label": "Shaman — collier d'os",
+      "slot": "trophee",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "arme-necaother-shaman-baton-rituel",
+      "label": "Shaman — bâton rituel",
+      "slot": "arme",
+      "subject_label": "Shaman",
+      "subject_entity_id": "yautja-reference-lost-tribe-shaman",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "biomask-necaother-boar-lost-tribe",
+      "label": "Boar (Lost Tribe)",
+      "slot": "biomask",
+      "subject_label": "Boar",
+      "subject_entity_id": "yautja-reference-lost-tribe-boar",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "armure-piece-necaother-boar-plastron-amovible-neca",
+      "label": "Boar — plastron amovible NECA",
+      "slot": "armure-piece",
+      "subject_label": "Boar",
+      "subject_entity_id": "yautja-reference-lost-tribe-boar",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "visage-necaother-boar-tete-decouverte",
+      "label": "Boar — tête découverte",
+      "slot": "visage",
+      "subject_label": "Boar",
+      "subject_entity_id": "yautja-reference-lost-tribe-boar",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "plasmacaster-necaother-boar-canon-depaule-amovible",
+      "label": "Boar — canon d'épaule amovible",
+      "slot": "plasmacaster",
+      "subject_label": "Boar",
+      "subject_entity_id": "yautja-reference-lost-tribe-boar",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "trophee-necaother-boar-collier-de-trophees",
+      "label": "Boar — collier de trophées",
+      "slot": "trophee",
+      "subject_label": "Boar",
+      "subject_entity_id": "yautja-reference-lost-tribe-boar",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.avpgalaxy.net/merch/neca/predator/other/"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-tete-alternative-golden-angel-trois-tetes",
+      "label": "Golden Angel — trois têtes",
+      "slot": "tete-alternative",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-main-alternative-golden-angel-mains-de-ceremonie",
+      "label": "Golden Angel — mains de cérémonie",
+      "slot": "main-alternative",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-trophee-golden-angel-collier-de-trophees",
+      "label": "Golden Angel — collier de trophées",
+      "slot": "trophee",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-arme-secondaire-golden-angel-smart-disc",
+      "label": "Golden Angel — Smart Disc",
+      "slot": "arme-secondaire",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-plasmacaster-golden-angel-canon-d-epaule",
+      "label": "Golden Angel — canon d'épaule",
+      "slot": "plasmacaster",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-dos-ornement-golden-angel-fourreau-dorsal",
+      "label": "Golden Angel — fourreau dorsal",
+      "slot": "dos-ornement",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-arme-golden-angel-epee",
+      "label": "Golden Angel — épée",
+      "slot": "arme",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-golden-gadget-golden-angel-pistolet-a-silex",
+      "label": "Golden Angel — pistolet à silex",
+      "slot": "gadget",
+      "subject_label": "Golden Angel",
+      "subject_entity_id": "yautja-print-golden-angel",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-arme-ahab-engineer-gun-tenue-en-main",
+      "label": "Ahab — Engineer Gun (tenue en main)",
+      "slot": "arme",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-dos-ornement-ahab-support-dorsal-pour-engineer-gun",
+      "label": "Ahab — support dorsal pour Engineer Gun",
+      "slot": "dos-ornement",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-trophee-ahab-crane-d-engineer",
+      "label": "Ahab — crâne d'Engineer",
+      "slot": "trophee",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-armure-piece-ahab-pagne-et-jupe-d-armure",
+      "label": "Ahab — pagne et jupe d'armure",
+      "slot": "armure-piece",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-armure-piece-ahab-genouilleres-ultimate",
+      "label": "Ahab — genouillères Ultimate",
+      "slot": "armure-piece",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-bras-droit-ahab-gauntlet-droit-ultimate",
+      "label": "Ahab — gauntlet droit Ultimate",
+      "slot": "bras-droit",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-lames-poignet-ahab-gauntlet-a-2-lames",
+      "label": "Ahab — gauntlet à 2 lames",
+      "slot": "lames-poignet",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-arme-secondaire-ahab-gauntlet-a-3-lames",
+      "label": "Ahab — gauntlet à 3 lames",
+      "slot": "lames-poignet",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-armure-dos-ahab-cape-textile",
+      "label": "Ahab — cape textile",
+      "slot": "armure-dos",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-main-alternative-ahab-mains-alternatives",
+      "label": "Ahab — mains alternatives",
+      "slot": "main-alternative",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v183-ahab-gadget-ahab-spear",
+      "label": "Ahab — spear",
+      "slot": "arme-secondaire",
+      "subject_label": "Ahab",
+      "subject_entity_id": "yautja-print-ahab",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-anatomie-wasp-silhouette-de-la-figurine-series-11",
+      "label": "Wasp — silhouette de la figurine Series 11",
+      "slot": "anatomie",
+      "subject_label": "Wasp",
+      "subject_entity_id": null,
+      "relationship": "subject_configuration_candidate",
+      "status": "subject_identity_missing",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-arme-wasp-staff-avec-trophee-de-xenomorphe",
+      "label": "Wasp — staff avec trophée de Xénomorphe",
+      "slot": "arme",
+      "subject_label": "Wasp",
+      "subject_entity_id": null,
+      "relationship": "subject_configuration_candidate",
+      "status": "subject_identity_missing",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-wasp-neca-dead-end-trophee-wasp-tete-d-alien-fixee-sur-le-staff",
+      "label": "Wasp — tête d’Alien fixée sur le staff",
+      "slot": "trophee",
+      "subject_label": "Wasp",
+      "subject_entity_id": null,
+      "relationship": "subject_configuration_candidate",
+      "status": "subject_identity_missing",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-tete-alternative-spiked-tail-crete-et-pointes-craniennes",
+      "label": "Spiked Tail — crête et pointes crâniennes",
+      "slot": "tete-alternative",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-masque-accessoire-spiked-tail-biomask-orne-de-pointes",
+      "label": "Spiked Tail — biomask orné de pointes",
+      "slot": "masque-accessoire",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-predlocks-spiked-tail-dreadlocks-en-grosse-tresse",
+      "label": "Spiked Tail — dreadlocks en grosse tresse",
+      "slot": "predlocks",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-dos-ornement-spiked-tail-masse-terminale-fixee-aux-meches",
+      "label": "Spiked Tail — masse terminale fixée aux mèches",
+      "slot": "dos-ornement",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-visage-spiked-tail-masque-respiratoire-inferieur",
+      "label": "Spiked Tail — masque respiratoire inférieur",
+      "slot": "visage",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-armure-piece-spiked-tail-armure-de-jambe-a-pistons",
+      "label": "Spiked Tail — armure de jambe à pistons",
+      "slot": "armure-piece",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-spiked-tail-kenner-peau-motif-spiked-tail-motif-dermique-de-la-figurine",
+      "label": "Spiked Tail — motif dermique de la figurine",
+      "slot": "peau-motif",
+      "subject_label": "Spiked Tail",
+      "subject_entity_id": "yautja-print-spiked-tail",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://www.oafe.net/yo/necapredkenst.php"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-epaule-gauche-clan-leader-tentacules-fixables-a-l-epaule-gauche",
+      "label": "Clan Leader — tentacules fixables à l'épaule gauche",
+      "slot": "epaule-gauche",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-epaule-droite-clan-leader-tentacules-fixables-a-l-epaule-droite",
+      "label": "Clan Leader — tentacules fixables à l'épaule droite",
+      "slot": "epaule-droite",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-bras-gauche-clan-leader-tentacules-au-poignet-gauche",
+      "label": "Clan Leader — tentacules au poignet gauche",
+      "slot": "bras-gauche",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-bras-droit-clan-leader-tentacules-au-poignet-droit",
+      "label": "Clan Leader — tentacules au poignet droit",
+      "slot": "bras-droit",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-masque-accessoire-clan-leader-casque-amovible",
+      "label": "Clan Leader — casque amovible",
+      "slot": "masque-accessoire",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-arme-clan-leader-baton-unique",
+      "label": "Clan Leader — bâton unique",
+      "slot": "arme",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v182-clan-anatomie-clan-leader-corpulence-geante-kenner",
+      "label": "Clan Leader — corpulence géante Kenner",
+      "slot": "anatomie",
+      "subject_label": "Clan Leader",
+      "subject_entity_id": "yautja-print-grand-elder",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-deluxe-clan-leader"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-tete-alternative-hornhead-tete-demasquee-de-figurine",
+      "label": "Hornhead — tête démasquée de figurine",
+      "slot": "tete-alternative",
+      "subject_label": "Hornhead",
+      "subject_entity_id": "yautja-print-hornhead",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-masque-accessoire-hornhead-biomask-amovible",
+      "label": "Hornhead — biomask amovible",
+      "slot": "masque-accessoire",
+      "subject_label": "Hornhead",
+      "subject_entity_id": "yautja-print-hornhead",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-arme-hornhead-epee-de-champion",
+      "label": "Hornhead — épée de champion",
+      "slot": "arme",
+      "subject_label": "Hornhead",
+      "subject_entity_id": "yautja-print-hornhead",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v185-hornhead-life-and-death-dos-ornement-hornhead-fourreau-dorsal-de-l-epee",
+      "label": "Hornhead — fourreau dorsal de l'épée",
+      "slot": "dos-ornement",
+      "subject_label": "Hornhead",
+      "subject_entity_id": "yautja-print-hornhead",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-biomask-armored-lost-nouveau-biomask-neca",
+      "label": "Armored Lost — nouveau biomask NECA",
+      "slot": "biomask",
+      "subject_label": "Armored Lost",
+      "subject_entity_id": "yautja-reference-lost-tribe-armored",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-dos-armored-lost-nouveau-backpack-neca",
+      "label": "Armored Lost — nouveau backpack NECA",
+      "slot": "dos",
+      "subject_label": "Armored Lost",
+      "subject_entity_id": "yautja-reference-lost-tribe-armored",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-armure-piece-armored-lost-plaques-et-armure-neca",
+      "label": "Armored Lost — plaques et armure NECA",
+      "slot": "armure-piece",
+      "subject_label": "Armored Lost",
+      "subject_entity_id": "yautja-reference-lost-tribe-armored",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "component_id": "v186-armored-lost-neca-variant-arme-armored-lost-armement-series-11-a-preciser",
+      "label": "Armored Lost — armement Series 11 à préciser",
+      "slot": "arme",
+      "subject_label": "Armored Lost",
+      "subject_entity_id": "yautja-reference-lost-tribe-armored",
+      "relationship": "subject_configuration_candidate",
+      "status": "review_required",
+      "source_urls": [
+        "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy"
+      ],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    }
+  ]
+}
