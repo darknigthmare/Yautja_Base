@@ -1850,6 +1850,303 @@
         "src-game-phg-patch201-part2"
       ],
       "note": "Finition historique candidate du masque Reaper; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-scout",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-scout",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-hunter",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-berserker",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-berserker",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-city-hunter-97",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-city-hunter-97",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-jungle-hunter-87",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-jungle-hunter-87",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-elder",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-elder",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-samurai",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-nova-class-viking",
+      "from_id": "yautja-game-phg-cosmetic-armor-nova",
+      "to_id": "yautja-game-phg-class-viking",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-armor-requiem-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-armor-requiem",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (armor) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-nova-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-nova",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-nova-class-samurai",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-nova",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-requiem-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-requiem",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-requiem-class-samurai",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-requiem",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-ogre-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-ogre",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-instinct-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-instinct",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-glypic-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-glypic",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-tyrant-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-tyrant",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-warlord-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-warlord",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-mask-finish-paroxysm-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-mask-finish-paroxysm",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (mask) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-berserker",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-berserker",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-city-hunter-97",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-city-hunter-97",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-elder",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-elder",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-hunter",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-jungle-hunter-87",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-jungle-hunter-87",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-waves-class-scout",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-waves",
+      "to_id": "yautja-game-phg-class-scout",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique candidate (skin) issue du registre PHG; publication non relue pendant cette passe."
     }
   ]
 }
