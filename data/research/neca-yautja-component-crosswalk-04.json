@@ -182,9 +182,10 @@
         },
         {
           "component": "bolt gun",
-          "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "target_id": "yautja-film-boltgun-prey",
+          "status": "candidate_comparison",
+          "merge": false,
+          "notes": "Existing reference; exact sculpt comparison pending."
         },
         {
           "component": "separable combistick",
@@ -200,15 +201,17 @@
         },
         {
           "component": "open shield",
-          "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "target_id": "yautja-film-shield-prey",
+          "status": "candidate_comparison",
+          "merge": false,
+          "notes": "Existing reference; exact sculpt comparison pending."
         },
         {
           "component": "collapsed shield",
-          "target_id": null,
+          "target_id": "yautja-film-shield-prey",
           "status": "state_or_finish_review",
-          "merge": false
+          "merge": false,
+          "notes": "Existing reference; exact sculpt comparison pending."
         },
         {
           "component": "magnetic rucksack",
@@ -272,9 +275,10 @@
         },
         {
           "component": "bear trap",
-          "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "target_id": "yautja-toy-prime1-feral-bear-trap",
+          "status": "candidate_comparison",
+          "merge": false,
+          "notes": "Existing reference; exact sculpt comparison pending."
         }
       ]
     }
