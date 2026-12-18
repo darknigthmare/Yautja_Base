@@ -1,0 +1,986 @@
+{
+  "scope": "Existing PHG consumer bindings and interwork relations",
+  "bindings": [
+    {
+      "id": "binding-e3ffe76fd2ebaa12",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "alpha_yautja",
+      "entity_id": "yautja-game-phg-class-alpha",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "alpha_yautja"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-cc6c0db9b274ab08",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "samurai_yautja",
+      "entity_id": "yautja-game-phg-class-samurai",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "samurai_yautja"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-c6eed3eca7c1c3e5",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "viking_yautja",
+      "entity_id": "yautja-game-phg-class-viking",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "viking_yautja"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-6a97b45483a99c35",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "captured_hg",
+      "entity_id": "yautja-game-phg-class-captured",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "captured_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-805eb43000e231c8",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "cleopatra_hg",
+      "entity_id": "yautja-game-phg-class-cleopatra",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "cleopatra_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-f71d79d7a4e5bd45",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "exiled_hg",
+      "entity_id": "yautja-game-phg-class-exiled",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "exiled_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-2dc001d93c589f4e",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "bionic_hg",
+      "entity_id": "yautja-game-phg-class-bionic",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "bionic_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-17c717f3457747d7",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "emissary_hg",
+      "entity_id": "yautja-game-phg-class-emissary",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "emissary_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-714519d9c09b1c01",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "valkyrie_hg",
+      "entity_id": "yautja-game-phg-class-valkyrie",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "valkyrie_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-b7207fb4a1c8b616",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "amazon_hg",
+      "entity_id": "yautja-game-phg-class-amazon",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "amazon_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-6d8a45a34437b246",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "pirate_hg",
+      "entity_id": "yautja-game-phg-class-pirate",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "pirate_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-dcf1afb21f5ca4a4",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "mr_black_hg",
+      "entity_id": "yautja-game-phg-class-mr-black",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "mr_black_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-b0eef0aaf3f07a46",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "gladiator_hg",
+      "entity_id": "yautja-game-phg-class-gladiator",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "gladiator_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-10eb6df85183ef8b",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "anubis_hg",
+      "entity_id": "yautja-game-phg-class-anubis",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "anubis_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-40eccb310d02442b",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "exalted_hg",
+      "entity_id": "yautja-game-phg-class-exalted",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "exalted_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-d33b2260ecde6636",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "witch_hg",
+      "entity_id": "yautja-game-phg-class-witch",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "witch_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-12e78095fb2ad96d",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "oni_hg",
+      "entity_id": "yautja-game-phg-class-oni",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "oni_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-9d0e9ca298a679dc",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "jotun_hg",
+      "entity_id": "yautja-game-phg-class-jotun",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "jotun_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-ae921e6ce2131a28",
+      "consumer": "yautja-apex-hunt",
+      "collection": "apex-skins",
+      "local_id": "father_hg",
+      "entity_id": "yautja-game-phg-class-father",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "apex-lore.js",
+        "repository": "darknigthmare/yautja-apex-hunt",
+        "path": "src/data/YautjaLoreDatabase.js",
+        "commit": "4d3c7fb746b6fa0dddc96acb821936bf2268eaf0",
+        "blob_sha": "2ea6fbef17999783ac3bb14bfca24ff10fdd4beb",
+        "url": "https://github.com/darknigthmare/yautja-apex-hunt/blob/4d3c7fb746b6fa0dddc96acb821936bf2268eaf0/src/data/YautjaLoreDatabase.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "apex-skins",
+        "local_id": "father_hg"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-5750f8803a9064a9",
+      "consumer": "yautja-la-longue-chasse",
+      "collection": "long-hunters",
+      "local_id": "alpha",
+      "entity_id": "yautja-game-phg-class-alpha",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "long-hunter-lore.ts",
+        "repository": "darknigthmare/yautja-la-longue-chasse",
+        "path": "app/game/hunterLore.ts",
+        "commit": "23b48e127e8d058da110f391c7ac3a4b9ef17aad",
+        "blob_sha": "6c73f105b53e79d743a939ed7af0ad22e7c03c67",
+        "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "long-hunters",
+        "local_id": "alpha"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-dae6d8efc4e32d39",
+      "consumer": "yautja-la-longue-chasse",
+      "collection": "long-hunters",
+      "local_id": "samurai",
+      "entity_id": "yautja-game-phg-class-samurai",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "long-hunter-lore.ts",
+        "repository": "darknigthmare/yautja-la-longue-chasse",
+        "path": "app/game/hunterLore.ts",
+        "commit": "23b48e127e8d058da110f391c7ac3a4b9ef17aad",
+        "blob_sha": "6c73f105b53e79d743a939ed7af0ad22e7c03c67",
+        "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "long-hunters",
+        "local_id": "samurai"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-b6213708b8382ec3",
+      "consumer": "yautja-la-longue-chasse",
+      "collection": "long-hunters",
+      "local_id": "valkyrie",
+      "entity_id": "yautja-game-phg-class-valkyrie",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "long-hunter-lore.ts",
+        "repository": "darknigthmare/yautja-la-longue-chasse",
+        "path": "app/game/hunterLore.ts",
+        "commit": "23b48e127e8d058da110f391c7ac3a4b9ef17aad",
+        "blob_sha": "6c73f105b53e79d743a939ed7af0ad22e7c03c67",
+        "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "long-hunters",
+        "local_id": "valkyrie"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-1bddec1ff1b4dd71",
+      "consumer": "yautja-la-longue-chasse",
+      "collection": "long-hunters",
+      "local_id": "cleopatra",
+      "entity_id": "yautja-game-phg-class-cleopatra",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "long-hunter-lore.ts",
+        "repository": "darknigthmare/yautja-la-longue-chasse",
+        "path": "app/game/hunterLore.ts",
+        "commit": "23b48e127e8d058da110f391c7ac3a4b9ef17aad",
+        "blob_sha": "6c73f105b53e79d743a939ed7af0ad22e7c03c67",
+        "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "long-hunters",
+        "local_id": "cleopatra"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-01f21e0dac73ad34",
+      "consumer": "yautja-la-longue-chasse",
+      "collection": "long-hunters",
+      "local_id": "bionic",
+      "entity_id": "yautja-game-phg-class-bionic",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "long-hunter-lore.ts",
+        "repository": "darknigthmare/yautja-la-longue-chasse",
+        "path": "app/game/hunterLore.ts",
+        "commit": "23b48e127e8d058da110f391c7ac3a4b9ef17aad",
+        "blob_sha": "6c73f105b53e79d743a939ed7af0ad22e7c03c67",
+        "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "long-hunters",
+        "local_id": "bionic"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-289d50c9eb3f820a",
+      "consumer": "yautja-la-longue-chasse",
+      "collection": "long-hunters",
+      "local_id": "witch",
+      "entity_id": "yautja-game-phg-class-witch",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "long-hunter-lore.ts",
+        "repository": "darknigthmare/yautja-la-longue-chasse",
+        "path": "app/game/hunterLore.ts",
+        "commit": "23b48e127e8d058da110f391c7ac3a4b9ef17aad",
+        "blob_sha": "6c73f105b53e79d743a939ed7af0ad22e7c03c67",
+        "url": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/23b48e127e8d058da110f391c7ac3a4b9ef17aad/app/game/hunterLore.ts",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "long-hunters",
+        "local_id": "witch"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-55ca7e1771b5895b",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-characters",
+      "local_id": "alpha_predator",
+      "entity_id": "yautja-game-phg-class-alpha",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-characters",
+        "local_id": "alpha_predator"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-76dcfa8344d28fc8",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-characters",
+      "local_id": "samurai_predator",
+      "entity_id": "yautja-game-phg-class-samurai",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-characters",
+        "local_id": "samurai_predator"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-78dce1ef9e1d3f47",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-characters",
+      "local_id": "viking_predator",
+      "entity_id": "yautja-game-phg-class-viking",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-characters",
+        "local_id": "viking_predator"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-d6f799eb9a9b96c1",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-armory",
+      "local_id": "katana",
+      "entity_id": "yautja-game-phg-katana",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-armory",
+        "local_id": "katana"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-1a042fceb18feffc",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-armory",
+      "local_id": "alpha_sickle",
+      "entity_id": "yautja-game-phg-alpha-sickle",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-armory",
+        "local_id": "alpha_sickle"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-1024cd50c3a65424",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-armory",
+      "local_id": "viking_axe",
+      "entity_id": "yautja-game-phg-battle-axe",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-armory",
+        "local_id": "viking_axe"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-de03084f66a9d04a",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-armory",
+      "local_id": "war_club",
+      "entity_id": "yautja-game-phg-war-club",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-armory",
+        "local_id": "war_club"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-e9336bd87b7c8f8c",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-armory",
+      "local_id": "compound_bow",
+      "entity_id": "yautja-game-phg-yautja-bow",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-armory",
+        "local_id": "compound_bow"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-b003b408c65b593a",
+      "consumer": "yautja-hive-warriors",
+      "collection": "hive-armory",
+      "local_id": "bear_trap",
+      "entity_id": "yautja-game-phg-bear-trap",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "hive-characters.js",
+        "repository": "darknigthmare/Yautja-hive-warriors",
+        "path": "js/data/charactersData.js",
+        "commit": "aa0048d52eb05624eccab45fa98de16e31a15c4d",
+        "blob_sha": "79fc332a11233612d911e8499f7d2ea7bc8ccab6",
+        "url": "https://github.com/darknigthmare/Yautja-hive-warriors/blob/aa0048d52eb05624eccab45fa98de16e31a15c4d/js/data/charactersData.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "hive-armory",
+        "local_id": "bear_trap"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-2b75a43baf9f924c",
+      "consumer": "avp-hunt-hive-tcg",
+      "collection": "tcg-cards",
+      "local_id": "Y_SAMURAI",
+      "entity_id": "yautja-game-phg-class-samurai",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "tcg-data.js",
+        "repository": "darknigthmare/avp-hunt-hive-tcg",
+        "path": "src/data.js",
+        "commit": "6dfb6f41c1cf5c63cdd45fab81c1c11d9a686800",
+        "blob_sha": "bf30d6387f98c61c46d3508fe87e72043ba1dbc9",
+        "url": "https://github.com/darknigthmare/avp-hunt-hive-tcg/blob/6dfb6f41c1cf5c63cdd45fab81c1c11d9a686800/src/data.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "tcg-cards",
+        "local_id": "Y_SAMURAI"
+      },
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "binding-3689a8162d86a2ce",
+      "consumer": "avp-hunt-hive-tcg",
+      "collection": "tcg-cards",
+      "local_id": "Y_GLADIATOR",
+      "entity_id": "yautja-game-phg-class-gladiator",
+      "relationship": "documentary_reference",
+      "basis": "Rapprochement documentaire contrôlé du nom et de l’œuvre; le preset, ses statistiques et ses accessoires restent locaux.",
+      "target_verification": "verified",
+      "source": {
+        "file": "tcg-data.js",
+        "repository": "darknigthmare/avp-hunt-hive-tcg",
+        "path": "src/data.js",
+        "commit": "6dfb6f41c1cf5c63cdd45fab81c1c11d9a686800",
+        "blob_sha": "bf30d6387f98c61c46d3508fe87e72043ba1dbc9",
+        "url": "https://github.com/darknigthmare/avp-hunt-hive-tcg/blob/6dfb6f41c1cf5c63cdd45fab81c1c11d9a686800/src/data.js",
+        "retrieved_at": "2026-11-06",
+        "visibility": "public",
+        "symbol": "tcg-cards",
+        "local_id": "Y_GLADIATOR"
+      },
+      "visual_fidelity_verified": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-5a5a6ccecec05a9e",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-film-jungle-hunter",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-225",
+        "src-film-p87"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-c86ba953691fb238",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-film-city-hunter",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-home",
+        "src-film-winston-p2"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-56eac1c03fe27a76",
+      "from_id": "yautja-game-phg-class-wolf",
+      "to_id": "yautja-film-wolf",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-home",
+        "src-film-avpr-faq"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-b36f427d6899872d",
+      "from_id": "yautja-game-phg-class-celtic",
+      "to_id": "yautja-film-celtic",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party3",
+        "src-film-avp-wiki"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-36446ed452b921df",
+      "from_id": "yautja-game-phg-class-scar",
+      "to_id": "yautja-film-scar",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party3",
+        "src-film-avp-wiki"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-57c15622afa4efc7",
+      "from_id": "yautja-game-phg-class-chopper",
+      "to_id": "yautja-film-chopper",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party3",
+        "src-film-avp-wiki"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-2a78dee337bd2c78",
+      "from_id": "yautja-game-phg-class-feral",
+      "to_id": "yautja-film-feral",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-feral300",
+        "src-film-prey-flintlock"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-069e9a6219424dc5",
+      "from_id": "yautja-game-phg-class-mr-black",
+      "to_id": "yautja-film-berserker",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party1",
+        "src-film-predators-wiki"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-82da64fbbaec2846",
+      "from_id": "yautja-game-phg-class-falconer",
+      "to_id": "yautja-film-falconer",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party1",
+        "src-film-predators-wiki"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-b2898f5076971c63",
+      "from_id": "yautja-game-phg-class-oni",
+      "to_id": "yautja-film-killer-samurai",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-oni",
+        "src-film-kok"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-43f92ecd6b33028c",
+      "from_id": "yautja-game-phg-class-jotun",
+      "to_id": "yautja-film-killer-viking",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-jotun",
+        "src-film-kok"
+      ],
+      "note": "Variante jouable et référence de film, maintenues comme notices distinctes. Lien documentaire entre notices; les attributs restent propres à chaque œuvre."
+    },
+    {
+      "id": "relation-phg-film-classic",
+      "from_id": "yautja-game-phg-class-captured",
+      "to_id": "yautja-film-classic",
+      "relationship": "game_variant_of",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-party1",
+        "src-film-predators-wiki"
+      ],
+      "note": "Rapprochement documentaire de profil jouable et individu cinématographique. Pas de fusion biographique ni de certification visuelle."
+    }
+  ],
+  "consumer_counts": {
+    "yautja-apex-hunt": 19,
+    "yautja-la-longue-chasse": 6,
+    "yautja-hive-warriors": 9,
+    "avp-hunt-hive-tcg": 2
+  },
+  "notes": "Read from existing export only; no live consumer repository inspection or runtime integration. Preserve local IDs and distinguish game adaptations from narrative identities."
+}
