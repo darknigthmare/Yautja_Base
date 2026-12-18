@@ -7,7 +7,12 @@
           "component": "Predalien figure",
           "target_id": "yautja-film-predalien",
           "status": "candidate_comparison",
-          "merge": false
+          "merge": false,
+          "external_candidate": {
+            "repository": "darknigthmare/alien_base",
+            "entity_id": "bio.xenomorph.predalien",
+            "profile_id": "profile.whw.extended.predalien"
+          }
         },
         {
           "component": "mandibles",
@@ -53,7 +58,12 @@
           "component": "AVP queen figure",
           "target_id": "yautja-film-avp04-alien-queen",
           "status": "candidate_comparison",
-          "merge": false
+          "merge": false,
+          "external_candidate": {
+            "repository": "darknigthmare/alien_base",
+            "entity_id": "bio.xenomorph.queen",
+            "profile_id": null
+          }
         },
         {
           "component": "stand",
@@ -69,8 +79,13 @@
         {
           "component": "Aliens queen figure",
           "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "status": "external_family_review",
+          "merge": false,
+          "external_candidate": {
+            "repository": "darknigthmare/alien_base",
+            "entity_id": "bio.xenomorph.queen",
+            "profile_id": "profile.whw.extended.queen-aliens"
+          }
         },
         {
           "component": "base",
@@ -87,7 +102,12 @@
           "component": "AVP queen figure",
           "target_id": "yautja-film-avp04-alien-queen",
           "status": "candidate_comparison",
-          "merge": false
+          "merge": false,
+          "external_candidate": {
+            "repository": "darknigthmare/alien_base",
+            "entity_id": "bio.xenomorph.queen",
+            "profile_id": null
+          }
         },
         {
           "component": "battle damage paint",
@@ -109,8 +129,13 @@
         {
           "component": "cloned queen figure",
           "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "status": "external_family_review",
+          "merge": false,
+          "external_candidate": {
+            "repository": "darknigthmare/alien_base",
+            "entity_id": "bio.xenomorph.queen",
+            "profile_id": null
+          }
         },
         {
           "component": "stand",
