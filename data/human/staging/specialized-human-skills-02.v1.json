@@ -1,0 +1,1147 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-specialized-skill-security-001",
+      "name": "Accueil sécurisé",
+      "family": "security",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-010",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-security-002",
+      "name": "Gestion des accès",
+      "family": "security",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-010",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-security-003",
+      "name": "Coordination de patrouille fictive",
+      "family": "security",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-010",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-security-004",
+      "name": "Protection civile",
+      "family": "security",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-010",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-security-005",
+      "name": "Gestion des alertes",
+      "family": "security",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-010",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-security-006",
+      "name": "Rapport d'incident",
+      "family": "security",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-010",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-military-001",
+      "name": "Logistique militaire",
+      "family": "military",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-military-002",
+      "name": "Maintenance de matériel militaire",
+      "family": "military",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-military-003",
+      "name": "Communication d'unité",
+      "family": "military",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-military-004",
+      "name": "Coordination des équipes",
+      "family": "military",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-military-005",
+      "name": "Gestion des cantonnements",
+      "family": "military",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-military-006",
+      "name": "Administration militaire",
+      "family": "military",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-arts-001",
+      "name": "Interprétation théâtrale",
+      "family": "arts",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-arts-002",
+      "name": "Chant",
+      "family": "arts",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-arts-003",
+      "name": "Pratique instrumentale",
+      "family": "arts",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-arts-004",
+      "name": "Dessin artistique",
+      "family": "arts",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-arts-005",
+      "name": "Sculpture",
+      "family": "arts",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-arts-006",
+      "name": "Photographie",
+      "family": "arts",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-sport-001",
+      "name": "Endurance sportive",
+      "family": "sport",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-011",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-sport-002",
+      "name": "Natation sportive",
+      "family": "sport",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-011",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-sport-003",
+      "name": "Équilibre",
+      "family": "sport",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-011",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-sport-004",
+      "name": "Coordination motrice",
+      "family": "sport",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-011",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-sport-005",
+      "name": "Encadrement sportif",
+      "family": "sport",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-011",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-sport-006",
+      "name": "Arbitrage sportif",
+      "family": "sport",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-011",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-computing-001",
+      "name": "Maintenance informatique",
+      "family": "computing",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-computing-002",
+      "name": "Administration de systèmes",
+      "family": "computing",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-computing-003",
+      "name": "Développement logiciel",
+      "family": "computing",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-computing-004",
+      "name": "Protection des données",
+      "family": "computing",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-computing-005",
+      "name": "Analyse de journaux numériques",
+      "family": "computing",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-computing-006",
+      "name": "Supervision d'intelligence artificielle",
+      "family": "computing",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-001",
+      "name": "Fabrication de cordages",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-003",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-002",
+      "name": "Vannerie",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-003",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-003",
+      "name": "Reliure artisanale",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-003",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-004",
+      "name": "Travail du verre",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-003",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-005",
+      "name": "Teinture textile",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-003",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-006",
+      "name": "Construction traditionnelle",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-003",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-vehicles-001",
+      "name": "Entretien automobile",
+      "family": "vehicles",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-vehicles-002",
+      "name": "Conduite de transport collectif",
+      "family": "vehicles",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-vehicles-003",
+      "name": "Pilotage civil",
+      "family": "vehicles",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-vehicles-004",
+      "name": "Maintenance aéronautique",
+      "family": "vehicles",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-vehicles-005",
+      "name": "Navigation de véhicules terrestres",
+      "family": "vehicles",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-vehicles-006",
+      "name": "Gestion de flotte",
+      "family": "vehicles",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-spacecraft-001",
+      "name": "Pilotage spatial fictif",
+      "family": "spacecraft",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-spacecraft-002",
+      "name": "Gestion du fret orbital",
+      "family": "spacecraft",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-spacecraft-003",
+      "name": "Maintenance de propulsion fictive",
+      "family": "spacecraft",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-spacecraft-004",
+      "name": "Supervision de station orbitale",
+      "family": "spacecraft",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-spacecraft-005",
+      "name": "Gestion des communications spatiales",
+      "family": "spacecraft",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-spacecraft-006",
+      "name": "Coordination des équipages",
+      "family": "spacecraft",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-xenology-001",
+      "name": "Identification des espèces extraterrestres",
+      "family": "xenology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-xenology-002",
+      "name": "Observation de faune extraterrestre",
+      "family": "xenology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-xenology-003",
+      "name": "Étude des écosystèmes aliens",
+      "family": "xenology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-xenology-004",
+      "name": "Classification des artefacts Engineers",
+      "family": "xenology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-xenology-005",
+      "name": "Étude culturelle des Arcturiens",
+      "family": "xenology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-xenology-006",
+      "name": "Documentation des organismes xénomorphes",
+      "family": "xenology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-culture-001",
+      "name": "Médiation culturelle",
+      "family": "culture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-009",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-culture-002",
+      "name": "Conservation muséale",
+      "family": "culture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-009",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-culture-003",
+      "name": "Projection cinématographique",
+      "family": "culture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-009",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-culture-004",
+      "name": "Organisation de spectacles",
+      "family": "culture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-009",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-culture-005",
+      "name": "Animation communautaire",
+      "family": "culture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-009",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-culture-006",
+      "name": "Transmission orale",
+      "family": "culture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-009",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    }
+  ],
+  "policy": "Fictional skill taxonomy; franchise-related knowledge categories are original gameplay templates, not verified canon claims. Parent links are provisional, not prerequisites."
+}
