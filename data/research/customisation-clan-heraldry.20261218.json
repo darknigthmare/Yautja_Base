@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Original design templates, no licensed glyph meaning or faction affiliation inferred.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    },
+    {
+      "path": "data/research/customisation-vehicle-ornaments.20261218.json",
+      "blob_sha": "fb2958b74ded94d7b580682c46a629eb51c5c601"
+    },
+    {
+      "path": "data/research/customisation-environment-trophy-supports.20261218.json",
+      "blob_sha": "8eb0cdd68005e886b560494563b2d149e2af1e5b"
+    }
+  ],
+  "faction_reference_ids": [
+    "yautja-film-comanche-prey",
+    "yautja-film-dek-clan",
+    "yautja-film-human-prey-2010",
+    "yautja-film-hunters-dead-end",
+    "yautja-film-lost-tribe",
+    "yautja-film-weyland-yutani-badlands",
+    "yautja-game-2010-young-blood-pack",
+    "yautja-game-capcom-rogue-marines",
+    "yautja-game-concrete-borgia-industries",
+    "yautja-game-evolution-jungle-clan",
+    "yautja-game-evolution-super-predators",
+    "yautja-game-phg-faction-fireteam",
+    "yautja-game-phg-faction-guerrillas",
+    "yautja-game-phg-faction-pmc",
+    "yautja-game-phg-faction-stargazer",
+    "yautja-print-chigusa",
+    "yautja-print-hunters-tww",
+    "yautja-print-killers",
+    "yautja-print-meta-predators",
+    "yautja-print-rage",
+    "yautja-print-reapers",
+    "yautja-print-stargazer",
+    "yautja-print-widow-clan",
+    "yautja-game-concrete-irish-gang",
+    "yautja-game-concrete-borgia-security",
+    "yautja-film-prey22-french-trappers"
+  ],
+  "documentary_candidates": [
+    {
+      "id": "yautja-game-phg-cosmetic-playstation-warpaint",
+      "name": "PlayStation War Paint — PHG"
+    }
+  ],
+  "surfaces": [
+    "skin",
+    "biomask",
+    "armor",
+    "banner",
+    "shield",
+    "vehicle_hull",
+    "ship_interior",
+    "monument",
+    "jewelry",
+    "trophy"
+  ],
+  "rows": [
+    {
+      "id": "heraldry-glyph-1",
+      "family": "glyph",
+      "variant": "géométrique",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-glyph-2",
+      "family": "glyph",
+      "variant": "animal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-glyph-3",
+      "family": "glyph",
+      "variant": "ancestral",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-glyph-4",
+      "family": "glyph",
+      "variant": "astral",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-glyph-5",
+      "family": "glyph",
+      "variant": "rituel",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-glyph-6",
+      "family": "glyph",
+      "variant": "abstrait",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-body_mark-1",
+      "family": "body_mark",
+      "variant": "front",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-body_mark-2",
+      "family": "body_mark",
+      "variant": "joue",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-body_mark-3",
+      "family": "body_mark",
+      "variant": "torse",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-body_mark-4",
+      "family": "body_mark",
+      "variant": "bras",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-body_mark-5",
+      "family": "body_mark",
+      "variant": "dos",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-body_mark-6",
+      "family": "body_mark",
+      "variant": "mandibule",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-rank_insignia-1",
+      "family": "rank_insignia",
+      "variant": "initiation",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-rank_insignia-2",
+      "family": "rank_insignia",
+      "variant": "chasseur",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-rank_insignia-3",
+      "family": "rank_insignia",
+      "variant": "vétéran",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-rank_insignia-4",
+      "family": "rank_insignia",
+      "variant": "élite",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-rank_insignia-5",
+      "family": "rank_insignia",
+      "variant": "commandement",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-rank_insignia-6",
+      "family": "rank_insignia",
+      "variant": "ancien",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-clan_emblem-1",
+      "family": "clan_emblem",
+      "variant": "écusson",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-clan_emblem-2",
+      "family": "clan_emblem",
+      "variant": "sceau",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-clan_emblem-3",
+      "family": "clan_emblem",
+      "variant": "médaillon",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-clan_emblem-4",
+      "family": "clan_emblem",
+      "variant": "gravure",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-clan_emblem-5",
+      "family": "clan_emblem",
+      "variant": "bannière",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-clan_emblem-6",
+      "family": "clan_emblem",
+      "variant": "plaque",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-paint-1",
+      "family": "paint",
+      "variant": "bandes",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-paint-2",
+      "family": "paint",
+      "variant": "points",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-paint-3",
+      "family": "paint",
+      "variant": "chevrons",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-paint-4",
+      "family": "paint",
+      "variant": "spirales",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-paint-5",
+      "family": "paint",
+      "variant": "asymétrique",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-paint-6",
+      "family": "paint",
+      "variant": "masque facial",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-status_mark-1",
+      "family": "status_mark",
+      "variant": "exil",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-status_mark-2",
+      "family": "status_mark",
+      "variant": "deuil",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-status_mark-3",
+      "family": "status_mark",
+      "variant": "alliance",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-status_mark-4",
+      "family": "status_mark",
+      "variant": "victoire",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-status_mark-5",
+      "family": "status_mark",
+      "variant": "héritage",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    },
+    {
+      "id": "heraldry-status_mark-6",
+      "family": "status_mark",
+      "variant": "réhabilitation",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "faction_ref": null,
+      "asset_generated": false,
+      "runtime_export": false
+    }
+  ]
+}
