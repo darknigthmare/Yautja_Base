@@ -1,0 +1,74 @@
+{
+  "source_path": "data/research/prime1-modular-equipment-catalogue-crosscheck-01.json",
+  "source_blob": "695a48f9a5735355c3d1e05bed9e633db3633cad",
+  "catalogues": [
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/weapon.md",
+      "blob": "735aa7173f98de894a7a71f6beea86acc39bfbfb"
+    },
+    {
+      "path": "catalog/cosmetic.md",
+      "blob": "6a8a68187edcc7e8f227c242d32ab1b844daa6d1"
+    },
+    {
+      "path": "catalog/character.md",
+      "blob": "de739c375fb9168872174588f53a4dbb3446152a"
+    }
+  ],
+  "notes": "Text search only; no external verification. Commercial illumination is not automatically a lore property.",
+  "rows": [
+    {
+      "key": "prime1:MMPR-01DXS:7",
+      "component": "Billy trophy",
+      "subject": "yautja-film-jungle-hunter",
+      "source_url": "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "source_blob": "efaf0d4572ba0c19887df2f71676be77e9991e83",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [],
+      "decision": "pending_identity_review",
+      "full_entry_matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Billy Sole",
+          "id": "yautja-film-billy"
+        }
+      ]
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:8",
+      "component": "plasma bow bonus",
+      "source_url": "https://www.prime1studio.com/prb-dek-and-thia/REMPR-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "source_blob": "5a65f21cb0be845ad8a6791d4e590ac9f262e72f",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [],
+      "decision": "pending_identity_review",
+      "full_entry_matches": []
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:5",
+      "component": "armor illumination",
+      "source_url": "https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01DXS.html",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "source_blob": "5a65f21cb0be845ad8a6791d4e590ac9f262e72f",
+      "articulation_mentioned": false,
+      "detachment_mentioned": false,
+      "verification": "source_recheck_required",
+      "runtime_export": false,
+      "matches": [],
+      "decision": "pending_identity_review",
+      "full_entry_matches": []
+    }
+  ]
+}
