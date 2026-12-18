@@ -2151,3 +2151,16 @@ Chaque trophée individuel référence un modèle de catalogue, un organisme ou 
 **Règles** : honneur déterminé par le contexte de chasse et non la quantité seule; distinguer trophée hérité, acheté, gagné, trouvé ou volé; aucun bonus canonique présumé. Un même objet ne peut occuper deux emplacements exclusifs simultanément. Conserver provenance et historique lors des transferts. Les données originales ne modifient pas les fiches canoniques.
 
 **Sources de la fiche** : proposition de conception interne; références canoniques individuelles à relier lors de la validation. Aucun export runtime validé.
+
+## Équipements organiques modulaires — création originale
+
+- **ID** : `yautja-project-organic-equipment-modularity`
+- **Œuvres** : La Longue Chasse · The Isles · Hive Warriors · The PIT
+- **Provenance** : original · proposition interprojets
+- **Vérification** : to_verify
+
+Séparer organisme source, matériau biologique, modèle d'équipement, instance et finition. Les pièces décoratives et protections originales peuvent référencer une espèce existante sans devenir des équipements canoniques. Compatibilité par gabarit, points d'ancrage, état de conservation et provenance individuelle à conserver.
+
+**Références comparatives** : `yautja-film-avp04-lex-improvised-shield` et `yautja-film-avp04-lex-improvised-spear` (fiches à vérifier). Aucun bonus de résistance, recette ou propriété universelle déduit de ces références.
+
+**Sources de la fiche** : [Audit documentaire](../data/research/xenomorph-derived-equipment-audit-01.json). Aucun export runtime validé.
