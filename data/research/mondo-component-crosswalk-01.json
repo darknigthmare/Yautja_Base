@@ -1,0 +1,46 @@
+{
+  "source_path": "data/research/mondo-component-inventory-01.json",
+  "source_blob": "942a1ba62ded9c1d18bd316e23109461ecfa09c4",
+  "notes": "Flattened inherited edition additions only; no external source recheck. Candidate links are stylistic comparisons.",
+  "rows": [
+    {
+      "name": "unmasked portrait",
+      "category": "anatomy",
+      "candidate_entity_id": "yautja-film-p87-unmasked-head",
+      "research_key": "mondo:predator10:standard:0",
+      "relation": "comparison_candidate",
+      "runtime_export": false,
+      "edition": "standard",
+      "inherits": null,
+      "source_url": "https://mondoshop.com/products/predator-10-soft-vinyl-figure",
+      "subject": "Predator Sofubi",
+      "style": "sofubi"
+    },
+    {
+      "name": "human skull and spine trophy",
+      "category": "trophy",
+      "candidate_entity_id": "yautja-film-p87-skull-spine-trophy",
+      "research_key": "mondo:predator10:standard:1",
+      "relation": "comparison_candidate",
+      "runtime_export": false,
+      "edition": "standard",
+      "inherits": null,
+      "source_url": "https://mondoshop.com/products/predator-10-soft-vinyl-figure",
+      "subject": "Predator Sofubi",
+      "style": "sofubi"
+    },
+    {
+      "name": "transparent body",
+      "category": "visual_state",
+      "candidate_entity_id": "yautja-film-cloak-1987",
+      "research_key": "mondo:predator10:ambush:0",
+      "relation": "comparison_candidate",
+      "runtime_export": false,
+      "edition": "ambush",
+      "inherits": "standard",
+      "source_url": "https://mondoshop.com/products/predator-10-soft-vinyl-figure-ambush-variant",
+      "subject": "Predator Sofubi",
+      "style": "sofubi"
+    }
+  ]
+}
