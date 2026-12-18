@@ -1,0 +1,155 @@
+{
+  "source_path": "data/research/iron-studios-component-inventory-01.json",
+  "source_blob": "3f3d40ea326bcf09ed4a8303431ed1b7426c83ce",
+  "notes": "Five existing IDs checked in catalogue. Masked head link refers to mask aspect only. Skull without spine not equated to skull-spine trophy. No visual or external recheck.",
+  "rows": [
+    {
+      "research_key": "iron-studios:618231959976:0",
+      "component": "masked head",
+      "category": "anatomy_mask",
+      "source_urls": [
+        "https://ironstudios.eu/products/digital-pre-order-statue-jungle-hunter-predator-art-scale-1-10-iron-studios",
+        "https://www.youtube.com/watch?v=BM8XnXwYuHQ",
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": "yautja-film-biomask-1987",
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "iron-studios:618231959976:1",
+      "component": "unmasked head",
+      "category": "anatomy",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=BM8XnXwYuHQ",
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": "yautja-film-p87-unmasked-head",
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "iron-studios:618231959976:2",
+      "component": "empty right hand pose",
+      "category": "pose",
+      "source_urls": [
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "iron-studios:618231959976:3",
+      "component": "right hand holding human skull",
+      "category": "pose_accessory",
+      "source_urls": [
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "iron-studios:618231959976:4",
+      "component": "textured armor",
+      "category": "armor",
+      "source_urls": [
+        "https://ironstudios.eu/products/digital-pre-order-statue-jungle-hunter-predator-art-scale-1-10-iron-studios"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "iron-studios:618231959976:5",
+      "component": "wristblades",
+      "category": "weapon",
+      "source_urls": [
+        "https://akiracircuit.co.uk/product/iron-studios-jungle-hunter-predator-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": "yautja-film-wristblades-1987",
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "iron-studios:618231959976:6",
+      "component": "shoulder plasma caster",
+      "category": "weapon",
+      "source_urls": [
+        "https://akiracircuit.co.uk/product/iron-studios-jungle-hunter-predator-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": "yautja-film-plasmacaster-1987",
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "iron-studios:618231959976:7",
+      "component": "body mesh",
+      "category": "clothing",
+      "source_urls": [
+        "https://akiracircuit.co.uk/product/iron-studios-jungle-hunter-predator-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": "yautja-film-p87-net-bodysuit",
+      "relation": "comparison_candidate"
+    },
+    {
+      "research_key": "iron-studios:618231959976:8",
+      "component": "belt bone trophies",
+      "category": "cosmetic",
+      "source_urls": [
+        "https://akiracircuit.co.uk/product/iron-studios-jungle-hunter-predator-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "unresolved"
+    },
+    {
+      "research_key": "iron-studios:618231959976:9",
+      "component": "jungle base",
+      "category": "display",
+      "source_urls": [
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html",
+        "https://akiracircuit.co.uk/product/iron-studios-jungle-hunter-predator-statue/"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "iron-studios:618231959976:10",
+      "component": "translucent water",
+      "category": "display",
+      "source_urls": [
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "commercial_display_only"
+    },
+    {
+      "research_key": "iron-studios:618231959976:11",
+      "component": "skull in base",
+      "category": "display",
+      "source_urls": [
+        "https://www.figurine-collector.fr/alien-predator-figurine/24217-iron-studios-predator-jungle-hunter-art-scale-110-618231959976.html"
+      ],
+      "runtime_export": false,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "commercial_display_only"
+    }
+  ]
+}
