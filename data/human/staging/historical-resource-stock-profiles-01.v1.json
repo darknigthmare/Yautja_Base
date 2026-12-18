@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-resource-stock-001",
+      "resource_ref": "human-draft-historical-resource-001",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-002",
+      "resource_ref": "human-draft-historical-resource-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-003",
+      "resource_ref": "human-draft-historical-resource-003",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-004",
+      "resource_ref": "human-draft-historical-resource-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-005",
+      "resource_ref": "human-draft-historical-resource-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-006",
+      "resource_ref": "human-draft-historical-resource-006",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-007",
+      "resource_ref": "human-draft-historical-resource-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-008",
+      "resource_ref": "human-draft-historical-resource-008",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-009",
+      "resource_ref": "human-draft-historical-resource-009",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-010",
+      "resource_ref": "human-draft-historical-resource-010",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-011",
+      "resource_ref": "human-draft-historical-resource-011",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-012",
+      "resource_ref": "human-draft-historical-resource-012",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-013",
+      "resource_ref": "human-draft-historical-resource-013",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-014",
+      "resource_ref": "human-draft-historical-resource-014",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-015",
+      "resource_ref": "human-draft-historical-resource-015",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-016",
+      "resource_ref": "human-draft-historical-resource-016",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-017",
+      "resource_ref": "human-draft-historical-resource-017",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-018",
+      "resource_ref": "human-draft-historical-resource-018",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-019",
+      "resource_ref": "human-draft-historical-resource-019",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-020",
+      "resource_ref": "human-draft-historical-resource-020",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-021",
+      "resource_ref": "human-draft-historical-resource-021",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-022",
+      "resource_ref": "human-draft-historical-resource-022",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-023",
+      "resource_ref": "human-draft-historical-resource-023",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-024",
+      "resource_ref": "human-draft-historical-resource-024",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-025",
+      "resource_ref": "human-draft-historical-resource-025",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-026",
+      "resource_ref": "human-draft-historical-resource-026",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-027",
+      "resource_ref": "human-draft-historical-resource-027",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-028",
+      "resource_ref": "human-draft-historical-resource-028",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-029",
+      "resource_ref": "human-draft-historical-resource-029",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-030",
+      "resource_ref": "human-draft-historical-resource-030",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-resource-stock-031",
+      "resource_ref": "human-draft-historical-resource-031",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "reorder_threshold": null,
+      "quantity": null,
+      "quality": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Illustrative inventory units and storage candidates; physical compatibility, capacities and quantities require review."
+}
