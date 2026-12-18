@@ -1,0 +1,147 @@
+{
+  "source_path": "data/research/licensed-mask-review-01.json",
+  "source_blob": "a6cea778426d24e0aee36d90038564ef1e8d7f78",
+  "notes": "One existing film mask comparison; Scavage color editions require mold evidence. Kenner Stalker not equated to Lost Tribe Stalker. No external recheck or queue mutation.",
+  "rows": [
+    {
+      "key": "prime1:MMPR-01DXS:1",
+      "component": "prop mask mirror visor",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:0",
+      "component": "alternate biomask",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "sideshow:400151:0",
+      "component": "life-size mask",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": "yautja-film-biomask-1987",
+      "comparison_group": null,
+      "decision": "comparison_candidate"
+    },
+    {
+      "key": "kenner:Cracked Tusk:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "kenner:Lava Planet:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "kenner:Nightstorm:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "kenner:Clan Leader:0",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "kenner:Scavage dark green:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": "kenner-scavage-mask",
+      "decision": "compare_color_and_mold"
+    },
+    {
+      "key": "kenner:Scavage light green:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": "kenner-scavage-mask",
+      "decision": "compare_color_and_mold"
+    },
+    {
+      "key": "kenner:Spiked Tail:0",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "kenner:Stalker:0",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "avoid_lost_tribe_homonym"
+    },
+    {
+      "key": "kenner:Lasershot:1",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "hcg:9437:0",
+      "component": "bio helmet replica",
+      "source_path": "data/research/hcg-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    },
+    {
+      "key": "historical:1:0",
+      "component": "helmet",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false,
+      "candidate_entity_id": null,
+      "comparison_group": null,
+      "decision": "retain_pending_model_evidence"
+    }
+  ]
+}
