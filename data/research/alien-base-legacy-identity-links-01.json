@@ -1,0 +1,100 @@
+{
+  "target_repository": "darknigthmare/alien_base",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "local_blob_sha": "7903e52b38ccb6a9163a3f0dab07bba4e9987d8e",
+  "links": [
+    {
+      "local_id": "yautja-game-archetype-avp-extinction-alien-drone",
+      "external_id": "bio.xenomorph.drone",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp-evolution-drone",
+      "external_id": "bio.xenomorph.drone",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-capcom-alien-warrior",
+      "external_id": "bio.xenomorph.warrior",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2010-alien-warrior",
+      "external_id": "bio.xenomorph.warrior",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp-evolution-warrior",
+      "external_id": "bio.xenomorph.warrior",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp-evolution-warrior-carved",
+      "external_id": "bio.xenomorph.warrior",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp-evolution-resurrection-warrior",
+      "external_id": "bio.xenomorph.warrior",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-toy-prime1-ryushi-warrior-alien",
+      "external_id": "bio.xenomorph.warrior",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-archetype-avp-extinction-alien-runner",
+      "external_id": "bio.xenomorph.runner",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-bestiarum-avp-evolution-runner",
+      "external_id": "bio.xenomorph.runner",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-game-archetype-avp2010-facehugger",
+      "external_id": "bio.xenomorph.facehugger",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-film-avp04-facehugger",
+      "external_id": "bio.xenomorph.facehugger",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    },
+    {
+      "local_id": "yautja-film-avp04-pyramid-chestburster",
+      "external_id": "bio.xenomorph.chestburster",
+      "relation": "biological_family_reference",
+      "preserve_local_id": true,
+      "exact_identity_verified": false
+    }
+  ],
+  "notes": "Family references only; AVP media and commercial variants preserved. Not runtime redirects."
+}
