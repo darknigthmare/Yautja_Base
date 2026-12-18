@@ -29,36 +29,6 @@
     },
     {
       "source": {
-        "id": "src-game-phg-anubis",
-        "title": "Patch Notes 3.2.0 — Anubis and Eye of Ra",
-        "url": "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078",
-        "publisher": "IllFonic, premier message officiel",
-        "source_type": "official",
-        "checked_at": "2026-11-06",
-        "supports": "Métadonnées et éléments explicitement nommés dans la publication."
-      },
-      "existing_entities": [
-        {
-          "id": "yautja-game-phg-class-anubis",
-          "name": "Anubis Predator — PHG"
-        },
-        {
-          "id": "yautja-game-phg-eye-of-ra",
-          "name": "Eye of Ra — PHG"
-        },
-        {
-          "id": "yautja-game-phg-handheld-plasma",
-          "name": "Handheld Plasma Caster — PHG"
-        },
-        {
-          "id": "yautja-game-phg-cosmetic-mask-anubis",
-          "name": "Biomask Anubis — PHG"
-        }
-      ],
-      "review_status": "source_content_pending"
-    },
-    {
-      "source": {
         "id": "src-game-phg-bionic242",
         "title": "Patch Notes 2.42 — Bionic and Bone mask",
         "url": "https://forum.predator.illfonic.com/t/patch-notes-2-42/28894",
@@ -291,6 +261,10 @@
     }
   ],
   "unindexed_patch_leads": [
+    {
+      "version": "2.0",
+      "status": "to_verify"
+    },
     {
       "version": "2.05",
       "status": "to_verify"
