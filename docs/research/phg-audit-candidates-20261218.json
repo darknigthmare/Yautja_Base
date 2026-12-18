@@ -2343,48 +2343,66 @@
     {
       "category": "fireteam_facewear",
       "name": "Reaper Ballistic Mask",
-      "status": "to_verify",
+      "status": "source_confirmed",
       "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
-      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
     },
     {
       "category": "fireteam_facewear_finish",
       "name": "Swamp",
       "parent": "Reaper Ballistic Mask",
-      "status": "to_verify",
+      "status": "source_confirmed",
       "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
-      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
     },
     {
       "category": "fireteam_facewear_finish",
       "name": "Snowblind",
       "parent": "Reaper Ballistic Mask",
-      "status": "to_verify",
+      "status": "source_confirmed",
       "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
-      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
     },
     {
       "category": "fireteam_facewear_finish",
       "name": "Deepwoods",
       "parent": "Reaper Ballistic Mask",
-      "status": "to_verify",
+      "status": "source_confirmed",
       "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
-      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
     },
     {
       "category": "fireteam_facewear_finish",
       "name": "Bloodred",
       "parent": "Reaper Ballistic Mask",
-      "status": "to_verify",
+      "status": "source_confirmed",
       "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
-      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
     },
     {
       "category": "fireteam_facepaint",
       "name": "Poncho",
-      "status": "to_verify",
+      "status": "source_confirmed",
       "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
-      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
     }
   ],
   "notes": [
@@ -2849,6 +2867,504 @@
     {
       "candidate": "S-R3D",
       "official_spelling": "S-RED"
+    }
+  ],
+  "patch_201_cosmetic_associations": [
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Tan",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Blue",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Brown",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Gray",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Woodland",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Desert",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green Tiger",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Sandstorm",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Digital Skin",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green Shatter",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Red Tiger",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Charcoal",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Blue Viper",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Neon",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green Hexagon",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Silver",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Kraken",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Viridian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Aurora",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Royal",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Decoy",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Ruin",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Harm",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Vanadium",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Crimson",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Olive",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Sage",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Systemic",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Apostle",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Marine",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Obsidian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Platinum",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Bronze",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Vanadium",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Crimson",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Olive",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Sage",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Systemic",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Apostle",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Marine",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Obsidian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Platinum",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Bronze",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Vanadium",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Crimson",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Olive",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Sage",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Systemic",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Apostle",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Marine",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Obsidian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Platinum",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Bronze",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Swamp",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Snowblind",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Deepwoods",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Bloodred",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
     }
   ]
 }
