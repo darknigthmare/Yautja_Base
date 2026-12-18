@@ -3962,6 +3962,303 @@
         "src-game-phg-patch201-part2"
       ],
       "note": "Compatibilité cutanée historique candidate issue du registre PHG; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-grave-scout",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-grave",
+      "to_id": "yautja-game-phg-class-scout",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-bruise-scout",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-bruise",
+      "to_id": "yautja-game-phg-class-scout",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-tension-scout",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-tension",
+      "to_id": "yautja-game-phg-class-scout",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-grave-hunter",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-grave",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-bruise-hunter",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-bruise",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-tension-hunter",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-tension",
+      "to_id": "yautja-game-phg-class-hunter",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-grave-berserker",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-grave",
+      "to_id": "yautja-game-phg-class-berserker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-bruise-berserker",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-bruise",
+      "to_id": "yautja-game-phg-class-berserker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-tension-berserker",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-tension",
+      "to_id": "yautja-game-phg-class-berserker",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-cell-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-cell",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-grave-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-grave",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-blood-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-blood",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-bruise-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-bruise",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-smash-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-smash",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-tension-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-tension",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-mottle-buried-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-mottle-buried",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-raptor-nuke-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-raptor-nuke",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-shatter-menace-alpha",
+      "from_id": "yautja-game-phg-cosmetic-skin-shatter-menace",
+      "to_id": "yautja-game-phg-class-alpha",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-cell-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-cell",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-default-grave-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-grave",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-blood-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-blood",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-classic-bruise-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-bruise",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-smash-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-smash",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-gator-tension-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-gator-tension",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-mottle-buried-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-mottle-buried",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-raptor-nuke-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-raptor-nuke",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
+    },
+    {
+      "id": "relation-phg-cosmetic-skin-shatter-menace-samurai",
+      "from_id": "yautja-game-phg-cosmetic-skin-shatter-menace",
+      "to_id": "yautja-game-phg-class-samurai",
+      "relationship": "related_reference",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Hypothèse de rapprochement par nom unique dans les familles candidates du registre; le motif parent n’est pas explicite dans la ligne historique. Source et identité à vérifier avant promotion."
     }
   ]
 }
