@@ -1,0 +1,74 @@
+{
+  "lot": 135,
+  "date": "2026-12-18",
+  "scope": "Structural snapshot; no independent source or visual certification",
+  "counts": {
+    "entities": 1807,
+    "phg": 506,
+    "relations": 568,
+    "sources": 312
+  },
+  "status": {
+    "to_verify": 173,
+    "verified": 182,
+    "partial": 151
+  },
+  "unsourced": [
+    "yautja-game-phg-perk-predator-adrenal-boost",
+    "yautja-game-phg-perk-predator-long-jump",
+    "yautja-game-phg-perk-predator-clotted",
+    "yautja-game-phg-perk-predator-energy-cell",
+    "yautja-game-phg-perk-predator-modified-reserve",
+    "yautja-game-phg-perk-predator-light-bender",
+    "yautja-game-phg-perk-predator-large-pouch",
+    "yautja-game-phg-perk-predator-height-advantage",
+    "yautja-game-phg-perk-predator-branch-master",
+    "yautja-game-phg-perk-predator-cooling-sync",
+    "yautja-game-phg-perk-predator-dithered-lens",
+    "yautja-game-phg-perk-predator-heated",
+    "yautja-game-phg-perk-predator-observant",
+    "yautja-game-phg-perk-predator-resourceful",
+    "yautja-game-phg-perk-predator-protection",
+    "yautja-game-phg-perk-predator-ironside",
+    "yautja-game-phg-specialization-fireteam-tracker",
+    "yautja-game-phg-specialization-fireteam-double-time",
+    "yautja-game-phg-trophy-african-dagger",
+    "yautja-game-phg-trophy-bobcat-skull",
+    "yautja-game-phg-trophy-coyote-skull",
+    "yautja-game-phg-trophy-flintlock-pistol",
+    "yautja-game-phg-trophy-khopesh",
+    "yautja-game-phg-trophy-nunchucks",
+    "yautja-game-phg-trophy-ottoman-dagger",
+    "yautja-game-phg-trophy-samurai-sword",
+    "yautja-game-phg-trophy-spartan-spear",
+    "yautja-game-phg-trophy-tomahawk",
+    "yautja-game-phg-trophy-viking-axe",
+    "yautja-game-phg-trophy-warhammer",
+    "yautja-game-phg-trophy-western-revolver",
+    "yautja-game-phg-trophy-wolf-skull",
+    "yautja-game-phg-cosmetic-predlocks-thinner",
+    "yautja-game-phg-cosmetic-predlocks-thick",
+    "yautja-game-phg-cosmetic-predlocks-young-blood",
+    "yautja-game-phg-cosmetic-predlocks-alpha-type-2",
+    "yautja-game-phg-cosmetic-predlocks-elder-type-2"
+  ],
+  "visualVerified": 0,
+  "checks": {
+    "duplicateIds": [
+      0,
+      0,
+      0
+    ],
+    "duplicateRelationPairs": 0,
+    "orphans": 0,
+    "missingSourceRefs": 0
+  },
+  "pending": [
+    "schema validation",
+    "npm tests",
+    "export rebuild",
+    "semantic deduplication",
+    "independent source verification",
+    "visual capture"
+  ]
+}
