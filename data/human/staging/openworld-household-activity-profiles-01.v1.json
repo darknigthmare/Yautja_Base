@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-household-activity-001",
+      "name": "Promenade familiale",
+      "household_ref": "human-draft-households-003",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-001",
+        "human-draft-personal-inventory-context-004"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-002",
+        "human-draft-behavior-016"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-002",
+      "name": "Sortie avec nourrisson",
+      "household_ref": "human-draft-households-003",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-003",
+        "human-draft-personal-inventory-context-006"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-002",
+        "human-draft-behavior-016"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-003",
+      "name": "Sortie familiale en véhicule",
+      "household_ref": "human-draft-households-003",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-005"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-007"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-004",
+      "name": "Parent seul en promenade",
+      "household_ref": "human-draft-households-004",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-001"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-002",
+        "human-draft-behavior-016"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-005",
+      "name": "Visite multigénérationnelle",
+      "household_ref": "human-draft-households-006",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-004",
+        "human-draft-personal-inventory-context-013"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-007",
+        "human-draft-behavior-004"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-006",
+      "name": "Couple en promenade",
+      "household_ref": "human-draft-households-002",
+      "inventory_context_candidate_refs": [],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-016",
+        "human-draft-behavior-017"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-007",
+      "name": "Couple senior au marché",
+      "household_ref": "human-draft-households-009",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-012",
+        "human-draft-personal-inventory-context-013"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-020"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-008",
+      "name": "Senior en visite",
+      "household_ref": "human-draft-households-010",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-013"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-007"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-009",
+      "name": "Repas de famille élargie",
+      "household_ref": "human-draft-households-013",
+      "inventory_context_candidate_refs": [],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-004",
+        "human-draft-behavior-002"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-010",
+      "name": "Vie quotidienne en colocation",
+      "household_ref": "human-draft-households-008",
+      "inventory_context_candidate_refs": [
+        "human-draft-personal-inventory-context-018"
+      ],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-018",
+        "human-draft-behavior-004"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-011",
+      "name": "Accueil de foyer colonial",
+      "household_ref": "human-draft-households-017",
+      "inventory_context_candidate_refs": [],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-005",
+        "human-draft-behavior-007"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-household-activity-012",
+      "name": "Rencontre familiale interespèces",
+      "household_ref": "human-draft-households-020",
+      "inventory_context_candidate_refs": [],
+      "behavior_candidate_refs": [
+        "human-draft-behavior-042",
+        "human-draft-behavior-050"
+      ],
+      "activity_scope": "ambient_social",
+      "member_count": null,
+      "location_ref": null,
+      "minor_hunt_eligible": false,
+      "pregnancy_hunt_eligible": false,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Ambient family and household activities only; protected characters excluded from hunting. No fixed schedules, spawn locations or automatic hostility."
+}
