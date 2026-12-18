@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-archetype-specialized-skill-link-086",
+      "archetype_ref": "human-draft-pecheur-prehistorique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-087",
+      "archetype_ref": "human-draft-potier-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-088",
+      "archetype_ref": "human-draft-marin-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-089",
+      "archetype_ref": "human-draft-berger-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-004",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-090",
+      "archetype_ref": "human-draft-charpentier-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-004",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-historical-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-091",
+      "archetype_ref": "human-draft-paysan-medieval",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-agriculture-003"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-092",
+      "archetype_ref": "human-draft-moine-copiste",
+      "primary_candidate_ref": "human-draft-specialized-skill-historical-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-093",
+      "archetype_ref": "human-draft-troubadour",
+      "primary_candidate_ref": "human-draft-specialized-skill-arts-003",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-arts-002"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-094",
+      "archetype_ref": "human-draft-pecheur-nordique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-095",
+      "archetype_ref": "human-draft-charpentier-nordique",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-004",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-096",
+      "archetype_ref": "human-draft-navigateur-nordique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-097",
+      "archetype_ref": "human-draft-skalde",
+      "primary_candidate_ref": "human-draft-specialized-skill-culture-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-098",
+      "archetype_ref": "human-draft-fermier-nordique",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-099",
+      "archetype_ref": "human-draft-paysan-japonais-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-100",
+      "archetype_ref": "human-draft-pecheur-japonais-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-101",
+      "archetype_ref": "human-draft-cartographe-maritime-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-102",
+      "archetype_ref": "human-draft-navigateur-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-103",
+      "archetype_ref": "human-draft-explorateur-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-community-005",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-104",
+      "archetype_ref": "human-draft-photographe-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-arts-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-105",
+      "archetype_ref": "human-draft-instituteur-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-culture-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-106",
+      "archetype_ref": "human-draft-relieur-historique",
+      "primary_candidate_ref": "human-draft-specialized-skill-historical-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false,
+      "era_compatibility_review_required": true
+    }
+  ],
+  "policy": "Historical gameplay candidates; era-specific tools and techniques require review."
+}
