@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-identity-human",
+      "name": "Humain biologique",
+      "identity": "biological_human",
+      "source_ref": null,
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-unknown",
+      "name": "Identité non confirmée",
+      "identity": "unknown",
+      "source_ref": null,
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-001",
+      "name": "Combat Synthetic",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-007",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-002",
+      "name": "Containment",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-008",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-003",
+      "name": "Detonator",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-009",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-004",
+      "name": "Enforcer",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-010",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-005",
+      "name": "Heavy",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-011",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-006",
+      "name": "Incinerator",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-012",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-007",
+      "name": "Sniper",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-013",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-008",
+      "name": "Trooper",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-014",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-identity-synthetic-009",
+      "name": "Working Joe",
+      "identity": "synthetic_candidate",
+      "source_ref": "human-draft-alien-base-person-link-015",
+      "biomask": {
+        "thermal_signature": "unverified",
+        "technology_signature": "unverified",
+        "identity_confidence": "unknown",
+        "display_unknown_until_confirmed": true
+      },
+      "animation_profile_ref": null,
+      "damage_profile_ref": null,
+      "repair_profile_ref": null,
+      "automatic_hostility": false,
+      "hunt_eligibility": "independent_review_required",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional identity and biomask classification layer. Synthetic references preserve source distinctions; no assumed thermal signatures, hostility, or canonical biology."
+}
