@@ -11,8 +11,8 @@
         },
         {
           "component": "sword",
-          "target_id": null,
-          "status": "unresolved",
+          "target_id": "yautja-toy-neca-elder-greyback-sword",
+          "status": "indexed_commercial",
           "merge": false
         },
         {
@@ -87,26 +87,28 @@
         },
         {
           "component": "collapsed sword",
-          "target_id": null,
+          "target_id": "yautja-film-badlands25-folding-sword",
           "status": "state_or_finish_review",
-          "merge": false
+          "merge": false,
+          "notes": "Existing Badlands folding sword family; Kwei-specific geometry not established."
         },
         {
           "component": "extended sword",
-          "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "target_id": "yautja-film-badlands25-folding-sword",
+          "status": "candidate_comparison",
+          "merge": false,
+          "notes": "Existing Badlands folding sword family; Kwei-specific geometry not established."
         },
         {
           "component": "Yautja toy",
-          "target_id": null,
-          "status": "unresolved",
+          "target_id": "yautja-toy-neca-kwei-cultural-toy",
+          "status": "indexed_commercial",
           "merge": false
         },
         {
           "component": "shield",
-          "target_id": null,
-          "status": "unresolved",
+          "target_id": "yautja-toy-neca-kwei-shield",
+          "status": "indexed_commercial",
           "merge": false
         }
       ]
