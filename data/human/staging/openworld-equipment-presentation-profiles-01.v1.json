@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-equipment-presentation-none",
+      "name": "Mains libres",
+      "presentation_key": "none",
+      "equipment_state_candidate_ref": "human-draft-equipment-states-001",
+      "context_refs": [
+        "human-draft-openworld-equipment-context-001",
+        "human-draft-openworld-equipment-context-002"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-tool",
+      "name": "Outil professionnel tenu",
+      "presentation_key": "tool",
+      "equipment_state_candidate_ref": "human-draft-equipment-states-004",
+      "context_refs": [
+        "human-draft-openworld-equipment-context-003",
+        "human-draft-openworld-equipment-context-004",
+        "human-draft-openworld-equipment-context-005"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-replica",
+      "name": "Réplique visible",
+      "presentation_key": "replica",
+      "equipment_state_candidate_ref": "human-draft-equipment-states-009",
+      "context_refs": [
+        "human-draft-openworld-equipment-context-006"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-not_carried",
+      "name": "Arme absente du personnage",
+      "presentation_key": "not_carried",
+      "equipment_state_candidate_ref": null,
+      "context_refs": [
+        "human-draft-openworld-equipment-context-007",
+        "human-draft-openworld-equipment-context-008"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-holstered",
+      "name": "Arme rangée sur soi",
+      "presentation_key": "holstered",
+      "equipment_state_candidate_ref": "human-draft-equipment-states-012",
+      "context_refs": [
+        "human-draft-openworld-equipment-context-009",
+        "human-draft-openworld-equipment-context-016"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-held",
+      "name": "Arme tenue sans engagement",
+      "presentation_key": "held",
+      "equipment_state_candidate_ref": null,
+      "context_refs": [
+        "human-draft-openworld-equipment-context-010"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-active",
+      "name": "Arme utilisée en combat fictif",
+      "presentation_key": "active",
+      "equipment_state_candidate_ref": null,
+      "context_refs": [
+        "human-draft-openworld-equipment-context-011"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-dropped",
+      "name": "Arme déposée",
+      "presentation_key": "dropped",
+      "equipment_state_candidate_ref": "human-draft-equipment-states-013",
+      "context_refs": [
+        "human-draft-openworld-equipment-context-012"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-disabled",
+      "name": "Arme hors service",
+      "presentation_key": "disabled",
+      "equipment_state_candidate_ref": "human-draft-equipment-states-014",
+      "context_refs": [
+        "human-draft-openworld-equipment-context-013"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-equipment-presentation-unknown",
+      "name": "Présentation non identifiée",
+      "presentation_key": "unknown",
+      "equipment_state_candidate_ref": null,
+      "context_refs": [
+        "human-draft-openworld-equipment-context-014",
+        "human-draft-openworld-equipment-context-015",
+        "human-draft-openworld-equipment-context-017",
+        "human-draft-openworld-equipment-context-018"
+      ],
+      "animation_ref": null,
+      "attachment_ref": null,
+      "asset_ref": null,
+      "hostility_inferred": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Visual presentation layer, not new equipment entities. Unknown and protected contexts never automatically imply hostility. Animation and attachment bindings pending."
+}
