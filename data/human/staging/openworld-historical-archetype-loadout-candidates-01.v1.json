@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-loadout-candidate-001",
+      "archetype_ref": "human-draft-gladiateur",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-antique-001"
+      ],
+      "shield_candidate_refs": [
+        "human-draft-historical-shield-antique-003"
+      ],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-002",
+      "archetype_ref": "human-draft-legionnaire-romain",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-antique-001"
+      ],
+      "shield_candidate_refs": [
+        "human-draft-historical-shield-antique-002"
+      ],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-antique-005",
+        "human-draft-historical-armor-antique-006",
+        "human-draft-historical-armor-antique-007"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-003",
+      "archetype_ref": "human-draft-centurion",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-antique-001"
+      ],
+      "shield_candidate_refs": [
+        "human-draft-historical-shield-antique-002"
+      ],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-antique-005",
+        "human-draft-historical-armor-antique-008"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-004",
+      "archetype_ref": "human-draft-chevalier",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-medieval-001"
+      ],
+      "shield_candidate_refs": [
+        "human-draft-historical-shield-medieval-002"
+      ],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-medieval-001",
+        "human-draft-historical-armor-medieval-006",
+        "human-draft-historical-armor-medieval-009"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-005",
+      "archetype_ref": "human-draft-ecuyer",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-medieval-002"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-medieval-004"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-006",
+      "archetype_ref": "human-draft-archer-medieval",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-medieval-006"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-medieval-004"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-007",
+      "archetype_ref": "human-draft-garde-de-chateau",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-medieval-004"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-medieval-003",
+        "human-draft-historical-armor-medieval-005"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-008",
+      "archetype_ref": "human-draft-guerrier-nordique",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-norse-001",
+        "human-draft-historical-weapon-norse-002"
+      ],
+      "shield_candidate_refs": [
+        "human-draft-historical-shield-norse-001"
+      ],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-norse-001",
+        "human-draft-historical-armor-norse-002"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-009",
+      "archetype_ref": "human-draft-samourai",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-east_asian-001",
+        "human-draft-historical-weapon-east_asian-005"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-japanese-001",
+        "human-draft-historical-armor-japanese-003",
+        "human-draft-historical-armor-japanese-004"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-010",
+      "archetype_ref": "human-draft-ronin",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-east_asian-001"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-011",
+      "archetype_ref": "human-draft-ashigaru",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-east_asian-003"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [
+        "human-draft-historical-armor-japanese-003"
+      ],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-012",
+      "archetype_ref": "human-draft-corsaire",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-early_modern-001"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-013",
+      "archetype_ref": "human-draft-pirate-historique",
+      "weapon_candidate_refs": [
+        "human-draft-historical-weapon-early_modern-001"
+      ],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-014",
+      "archetype_ref": "human-draft-trappeur-historique",
+      "weapon_candidate_refs": [],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-015",
+      "archetype_ref": "human-draft-paysan-medieval",
+      "weapon_candidate_refs": [],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-loadout-candidate-016",
+      "archetype_ref": "human-draft-pecheur-nordique",
+      "weapon_candidate_refs": [],
+      "shield_candidate_refs": [],
+      "armor_candidate_refs": [],
+      "selection_policy": "optional_visual_candidates_not_simultaneous_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "adult_combat_eligibility_requires_review": true,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional visual character customization candidates, not tactical loadouts; historical compatibility and existing inventory reconciliation pending. Empty arrays do not imply absence of other inventory."
+}
