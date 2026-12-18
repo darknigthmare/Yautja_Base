@@ -1,0 +1,160 @@
+{
+  "source_path": "data/research/badlands-genna-biodiversity-evidence-01.json",
+  "source_blob": "8343a1686f1f8df48318a79a826ea59054f3811a",
+  "catalogues": [
+    {
+      "path": "catalog/species.md",
+      "blob": "5899e03845e47794b17bee8858a30c4f564f7b09"
+    },
+    {
+      "path": "catalog/biology.md",
+      "blob": "2675de4f66923e2eb60393f2acb97d6c817c37b9"
+    },
+    {
+      "path": "catalog/character.md",
+      "blob": "de739c375fb9168872174588f53a4dbb3446152a"
+    },
+    {
+      "path": "catalog/location.md",
+      "blob": "44022a9acb9c971e21fc417c85fce48f9ce57fd3"
+    },
+    {
+      "path": "catalog/gameplay.md",
+      "blob": "76bb2361bf2e974e5ed602fab001436a85a27c73"
+    },
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/weapon.md",
+      "blob": "735aa7173f98de894a7a71f6beea86acc39bfbfb"
+    }
+  ],
+  "notes": "Alias keyword comparison only; inherited source claims not independently rechecked.",
+  "rows": [
+    {
+      "name": "Bone Bison",
+      "category": "fauna",
+      "observation": "Armored grazer adapted to razor grass",
+      "urls": [
+        "https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html",
+        "https://yautjaclan.com/news/official-predator-badlands-bone-bison-concept-art-gives-closer-look-at-genna-creature"
+      ],
+      "existing_id": null,
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": []
+    },
+    {
+      "name": "Rock Biter",
+      "category": "fauna",
+      "observation": "Giant rock-associated worm; director working name",
+      "urls": [
+        "https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html",
+        "https://www.artofvfx.com/predator-badlands-olivier-dumont-production-vfx-supervisor/"
+      ],
+      "existing_id": null,
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": []
+    },
+    {
+      "name": "Explosive caterpillars",
+      "category": "fauna",
+      "observation": "Explosive organisms",
+      "urls": [
+        "https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/"
+      ],
+      "existing_id": null,
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": []
+    },
+    {
+      "name": "Razor Grass",
+      "category": "flora",
+      "observation": "Sharp vegetation",
+      "urls": [
+        "https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html",
+        "https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/"
+      ],
+      "existing_id": null,
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": []
+    },
+    {
+      "name": "Elephant Tree vines",
+      "category": "flora",
+      "observation": "Aggressive coordinated vines",
+      "urls": [
+        "https://www.ausfilm.com.au/news/weta-fx-pilots-the-visual-effects-for-predator-badlands/"
+      ],
+      "existing_id": null,
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/species.md",
+          "heading": "## Coureur de lianes — VARA-KESH",
+          "id": "yautja-project-hive-ascension-vara-kesh-herd"
+        }
+      ]
+    },
+    {
+      "name": "Poison spike plant",
+      "category": "flora",
+      "observation": "Projectile-producing plant; descriptive label",
+      "urls": [
+        "https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/"
+      ],
+      "existing_id": null,
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": []
+    },
+    {
+      "name": "Kalisk",
+      "category": "fauna",
+      "observation": "Regeneration with layered anatomy",
+      "urls": [
+        "https://www.artofvfx.com/predator-badlands-olivier-dumont-production-vfx-supervisor/",
+        "https://www.ausfilm.com.au/news/weta-fx-pilots-the-visual-effects-for-predator-badlands/"
+      ],
+      "existing_id": "yautja-film-kalisk",
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/species.md",
+          "heading": "## Kalisk",
+          "id": "yautja-film-kalisk"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Bud",
+          "id": "yautja-film-bud"
+        }
+      ]
+    },
+    {
+      "name": "Bud",
+      "category": "character",
+      "observation": "Juvenile Kalisk",
+      "urls": [
+        "https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html"
+      ],
+      "existing_id": "yautja-film-bud",
+      "geometry_verified": false,
+      "runtime_export": false,
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Bud",
+          "id": "yautja-film-bud"
+        }
+      ]
+    }
+  ]
+}
