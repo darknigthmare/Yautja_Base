@@ -18,7 +18,12 @@
     },
     {
       "name": "Hammerhead",
-      "exact_matches": []
+      "exact_matches": [],
+      "alias_review": {
+        "target_id": "yautja-game-phg-human-weapon-hammerhead",
+        "status": "to_verify",
+        "reason": "Name or translation similarity; exact model identity not established."
+      }
     },
     {
       "name": "Mercenary 87",
@@ -32,7 +37,12 @@
     },
     {
       "name": "Plasma Rifle Prototype",
-      "exact_matches": []
+      "exact_matches": [],
+      "alias_review": {
+        "target_id": "yautja-game-phg-human-weapon-plasma-rifle",
+        "status": "to_verify",
+        "reason": "Name or translation similarity; exact model identity not established."
+      }
     },
     {
       "name": "ABR-Z",
@@ -118,7 +128,12 @@
     },
     {
       "name": "Dutch's Knife",
-      "exact_matches": []
+      "exact_matches": [],
+      "alias_review": {
+        "target_id": "yautja-game-phg-human-weapon-dutch-knife",
+        "status": "to_verify",
+        "reason": "Name or translation similarity; exact model identity not established."
+      }
     }
   ],
   "finishes": [
@@ -157,5 +172,10 @@
   ],
   "compatibilities": [],
   "status": "unverified",
-  "notes": "No compatibility inferred from Cartesian product. Exact normalized names are match leads, not identity certification."
+  "notes": "No compatibility inferred from Cartesian product. Exact normalized names are match leads, not identity certification.",
+  "alias_review_summary": {
+    "exact": 4,
+    "additional_leads": 3,
+    "unresolved": 21
+  }
 }
