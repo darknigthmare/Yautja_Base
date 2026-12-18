@@ -1,0 +1,81 @@
+{
+  "scope": "keyword mentions, not confirmed equipment identities; excludes previous 78 IDs",
+  "counts": {
+    "spike_banner": 1,
+    "implant": 1,
+    "hair": 1,
+    "prosthesis": 2
+  },
+  "rows": [
+    {
+      "id": "yautja-film-avp04-chopper-trophy-spikes",
+      "title": "Chopper trophy spikes — AVP 2004",
+      "category": "equipment",
+      "hits": [
+        {
+          "family": "spike_banner",
+          "term": "trophy spike",
+          "title_match": true
+        }
+      ],
+      "binding_status": "manual_review",
+      "runtime_export": false
+    },
+    {
+      "id": "yautja-film-dual-plasmacasters-wolf",
+      "title": "Double canon d’épaule de Wolf",
+      "category": "weapon",
+      "hits": [
+        {
+          "family": "implant",
+          "term": "implant",
+          "title_match": false
+        }
+      ],
+      "binding_status": "manual_review",
+      "runtime_export": false
+    },
+    {
+      "id": "yautja-film-wolf",
+      "title": "Wolf",
+      "category": "character",
+      "hits": [
+        {
+          "family": "hair",
+          "term": "tresse",
+          "title_match": false
+        }
+      ],
+      "binding_status": "manual_review",
+      "runtime_export": false
+    },
+    {
+      "id": "yautja-game-phg-class-jotun",
+      "title": "Jotun Predator — PHG",
+      "category": "character",
+      "hits": [
+        {
+          "family": "prosthesis",
+          "term": "prothès",
+          "title_match": false
+        }
+      ],
+      "binding_status": "manual_review",
+      "runtime_export": false
+    },
+    {
+      "id": "yautja-project-apex-cyborg",
+      "title": "Cyborg Yautja — création Apex Hunt",
+      "category": "character",
+      "hits": [
+        {
+          "family": "prosthesis",
+          "term": "prothès",
+          "title_match": false
+        }
+      ],
+      "binding_status": "manual_review",
+      "runtime_export": false
+    }
+  ]
+}
