@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-workshop-001",
+      "name": "Atelier de taille du silex",
+      "era_candidate": "historical_prehistoric",
+      "archetype_ref": "human-draft-tailleur-de-silex",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-002",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-108",
+      "zones": [
+        {
+          "name": "surface de taille",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "rangement de pierres",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "zone de collecte",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-002",
+      "name": "Fonderie de bronze antique",
+      "era_candidate": "historical_ancient",
+      "archetype_ref": "human-draft-artisan-du-bronze",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-003",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-109",
+      "zones": [
+        {
+          "name": "poste de fonderie",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "stockage de moules",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "réserve de matériaux",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-003",
+      "name": "Bureau de scribe antique",
+      "era_candidate": "historical_ancient",
+      "archetype_ref": "human-draft-scribe-antique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-004",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-110",
+      "zones": [
+        {
+          "name": "poste d'écriture",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "rangement de supports",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-004",
+      "name": "Atelier de mosaïque antique",
+      "era_candidate": "historical_ancient",
+      "archetype_ref": "human-draft-mosaiste",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-006",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-112",
+      "zones": [
+        {
+          "name": "surface de composition",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "réserve de tesselles",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-005",
+      "name": "Moulin médiéval",
+      "era_candidate": "historical_medieval",
+      "archetype_ref": "human-draft-meunier-medieval",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-007",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-113",
+      "zones": [
+        {
+          "name": "poste de mouture",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "réserve de grains",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "stockage de sacs",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-006",
+      "name": "Tannerie médiévale",
+      "era_candidate": "historical_medieval",
+      "archetype_ref": "human-draft-tanneur-medieval",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-008",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-114",
+      "zones": [
+        {
+          "name": "poste de travail du cuir",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "zone de séchage",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "réserve",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-007",
+      "name": "Atelier artisanal nordique",
+      "era_candidate": "historical_nordic",
+      "archetype_ref": "human-draft-artisan-nordique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-011",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-117",
+      "zones": [
+        {
+          "name": "établi",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "rangement d'outils",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-008",
+      "name": "Atelier artisanal japonais historique",
+      "era_candidate": "historical_japanese",
+      "archetype_ref": "human-draft-artisan-japonais-historique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-012",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-118",
+      "zones": [
+        {
+          "name": "poste artisanal",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "rangement de matériaux",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-009",
+      "name": "Voilerie historique",
+      "era_candidate": "historical_maritime",
+      "archetype_ref": "human-draft-maitre-voilier-historique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-013",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-119",
+      "zones": [
+        {
+          "name": "surface textile",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "stockage de cordages",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-010",
+      "name": "Tonnellerie historique",
+      "era_candidate": "historical_maritime",
+      "archetype_ref": "human-draft-tonnelier-historique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-014",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-120",
+      "zones": [
+        {
+          "name": "établi",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "stockage de douelles",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-011",
+      "name": "Bureau télégraphique historique",
+      "era_candidate": "historical_industrial",
+      "archetype_ref": "human-draft-telegraphiste",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-015",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-121",
+      "zones": [
+        {
+          "name": "poste de communication",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "bureau de registres",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-012",
+      "name": "Atelier ferroviaire historique",
+      "era_candidate": "historical_industrial",
+      "archetype_ref": "human-draft-cheminot-historique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-016",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-122",
+      "zones": [
+        {
+          "name": "poste de maintenance",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "réserve de pièces",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-013",
+      "name": "Imprimerie traditionnelle",
+      "era_candidate": "historical_industrial",
+      "archetype_ref": "human-draft-imprimeur-historique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-017",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-123",
+      "zones": [
+        {
+          "name": "poste d'impression",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "stockage de papier",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-014",
+      "name": "Atelier d'horlogerie historique",
+      "era_candidate": "historical_industrial",
+      "archetype_ref": "human-draft-horloger-historique",
+      "skill_ref": "human-draft-specialized-skill-historical-extension-018",
+      "skill_binding_ref": "human-draft-archetype-specialized-skill-link-124",
+      "zones": [
+        {
+          "name": "établi de précision",
+          "object_refs": [],
+          "asset_ref": null
+        },
+        {
+          "name": "rangement de composants",
+          "object_refs": [],
+          "asset_ref": null
+        }
+      ],
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Conceptual workshop layouts; historical accuracy, object bindings and assets pending."
+}
