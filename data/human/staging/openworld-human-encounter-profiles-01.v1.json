@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-encounter-001",
+      "name": "Bruit inhabituel",
+      "trigger": "sound_anomaly",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-033"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001",
+        "human-draft-interactions-002"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-002",
+      "name": "Silhouette aperçue",
+      "trigger": "visual_anomaly",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001",
+        "human-draft-interactions-002"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-003",
+      "name": "Distorsion du camouflage",
+      "trigger": "fictional_cloak_distortion",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001",
+        "human-draft-interactions-003"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-004",
+      "name": "Cri extraterrestre",
+      "trigger": "alien_vocalization",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-033"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-005",
+      "name": "Mimétisme vocal",
+      "trigger": "fictional_voice_mimicry",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-006",
+      "name": "Trace extraterrestre",
+      "trigger": "alien_trace",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-040"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-003"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-007",
+      "name": "Objet Yautja abandonné",
+      "trigger": "alien_object",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-002",
+        "human-draft-interactions-020"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-008",
+      "name": "Vaisseau aperçu",
+      "trigger": "alien_vessel",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-040"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-003"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-009",
+      "name": "Disparition signalée",
+      "trigger": "missing_person_report",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-032",
+        "human-draft-behavior-034",
+        "human-draft-behavior-040"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-010",
+      "name": "Danger environnemental",
+      "trigger": "environmental_hazard",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-014",
+        "human-draft-behavior-035",
+        "human-draft-behavior-036"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-013"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-011",
+      "name": "Alerte communautaire",
+      "trigger": "community_alert",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-033",
+        "human-draft-behavior-035",
+        "human-draft-behavior-036"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-014"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-012",
+      "name": "Retour au calme",
+      "trigger": "alert_resolved",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-039",
+        "human-draft-behavior-040"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-013",
+      "name": "Contact pacifique",
+      "trigger": "peaceful_contact",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-041",
+        "human-draft-behavior-042",
+        "human-draft-behavior-044"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-021"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-014",
+      "name": "Assistance Yautja",
+      "trigger": "player_assistance",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-043",
+        "human-draft-behavior-045"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-011",
+        "human-draft-interactions-014"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-015",
+      "name": "Reconnaissance d'un allié",
+      "trigger": "known_ally",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-045",
+        "human-draft-behavior-050"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-004",
+        "human-draft-interactions-024"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-016",
+      "name": "Défi volontaire adulte",
+      "trigger": "adult_voluntary_challenge",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-044",
+        "human-draft-behavior-050"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-030"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-017",
+      "name": "Reddition",
+      "trigger": "surrender",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-033",
+        "human-draft-behavior-044"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-004"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-018",
+      "name": "Rencontre avec un humain protégé",
+      "trigger": "protected_encounter",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-044",
+        "human-draft-behavior-047"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-014"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-019",
+      "name": "Équipement civil visible",
+      "trigger": "civil_equipment_observed",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-002"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-encounter-020",
+      "name": "Reprise de vie quotidienne",
+      "trigger": "routine_resumed",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-039"
+      ],
+      "interaction_candidate_refs": [
+        "human-draft-interactions-001"
+      ],
+      "protected_honor_refs": [
+        "human-draft-honor-classifications-009",
+        "human-draft-honor-classifications-011"
+      ],
+      "rules": {
+        "minor_hunt_eligible": false,
+        "pregnancy_hunt_eligible": false,
+        "weapon_ownership_implies_hostility": false,
+        "surrender_protected": true
+      },
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Player-facing fictional encounter candidates. Existing behaviors and interactions reused; no automatic hostility or hunt eligibility. Perception tuning, animation, AI and runtime integration pending."
+}
