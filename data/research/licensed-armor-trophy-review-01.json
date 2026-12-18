@@ -1,0 +1,547 @@
+{
+  "source_path": "data/research/licensed-component-semantic-review-02.json",
+  "source_blob": "cdb22eba67e8afaff19f270cef163e5e1a3af656",
+  "notes": "Keyword routing only; no new component identity or external verification.",
+  "rows": [
+    {
+      "key": "hot-toys:902001:1",
+      "component": "body armor",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:0",
+      "component": "opening gauntlet",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:1",
+      "component": "waist armor",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:3",
+      "component": "right gauntlet",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:4",
+      "component": "knee armor",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "leg",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:8",
+      "component": "two-blade gauntlet configuration",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:9",
+      "component": "three-blade gauntlet configuration",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:REMPR-01DXS:Dek:9",
+      "component": "illuminated plasmacaster and gauntlet",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:4",
+      "component": "gauntlet",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:5",
+      "component": "armor illumination",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300159:2",
+      "component": "armor",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300159:7",
+      "component": "wrist gauntlets",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:300158:0",
+      "component": "traditional armor",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kenner:Ultimate Predator:1",
+      "component": "claw gauntlet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hcg:9458:0",
+      "component": "armored arm",
+      "source_path": "data/research/hcg-component-crosswalk-01.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "iron-studios:618231959976:4",
+      "component": "textured armor",
+      "source_path": "data/research/iron-studios-component-crosswalk-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915859:2",
+      "component": "armor",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:9",
+      "component": "forearm gauntlets",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "arm",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:10",
+      "component": "knee protection",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "leg",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:11",
+      "component": "shin protection",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "leg",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "kotobukiya:SV15:1",
+      "component": "ornate armor",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:1:2",
+      "component": "armor",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:10:2",
+      "component": "waist armor",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "unspecified_geometry",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:902117:20",
+      "component": "rocky base with skull and alien head",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hot-toys:902167:0",
+      "component": "two skull necklaces",
+      "source_path": "data/research/hot-toys-unresolved-component-intake-01.json",
+      "review_class": "neck_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:ultimate-ahab:11",
+      "component": "Engineer skull trophy",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "neca:golden-angel:2",
+      "component": "trophy necklace",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "neck_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "hiya:Jungle Hunter Battle Damage:1",
+      "component": "skull",
+      "source_path": "data/research/hiya-unresolved-component-intake-02.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:7",
+      "component": "Billy trophy",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:8",
+      "component": "Mac skull",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-02UT:0",
+      "component": "five alien skull trophies",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:6",
+      "component": "human spine held in hand",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:7",
+      "component": "Yautja skull display",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mcfarlane:Celtic Predator:8",
+      "component": "removable trophy necklace",
+      "source_path": "data/research/mcfarlane-component-crosswalk-01.json",
+      "review_class": "neck_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "sideshow:3001581:0",
+      "component": "left hand holding skull trophy",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "iron-studios:618231959976:3",
+      "component": "right hand holding human skull",
+      "source_path": "data/research/iron-studios-component-crosswalk-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "iron-studios:618231959976:8",
+      "component": "belt bone trophies",
+      "source_path": "data/research/iron-studios-component-crosswalk-01.json",
+      "review_class": "body_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "pcs:915859:1",
+      "component": "held trophy unspecified",
+      "source_path": "data/research/pcs-component-crosswalk-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:5",
+      "component": "left trophy grip",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:21",
+      "component": "spinal bone bandolier",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "body_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:22",
+      "component": "mixed bone and skull bandolier",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "body_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "mezco:76102:23",
+      "component": "bone necklace",
+      "source_path": "data/research/mezco-component-crosswalk-01.json",
+      "review_class": "neck_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:0:1",
+      "component": "bone trophy necklace",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "neck_parure",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:4:0",
+      "component": "human skull",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    },
+    {
+      "key": "historical:6:1",
+      "component": "spinal trophy",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "trophy_identity_pending",
+      "required_evidence": [
+        "subject-specific reference",
+        "attachment and geometry comparison"
+      ],
+      "merge_authorized": false,
+      "runtime_export": false
+    }
+  ]
+}
