@@ -1018,11 +1018,12 @@
       "category": "fireteam_weapon",
       "name": "G-ROW",
       "status": "to_verify",
-      "possible_existing": [
-        "yautja-game-phg-map-overgrowth"
-      ],
+      "possible_existing": [],
       "source_lead": "https://hg.yautja.net/fireteam/weapons/",
-      "notes": "Research lead from lot 36; source not independently checked in this pass."
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-map-overgrowth"
+      ]
     },
     {
       "category": "fireteam_weapon",
@@ -1352,12 +1353,13 @@
       "category": "fireteam_finish",
       "name": "Tan",
       "status": "to_verify",
-      "possible_existing": [
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
         "yautja-game-phg-cosmetic-tank-predlocks",
         "yautja-game-phg-katana"
-      ],
-      "source_lead": "Patch 1.10; exact associations to verify",
-      "notes": "Research lead from lot 36; source not independently checked in this pass."
+      ]
     },
     {
       "category": "fireteam_finish",
@@ -1493,11 +1495,12 @@
       "category": "fireteam_finish",
       "name": "Aurora",
       "status": "to_verify",
-      "possible_existing": [
-        "yautja-game-phg-cosmetic-aurora"
-      ],
+      "possible_existing": [],
       "source_lead": "Patch 1.10; exact associations to verify",
-      "notes": "Research lead from lot 36; source not independently checked in this pass."
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-cosmetic-aurora"
+      ]
     },
     {
       "category": "fireteam_finish",
@@ -1527,11 +1530,12 @@
       "category": "fireteam_finish",
       "name": "Stalker",
       "status": "to_verify",
-      "possible_existing": [
-        "yautja-game-phg-specialization-stalker"
-      ],
+      "possible_existing": [],
       "source_lead": "Patch 1.10; exact associations to verify",
-      "notes": "Research lead from lot 36; source not independently checked in this pass."
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-specialization-stalker"
+      ]
     },
     {
       "category": "fireteam_finish",
@@ -1548,6 +1552,414 @@
       "possible_existing": [],
       "source_lead": "Patch 1.10; exact associations to verify",
       "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Pebbles",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Lavender",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Crimson",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Swamp",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Blood",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Bruise",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Pulse",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Seafoam",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Brush",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Ivy",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Cell",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Grave",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Aquatic",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Parched",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Moss",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Smash",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Tension",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Waves",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Marsh",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Chestnut",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Twilight",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Buried",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Ash",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Grape",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Dread",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Sand",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Fierce",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Algae",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Hydra",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Nuke",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Putrid",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Fracture",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Lush",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Cinnamon",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Menace",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Bleak",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Tsunami",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Nova",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Ogre",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Instinct",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Glypic",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Tyrant",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Warlord",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Paroxysm",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Ire",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Fury",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Skull",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Waves",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Sun",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Erode",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Cortex",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Retch",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Attend",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
     }
   ],
   "notes": [
