@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-group-001",
+      "name": "Groupe de pêcheurs",
+      "archetype_candidate_refs": [
+        "human-draft-pecheur",
+        "human-draft-marin"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-001",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-002",
+      "name": "Groupe de visiteurs",
+      "archetype_candidate_refs": [
+        "human-draft-touriste",
+        "human-draft-habitant-rural"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-002",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-003",
+      "name": "Équipe agricole",
+      "archetype_candidate_refs": [
+        "human-draft-agriculteur",
+        "human-draft-eleveur"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-003",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-004",
+      "name": "Expédition scientifique",
+      "archetype_candidate_refs": [
+        "human-draft-biologiste",
+        "human-draft-geologue"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-004",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-005",
+      "name": "Expédition archéologique",
+      "archetype_candidate_refs": [
+        "human-draft-archeologue",
+        "human-draft-explorateur"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-005",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-006",
+      "name": "Équipe de secours",
+      "archetype_candidate_refs": [
+        "human-draft-sauveteur",
+        "human-draft-ambulancier"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-016",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-007",
+      "name": "Équipage en escale",
+      "archetype_candidate_refs": [
+        "human-draft-marin",
+        "human-draft-capitaine"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-007",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-008",
+      "name": "Atelier collectif",
+      "archetype_candidate_refs": [
+        "human-draft-artisan",
+        "human-draft-charpentier"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-008",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-009",
+      "name": "Délégation interespèces",
+      "archetype_candidate_refs": [
+        "human-draft-diplomate",
+        "human-draft-explorateur"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-011",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-010",
+      "name": "Groupe de collègues",
+      "archetype_candidate_refs": [
+        "human-draft-fantassin",
+        "human-draft-officier"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-017",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-011",
+      "name": "Équipe technique",
+      "archetype_candidate_refs": [
+        "human-draft-ingenieur-militaire",
+        "human-draft-mecanicien"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-019",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-group-012",
+      "name": "Groupe médical",
+      "archetype_candidate_refs": [
+        "human-draft-medecin-militaire",
+        "human-draft-infirmier"
+      ],
+      "event_ref": "human-draft-openworld-dynamic-event-020",
+      "member_count": null,
+      "relationship_policy": "individual_identity_preserved",
+      "spawn_weight": null,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Ambient fictional group templates; no tactical formations, fixed composition or automatic hostility. Membership and spawning pending."
+}
