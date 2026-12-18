@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-001",
+      "name": "Combat Synthetic",
+      "identity_ref": "human-draft-openworld-identity-synthetic-001",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-002",
+      "name": "Containment",
+      "identity_ref": "human-draft-openworld-identity-synthetic-002",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-003",
+      "name": "Detonator",
+      "identity_ref": "human-draft-openworld-identity-synthetic-003",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-004",
+      "name": "Enforcer",
+      "identity_ref": "human-draft-openworld-identity-synthetic-004",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-005",
+      "name": "Heavy",
+      "identity_ref": "human-draft-openworld-identity-synthetic-005",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-006",
+      "name": "Incinerator",
+      "identity_ref": "human-draft-openworld-identity-synthetic-006",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-007",
+      "name": "Sniper",
+      "identity_ref": "human-draft-openworld-identity-synthetic-007",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-008",
+      "name": "Trooper",
+      "identity_ref": "human-draft-openworld-identity-synthetic-008",
+      "role_candidate": "noncombat_cooperation_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-synthetic-companion-review-009",
+      "name": "Working Joe",
+      "identity_ref": "human-draft-openworld-identity-synthetic-009",
+      "role_candidate": "technical_assistance_review",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-019",
+        "human-draft-interactions-021",
+        "human-draft-interactions-036"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "autonomy_and_consent_review_required": true,
+      "recruitment_enabled": false,
+      "departure_allowed": true,
+      "automatic_hostility": false,
+      "repair_profile_ref": null,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Candidate review only; existing synthetic identities do not establish recruitability, autonomy or canon compatibility. Noncombat cooperation concepts, no automatic recruitment."
+}
