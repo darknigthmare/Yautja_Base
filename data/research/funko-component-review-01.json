@@ -1,0 +1,62 @@
+{
+  "source_path": "data/research/funko-component-inventory-01.json",
+  "source_blob": "412488e8db849fbcc17a8cbd120ae03392241cd8",
+  "notes": "No exact identity inferred from stylized products. Retain all five in unresolved index pending evidence; no external source recheck.",
+  "rows": [
+    {
+      "research_key": "funko:31289:0",
+      "sku": "31289",
+      "edition": "Rory with Predator Mask",
+      "source_url": "https://funko.com/pop-rory-with-predator-mask/31289.html",
+      "component": "human wearing biomask",
+      "relation": "stylistic_reference_only",
+      "runtime_export": false,
+      "category": "cross_species_equipment_pose",
+      "candidate_entity_id": null
+    },
+    {
+      "research_key": "funko:61732:chase:0",
+      "sku": "61732:chase",
+      "edition": "Predator Vinyl SODA Chase",
+      "source_url": "https://funko.com/im/vinyl-soda-predator/61732.html",
+      "component": "unmasked variant",
+      "relation": "stylistic_reference_only",
+      "runtime_export": false,
+      "category": "portrait_state",
+      "candidate_entity_id": null
+    },
+    {
+      "research_key": "funko:90242b:0",
+      "sku": "90242b",
+      "edition": "Wolf Predator Chase",
+      "source_url": "https://www.funko.com/mx/pop-wolf-predator-chase/90242b.html",
+      "component": "masked variant",
+      "relation": "stylistic_reference_only",
+      "runtime_export": false,
+      "category": "portrait_state",
+      "candidate_entity_id": null
+    },
+    {
+      "research_key": "funko:6532:0",
+      "sku": "6532",
+      "edition": "Laser Blue Unmasked Predator Hikari",
+      "source_url": "https://funko.com/predator---laser-blue-unmasked-predator/6532.html",
+      "component": "metallic blue finish",
+      "relation": "stylistic_reference_only",
+      "runtime_export": false,
+      "category": "artistic_finish",
+      "candidate_entity_id": null
+    },
+    {
+      "research_key": "funko:6532:1",
+      "sku": "6532",
+      "edition": "Laser Blue Unmasked Predator Hikari",
+      "source_url": "https://funko.com/predator---laser-blue-unmasked-predator/6532.html",
+      "component": "unmasked design",
+      "relation": "stylistic_reference_only",
+      "runtime_export": false,
+      "category": "portrait_state",
+      "candidate_entity_id": null
+    }
+  ]
+}
