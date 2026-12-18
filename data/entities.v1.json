@@ -7689,7 +7689,7 @@
       "summary": "Parties privées avec paramètres personnalisables pour Hunt et Clash.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Historique : personnalisation des parties Hunt et Clash documentée par l’annonce Valkyrie. Paramètres et disponibilité actuels à vérifier.",
+      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Historique : personnalisation des parties Hunt et Clash documentée par l’annonce Valkyrie. Paramètres et disponibilité actuels à vérifier. Audit UI 133 : relever menus de configuration, paramètres et restrictions par version.",
       "visual_fidelity_verified": false
     },
     {
@@ -7750,7 +7750,7 @@
       "summary": "Mode asymétrique: un Predator face à une Fireteam de quatre.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture.",
+      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Audit UI 133 : relever séparément HUD Predator et Fireteam, objectifs, chronomètre, état des équipiers et écrans de fin de partie; disposition et présence exactes à contrôler.",
       "visual_fidelity_verified": false
     },
     {
@@ -7890,7 +7890,7 @@
       "summary": "Perception de chaleur utilisée pour repérer les proies.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé présentation requis : activation, désactivation, transition HUD et effets sonores; ne pas présumer une animation corporelle distincte. Audit VFX 132 : relever palette, contraste, silhouettes thermiques, transitions et superposition HUD; valeurs exactes non établies.",
+      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé présentation requis : activation, désactivation, transition HUD et effets sonores; ne pas présumer une animation corporelle distincte. Audit VFX 132 : relever palette, contraste, silhouettes thermiques, transitions et superposition HUD; valeurs exactes non établies. Audit UI 133 : inventorier les glyphes, cadres, indicateurs et transitions de vision sur captures datées; aucun asset certifié.",
       "visual_fidelity_verified": false
     },
     {
@@ -7910,7 +7910,7 @@
       "summary": "Analyse de la valeur d’un adversaire comme trophée.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé présentation requis : déclenchement, retour HUD et signal sonore; séquence corporelle éventuelle à confirmer.",
+      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé présentation requis : déclenchement, retour HUD et signal sonore; séquence corporelle éventuelle à confirmer. Audit UI 133 : relever indicateurs de sélection, progression et résultat du scan; libellés exacts à confirmer.",
       "visual_fidelity_verified": false
     },
     {
@@ -37243,7 +37243,7 @@
       "summary": "Vision nocturne activable pour les cartes de nuit.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Publication officielle du 28 octobre 2021 relue; état actuel et fidélité visuelle non contrôlés. Audit VFX 132 : relever palette, exposition, bruit visuel et transitions; ne pas assimiler à la vision thermique Yautja.",
+      "notes": "Publication officielle du 28 octobre 2021 relue; état actuel et fidélité visuelle non contrôlés. Audit VFX 132 : relever palette, exposition, bruit visuel et transitions; ne pas assimiler à la vision thermique Yautja. Audit UI 133 : distinguer la surcouche de vision nocturne du HUD humain standard.",
       "visual_fidelity_verified": false
     },
     {
