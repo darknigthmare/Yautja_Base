@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-weapon-subfamily-001",
+      "name": "Armements PHG à identifier précisément",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-005",
+        "human-draft-openworld-weapon-reference-008",
+        "human-draft-openworld-weapon-reference-009",
+        "human-draft-openworld-weapon-reference-010",
+        "human-draft-openworld-weapon-reference-011"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-subfamily-002",
+      "name": "Dispositifs EMP fictifs",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-007"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-subfamily-003",
+      "name": "Objets explosifs de jeu",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-014",
+        "human-draft-openworld-weapon-reference-019",
+        "human-draft-openworld-weapon-reference-021",
+        "human-draft-openworld-alien-weapon-reference-017",
+        "human-draft-openworld-alien-weapon-reference-018"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-subfamily-004",
+      "name": "Lanceurs de jeu",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-016",
+        "human-draft-openworld-weapon-reference-025",
+        "human-draft-openworld-alien-weapon-reference-011"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-subfamily-005",
+      "name": "Équipements à projectile spécialisés",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-alien-weapon-reference-002",
+        "human-draft-openworld-alien-weapon-reference-015"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-subfamily-006",
+      "name": "Matraques électriques fictives",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-alien-weapon-reference-014",
+        "human-draft-openworld-alien-weapon-reference-021"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-subfamily-007",
+      "name": "Équipement futuriste à identifier",
+      "parent_family_ref": "human-draft-openworld-weapon-family-010",
+      "reference_ids": [
+        "human-draft-openworld-alien-weapon-reference-022"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    }
+  ],
+  "policy": "Visual catalog refinement only; ambiguous named items retained for source verification, no operational specifications or identity merges."
+}
