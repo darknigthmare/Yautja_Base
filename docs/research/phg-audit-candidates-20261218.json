@@ -1,0 +1,3370 @@
+{
+  "scope": "PHG audit research backlog; not canonical entities",
+  "baseline_sha256": "5b7f2d65cea9503b6704b4a1a970629bdf2114500ad09d6e7d8008b42a531123",
+  "baseline_count": 147,
+  "coverage": [
+    {
+      "id": "cov-game-phg-arsenal",
+      "work_id": "work-game-phg",
+      "area": "Armes Predator et variantes",
+      "status": "partial",
+      "remaining": [
+        "Inventorier toutes animations de sortie/rangement, combos, attaques alternatives, projectiles, effets et matériaux.",
+        "Séparer modèle, reskin, arme fonctionnellement différente et équilibrage par patch."
+      ]
+    },
+    {
+      "id": "cov-game-phg-classes",
+      "work_id": "work-game-phg",
+      "area": "Classes Predator et DLC",
+      "status": "partial",
+      "remaining": [
+        "31 profils repérés; contrôler menu de la version possédée, dates par plateforme et éventuels contenus retirés.",
+        "Relever spécialisations autorisées, équipement, masque par défaut et divergences film/PHG pour chaque classe."
+      ]
+    },
+    {
+      "id": "cov-game-phg-cosmetics",
+      "work_id": "work-game-phg",
+      "area": "Masques, peaux, predlocks, armures et trophées",
+      "status": "partial",
+      "remaining": [
+        "Familles seulement indexées, pas totalité des teintes ni compatibilités.",
+        "Construire une matrice depuis le menu de chaque version, avec captures séparées avant/arrière/côtés et niveaux de déblocage."
+      ]
+    },
+    {
+      "id": "cov-game-phg-fireteam",
+      "work_id": "work-game-phg",
+      "area": "Fireteam, PNJ et factions",
+      "status": "partial",
+      "remaining": [
+        "Compléter toutes armes humaines, accessoires, grenades, perks, spécialisations, voix et skins.",
+        "Documenter distinction classes de base, personnages DLC, agents génériques et PNJ de mission."
+      ]
+    },
+    {
+      "id": "cov-game-phg-gear",
+      "work_id": "work-game-phg",
+      "area": "Outils et équipement",
+      "status": "partial",
+      "remaining": [
+        "Compléter inventaire médical, leurres audio, détecteurs, équipements anciens et limites de port.",
+        "Valider chaque interaction sous eau, camouflage, surcharge, arbres et perte du biomask."
+      ]
+    },
+    {
+      "id": "cov-game-phg-maps",
+      "work_id": "work-game-phg",
+      "area": "Cartes et variantes",
+      "status": "partial",
+      "remaining": [
+        "Six cartes indexées; relever tous sous-lieux, traversées, perchoirs, alarmes, objectifs, extraction et variantes jour/nuit.",
+        "Derailed: compléter par source primaire ou capture."
+      ]
+    },
+    {
+      "id": "cov-game-phg-missions",
+      "work_id": "work-game-phg",
+      "area": "Toutes missions Fireteam",
+      "status": "partial",
+      "remaining": [
+        "Indexer chaque mission par carte, donneur, étapes, objets, lieux et branches.",
+        "Les publications de lancement signalent 12 missions Airstrip et 12 Headquarters, sans fournir leur catalogue complet."
+      ]
+    },
+    {
+      "id": "cov-game-phg-modes",
+      "work_id": "work-game-phg",
+      "area": "Modes, progression et options",
+      "status": "partial",
+      "remaining": [
+        "Hunt, Clash et Custom Private indexés; relever toutes conditions de victoire, paramètres, progression, monnaie et Field Lockers."
+      ]
+    },
+    {
+      "id": "cov-game-phg-perks",
+      "work_id": "work-game-phg",
+      "area": "Perks et spécialisations",
+      "status": "partial",
+      "remaining": [
+        "Quinze spécialisations historiques indexées; perks et affectations récentes non intégralement dépouillés.",
+        "Faire un relevé exhaustif en jeu avec version, plateforme et capture; ne pas importer des statistiques communautaires comme canon."
+      ]
+    },
+    {
+      "id": "cov-game-phg-tapes",
+      "work_id": "work-game-phg",
+      "area": "Enregistrements et chronologie",
+      "status": "partial",
+      "remaining": [
+        "Relever toutes bandes Dutch, Isabelle et OWLF, titres exacts, ordre, narrateur, dates intradiégétiques et minutages.",
+        "Les articles prouvent leur présence; aucune transcription complète ou chronologie détaillée n’est prétendue ici."
+      ]
+    },
+    {
+      "id": "cov-game-phg-versions",
+      "work_id": "work-game-phg",
+      "area": "Versions et preuves",
+      "status": "partial",
+      "remaining": [
+        "Comparer patch 3.7.0 aux plateformes actuelles sans déduire la date de sortie d’une réponse de forum.",
+        "Ne citer que les messages officiels: les réactions communautaires servent de pistes QA, pas de faits d’univers."
+      ]
+    },
+    {
+      "id": "cov-game-phg-visual",
+      "work_id": "work-game-phg",
+      "area": "Références visuelles, sons et animations",
+      "status": "partial",
+      "remaining": [
+        "Aucun sprite, modèle, texture ni audio original du jeu n’a été extrait ou joint.",
+        "Enregistrer des références autorisées avec version, scène, angle, échelle, matériau, état de camouflage et source; distinguer description de reproduction."
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "category": "biomask",
+      "name": "Ravager",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "evidence": "Official patch names unlockable mask.",
+      "source_checked_at": "2026-12-18",
+      "tints": [
+        "Vanadium",
+        "Crimson",
+        "Olive",
+        "Sage",
+        "Systemic",
+        "Apostle",
+        "Marine",
+        "Obsidian",
+        "Platinum",
+        "Golden",
+        "Bronze"
+      ],
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Arthos",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "evidence": "Official patch names unlockable mask.",
+      "source_checked_at": "2026-12-18",
+      "tints": [
+        "Vanadium",
+        "Crimson",
+        "Olive",
+        "Sage",
+        "Systemic",
+        "Apostle",
+        "Marine",
+        "Obsidian",
+        "Platinum",
+        "Golden",
+        "Bronze"
+      ],
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Vex",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "evidence": "Official patch names unlockable mask.",
+      "source_checked_at": "2026-12-18",
+      "tints": [
+        "Vanadium",
+        "Crimson",
+        "Olive",
+        "Sage",
+        "Systemic",
+        "Apostle",
+        "Marine",
+        "Obsidian",
+        "Platinum",
+        "Golden",
+        "Bronze"
+      ],
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Wretch",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "evidence": "Official patch names unlockable mask.",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Haze",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "evidence": "Official patch names unlockable mask.",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Rival",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "evidence": "Official patch names unlockable mask.",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Default",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Inferno",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Plague",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Phoenix",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Phalanx",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Nocturne",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-system-night-maps"
+      ]
+    },
+    {
+      "category": "biomask",
+      "name": "Immortal",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "evidence": "Official patch mentions shader correction on this mask.",
+      "source_checked_at": "2026-12-18",
+      "tints": [
+        "Vanadium"
+      ],
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Saber",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Patch 2.19 names Saber (Dutch’s Shoulder Pauldron) in early access; September announcement confirms general availability.",
+      "additional_source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "biomask",
+      "name": "Relic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Fray",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Vapor",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Tank",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-cosmetic-tank-predlocks"
+      ]
+    },
+    {
+      "category": "biomask",
+      "name": "Vagrant",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Detox",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Abyss",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Remnant",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Spider",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Cyclone",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "biomask",
+      "name": "Witch",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-class-witch"
+      ]
+    },
+    {
+      "category": "skin",
+      "name": "Classic",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-classic-combistick"
+      ]
+    },
+    {
+      "category": "skin",
+      "name": "Default",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Gator",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Mottle",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Raptor",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "skin",
+      "name": "Shatter",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Thinner",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Thick",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Young Blood",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Alpha Type 2",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "predlocks",
+      "name": "Elder Type 2",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Massacre Machete",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "source_date": "2021-04-29",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "additional_source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-20-hotfix/21626",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Russian Pernach",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "source_date": "2021-04-29",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "additional_source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-20-hotfix/21626",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Lorena’s Amorcito",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "source_date": "2021-04-29",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "additional_source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-20-hotfix/21626",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Broken Ancient Sword",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-23/22899",
+      "source_date": "2021-07-19",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Indonesian Kris Dagger",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-23/22899",
+      "source_date": "2021-07-19",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Gold Medal",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-23/22899",
+      "source_date": "2021-07-19",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Unidentified Alien Skull",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-23/22899",
+      "source_date": "2021-07-19",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Prehistoric Mace",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+      "source_date": "2021-09-15",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Prehistoric Knife",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+      "source_date": "2021-09-15",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "Alien Hunter’s Trophy",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/three-new-trophies-and-saber-mask-now-available/23906",
+      "source_date": "2021-09-15",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Official announcement explicitly lists this unlockable Predator trophy.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "trophy",
+      "name": "African Dagger",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Bobcat Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Coyote Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Flintlock Pistol",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Khopesh",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Nunchucks",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Ottoman Dagger",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Samurai Sword",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Spartan Spear",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Tomahawk",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Viking Axe",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Warhammer",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Western Revolver",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "trophy",
+      "name": "Wolf Skull",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "mission",
+      "name": "Brilliance Among Ruin",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Bug in the System",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Dirty Water",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Drug Blaze",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Exposure",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Fractured Bloodline",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Fuel Cutoff",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Safe and Sorry",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Solar Sabotage",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "The Drug Lord",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Toxic",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "mission",
+      "name": "Weapon Destruction",
+      "status": "to_verify",
+      "possible_existing": [],
+      "map": "Overgrowth",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Community inventory lead from lot 38; briefing and map association not independently checked."
+    },
+    {
+      "category": "perk_predator",
+      "name": "Adrenal Boost",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Long Jump",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Clotted",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Down Range",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Fearless",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Impenetrable",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Patch documents correction to damage reduction.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "perk_predator",
+      "name": "Energy Cell",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Modified Reserve",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Light Bender",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Large Pouch",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Medic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Fast Hands",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Trapper",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Patch documents correction to repeated net interactions.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "perk_predator",
+      "name": "Height Advantage",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Branch Master",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Cooling Sync",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Dithered Lens",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Heated",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Observant",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Resourceful",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Protection",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_predator",
+      "name": "Ironside",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Field Medic",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Patch adjusts health of revived teammates.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Sniper",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Spotter",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Tracker",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-specialization-tracker"
+      ]
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Duelist",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Fanatic",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Leader",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Deadly",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Overseer",
+      "status": "source_confirmed",
+      "possible_existing": [],
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "source_checked_at": "2026-12-18",
+      "evidence": "Patch fixes incorrect downed-state interaction.",
+      "source_review_status": "official_post_rechecked",
+      "verified_scope": "Named item or mechanic explicitly mentioned; current availability and visual fidelity not established."
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Amphibious",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Unleashed",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Reckless",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "specialization_fireteam",
+      "name": "Double Time",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Yautja's Bane",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Thick Skin",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Quick Release",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Gearhead",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Double Time",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Fast Hands",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Dexterous",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Ice Cold",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Pig in Shit",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Silent",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Sixth Sense",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Heavy Hitter",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Weapons Training",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Action Hero",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Multitasker",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Iron Lungs",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Efficient",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Prepper",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Body Armor",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "perk_fireteam",
+      "name": "Sludge Blood",
+      "status": "to_verify",
+      "possible_existing": []
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "QR-4",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "G-ROW",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-map-overgrowth"
+      ]
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "AR-W",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "GOSL-R",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "Hammerhead",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-human-weapon-hammerhead"
+      ],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "Mercenary 87",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-human-weapon-mercenary87"
+      ],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "OWLF Pit Bull",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "Plasma Rifle Prototype",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "ABR-Z",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "SAWZ-50",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "7EN",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "NRV-E",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-human-weapon-nrv-e"
+      ],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "PDW-Z",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "ZR-55",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "Z-06",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "GRIMTECH19",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "1011-12",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "2XL",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "DJL-33",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "XDB-12",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "CS-12",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "RP-103",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "D34-D",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "B34S-T",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-human-weapon-b34s-t"
+      ],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "S-R3D",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "PDL",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-human-weapon-pdl"
+      ],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "Basic Knife",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_weapon",
+      "name": "Dutch's Knife",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "EMP Mine",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-human-weapon-emp-mine"
+      ],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Self Revive Syrette",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "U.A.V. Scanner",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "A.C.I.G.",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Medical Kit",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Ammo Bag",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Field Syrette",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Frag Grenade",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Smoke Grenade",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Flashbang",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Thermal Decoy",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_gear",
+      "name": "Noise Maker",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "https://hg.yautja.net/fireteam/weapons/",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Green",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Tan",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-cosmetic-tank-predlocks",
+        "yautja-game-phg-katana"
+      ]
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Blue",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Brown",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Gray",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Woodland",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Desert",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Green Tiger",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Sandstorm",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Digital",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Green Shatter",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Red Tiger",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Charcoal",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Blue Viper",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Green Hexagon",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Silver",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Golden",
+      "status": "to_verify",
+      "possible_existing": [
+        "yautja-game-phg-cosmetic-armor-gold"
+      ],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Viridian",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Aurora",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-cosmetic-aurora"
+      ]
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "JunkYardDog",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Drip",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Monarch",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Stalker",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass.",
+      "rejected_matches": [
+        "yautja-game-phg-specialization-stalker"
+      ]
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Butcher",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Rival",
+      "status": "to_verify",
+      "possible_existing": [],
+      "source_lead": "Patch 1.10; exact associations to verify",
+      "notes": "Research lead from lot 36; source not independently checked in this pass."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Pebbles",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Lavender",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Crimson",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Swamp",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Blood",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Classic",
+      "name": "Bruise",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Pulse",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Seafoam",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Brush",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Ivy",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Cell",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Default",
+      "name": "Grave",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Aquatic",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Parched",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Moss",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Smash",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Tension",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Gator",
+      "name": "Waves",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Marsh",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Chestnut",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Twilight",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Buried",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Ash",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Grape",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Mottle",
+      "name": "Dread",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Sand",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Fierce",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Algae",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Hydra",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Nuke",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Raptor",
+      "name": "Putrid",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Fracture",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Lush",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Cinnamon",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Menace",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Bleak",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "skin_tint",
+      "parent": "Shatter",
+      "name": "Tsunami",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact patch and compatibility require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Nova",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Ogre",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Instinct",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Glypic",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Tyrant",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Warlord",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "armor_mask_finish",
+      "name": "Paroxysm",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Ire",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Fury",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Skull",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Waves",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Sun",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Erode",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Cortex",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Retch",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "warpaint",
+      "name": "Attend",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "notes": "Prior audit lead; exact source and category require verification."
+    },
+    {
+      "category": "overgrowth_insertion",
+      "name": "Pyramid",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "overgrowth_insertion",
+      "name": "Waterfall",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "overgrowth_insertion",
+      "name": "Construction Zone",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "overgrowth_insertion",
+      "name": "Downed Cargo Plane",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Corps Yautja découvert",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Documentation scientifique",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Technologie de drone Stargazer",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Composants technologiques Yautja",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Artefacts archéologiques",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Statue avec passage dissimulé",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Notes de fouilles",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Caisse technologique",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Système de communication satellite",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Dispositif d'interférence",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Modulateur vocal",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Échantillons d'eau contaminée",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Artefacts culturels volés",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_object",
+      "name": "Réseau énergétique solaire",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "Data Leak",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "Discovery",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "Jammed Up",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "Jump Drive",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "One Sweet Deal",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "Pulling Plugs",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "Smooth Talk",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "The Cache",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "The Runaround",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "The Ancients",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "mission_name",
+      "name": "False Positive",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
+      "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "audio_collection",
+      "name": "OWLF Tapes — série 1",
+      "status": "to_verify",
+      "notes": "Collection candidate; existence and exact title require independent evidence."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 1 (titre provisoire)",
+      "ordinal": 1,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 2 (titre provisoire)",
+      "ordinal": 2,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 3 (titre provisoire)",
+      "ordinal": 3,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 4 (titre provisoire)",
+      "ordinal": 4,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Remedy",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Maim",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Coup",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Schism",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Breakdown",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Force",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_finish",
+      "name": "Hazard",
+      "status": "to_verify",
+      "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_facewear",
+      "name": "Reaper Ballistic Mask",
+      "status": "source_confirmed",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Swamp",
+      "parent": "Reaper Ballistic Mask",
+      "status": "source_confirmed",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Snowblind",
+      "parent": "Reaper Ballistic Mask",
+      "status": "source_confirmed",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Deepwoods",
+      "parent": "Reaper Ballistic Mask",
+      "status": "source_confirmed",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Bloodred",
+      "parent": "Reaper Ballistic Mask",
+      "status": "source_confirmed",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
+    },
+    {
+      "category": "fireteam_facepaint",
+      "name": "Poncho",
+      "status": "source_confirmed",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review.",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_checked_at": "2026-12-18",
+      "source_review_status": "official_post_rechecked"
+    }
+  ],
+  "notes": [
+    "Candidate names from prior audit discussion, not independently source-certified in this commit.",
+    "Substring matches are review hints, not identity matches.",
+    "No generated exports modified."
+  ],
+  "audio_research": {
+    "existing_collections": [
+      {
+        "id": "yautja-game-phg-system-dutch-tapes",
+        "summary": "Récit audio distribué par progression.",
+        "source_ids": [
+          "src-game-phg-dutch"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-system-isabelle-tapes",
+        "summary": "Quatre enregistrements de récit déblocables.",
+        "source_ids": [
+          "src-game-phg-cleopatra"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-system-owlf-tapes2",
+        "summary": "Renseignements supplémentaires sur Stargazer et Keyes.",
+        "source_ids": [
+          "src-game-phg-isabelle"
+        ]
+      }
+    ],
+    "extraction_fields": [
+      "official_title",
+      "ordinal",
+      "speaker",
+      "in_universe_date",
+      "duration",
+      "timestamp",
+      "summary",
+      "mentioned_entities",
+      "unlock_condition",
+      "game_version",
+      "source"
+    ],
+    "research_topics": [
+      "Dutch chronology",
+      "OWLF personnel",
+      "Stargazer activities",
+      "Keyes identities",
+      "recovered technology",
+      "Yautja biology"
+    ],
+    "notes": "Research topics are not assertions about individual recordings."
+  },
+  "visual_research": {
+    "status": "planning_only",
+    "certified_assets": 0,
+    "production_targets": [
+      {
+        "category": "animation",
+        "count": 872
+      },
+      {
+        "category": "environment",
+        "count": 1232
+      },
+      {
+        "category": "sfx",
+        "count": 562
+      },
+      {
+        "category": "hud_ui",
+        "count": 480
+      },
+      {
+        "category": "vfx",
+        "count": 398
+      }
+    ],
+    "reference_requirements": [
+      "source_url",
+      "game_version",
+      "platform",
+      "capture_timestamp",
+      "entity_id",
+      "view",
+      "variant",
+      "rights",
+      "verification"
+    ],
+    "views": [
+      "front",
+      "rear",
+      "left",
+      "right",
+      "three_quarter",
+      "top",
+      "first_person"
+    ],
+    "modular_parts": [
+      "head",
+      "mandibles",
+      "biomask",
+      "predlocks",
+      "torso",
+      "arms",
+      "legs",
+      "armor",
+      "gauntlets",
+      "backpack",
+      "plasma_caster",
+      "trophy"
+    ],
+    "notes": "Original production planning targets from prior audit, not measured PHG assets or confirmed missing official models. No source media redistributed."
+  },
+  "final_source_review": {
+    "date": "2026-12-18",
+    "count": 22,
+    "scope": "Five official forum publications read; all 22 named candidates confirmed in developer posts, including Immortal as existing mask and four skills as balance or bugfix mentions.",
+    "canonical_integration": false,
+    "tests_run": false
+  },
+  "human_customization_research": {
+    "families": [
+      "headwear",
+      "facewear",
+      "eyewear",
+      "facepaint",
+      "uniform",
+      "body_armor",
+      "gloves",
+      "boots",
+      "backpack",
+      "insignia",
+      "hair",
+      "facial_hair"
+    ],
+    "notes": "Original modular taxonomy, not confirmed PHG inventory."
+  },
+  "verified_finish_associations": [
+    {
+      "finish": "Remedy",
+      "weapon": "1011-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "2XL",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "GrimTech19",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "ZR-55",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "7-06",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "PDW-Z",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "CS-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "XDB-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "DJL-33",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "AR-W",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "QR-4",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "GOSL-R",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "G-ROW",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "7EN",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "SAWZ-50",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "ABR-Z",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "RP-103",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "S-RED",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "D34-D",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Remedy",
+      "weapon": "HammerHead",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "1011-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "2XL",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "GrimTech19",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "ZR-55",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "7-06",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "PDW-Z",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "CS-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "XDB-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "DJL-33",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "AR-W",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "QR-4",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "GOSL-R",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "G-ROW",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "7EN",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "SAWZ-50",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "ABR-Z",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "RP-103",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "S-RED",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "D34-D",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Maim",
+      "weapon": "HammerHead",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "1011-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "2XL",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "GrimTech19",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "ZR-55",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "7-06",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "PDW-Z",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "CS-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "XDB-12",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "DJL-33",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "AR-W",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "QR-4",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "GOSL-R",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "G-ROW",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "7EN",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "SAWZ-50",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "ABR-Z",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "RP-103",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "S-RED",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "D34-D",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Coup",
+      "weapon": "HammerHead",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552"
+    },
+    {
+      "finish": "Schism",
+      "weapon": "Plasma Rifle Prototype",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+    },
+    {
+      "finish": "Breakdown",
+      "weapon": "Plasma Rifle Prototype",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+    },
+    {
+      "finish": "Force",
+      "weapon": "Plasma Rifle Prototype",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974"
+    }
+  ],
+  "alias_corrections_pending": [
+    {
+      "candidate": "Z-06",
+      "official_spelling": "7-06"
+    },
+    {
+      "candidate": "S-R3D",
+      "official_spelling": "S-RED"
+    }
+  ],
+  "patch_201_cosmetic_associations": [
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Tan",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Blue",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Brown",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Gray",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Woodland",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Desert",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green Tiger",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Sandstorm",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Digital Skin",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green Shatter",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Red Tiger",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Charcoal",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Blue Viper",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Neon",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Green Hexagon",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Silver",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Kraken",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Viridian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Aurora",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Royal",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Decoy",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Ruin",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "OWLF Pitbull",
+      "finish": "Harm",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Vanadium",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Crimson",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Olive",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Sage",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Systemic",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Apostle",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Marine",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Obsidian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Platinum",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Ravager",
+      "finish": "Bronze",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Vanadium",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Crimson",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Olive",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Sage",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Systemic",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Apostle",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Marine",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Obsidian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Platinum",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Arthos",
+      "finish": "Bronze",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Vanadium",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Crimson",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Olive",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Sage",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Systemic",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Apostle",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Marine",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Obsidian",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Platinum",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Golden",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Vex",
+      "finish": "Bronze",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Swamp",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Snowblind",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Deepwoods",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    },
+    {
+      "parent": "Reaper Ballistic Mask",
+      "finish": "Bloodred",
+      "source_url": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "source_date": "2020-08-28",
+      "checked_at": "2026-12-18",
+      "verification": "source_confirmed"
+    }
+  ]
+}

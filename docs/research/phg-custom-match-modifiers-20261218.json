@@ -1,0 +1,238 @@
+{
+  "existing_entities": [
+    {
+      "id": "yautja-game-phg-faction-pmc",
+      "name": "PMC soldiers — PHG",
+      "source_ids": [
+        "src-game-phg-about"
+      ],
+      "summary": "Combattants privés équipés pour défendre leurs positions."
+    },
+    {
+      "id": "yautja-game-phg-system-custom-private",
+      "name": "Custom Private — PHG",
+      "source_ids": [
+        "src-game-phg-valkyrie"
+      ],
+      "summary": "Parties privées avec paramètres personnalisables pour Hunt et Clash."
+    }
+  ],
+  "parameter_proposals": [
+    {
+      "family": "movement",
+      "key": "gravity",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "movement",
+      "key": "movement_speed",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "movement",
+      "key": "jump_height",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "movement",
+      "key": "stamina",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "combat",
+      "key": "damage",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "combat",
+      "key": "health",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "combat",
+      "key": "friendly_fire",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "combat",
+      "key": "melee_damage",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "resources",
+      "key": "ammo",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "resources",
+      "key": "gear_charges",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "resources",
+      "key": "energy",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "resources",
+      "key": "cooldowns",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "detection",
+      "key": "thermal_vision",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "detection",
+      "key": "target_isolation",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "detection",
+      "key": "spotting",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "detection",
+      "key": "cloak",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "match",
+      "key": "time_limit",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "match",
+      "key": "team_size",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "match",
+      "key": "respawn",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "match",
+      "key": "objective_rules",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "environment",
+      "key": "time_of_day",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "environment",
+      "key": "weather",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "environment",
+      "key": "ai_density",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    },
+    {
+      "family": "environment",
+      "key": "wildlife_density",
+      "status": "original_design_proposal",
+      "phg_availability": "unverified"
+    }
+  ],
+  "notes": "No claim that proposed settings exist in PHG. Existing metadata only; no source review.",
+  "official_patch_214": {
+    "url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+    "date": "2021-02-16",
+    "checked_at": "2026-12-18",
+    "categories": [
+      "Clash",
+      "Hunt",
+      "AI",
+      "Fireteam",
+      "Fun",
+      "General",
+      "HUD",
+      "Predator",
+      "Weapons/Gear"
+    ],
+    "presets": [
+      {
+        "name": "Classic Clash",
+        "mode": "Clash"
+      },
+      {
+        "name": "Stabbers Only",
+        "mode": "Clash"
+      },
+      {
+        "name": "Classic Hunt",
+        "mode": "Hunt"
+      },
+      {
+        "name": "Hardcore Hunt",
+        "mode": "Hunt"
+      },
+      {
+        "name": "Lunar Shooter",
+        "mode": "Hunt"
+      },
+      {
+        "name": "The Floor Is Lava",
+        "mode": "Hunt"
+      }
+    ],
+    "historical_facts": [
+      {
+        "entity": "B34S-T Rocket Launcher",
+        "unlock_level": 24
+      },
+      {
+        "entity": "Samurai mask",
+        "finish": "Azure",
+        "note": "Warpaint compatibility bug corrected"
+      },
+      {
+        "entity": "Immortal mask",
+        "finish": "Vanadium",
+        "note": "Shader application corrected"
+      },
+      {
+        "entity": "Elder",
+        "note": "Skin pattern application to body corrected"
+      },
+      {
+        "entity": "Battle Axe",
+        "note": "Alternative attack gains bleeding effect"
+      },
+      {
+        "entity": "HUD",
+        "note": "Option to disable in Video settings"
+      }
+    ],
+    "scope": "Official first post, lines 10–111; exact preset parameter values not stated."
+  }
+}

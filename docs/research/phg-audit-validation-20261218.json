@@ -1,0 +1,44 @@
+{
+  "candidate_count": 292,
+  "duplicate_keys": 0,
+  "status_counts": {
+    "source_confirmed": 28,
+    "to_verify": 264
+  },
+  "category_counts": {
+    "biomask": 25,
+    "skin": 6,
+    "predlocks": 5,
+    "trophy": 24,
+    "mission": 12,
+    "perk_predator": 22,
+    "specialization_fireteam": 13,
+    "perk_fireteam": 20,
+    "fireteam_weapon": 28,
+    "fireteam_gear": 12,
+    "fireteam_finish": 32,
+    "skin_tint": 37,
+    "armor_mask_finish": 7,
+    "warpaint": 9,
+    "overgrowth_insertion": 4,
+    "mission_object": 14,
+    "mission_name": 11,
+    "audio_collection": 1,
+    "audio_recording": 4,
+    "fireteam_facewear": 1,
+    "fireteam_facewear_finish": 4,
+    "fireteam_facepaint": 1
+  },
+  "invalid_existing_ids": [],
+  "confirmed_without_url": [],
+  "baseline_matches": true,
+  "visual_target_total": 3544,
+  "source_contents_rechecked": false,
+  "npm_tests_run": false,
+  "notes": "Lot 80 structural recount. Inherited source-confirmation claims and association contents not independently substantiated in this audit. No canonical integration or npm tests.",
+  "association_counts": {
+    "weapon_finishes": 63,
+    "patch_201_cosmetics": 62,
+    "class_tints": 127
+  }
+}

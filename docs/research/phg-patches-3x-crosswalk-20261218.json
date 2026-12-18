@@ -1,0 +1,148 @@
+{
+  "scope": "PHG 3.x and later indexed source crosswalk",
+  "records": [
+    {
+      "source": {
+        "id": "src-game-phg-anubis",
+        "title": "Patch Notes 3.2.0 — Anubis and Eye of Ra",
+        "url": "https://forum.predator.illfonic.com/t/patch-notes-3-2-0/36078",
+        "publisher": "IllFonic, premier message officiel",
+        "source_type": "official",
+        "checked_at": "2026-11-06",
+        "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+      },
+      "existing_entities": [
+        {
+          "id": "yautja-game-phg-class-anubis",
+          "name": "Anubis Predator — PHG"
+        },
+        {
+          "id": "yautja-game-phg-eye-of-ra",
+          "name": "Eye of Ra — PHG"
+        },
+        {
+          "id": "yautja-game-phg-handheld-plasma",
+          "name": "Handheld Plasma Caster — PHG"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-mask-anubis",
+          "name": "Biomask Anubis — PHG"
+        }
+      ],
+      "review_status": "source_content_pending"
+    },
+    {
+      "source": {
+        "id": "src-game-phg-father",
+        "title": "The Father Predator joins the hunt! — patch 3.7.0",
+        "url": "https://forum.predator.illfonic.com/t/the-father-predator-joins-the-hunt/37649",
+        "publisher": "IllFonic, premier message officiel",
+        "source_type": "official",
+        "checked_at": "2026-11-06",
+        "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+      },
+      "existing_entities": [
+        {
+          "id": "yautja-game-phg-class-father",
+          "name": "Father Predator — PHG"
+        },
+        {
+          "id": "yautja-game-phg-yautja-sword",
+          "name": "Yautja Sword — PHG"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-mask-father",
+          "name": "Biomask Father / Njohrr — PHG"
+        }
+      ],
+      "review_status": "source_content_pending"
+    },
+    {
+      "source": {
+        "id": "src-game-phg-feral300",
+        "title": "Patch Notes 3.0.0 — Feral and ninth generation update",
+        "url": "https://forum.predator.illfonic.com/t/patch-notes-3-0-0/33939",
+        "publisher": "IllFonic, premier message officiel",
+        "source_type": "official",
+        "checked_at": "2026-11-06",
+        "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+      },
+      "existing_entities": [
+        {
+          "id": "yautja-game-phg-class-feral",
+          "name": "Feral Predator — PHG"
+        }
+      ],
+      "review_status": "source_content_pending"
+    },
+    {
+      "source": {
+        "id": "src-game-phg-feral310",
+        "title": "Patch Notes 3.1.0 — Feral equipment",
+        "url": "https://forum.predator.illfonic.com/t/patch-notes-3-1-0/34699",
+        "publisher": "IllFonic, premier message officiel",
+        "source_type": "official",
+        "checked_at": "2026-11-06",
+        "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+      },
+      "existing_entities": [
+        {
+          "id": "yautja-game-phg-bear-trap",
+          "name": "Bear Trap — PHG"
+        },
+        {
+          "id": "yautja-game-phg-crossbolt-gun",
+          "name": "Crossbolt Gun — PHG"
+        },
+        {
+          "id": "yautja-game-phg-feral-shield",
+          "name": "Shield — Feral — PHG"
+        },
+        {
+          "id": "yautja-game-phg-feral-spear",
+          "name": "Feral Spear — PHG"
+        },
+        {
+          "id": "yautja-game-phg-map-backwater",
+          "name": "Backwater — PHG"
+        },
+        {
+          "id": "yautja-game-phg-map-overgrowth",
+          "name": "Overgrowth — PHG"
+        },
+        {
+          "id": "yautja-game-phg-netgun",
+          "name": "Net Gun — PHG"
+        }
+      ],
+      "review_status": "source_content_pending"
+    },
+    {
+      "source": {
+        "id": "src-game-phg-jotun",
+        "title": "The Jotun Predator has arrived! — patch 3.6.0",
+        "url": "https://forum.predator.illfonic.com/t/the-jotun-predator-has-arrived/37412",
+        "publisher": "IllFonic, premier message officiel",
+        "source_type": "official",
+        "checked_at": "2026-11-06",
+        "supports": "Métadonnées et éléments explicitement nommés dans la publication."
+      },
+      "existing_entities": [
+        {
+          "id": "yautja-game-phg-class-jotun",
+          "name": "Jotun Predator — PHG"
+        },
+        {
+          "id": "yautja-game-phg-shock-gauntlet",
+          "name": "Shock Gauntlet — PHG"
+        },
+        {
+          "id": "yautja-game-phg-cosmetic-mask-jotun",
+          "name": "Biomask Jotun — PHG"
+        }
+      ],
+      "review_status": "source_content_pending"
+    }
+  ],
+  "notes": "Existing metadata only; latest version and completeness not established. No independent source review."
+}
