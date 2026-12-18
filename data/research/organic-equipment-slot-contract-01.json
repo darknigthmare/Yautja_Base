@@ -1,0 +1,176 @@
+{
+  "parent_id": "yautja-project-organic-equipment-modularity",
+  "source_path": "catalog/gameplay.md",
+  "source_blob": "bba510b9f8abf78ad1ace4909bebccc89661e118",
+  "notes": "Proposed slot contract, not engine implementation. Bilateral slots independent; shared geometry requires explicit compatibility.",
+  "rows": [
+    {
+      "slot": "head",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "head",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "chest",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "chest",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "shoulder_left",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "shoulder_left",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "shoulder_right",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "shoulder_right",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "forearm_left",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "forearm_left",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "forearm_right",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "forearm_right",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "shin_left",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "shin_left",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "shin_right",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "shin_right",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "back",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "back",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "neck",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "neck",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "waist",
+      "validation": "pending",
+      "runtime_export": false
+    },
+    {
+      "slot": "shield",
+      "scope": "original_gameplay_proposal",
+      "required": [
+        "body_profile_id",
+        "anchor_id",
+        "geometry_id",
+        "material_id",
+        "finish_id"
+      ],
+      "exclusive_group": "shield",
+      "validation": "pending",
+      "runtime_export": false
+    }
+  ]
+}
