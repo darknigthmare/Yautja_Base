@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-18",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "links": [
+    {
+      "edition": "Predalien AVPR",
+      "component": "Predalien figure",
+      "repository": "darknigthmare/alien_base",
+      "entity_id": "bio.xenomorph.predalien",
+      "profile_id": "profile.whw.extended.predalien",
+      "relation": "candidate_biological_family",
+      "exact_media_identity_verified": false,
+      "merge": false
+    },
+    {
+      "edition": "Queen AVP",
+      "component": "AVP queen figure",
+      "repository": "darknigthmare/alien_base",
+      "entity_id": "bio.xenomorph.queen",
+      "profile_id": null,
+      "relation": "candidate_biological_family",
+      "exact_media_identity_verified": false,
+      "merge": false
+    },
+    {
+      "edition": "Queen AVP Battle Damaged",
+      "component": "AVP queen figure",
+      "repository": "darknigthmare/alien_base",
+      "entity_id": "bio.xenomorph.queen",
+      "profile_id": null,
+      "relation": "candidate_biological_family",
+      "exact_media_identity_verified": false,
+      "merge": false
+    },
+    {
+      "edition": "Queen Aliens",
+      "component": "Aliens queen figure",
+      "repository": "darknigthmare/alien_base",
+      "entity_id": "bio.xenomorph.queen",
+      "profile_id": "profile.whw.extended.queen-aliens",
+      "relation": "candidate_biological_family",
+      "exact_media_identity_verified": false,
+      "merge": false
+    },
+    {
+      "edition": "Queen Cloned Resurrection",
+      "component": "cloned queen figure",
+      "repository": "darknigthmare/alien_base",
+      "entity_id": "bio.xenomorph.queen",
+      "profile_id": null,
+      "relation": "candidate_biological_family",
+      "exact_media_identity_verified": false,
+      "merge": false
+    }
+  ],
+  "notes": "Family references only. Cloned Queen exact media identity unresolved; game profiles not canonical identity replacements. No runtime private repository dependency."
+}
