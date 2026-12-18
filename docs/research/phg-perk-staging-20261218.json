@@ -1,0 +1,107 @@
+{
+  "status": "staging_only",
+  "records": [
+    {
+      "id": "yautja-game-phg-perk-predator-impenetrable",
+      "name": "Impenetrable — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "verification": "to_verify",
+      "summary": "Compétence candidate; effet historique à revérifier dans la publication indiquée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Proposition non intégrée; aucune valeur numérique actuelle affirmée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-perk-predator-trapper",
+      "name": "Trapper — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Compétence candidate; effet historique à revérifier dans la publication indiquée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Proposition non intégrée; aucune valeur numérique actuelle affirmée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-field-medic",
+      "name": "Field Medic — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Compétence candidate; effet historique à revérifier dans la publication indiquée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Proposition non intégrée; aucune valeur numérique actuelle affirmée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-overseer",
+      "name": "Overseer — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [],
+      "verification": "to_verify",
+      "summary": "Compétence candidate; effet historique à revérifier dans la publication indiquée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Proposition non intégrée; aucune valeur numérique actuelle affirmée.",
+      "visual_fidelity_verified": false
+    }
+  ],
+  "source_review": [
+    {
+      "name": "Impenetrable",
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-19/20975",
+      "prior_evidence": "Patch documents correction to damage reduction.",
+      "review_status": "pending"
+    },
+    {
+      "name": "Trapper",
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "prior_evidence": "Patch documents correction to repeated net interactions.",
+      "review_status": "pending"
+    },
+    {
+      "name": "Field Medic",
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "prior_evidence": "Patch adjusts health of revived teammates.",
+      "review_status": "pending"
+    },
+    {
+      "name": "Overseer",
+      "url": "https://forum.predator.illfonic.com/t/patch-notes-2-14/18974",
+      "prior_evidence": "Patch fixes incorrect downed-state interaction.",
+      "review_status": "pending"
+    }
+  ],
+  "id_collisions": [],
+  "notes": "Source contents not independently rechecked. No canonical entities or generated exports changed."
+}
