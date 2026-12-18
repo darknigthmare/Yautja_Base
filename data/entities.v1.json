@@ -5941,7 +5941,7 @@
       "summary": "Camouflage reposant sur la déviation de la lumière.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Audit VFX 132 : relever séparément activation, état stable, distorsion en mouvement, perturbations et désactivation; conditions, shader et minutage à confirmer.",
       "visual_fidelity_verified": false
     },
     {
@@ -6721,7 +6721,7 @@
       "summary": "Canon plasma portable distinct du canon d’épaule.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Audit VFX 132 : relever charge éventuelle, émission, projectile, impact et extinction; ne pas réutiliser automatiquement les effets du canon d’épaule.",
       "visual_fidelity_verified": false
     },
     {
@@ -7088,7 +7088,7 @@
       "summary": "Fusil automatique utilisant des projectiles énergétiques.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Audit VFX 132 : relever émission, projectile, impact et présentation HUD indépendamment des armes Yautja.",
       "visual_fidelity_verified": false
     },
     {
@@ -7289,7 +7289,7 @@
       "summary": "Canon d’épaule lançant des projectiles de plasma.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux.",
+      "notes": "Variante du jeu; réglages de dégâts, cadence, coût et déblocage à versionner dans les adaptateurs locaux. Audit VFX 132 : relever visée, charge, émission, projectile, impact et dissipation; couleurs et durées à confirmer.",
       "visual_fidelity_verified": false
     },
     {
@@ -7870,7 +7870,7 @@
       "summary": "Issue possible de l’affrontement avec un Predator vaincu.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé animation requis : états du personnage, interaction avec ordinateur de poignet et transitions visuelles; minutage non certifié.",
+      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé animation requis : états du personnage, interaction avec ordinateur de poignet et transitions visuelles; minutage non certifié. Audit VFX 132 : relever signaux visuels, transitions et effets finaux; paramètres graphiques non certifiés.",
       "visual_fidelity_verified": false
     },
     {
@@ -7890,7 +7890,7 @@
       "summary": "Perception de chaleur utilisée pour repérer les proies.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé présentation requis : activation, désactivation, transition HUD et effets sonores; ne pas présumer une animation corporelle distincte.",
+      "notes": "Mécanique ou présentation propre à PHG; besoins de captures et de minutage dans le registre de couverture. Relevé présentation requis : activation, désactivation, transition HUD et effets sonores; ne pas présumer une animation corporelle distincte. Audit VFX 132 : relever palette, contraste, silhouettes thermiques, transitions et superposition HUD; valeurs exactes non établies.",
       "visual_fidelity_verified": false
     },
     {
@@ -37243,7 +37243,7 @@
       "summary": "Vision nocturne activable pour les cartes de nuit.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Publication officielle du 28 octobre 2021 relue; état actuel et fidélité visuelle non contrôlés.",
+      "notes": "Publication officielle du 28 octobre 2021 relue; état actuel et fidélité visuelle non contrôlés. Audit VFX 132 : relever palette, exposition, bruit visuel et transitions; ne pas assimiler à la vision thermique Yautja.",
       "visual_fidelity_verified": false
     },
     {
