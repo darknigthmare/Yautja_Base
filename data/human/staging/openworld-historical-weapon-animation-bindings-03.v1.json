@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-weapon-animation-binding-030",
+      "weapon_ref": "human-draft-historical-weapon-norse-004",
+      "weapon_name": "Seax",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-001",
+        "human-draft-openworld-animation-09-historical-002"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-031",
+      "weapon_ref": "human-draft-historical-weapon-east_asian-005",
+      "weapon_name": "Yumi",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-003",
+        "human-draft-openworld-animation-09-historical-004"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-032",
+      "weapon_ref": "human-draft-historical-weapon-americas-001",
+      "weapon_name": "Macuahuitl",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-005",
+        "human-draft-openworld-animation-09-historical-006"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-033",
+      "weapon_ref": "human-draft-historical-weapon-americas-002",
+      "weapon_name": "Atlatl",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-007",
+        "human-draft-openworld-animation-09-historical-008"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-034",
+      "weapon_ref": "human-draft-historical-weapon-early_modern-002",
+      "weapon_name": "Rapière",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-009",
+        "human-draft-openworld-animation-09-historical-010"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-035",
+      "weapon_ref": "human-draft-historical-weapon-early_modern-003",
+      "weapon_name": "Mousquet historique",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-011",
+        "human-draft-openworld-animation-09-historical-012"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-036",
+      "weapon_ref": "human-draft-historical-weapon-early_modern-004",
+      "weapon_name": "Pistolet à rouet",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-09-historical-013",
+        "human-draft-openworld-animation-09-historical-014"
+      ],
+      "binding_type": "dedicated_visual_candidate",
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Dedicated fictional visual candidate associations. Completes coverage of the 36 historical templates, not asset production or historical fidelity validation."
+}
