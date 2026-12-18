@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-staffing-reconciliation-029",
+      "staffing_ref": "human-draft-establishment-staffing-029",
+      "unresolved_role_name": "Ouvrier",
+      "candidate_archetype_ref": null,
+      "relation": "gap_candidate",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-046",
+      "staffing_ref": "human-draft-establishment-staffing-046",
+      "unresolved_role_name": "Technicien industriel",
+      "candidate_archetype_ref": null,
+      "relation": "gap_candidate",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-059",
+      "staffing_ref": "human-draft-establishment-staffing-059",
+      "unresolved_role_name": "Masseur",
+      "candidate_archetype_ref": null,
+      "relation": "gap_candidate",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-082",
+      "staffing_ref": "human-draft-establishment-staffing-082",
+      "unresolved_role_name": "Conservateur",
+      "candidate_archetype_ref": "human-draft-conservateur-de-musee",
+      "relation": "contextual_specialization",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-083",
+      "staffing_ref": "human-draft-establishment-staffing-083",
+      "unresolved_role_name": "Projectionniste",
+      "candidate_archetype_ref": "human-draft-technicien-du-spectacle",
+      "relation": "related_not_equivalent",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-084",
+      "staffing_ref": "human-draft-establishment-staffing-084",
+      "unresolved_role_name": "Acteur",
+      "candidate_archetype_ref": "human-draft-comedien",
+      "relation": "alias_candidate",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-089",
+      "staffing_ref": "human-draft-establishment-staffing-089",
+      "unresolved_role_name": "Météorologue",
+      "candidate_archetype_ref": "human-draft-meteorologue-maritime",
+      "relation": "contextual_candidate",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-reconciliation-097",
+      "staffing_ref": "human-draft-establishment-staffing-097",
+      "unresolved_role_name": "Technicien industriel",
+      "candidate_archetype_ref": null,
+      "relation": "gap_candidate",
+      "status": "review_required",
+      "replace_existing": false
+    }
+  ],
+  "policy": "Candidate reconciliation only; related occupations are not aliases and unresolved roles remain unresolved until reviewed."
+}
