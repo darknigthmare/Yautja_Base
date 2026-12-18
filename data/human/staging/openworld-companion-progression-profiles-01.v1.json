@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-companion-progression-contact",
+      "name": "Premier contact",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-021"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-acquaintance",
+      "name": "Connaissance",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-006",
+        "human-draft-interactions-035"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-ally",
+      "name": "Alliance",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-024"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-companion",
+      "name": "Compagnon volontaire",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-040",
+        "human-draft-interactions-036"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-learner",
+      "name": "Apprentissage culturel",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-031",
+        "human-draft-interactions-032",
+        "human-draft-interactions-033"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-initiate",
+      "name": "Initiation culturelle volontaire",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-029",
+        "human-draft-interactions-034"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-honored",
+      "name": "Reconnaissance honorifique",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-027",
+        "human-draft-interactions-028"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-companion-progression-independent",
+      "name": "Retour à l'autonomie",
+      "interaction_candidate_refs": [
+        "human-draft-interactions-010",
+        "human-draft-interactions-020"
+      ],
+      "companion_candidate_refs": [
+        "human-draft-openworld-companion-001",
+        "human-draft-openworld-companion-002",
+        "human-draft-openworld-companion-003",
+        "human-draft-openworld-companion-004",
+        "human-draft-openworld-companion-005",
+        "human-draft-openworld-companion-006",
+        "human-draft-openworld-companion-007",
+        "human-draft-openworld-companion-008",
+        "human-draft-openworld-companion-009",
+        "human-draft-openworld-companion-010",
+        "human-draft-openworld-companion-011",
+        "human-draft-openworld-companion-012"
+      ],
+      "reputation_candidate_refs": [
+        "human-draft-openworld-reputation-individual",
+        "human-draft-openworld-reputation-honor",
+        "human-draft-openworld-reputation-cooperation"
+      ],
+      "mandatory_sequence": false,
+      "adult_required": true,
+      "voluntary_consent_required": true,
+      "departure_allowed": true,
+      "threshold": null,
+      "reward_ref": null,
+      "automatic_unlock": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Optional fictional social and cultural progression; no compulsory hierarchy or automatic recruitment. Numeric thresholds, rewards and runtime transitions pending."
+}
