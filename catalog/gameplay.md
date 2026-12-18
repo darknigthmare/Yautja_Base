@@ -2138,3 +2138,16 @@ Boucle proposée : observation, identification, collecte autorisée, conservatio
 **Règles** : identifiant de ressource stable, lien vers organisme source, provenance distincte, état de conservation, compatibilité par jeu. Les statistiques et recettes restent à définir. Aucun export runtime validé.
 
 **Sources de la fiche** : [Registre des propositions originales](../data/research/badlands-genna-resource-gameplay-proposals-01.json)
+
+## Cycle universel des trophées — création originale interprojets
+
+- **ID** : `yautja-project-universal-trophy-lifecycle`
+- **Œuvres** : La Longue Chasse · The Isles · Hive Warriors · The PIT
+- **Provenance** : original · proposition interprojets
+- **Vérification** : to_verify
+
+Chaque trophée individuel référence un modèle de catalogue, un organisme ou objet source, un événement d'acquisition, un propriétaire et un état de conservation. Séparer identité du modèle et instance de jeu. Cycle proposé : acquisition, identification, conservation, transport, exposition, équipement décoratif, transfert ou perte.
+
+**Règles** : honneur déterminé par le contexte de chasse et non la quantité seule; distinguer trophée hérité, acheté, gagné, trouvé ou volé; aucun bonus canonique présumé. Un même objet ne peut occuper deux emplacements exclusifs simultanément. Conserver provenance et historique lors des transferts. Les données originales ne modifient pas les fiches canoniques.
+
+**Sources de la fiche** : proposition de conception interne; références canoniques individuelles à relier lors de la validation. Aucun export runtime validé.
