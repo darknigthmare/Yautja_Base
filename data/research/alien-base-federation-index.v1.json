@@ -1,0 +1,386 @@
+{
+  "target_repository": "darknigthmare/alien_base",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "local_blob_sha": "7903e52b38ccb6a9163a3f0dab07bba4e9987d8e",
+  "entries": [
+    {
+      "source_path": "data/research/hiya-alien-base-crosswalk-01.json",
+      "source_blob_sha": "464f823937d1e1014933c4ec27b7295b734a7b98",
+      "local_id": null,
+      "edition": "Predalien AVPR",
+      "component": "Predalien figure",
+      "target_ids": [
+        "bio.xenomorph.predalien",
+        "profile.whw.extended.predalien"
+      ],
+      "relation": "candidate_biological_family",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/hiya-alien-base-crosswalk-01.json",
+      "source_blob_sha": "464f823937d1e1014933c4ec27b7295b734a7b98",
+      "local_id": null,
+      "edition": "Queen AVP",
+      "component": "AVP queen figure",
+      "target_ids": [
+        "bio.xenomorph.queen"
+      ],
+      "relation": "candidate_biological_family",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/hiya-alien-base-crosswalk-01.json",
+      "source_blob_sha": "464f823937d1e1014933c4ec27b7295b734a7b98",
+      "local_id": null,
+      "edition": "Queen AVP Battle Damaged",
+      "component": "AVP queen figure",
+      "target_ids": [
+        "bio.xenomorph.queen"
+      ],
+      "relation": "candidate_biological_family",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/hiya-alien-base-crosswalk-01.json",
+      "source_blob_sha": "464f823937d1e1014933c4ec27b7295b734a7b98",
+      "local_id": null,
+      "edition": "Queen Aliens",
+      "component": "Aliens queen figure",
+      "target_ids": [
+        "bio.xenomorph.queen",
+        "profile.whw.extended.queen-aliens"
+      ],
+      "relation": "candidate_biological_family",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/hiya-alien-base-crosswalk-01.json",
+      "source_blob_sha": "464f823937d1e1014933c4ec27b7295b734a7b98",
+      "local_id": null,
+      "edition": "Queen Cloned Resurrection",
+      "component": "cloned queen figure",
+      "target_ids": [
+        "bio.xenomorph.queen"
+      ],
+      "relation": "candidate_biological_family",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-archetype-avp-extinction-alien-drone",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.drone"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-bestiarum-avp-evolution-drone",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.drone"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-capcom-alien-warrior",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.warrior"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-archetype-avp2010-alien-warrior",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.warrior"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-bestiarum-avp-evolution-warrior",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.warrior"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-bestiarum-avp-evolution-warrior-carved",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.warrior"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-bestiarum-avp-evolution-resurrection-warrior",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.warrior"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-toy-prime1-ryushi-warrior-alien",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.warrior"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-archetype-avp-extinction-alien-runner",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.runner"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-bestiarum-avp-evolution-runner",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.runner"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-game-archetype-avp2010-facehugger",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.facehugger"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-film-avp04-facehugger",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.facehugger"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-legacy-identity-links-01.json",
+      "source_blob_sha": "8d09ef3f15fba5d2b9122f868ec30fb82841acd4",
+      "local_id": "yautja-film-avp04-pyramid-chestburster",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.xenomorph.chestburster"
+      ],
+      "relation": "biological_family_reference",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-game-capcom-power-loader",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "vehicle.p-5000-powered-work-loader",
+        "vehicle.combat-power-loader"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-game-capcom-pulse-rifle",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "item.m41a-pulse-rifle"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-game-capcom-smartgun",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "item.m56-smartgun"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-game-archetype-avp2-2001-combat-synthetic",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.synthetic.combat-synthetic"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-game-archetype-avp-extinction-combat-synthetic",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.synthetic.combat-synthetic"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-game-vehicle-avp-evolution-power-loader",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "vehicle.p-5000-powered-work-loader",
+        "vehicle.combat-power-loader"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-equipment-synthetic-candidates-03.json",
+      "source_blob_sha": "3abb67dc9666991bf058db15b5fa1242faee1f0d",
+      "local_id": "yautja-toy-prime1-thia-pulse-rifle",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "item.m41a-pulse-rifle",
+        "item.m41a2-pulse-rifle"
+      ],
+      "relation": "comparison_only",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-factions-vehicles-crosswalk-04.json",
+      "source_blob_sha": "c9b78ca07f5bb8f3b4e78da845a1b1214af68759",
+      "local_id": "yautja-film-weyland-yutani-badlands",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "faction.weyland-yutani"
+      ],
+      "relation": "organization_context",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-factions-vehicles-crosswalk-04.json",
+      "source_blob_sha": "c9b78ca07f5bb8f3b4e78da845a1b1214af68759",
+      "local_id": "yautja-toy-prime1-thia-uniform",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "faction.weyland-yutani"
+      ],
+      "relation": "uniform_affiliation",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-factions-vehicles-crosswalk-04.json",
+      "source_blob_sha": "c9b78ca07f5bb8f3b4e78da845a1b1214af68759",
+      "local_id": "yautja-game-archetype-avp2010-colonial-marine",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "faction.uscm"
+      ],
+      "relation": "role_affiliation",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-factions-vehicles-crosswalk-04.json",
+      "source_blob_sha": "c9b78ca07f5bb8f3b4e78da845a1b1214af68759",
+      "local_id": "yautja-game-archetype-avp2-2001-colonial-marine",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "faction.uscm"
+      ],
+      "relation": "role_affiliation",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-factions-vehicles-crosswalk-04.json",
+      "source_blob_sha": "c9b78ca07f5bb8f3b4e78da845a1b1214af68759",
+      "local_id": "yautja-game-archetype-avp2010-combat-android",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "bio.synthetic.combat-synthetic"
+      ],
+      "relation": "family_candidate",
+      "exact_identity_verified": false
+    },
+    {
+      "source_path": "data/research/alien-base-factions-vehicles-crosswalk-04.json",
+      "source_blob_sha": "c9b78ca07f5bb8f3b4e78da845a1b1214af68759",
+      "local_id": "yautja-game-vehicle-avp-evolution-dropship",
+      "edition": null,
+      "component": null,
+      "target_ids": [
+        "vehicle.ud-4l-cheyenne-dropship"
+      ],
+      "relation": "model_candidate",
+      "exact_identity_verified": false
+    }
+  ],
+  "notes": "Index only; source registers authoritative. No runtime redirects, no exact identity assertions."
+}
