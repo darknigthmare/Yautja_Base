@@ -1,0 +1,229 @@
+{
+  "supersedes": "data/research/licensed-mask-catalogue-gap-audit-01.json",
+  "source_blob": "585537cf2b282bd147bd908f7c785331c91f77cb",
+  "catalogues": [
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/cosmetic.md",
+      "blob": "6a8a68187edcc7e8f227c242d32ab1b844daa6d1"
+    },
+    {
+      "path": "catalog/character.md",
+      "blob": "de739c375fb9168872174588f53a4dbb3446152a"
+    }
+  ],
+  "notes": "Full entry keyword search, not exhaustive alias matching. Character mentions do not establish standalone mask identity.",
+  "rows": [
+    {
+      "subject": "Scavage",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Scavage Predator",
+          "id": "yautja-print-scavage"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Ghost",
+      "matches": [],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Spiked Tail",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Spiked Tail Predator",
+          "id": "yautja-print-spiked-tail"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Stalker",
+      "matches": [
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Biomask — Stalker — Lost Tribe",
+          "id": "yautja-reference-lost-tribe-mask-stalker"
+        },
+        {
+          "path": "catalog/cosmetic.md",
+          "heading": "## Stalker — AVP 2010",
+          "id": "yautja-game-2010-skin-stalker"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Stalker Predator — Kenner/NECA",
+          "id": "yautja-print-stalker"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Hornhead",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Hornhead",
+          "id": "yautja-print-hornhead"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Machiko",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Broken Tusk",
+          "id": "yautja-print-broken-tusk"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Machiko Noguchi",
+          "id": "yautja-print-machiko"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Lar’nix’va / Shorty — version Hunter’s Planet",
+          "id": "yautja-print-shorty-hunters-planet"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Top-Knot",
+          "id": "yautja-print-top-knot"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Viper",
+      "matches": [],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Ahab",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Ahab",
+          "id": "yautja-print-ahab"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Lasershot",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Lasershot Clan Leader",
+          "id": "yautja-print-lasershot"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Clan Leader / Grand Elder",
+          "id": "yautja-print-grand-elder"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Clan Leader",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Lasershot Clan Leader",
+          "id": "yautja-print-lasershot"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Smiley",
+          "id": "yautja-print-smiley"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Clan Leader / Grand Elder",
+          "id": "yautja-print-grand-elder"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Cracked Tusk",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Cracked Tusk Predator",
+          "id": "yautja-print-cracked-tusk"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Lava Planet",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Lava Planet Predator",
+          "id": "yautja-print-lava-planet"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Nightstorm",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Nightstorm Predator",
+          "id": "yautja-print-nightstorm"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Gort",
+      "matches": [],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Ram",
+      "matches": [],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Bad Blood",
+      "matches": [
+        {
+          "path": "catalog/character.md",
+          "heading": "## Enforcer — individu de Bad Blood",
+          "id": "yautja-print-enforcer"
+        }
+      ],
+      "decision": "manual_identity_review"
+    },
+    {
+      "subject": "Enforcer",
+      "matches": [
+        {
+          "path": "catalog/equipment.md",
+          "heading": "## Référence biomask — Gotham · Enforcer du fleuve",
+          "id": "yautja-print-mask-reference-gotham-enforcer-fleuve"
+        },
+        {
+          "path": "catalog/character.md",
+          "heading": "## Enforcer — individu de Bad Blood",
+          "id": "yautja-print-enforcer"
+        }
+      ],
+      "decision": "manual_identity_review"
+    }
+  ]
+}
