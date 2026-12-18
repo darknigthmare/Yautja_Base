@@ -1,0 +1,74 @@
+{
+  "checked_on": "2026-12-18",
+  "notes": "Manufacturer descriptions verified; candidate links only; no queue mutation. Details mask is contextual, not a new counted mention.",
+  "rows": [
+    {
+      "name": "Gort",
+      "key": "prime1:MMPR-01DXS:0",
+      "urls": [
+        "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DXS.html",
+        "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DX.html"
+      ],
+      "classification": "original_design_homage",
+      "candidate_entity_id": null,
+      "manufacturer_text_verified": true,
+      "visual_geometry_verified": false,
+      "film_canon_verified": false,
+      "runtime_export": false
+    },
+    {
+      "name": "Ram",
+      "key": "prime1:MMPR-02DXS:1",
+      "urls": [
+        "https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html"
+      ],
+      "classification": "alternate_commercial_portrait",
+      "candidate_entity_id": null,
+      "manufacturer_text_verified": true,
+      "visual_geometry_verified": false,
+      "film_canon_verified": false,
+      "runtime_export": false
+    },
+    {
+      "name": "Props mirror visor",
+      "key": "prime1:MMPR-01DXS:1",
+      "urls": [
+        "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DXS.html",
+        "https://www.prime1studio.com/news/predator-1987-update.html?lang=default"
+      ],
+      "classification": "prop_interpretation",
+      "candidate_entity_id": "yautja-film-biomask-1987",
+      "manufacturer_text_verified": true,
+      "visual_geometry_verified": false,
+      "film_canon_verified": false,
+      "runtime_export": false
+    },
+    {
+      "name": "Details mask",
+      "key": null,
+      "urls": [
+        "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DXS.html",
+        "https://www.prime1studio.com/news/predator-1987-update.html?lang=default"
+      ],
+      "classification": "commercial_interpretation",
+      "candidate_entity_id": "yautja-film-biomask-1987",
+      "manufacturer_text_verified": true,
+      "visual_geometry_verified": false,
+      "film_canon_verified": false,
+      "runtime_export": false
+    },
+    {
+      "name": "Battle damaged",
+      "key": "prime1:PBPR-03:0",
+      "urls": [
+        "https://www.prime1studio.com/pr-jungle-hunter-predator-battle-damaged/PBPR-03.html"
+      ],
+      "classification": "damage_state",
+      "candidate_entity_id": "yautja-film-biomask-1987",
+      "manufacturer_text_verified": true,
+      "visual_geometry_verified": false,
+      "film_canon_verified": false,
+      "runtime_export": false
+    }
+  ]
+}
