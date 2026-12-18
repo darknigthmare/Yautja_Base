@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-archetype-specialized-skill-link-001",
+      "archetype_ref": "human-draft-pecheur",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-003",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-maritime-001"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-002",
+      "archetype_ref": "human-draft-marin",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-maritime-002"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-003",
+      "archetype_ref": "human-draft-docker",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-004",
+      "archetype_ref": "human-draft-plongeur",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-005",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-005",
+      "archetype_ref": "human-draft-mecanicien-naval",
+      "primary_candidate_ref": "human-draft-specialized-skill-maritime-004",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-006",
+      "archetype_ref": "human-draft-mecanicien",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-vehicles-001"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-007",
+      "archetype_ref": "human-draft-electricien",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-008",
+      "archetype_ref": "human-draft-roboticien",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-004",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-technical-003"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-009",
+      "archetype_ref": "human-draft-charpentier",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-004",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-historical-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-010",
+      "archetype_ref": "human-draft-jardinier",
+      "primary_candidate_ref": "human-draft-specialized-skill-civil-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-011",
+      "archetype_ref": "human-draft-cuisinier",
+      "primary_candidate_ref": "human-draft-specialized-skill-civil-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-012",
+      "archetype_ref": "human-draft-medecin",
+      "primary_candidate_ref": "human-draft-specialized-skill-medical-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-medical-004"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-013",
+      "archetype_ref": "human-draft-infirmier",
+      "primary_candidate_ref": "human-draft-specialized-skill-medical-005",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-medical-003"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-014",
+      "archetype_ref": "human-draft-sage-femme",
+      "primary_candidate_ref": "human-draft-specialized-skill-medical-005",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-medical-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-015",
+      "archetype_ref": "human-draft-biologiste",
+      "primary_candidate_ref": "human-draft-specialized-skill-science-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-science-004"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-016",
+      "archetype_ref": "human-draft-geologue",
+      "primary_candidate_ref": "human-draft-specialized-skill-science-002",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-science-005"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-017",
+      "archetype_ref": "human-draft-xenobiologiste",
+      "primary_candidate_ref": "human-draft-specialized-skill-science-003",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-xenology-001"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-018",
+      "archetype_ref": "human-draft-astronome",
+      "primary_candidate_ref": "human-draft-specialized-skill-science-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-019",
+      "archetype_ref": "human-draft-technicien-de-stase",
+      "primary_candidate_ref": "human-draft-specialized-skill-colonial-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-020",
+      "archetype_ref": "human-draft-diplomate",
+      "primary_candidate_ref": "human-draft-specialized-skill-interspecies-002",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-interspecies-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-021",
+      "archetype_ref": "human-draft-agent-administratif",
+      "primary_candidate_ref": "human-draft-specialized-skill-administration-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-administration-002"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-022",
+      "archetype_ref": "human-draft-commercant",
+      "primary_candidate_ref": "human-draft-specialized-skill-administration-003",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-administration-004"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-023",
+      "archetype_ref": "human-draft-agent-de-securite",
+      "primary_candidate_ref": "human-draft-specialized-skill-security-002",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-security-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-024",
+      "archetype_ref": "human-draft-pompier",
+      "primary_candidate_ref": "human-draft-specialized-skill-community-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-025",
+      "archetype_ref": "human-draft-logisticien",
+      "primary_candidate_ref": "human-draft-specialized-skill-administration-004",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-vehicles-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-026",
+      "archetype_ref": "human-draft-projectionniste",
+      "primary_candidate_ref": "human-draft-specialized-skill-culture-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-027",
+      "archetype_ref": "human-draft-comedien",
+      "primary_candidate_ref": "human-draft-specialized-skill-arts-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-028",
+      "archetype_ref": "human-draft-conservateur-de-musee",
+      "primary_candidate_ref": "human-draft-specialized-skill-culture-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-029",
+      "archetype_ref": "human-draft-operateur-de-raffinerie",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-030",
+      "archetype_ref": "human-draft-technicien-de-raffinerie-coloniale",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-006",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-031",
+      "archetype_ref": "human-draft-ouvrier-de-conserverie",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-005",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-032",
+      "archetype_ref": "human-draft-operateur-de-conditionnement",
+      "primary_candidate_ref": "human-draft-specialized-skill-technical-005",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-033",
+      "archetype_ref": "human-draft-agent-d-entretien",
+      "primary_candidate_ref": "human-draft-specialized-skill-civil-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-034",
+      "archetype_ref": "human-draft-pilote-civil",
+      "primary_candidate_ref": "human-draft-specialized-skill-vehicles-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    }
+  ],
+  "policy": "Candidate role-to-skill associations; primary and secondary labels are provisional, not compulsory qualifications or permissions."
+}
