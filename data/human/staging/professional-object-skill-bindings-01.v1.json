@@ -1,0 +1,1027 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-professional-skill-binding-001",
+      "object_ref": "human-draft-professional-object-medical-001",
+      "role_binding_ref": "human-draft-professional-role-link-001",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-002",
+      "object_ref": "human-draft-professional-object-medical-002",
+      "role_binding_ref": "human-draft-professional-role-link-002",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-003",
+      "object_ref": "human-draft-professional-object-medical-003",
+      "role_binding_ref": "human-draft-professional-role-link-003",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-004",
+      "object_ref": "human-draft-professional-object-medical-004",
+      "role_binding_ref": "human-draft-professional-role-link-004",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-005",
+      "object_ref": "human-draft-professional-object-medical-005",
+      "role_binding_ref": "human-draft-professional-role-link-005",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-006",
+      "object_ref": "human-draft-professional-object-medical-006",
+      "role_binding_ref": "human-draft-professional-role-link-006",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-007",
+      "object_ref": "human-draft-professional-object-medical-007",
+      "role_binding_ref": "human-draft-professional-role-link-007",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-008",
+      "object_ref": "human-draft-professional-object-medical-008",
+      "role_binding_ref": "human-draft-professional-role-link-008",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-009",
+      "object_ref": "human-draft-professional-object-medical-009",
+      "role_binding_ref": "human-draft-professional-role-link-009",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-010",
+      "object_ref": "human-draft-professional-object-medical-010",
+      "role_binding_ref": "human-draft-professional-role-link-010",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-011",
+      "object_ref": "human-draft-professional-object-education-001",
+      "role_binding_ref": "human-draft-professional-role-link-011",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-012",
+      "object_ref": "human-draft-professional-object-education-002",
+      "role_binding_ref": "human-draft-professional-role-link-012",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-013",
+      "object_ref": "human-draft-professional-object-education-003",
+      "role_binding_ref": "human-draft-professional-role-link-013",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-014",
+      "object_ref": "human-draft-professional-object-education-004",
+      "role_binding_ref": "human-draft-professional-role-link-014",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-015",
+      "object_ref": "human-draft-professional-object-education-005",
+      "role_binding_ref": "human-draft-professional-role-link-015",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-016",
+      "object_ref": "human-draft-professional-object-education-006",
+      "role_binding_ref": "human-draft-professional-role-link-016",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-017",
+      "object_ref": "human-draft-professional-object-education-007",
+      "role_binding_ref": "human-draft-professional-role-link-017",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-018",
+      "object_ref": "human-draft-professional-object-education-008",
+      "role_binding_ref": "human-draft-professional-role-link-018",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-009",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-019",
+      "object_ref": "human-draft-professional-object-retail-001",
+      "role_binding_ref": "human-draft-professional-role-link-019",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-020",
+      "object_ref": "human-draft-professional-object-retail-002",
+      "role_binding_ref": "human-draft-professional-role-link-020",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-021",
+      "object_ref": "human-draft-professional-object-retail-003",
+      "role_binding_ref": "human-draft-professional-role-link-021",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-022",
+      "object_ref": "human-draft-professional-object-retail-004",
+      "role_binding_ref": "human-draft-professional-role-link-022",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-023",
+      "object_ref": "human-draft-professional-object-retail-005",
+      "role_binding_ref": "human-draft-professional-role-link-023",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-024",
+      "object_ref": "human-draft-professional-object-retail-006",
+      "role_binding_ref": "human-draft-professional-role-link-024",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-025",
+      "object_ref": "human-draft-professional-object-retail-007",
+      "role_binding_ref": "human-draft-professional-role-link-025",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-026",
+      "object_ref": "human-draft-professional-object-retail-008",
+      "role_binding_ref": "human-draft-professional-role-link-026",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-027",
+      "object_ref": "human-draft-professional-object-hospitality-001",
+      "role_binding_ref": "human-draft-professional-role-link-027",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-028",
+      "object_ref": "human-draft-professional-object-hospitality-002",
+      "role_binding_ref": "human-draft-professional-role-link-028",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-029",
+      "object_ref": "human-draft-professional-object-hospitality-003",
+      "role_binding_ref": "human-draft-professional-role-link-029",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-030",
+      "object_ref": "human-draft-professional-object-hospitality-004",
+      "role_binding_ref": "human-draft-professional-role-link-030",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-031",
+      "object_ref": "human-draft-professional-object-hospitality-005",
+      "role_binding_ref": "human-draft-professional-role-link-031",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-032",
+      "object_ref": "human-draft-professional-object-hospitality-006",
+      "role_binding_ref": "human-draft-professional-role-link-032",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-033",
+      "object_ref": "human-draft-professional-object-hospitality-007",
+      "role_binding_ref": "human-draft-professional-role-link-033",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-034",
+      "object_ref": "human-draft-professional-object-hospitality-008",
+      "role_binding_ref": "human-draft-professional-role-link-034",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-007",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-035",
+      "object_ref": "human-draft-professional-object-industrial-001",
+      "role_binding_ref": "human-draft-professional-role-link-035",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-036",
+      "object_ref": "human-draft-professional-object-industrial-002",
+      "role_binding_ref": "human-draft-professional-role-link-036",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-037",
+      "object_ref": "human-draft-professional-object-industrial-003",
+      "role_binding_ref": "human-draft-professional-role-link-037",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-038",
+      "object_ref": "human-draft-professional-object-industrial-004",
+      "role_binding_ref": "human-draft-professional-role-link-038",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-039",
+      "object_ref": "human-draft-professional-object-industrial-005",
+      "role_binding_ref": "human-draft-professional-role-link-039",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-040",
+      "object_ref": "human-draft-professional-object-industrial-006",
+      "role_binding_ref": "human-draft-professional-role-link-040",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-041",
+      "object_ref": "human-draft-professional-object-industrial-007",
+      "role_binding_ref": "human-draft-professional-role-link-041",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-042",
+      "object_ref": "human-draft-professional-object-industrial-008",
+      "role_binding_ref": "human-draft-professional-role-link-042",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-003",
+        "human-draft-qualification-skill-004",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-043",
+      "object_ref": "human-draft-professional-object-maritime-001",
+      "role_binding_ref": "human-draft-professional-role-link-043",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-008",
+        "human-draft-qualification-skill-010",
+        "human-draft-qualification-skill-011"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-044",
+      "object_ref": "human-draft-professional-object-maritime-002",
+      "role_binding_ref": "human-draft-professional-role-link-044",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-008",
+        "human-draft-qualification-skill-010",
+        "human-draft-qualification-skill-011"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-045",
+      "object_ref": "human-draft-professional-object-maritime-003",
+      "role_binding_ref": "human-draft-professional-role-link-045",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-008",
+        "human-draft-qualification-skill-010",
+        "human-draft-qualification-skill-011"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-046",
+      "object_ref": "human-draft-professional-object-maritime-004",
+      "role_binding_ref": "human-draft-professional-role-link-046",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-008",
+        "human-draft-qualification-skill-010",
+        "human-draft-qualification-skill-011"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-047",
+      "object_ref": "human-draft-professional-object-maritime-005",
+      "role_binding_ref": "human-draft-professional-role-link-047",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-008",
+        "human-draft-qualification-skill-010",
+        "human-draft-qualification-skill-011"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-048",
+      "object_ref": "human-draft-professional-object-maritime-006",
+      "role_binding_ref": "human-draft-professional-role-link-048",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-008",
+        "human-draft-qualification-skill-010",
+        "human-draft-qualification-skill-011"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-049",
+      "object_ref": "human-draft-professional-object-science-001",
+      "role_binding_ref": "human-draft-professional-role-link-049",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-050",
+      "object_ref": "human-draft-professional-object-science-002",
+      "role_binding_ref": "human-draft-professional-role-link-050",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-051",
+      "object_ref": "human-draft-professional-object-science-003",
+      "role_binding_ref": "human-draft-professional-role-link-051",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-052",
+      "object_ref": "human-draft-professional-object-science-004",
+      "role_binding_ref": "human-draft-professional-role-link-052",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-053",
+      "object_ref": "human-draft-professional-object-science-005",
+      "role_binding_ref": "human-draft-professional-role-link-053",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-054",
+      "object_ref": "human-draft-professional-object-science-006",
+      "role_binding_ref": "human-draft-professional-role-link-054",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-055",
+      "object_ref": "human-draft-professional-object-science-007",
+      "role_binding_ref": "human-draft-professional-role-link-055",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-056",
+      "object_ref": "human-draft-professional-object-science-008",
+      "role_binding_ref": "human-draft-professional-role-link-056",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-057",
+      "object_ref": "human-draft-professional-object-administration-001",
+      "role_binding_ref": "human-draft-professional-role-link-057",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-001"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-058",
+      "object_ref": "human-draft-professional-object-administration-002",
+      "role_binding_ref": "human-draft-professional-role-link-058",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-001"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-059",
+      "object_ref": "human-draft-professional-object-administration-003",
+      "role_binding_ref": "human-draft-professional-role-link-059",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-001"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-060",
+      "object_ref": "human-draft-professional-object-administration-004",
+      "role_binding_ref": "human-draft-professional-role-link-060",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-001"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-061",
+      "object_ref": "human-draft-professional-object-administration-005",
+      "role_binding_ref": "human-draft-professional-role-link-061",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-001"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-062",
+      "object_ref": "human-draft-professional-object-administration-006",
+      "role_binding_ref": "human-draft-professional-role-link-062",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-006",
+        "human-draft-qualification-skill-002",
+        "human-draft-qualification-skill-001"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-063",
+      "object_ref": "human-draft-professional-object-security-001",
+      "role_binding_ref": "human-draft-professional-role-link-063",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-064",
+      "object_ref": "human-draft-professional-object-security-002",
+      "role_binding_ref": "human-draft-professional-role-link-064",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-065",
+      "object_ref": "human-draft-professional-object-security-003",
+      "role_binding_ref": "human-draft-professional-role-link-065",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-066",
+      "object_ref": "human-draft-professional-object-security-004",
+      "role_binding_ref": "human-draft-professional-role-link-066",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-067",
+      "object_ref": "human-draft-professional-object-security-005",
+      "role_binding_ref": "human-draft-professional-role-link-067",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-professional-skill-binding-068",
+      "object_ref": "human-draft-professional-object-security-006",
+      "role_binding_ref": "human-draft-professional-role-link-068",
+      "skill_candidate_refs": [
+        "human-draft-qualification-skill-001",
+        "human-draft-qualification-skill-005",
+        "human-draft-qualification-skill-010"
+      ],
+      "scope": "sector_context",
+      "minimum_experience_ref": null,
+      "credential_refs": [],
+      "permission_granted": false,
+      "status": "review_required"
+    }
+  ],
+  "policy": "Sector-level skill candidates, not task-specific prerequisites or operating permissions. Minimum experience and credentials require individual review."
+}
