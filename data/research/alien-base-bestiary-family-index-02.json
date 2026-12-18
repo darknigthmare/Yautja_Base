@@ -1,0 +1,119 @@
+{
+  "checked_at": "2026-12-18",
+  "target_repository": "darknigthmare/alien_base",
+  "target_path": "data/entities.v1.json",
+  "target_blob_sha": "393e88526dd16cd67c730761f23f68c4d8b97145",
+  "local_blob_sha": "7903e52b38ccb6a9163a3f0dab07bba4e9987d8e",
+  "links": [
+    {
+      "name": "drone",
+      "entity_id": "bio.xenomorph.drone",
+      "profile_ids": [],
+      "yautja_candidates": [
+        "yautja-film-falconer-drone",
+        "yautja-game-archetype-avp-extinction-alien-drone",
+        "yautja-game-bestiarum-avp-evolution-drone"
+      ],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "warrior",
+      "entity_id": "bio.xenomorph.warrior",
+      "profile_ids": [],
+      "yautja_candidates": [
+        "yautja-game-capcom-alien-warrior",
+        "yautja-game-archetype-avp2010-alien-warrior",
+        "yautja-game-bestiarum-avp-evolution-warrior",
+        "yautja-game-bestiarum-avp-evolution-warrior-carved",
+        "yautja-game-bestiarum-avp-evolution-resurrection-warrior",
+        "yautja-toy-prime1-ryushi-warrior-alien",
+        "yautja-toy-hiya-avp-warrior-revised-armor"
+      ],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "runner",
+      "entity_id": "bio.xenomorph.runner",
+      "profile_ids": [
+        "profile.whw.extended.fireteam-runner",
+        "profile.whw.extended.runner"
+      ],
+      "yautja_candidates": [
+        "yautja-game-archetype-avp-extinction-alien-runner",
+        "yautja-game-bestiarum-avp-evolution-runner"
+      ],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "crusher",
+      "entity_id": "bio.xenomorph.crusher",
+      "profile_ids": [
+        "profile.whw.extended.acm-crusher",
+        "profile.whw.extended.crusher"
+      ],
+      "yautja_candidates": [],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "lurker",
+      "entity_id": "bio.xenomorph.lurker",
+      "profile_ids": [
+        "profile.whw.extended.acm-lurker"
+      ],
+      "yautja_candidates": [],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "spitter",
+      "entity_id": "bio.xenomorph.spitter",
+      "profile_ids": [
+        "profile.whw.extended.acm-spitter",
+        "profile.whw.extended.spitter"
+      ],
+      "yautja_candidates": [],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "facehugger",
+      "entity_id": "bio.xenomorph.facehugger",
+      "profile_ids": [
+        "profile.whw.extended.ari-facehugger"
+      ],
+      "yautja_candidates": [
+        "yautja-game-archetype-avp2010-facehugger",
+        "yautja-film-avp04-facehugger"
+      ],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "chestburster",
+      "entity_id": "bio.xenomorph.chestburster",
+      "profile_ids": [],
+      "yautja_candidates": [
+        "yautja-film-avp04-pyramid-chestburster"
+      ],
+      "relation": "candidate_family_index",
+      "merge": false
+    },
+    {
+      "name": "raven",
+      "entity_id": null,
+      "profile_ids": [
+        "profile.whw.extended.acm-raven"
+      ],
+      "yautja_candidates": [
+        "yautja-project-longue-place-recif-de-draven"
+      ],
+      "relation": "work_profile_only",
+      "merge": false
+    }
+  ],
+  "notes": "Local candidates matched by ID tokens only; manual media validation required. Not a Hiya product inventory; no commercial release implied."
+}
