@@ -7460,7 +7460,7 @@
         "src-game-phg-spec219"
       ],
       "verification": "verified",
-      "summary": "Bonus après isolation de cible.",
+      "summary": "Augmente la vitesse de déplacement et la régénération énergétique après activation de l’isolation de cible; sans effet en Clash (patch 2.19).",
       "traits": [],
       "visual_notes": [],
       "notes": "Description historique du patch 2.19 (2021). Affectation aux classes, chiffres et effets du patch actuel à revalider; aucune règle de biologie universelle.",
@@ -31280,6 +31280,86 @@
       "traits": [],
       "visual_notes": [],
       "notes": "Existence historique vérifiée dans la publication officielle. Géométrie, rareté et disponibilité actuelle non certifiées.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-perk-predator-impenetrable",
+      "name": "Impenetrable — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "verification": "verified",
+      "summary": "Réduction des dégâts; le patch 2.19 corrige son application aux tirs sans visée.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Mention historique officielle revérifiée le 18 décembre 2026; valeurs actuelles non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-perk-predator-trapper",
+      "name": "Trapper — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-patch214"
+      ],
+      "verification": "verified",
+      "summary": "Perk lié à la capture au filet; correctif d'application répétée en 2.14.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Mention historique officielle revérifiée le 18 décembre 2026; valeurs actuelles non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-field-medic",
+      "name": "Field Medic — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-patch214"
+      ],
+      "verification": "verified",
+      "summary": "Spécialisation améliorant la santé des équipiers réanimés.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Mention historique officielle revérifiée le 18 décembre 2026; valeurs actuelles non établies.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-overseer",
+      "name": "Overseer — PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-patch214"
+      ],
+      "verification": "verified",
+      "summary": "Spécialisation liée aux équipiers à terre, citée dans un correctif 2.14.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Mention historique officielle revérifiée le 18 décembre 2026; valeurs actuelles non établies.",
       "visual_fidelity_verified": false
     }
   ]
