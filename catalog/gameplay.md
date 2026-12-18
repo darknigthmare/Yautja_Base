@@ -2126,3 +2126,15 @@ Piste documentaire du film Requiem.
 
 **Sources de la fiche** : [Aliens vs. Predator: Requiem — FAQ](https://www.imdb.com/title/tt0758730/faq/) · [Yautja_Base — index des éditions biomask de La Longue Chasse](https://github.com/darknigthmare/Yautja_Base/blob/d4b568322243914d6455ab139d4e5e5e81537588/data/research/longue-chasse-custom-world-index.20261216.json)
 
+## Boucle de ressources biologiques de Genna — création originale
+
+- **ID** : `yautja-project-genna-biological-resource-loop`
+- **Œuvres** : La Longue Chasse · The Isles · Hive Warriors
+- **Provenance** : original · proposition interprojets
+- **Vérification** : to_verify
+
+Boucle proposée : observation, identification, collecte autorisée, conservation, inventaire, analyse et artisanat décoratif. Les ressources et interactions proposées ne constituent pas des faits du film Badlands.
+
+**Règles** : identifiant de ressource stable, lien vers organisme source, provenance distincte, état de conservation, compatibilité par jeu. Les statistiques et recettes restent à définir. Aucun export runtime validé.
+
+**Sources de la fiche** : [Registre des propositions originales](../data/research/badlands-genna-resource-gameplay-proposals-01.json)
