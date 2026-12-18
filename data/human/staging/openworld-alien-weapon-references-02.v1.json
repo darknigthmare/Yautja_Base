@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-001",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.alien1979-flamethrower"
+      },
+      "name": "Flamethrower — Nostromo",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "alien1979-flamethrower"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-002",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.alien1979-harpoon-gun"
+      },
+      "name": "Harpoon Gun — Nostromo",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "alien1979-harpoon-gun"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-003",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.alien1979-pistol"
+      },
+      "name": "Pistol — Dallas",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "alien1979-pistol"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-004",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.aliens1986-flamethrower"
+      },
+      "name": "Flame Thrower",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "aliens1986-flamethrower"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-005",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.aliens1986-pistol"
+      },
+      "name": "Pistol",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "aliens1986-pistol"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-006",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.aliens1986-pulse-rifle"
+      },
+      "name": "Pulse Rifle",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "aliens1986-pulse-rifle"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-007",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.aliens1986-shotgun"
+      },
+      "name": "Shotgun",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "aliens1986-shotgun"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-008",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.aliens1986-smartgun"
+      },
+      "name": "Smartgun — Vasquez",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "aliens1986-smartgun"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-009",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.aliens1986-vasquez-pistol"
+      },
+      "name": "Pistol — Vasquez",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "aliens1986-vasquez-pistol"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-010",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.dd-pulse-rifle"
+      },
+      "name": "Pulse Rifle — cinematic prop",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "dd-pulse-rifle"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-011",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.dd-rpg"
+      },
+      "name": "RPG",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "dd-rpg"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-012",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.dd-service-pistol"
+      },
+      "name": "Service Pistol",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "dd-service-pistol"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-013",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.dd-sniper-rifle"
+      },
+      "name": "Sniper Rifle",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "dd-sniper-rifle"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-014",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.dd-synthetic-stun-baton"
+      },
+      "name": "Stun Baton — synthetics",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "dd-synthetic-stun-baton"
+        }
+      ],
+      "user_compatibility": "synthetic_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-015",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-bolt-gun"
+      },
+      "name": "Bolt Gun",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-bolt-gun"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-016",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-flamethrower"
+      },
+      "name": "Flamethrower",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-flamethrower"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-017",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-molotov"
+      },
+      "name": "Molotov",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-molotov"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-018",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-pipe-bomb"
+      },
+      "name": "Pipe Bomb",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-pipe-bomb"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-019",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-revolver"
+      },
+      "name": "Revolver",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-revolver"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-020",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-shotgun"
+      },
+      "name": "Shotgun",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-shotgun"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-021",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.isolation-stun-baton"
+      },
+      "name": "Stun Baton",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-isolation-041.js",
+          "blobSha": "b75e51b1675bd49a2a2b1761d0c6472d5c3e9ba7",
+          "localId": "isolation-stun-baton"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-022",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.resurrection-draco-double-burner"
+      },
+      "name": "Draco Double Burner",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "resurrection-draco-double-burner"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-023",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.resurrection-lacrima99-shockrifle"
+      },
+      "name": "Lacrima 99 Shockrifle",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "resurrection-lacrima99-shockrifle"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    },
+    {
+      "id": "human-draft-openworld-alien-weapon-reference-024",
+      "external_ref": {
+        "repository": "darknigthmare/Alien_base",
+        "path": "data/entities.v1.json",
+        "entity_id": "profile.whw.equipment.romulus-f44aa"
+      },
+      "name": "F44AA Pulse Rifle",
+      "source_classification": "source-work-documentary-not-automatically-usable",
+      "source_refs": [
+        {
+          "repository": "darknigthmare/world-hive-wars",
+          "path": "src/game/arsenal-screen-dd-041.js",
+          "blobSha": "7ca0f56a0d99eeea0cc08981137df01639de83fd",
+          "localId": "romulus-f44aa"
+        }
+      ],
+      "user_compatibility": "human_review",
+      "visual_asset_ref": null,
+      "loadout_assignment": null,
+      "status": "review_required",
+      "canon_verified": false,
+      "automatic_hostility": false
+    }
+  ],
+  "policy": "External weapon reference index only; reconcile with existing interbase links and central weapon identities before promotion. No new weapon entities or operational specifications."
+}
