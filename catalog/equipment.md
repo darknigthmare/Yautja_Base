@@ -2265,3 +2265,55 @@ Référence commerciale candidate : Battle-damaged TRU two-pack. Appellation des
 **Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
 
 **Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
+
+## Accessoire de trophée Predator 2 — lot 1134 / 1
+
+- **ID** : `yautja-reference-p2-trophy-prop-1134-1`
+- **Œuvres** : Predator 2 · références de production et produits dérivés
+- **Provenance** : licensed · référence accessoire de production
+- **Vérification** : to_verify
+
+Dimensions physiques rapportées : 101.6 × 43.2 × 40.6 cm. Position à l'écran, espèce et correspondance avec les modèles NECA non établies.
+
+**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence](https://entertainment.ha.com/itm/movie-tv-memorabilia/trophy-case-skulls-from-predator-2/a/997073-1134.s) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+
+## Accessoire de trophée Predator 2 — lot 1134 / 2
+
+- **ID** : `yautja-reference-p2-trophy-prop-1134-2`
+- **Œuvres** : Predator 2 · références de production et produits dérivés
+- **Provenance** : licensed · référence accessoire de production
+- **Vérification** : to_verify
+
+Dimensions physiques rapportées : 66 × 33 × 30.5 cm. Position à l'écran, espèce et correspondance avec les modèles NECA non établies.
+
+**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence](https://entertainment.ha.com/itm/movie-tv-memorabilia/trophy-case-skulls-from-predator-2/a/997073-1134.s) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+
+## Accessoire de trophée Predator 2 — lot 1134 / 3
+
+- **ID** : `yautja-reference-p2-trophy-prop-1134-3`
+- **Œuvres** : Predator 2 · références de production et produits dérivés
+- **Provenance** : licensed · référence accessoire de production
+- **Vérification** : to_verify
+
+Dimensions physiques rapportées : 43.2 × 20.3 × 22.9 cm. Position à l'écran, espèce et correspondance avec les modèles NECA non établies.
+
+**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence](https://entertainment.ha.com/itm/movie-tv-memorabilia/trophy-case-skulls-from-predator-2/a/997073-1134.s) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+
+## Grand crâne dinosaurien — NECA Trophy Wall
+
+- **ID** : `yautja-licensed-neca-trophy-skull-dinosaur-like`
+- **Œuvres** : Predator 2 · références de production et produits dérivés
+- **Provenance** : licensed · NECA
+- **Vérification** : to_verify
+
+Accessoire commercial du diorama; espèce inconnue, correspondance avec un accessoire du film non établie.
+
+**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence](https://store.necaonline.com/blogs/news/now-shipping-predator-trophy-wall-diorama) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
