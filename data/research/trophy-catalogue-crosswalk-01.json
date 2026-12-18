@@ -1,0 +1,70 @@
+{
+  "catalogues": [
+    {
+      "path": "catalog/equipment.md",
+      "blob": "0ff8e3faa2790fe5fe4a0871fa1c7abcec2dc04c"
+    },
+    {
+      "path": "catalog/cosmetic.md",
+      "blob": "6a8a68187edcc7e8f227c242d32ab1b844daa6d1"
+    },
+    {
+      "path": "catalog/location.md",
+      "blob": "44022a9acb9c971e21fc417c85fce48f9ce57fd3"
+    },
+    {
+      "path": "catalog/culture.md",
+      "blob": "e58ec4c9071586ce67d37172e8f88a2de7a5bdec"
+    },
+    {
+      "path": "catalog/animation.md",
+      "blob": "25aefbe9d0076b7e8cf3fdc8552e349c357c4457"
+    }
+  ],
+  "gameplay_id": "yautja-project-universal-trophy-lifecycle",
+  "rows": [
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Crâne Alien de la salle des trophées",
+      "id": "yautja-film-trophy-alien-skull",
+      "provenance": "licensed · Predator 2",
+      "verification": "verified"
+    },
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Casque X-O — trophée du crossover Magnus",
+      "id": "yautja-print-xo-trophy",
+      "provenance": "licensed · valiant_crossover",
+      "verification": "partial"
+    },
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Reliquaire de trophées",
+      "id": "yautja-project-apex-support-cache-trophy",
+      "provenance": "project_original · project-apex-hunt",
+      "verification": "verified"
+    },
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Skull shield — Predator — NES",
+      "id": "yautja-game-retro-nes-skull-shield",
+      "provenance": "licensed · predator-nes-1988",
+      "verification": "to_verify"
+    },
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Trophée crâne et colonne — Predator 1987",
+      "id": "yautja-film-p87-skull-spine-trophy",
+      "provenance": "licensed · Predator (1987)",
+      "verification": "to_verify"
+    },
+    {
+      "path": "catalog/equipment.md",
+      "heading": "## Feral trophy skulls — Prey 2022",
+      "id": "yautja-film-prey22-feral-trophy-skulls",
+      "provenance": "licensed · Prey (2022)",
+      "verification": "to_verify"
+    }
+  ],
+  "notes": "Heading-level candidate crosswalk; locations and animations are not trophy objects. No external verification or runtime export."
+}
