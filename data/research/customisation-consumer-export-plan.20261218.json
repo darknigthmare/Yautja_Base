@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "inputs": [
+    {
+      "path": "scripts/export.mjs",
+      "blob_sha": "26cd294ad23afea357f299b81ed637e19731c2e5"
+    },
+    {
+      "path": "src/index.mjs",
+      "blob_sha": "b29dea3ef17e35f11c00a817c8f3dac11f50c418"
+    },
+    {
+      "path": "data/bindings.v1.json",
+      "blob_sha": "15ac0eb8740ff45fa4aa09fa991d8e5aa3997c40"
+    },
+    {
+      "path": "data/research/customisation-production-manifest.20261218.json",
+      "blob_sha": "392bcc6001ed91cc27b1bfc63a5ab6edb44a7954"
+    },
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    }
+  ],
+  "existing_contract": {
+    "schema": "yautja-base/snapshot-v1",
+    "default_origin_filter": "licensed",
+    "include_fan_flag_also_includes_project_originals": true,
+    "consumer_filters_bindings_not_entities": true,
+    "verified_only_checks_entity_and_traits": true,
+    "review_files_not_runtime_exports": true
+  },
+  "consumers": [
+    {
+      "id": "yautja-apex-hunt",
+      "status": "existing_documentary_consumer",
+      "bindings": 42,
+      "licensed_bindings": 40,
+      "nonlicensed_bindings": 2,
+      "missing_targets": 0,
+      "review_registry_runtime_export": false
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "status": "existing_documentary_consumer",
+      "bindings": 36,
+      "licensed_bindings": 36,
+      "nonlicensed_bindings": 0,
+      "missing_targets": 0,
+      "review_registry_runtime_export": false
+    },
+    {
+      "id": "yautja-hive-warriors",
+      "status": "existing_documentary_consumer",
+      "bindings": 26,
+      "licensed_bindings": 26,
+      "nonlicensed_bindings": 0,
+      "missing_targets": 0,
+      "review_registry_runtime_export": false
+    },
+    {
+      "id": "avp-hunt-hive-tcg",
+      "status": "existing_documentary_consumer",
+      "bindings": 26,
+      "licensed_bindings": 26,
+      "nonlicensed_bindings": 0,
+      "missing_targets": 0,
+      "review_registry_runtime_export": false
+    }
+  ],
+  "proposed_consumers": [
+    {
+      "id": "the-isles",
+      "status": "registration_required",
+      "parent_candidate": "yautja-la-longue-chasse"
+    },
+    {
+      "id": "the-pit",
+      "status": "registration_required",
+      "parent_candidate": "yautja-la-longue-chasse"
+    }
+  ],
+  "review_manifest_counts": {
+    "components": 408,
+    "originals": 228,
+    "art_queue": 314,
+    "manufacturer_mentions": 377,
+    "portable_concepts": 66,
+    "trophy_templates": 10,
+    "environment_concepts": 48,
+    "vehicle_concepts": 36,
+    "heraldry_concepts": 36,
+    "state_templates": 48,
+    "workshop_operations": 30
+  },
+  "proposed_export_policy": {
+    "separate_review_schema": true,
+    "canonical_promotion_required": true,
+    "origin_filters_explicit": true,
+    "visual_certification_required_for_asset_claims": true,
+    "no_automatic_runtime_installation": true
+  }
+}
