@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "New design proposals, not licensed weapons or verified existing assets. No automatic runtime export.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/originals-cross-project-index.20261216.json",
+      "blob_sha": "3fbea84f2f8a2f9529352890fbe34cadaaf92204"
+    }
+  ],
+  "central_original_weapon_count": 0,
+  "prior_original_candidates": [
+    {
+      "project": "avp-blood-arena",
+      "collection": "blood_arena",
+      "local_id": "yautja_net",
+      "name": "Netcaster",
+      "source_index": "blood-badlands-resolution.20261216.json",
+      "origin": "project_original"
+    }
+  ],
+  "rows": [
+    {
+      "id": "original-arsenal-organic-01",
+      "name": "Dague en croc",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-02",
+      "name": "Épée chitineuse",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-03",
+      "name": "Lance en corne",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-04",
+      "name": "Fouet végétal",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-05",
+      "name": "Hache mandibulaire",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-06",
+      "name": "Arc bioluminescent",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-07",
+      "name": "Brassard à griffes",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-organic-08",
+      "name": "Masse osseuse",
+      "family": "organic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-royal-01",
+      "name": "Sceptre royal",
+      "family": "royal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-royal-02",
+      "name": "Épée cérémonielle",
+      "family": "royal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-royal-03",
+      "name": "Canon royal",
+      "family": "royal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-royal-04",
+      "name": "Lance dynastique",
+      "family": "royal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-tribal-01",
+      "name": "Glaive tribal",
+      "family": "tribal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-tribal-02",
+      "name": "Lames jumelles",
+      "family": "tribal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-tribal-03",
+      "name": "Massue gravée",
+      "family": "tribal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-tribal-04",
+      "name": "Lance ancestrale",
+      "family": "tribal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-cybernetic-01",
+      "name": "Lame intégrée",
+      "family": "cybernetic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-cybernetic-02",
+      "name": "Arme prothétique",
+      "family": "cybernetic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-cybernetic-03",
+      "name": "Brassard plasma lourd",
+      "family": "cybernetic",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-outlaw-01",
+      "name": "Épée artisanale",
+      "family": "outlaw",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-outlaw-02",
+      "name": "Lame de renégat",
+      "family": "outlaw",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-outlaw-03",
+      "name": "Hache de récupération",
+      "family": "outlaw",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-military-01",
+      "name": "Canon plasma lourd",
+      "family": "military",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-military-02",
+      "name": "Glaive énergétique",
+      "family": "military",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-military-03",
+      "name": "Lance-disques",
+      "family": "military",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-military-04",
+      "name": "Arme sonique",
+      "family": "military",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-military-05",
+      "name": "Lance énergétique",
+      "family": "military",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-enforcer-01",
+      "name": "Bâton de capture",
+      "family": "enforcer",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-enforcer-02",
+      "name": "Lame réglementaire",
+      "family": "enforcer",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-enforcer-03",
+      "name": "Disque de confinement",
+      "family": "enforcer",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-01",
+      "name": "Canon plasma léger embarqué",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-02",
+      "name": "Double canon plasma embarqué",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-03",
+      "name": "Tourelle ventrale",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-04",
+      "name": "Tourelle dorsale",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-05",
+      "name": "Tourelle latérale",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-06",
+      "name": "Lance-disques embarqué",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-07",
+      "name": "Lames latérales",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-08",
+      "name": "Batterie plasma spatiale",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-09",
+      "name": "Canon de croiseur",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    },
+    {
+      "id": "original-arsenal-vehicle-10",
+      "name": "Tourelle de défense orbitale",
+      "family": "vehicle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "visual_fidelity_verified": false,
+      "runtime_export": false,
+      "production": [
+        "inventory_sprite",
+        "side_view",
+        "compatible_anchors",
+        "animation_review"
+      ],
+      "candidate_existing_ids": []
+    }
+  ]
+}
