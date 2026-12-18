@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-specialized-skill-historical-extension-001",
+      "name": "Cueillette traditionnelle",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-002",
+      "name": "Taille artisanale du silex",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-003",
+      "name": "Métallurgie artisanale du bronze",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-004",
+      "name": "Écriture ancienne",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-006",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-005",
+      "name": "Architecture antique",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-002",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-006",
+      "name": "Composition de mosaïques",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-007",
+      "name": "Meunerie traditionnelle",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-008",
+      "name": "Tannerie artisanale",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-009",
+      "name": "Identification botanique traditionnelle",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-010",
+      "name": "Gestion domaniale historique",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-002",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-011",
+      "name": "Artisanat nordique",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-012",
+      "name": "Artisanat japonais traditionnel",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-013",
+      "name": "Voilerie traditionnelle",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-014",
+      "name": "Tonnellerie artisanale",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-015",
+      "name": "Communication télégraphique",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-001",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-016",
+      "name": "Exploitation ferroviaire historique",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-008",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-017",
+      "name": "Imprimerie traditionnelle",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-historical-extension-018",
+      "name": "Horlogerie mécanique",
+      "family": "historical",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-004",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    }
+  ],
+  "policy": "Original historical gameplay categories; historical accuracy and era-specific implementation pending."
+}
