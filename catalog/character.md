@@ -94,6 +94,10 @@ Petit lié au Kalisk dans le récit.
 
 **Sources de la fiche** : [Predator: Badlands — sinopsis](https://es.wikipedia.org/wiki/Predator%3A_Badlands)
 
+**Complément de recherche (à vérifier)** : relation avec le Kalisk à documenter comme stade juvénile candidat. Les comportements de compagnon, croissance et apprivoisement sont des extensions gameplay proposées, non des capacités attestées.
+
+**Registre complémentaire** : [Biodiversité de Genna](../data/research/badlands-genna-biodiversity-evidence-01.json)
+
 ## Leona Cantrell
 
 - **ID** : `yautja-film-cantrell`
