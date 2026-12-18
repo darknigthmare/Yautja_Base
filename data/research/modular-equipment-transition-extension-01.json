@@ -1,0 +1,148 @@
+{
+  "source_path": "data/research/modular-weapon-grip-storage-contract-01.json",
+  "source_blob": "ffcd75e88d108d258bfa6f4e7a5a22cc553efbf2",
+  "base_transition_count": 8,
+  "rows": [
+    {
+      "from": "held_left",
+      "to": "held_right",
+      "action": "transfer_hand",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "held_right",
+      "to": "held_left",
+      "action": "transfer_hand",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "held_left",
+      "to": "held_two_hands",
+      "action": "support_grip",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "held_right",
+      "to": "held_two_hands",
+      "action": "support_grip",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "held_two_hands",
+      "to": "held_left",
+      "action": "release_support",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "held_two_hands",
+      "to": "held_right",
+      "action": "release_support",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "mounted",
+      "to": "held",
+      "action": "detach",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "held",
+      "to": "mounted",
+      "action": "attach",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "mounted",
+      "to": "dropped",
+      "action": "forced_detach",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "stowed",
+      "to": "dropped",
+      "action": "forced_loss",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "dropped",
+      "to": "stowed",
+      "action": "recover_and_store",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "integrated_deployed",
+      "to": "disabled",
+      "action": "damage",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "integrated_retracted",
+      "to": "disabled",
+      "action": "damage",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    },
+    {
+      "from": "disabled",
+      "to": "integrated_retracted",
+      "action": "repair",
+      "animation_id": null,
+      "preserve_instance_id": true,
+      "requires_model_capability": true,
+      "requires_compatible_destination": true,
+      "validation": "pending"
+    }
+  ],
+  "notes": "Held substate refinement requires normalization in future state machine. Forced loss and damage require model-specific rules. No animation assets or runtime implementation."
+}
