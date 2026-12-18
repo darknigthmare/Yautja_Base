@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "input": {
+    "path": "data/entities.v1.json",
+    "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+  },
+  "policy": "Unit associations are hypotheses, not confirmed loadouts. Preserve gameplay abilities separately from weapons.",
+  "weapons": [
+    {
+      "id": "yautja-game-extinction-bleeder-spears",
+      "name": "Bleeder Spears — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-nanovibronic",
+      "name": "Nanovibronic Edge — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-omni-caster",
+      "name": "Omni Caster — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-plasma-glaive",
+      "name": "Plasma Glaive — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-predgun",
+      "name": "PredGun — Extinction",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-dual-blazer",
+      "name": "Dual Blazer — avp-extinction",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "yautja-game-extinction-brawler",
+      "name": "Brawler — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-disc-master",
+      "name": "Disc Master — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-hunter",
+      "name": "Hunter — Extinction",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-military-blazer",
+      "name": "Military Blazer — Extinction",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-military-hydra",
+      "name": "Military Hydra — Extinction",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-spear-master",
+      "name": "Spear Master — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-stalker",
+      "name": "Stalker — Extinction",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-vanguard",
+      "name": "Vanguard — Extinction",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-avp-extinction-creator"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "yautja-game-extinction-phoenix-armor",
+      "name": "Phoenix Armor — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-shrine",
+      "name": "Shrine — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-omni-viewer",
+      "name": "Omni-viewer — avp-extinction",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-killscreen-generator",
+      "name": "Killscreen Generator — avp-extinction",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "id": "yautja-game-extinction-honor-economy",
+      "name": "Économie d’honneur — Extinction",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-warhead-swarm",
+      "name": "Warhead Swarm — avp-extinction",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    },
+    {
+      "id": "yautja-game-extinction-glory-strike",
+      "name": "Glory Strike — avp-extinction",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-units"
+      ]
+    }
+  ],
+  "cross_media_candidates": [
+    {
+      "id": "yautja-reference-arsenal-broadsword",
+      "name": "Ceremonial Yautja Broadsword",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-burner-rifle",
+      "name": "Burner Plasma Rifle",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    },
+    {
+      "id": "yautja-reference-arsenal-plasma-turret",
+      "name": "Plasma Deployable Sentry Turret",
+      "verification": "to_verify",
+      "source_ids": [
+        "src-game-avp-extinction-creator",
+        "src-game-avp-extinction-units",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ]
+    }
+  ],
+  "association_candidates": [
+    {
+      "unit_id": "yautja-game-extinction-spear-master",
+      "equipment_id": "yautja-game-extinction-bleeder-spears",
+      "status": "association_to_verify",
+      "source_evidence": []
+    },
+    {
+      "unit_id": "yautja-game-extinction-military-blazer",
+      "equipment_id": "yautja-game-extinction-dual-blazer",
+      "status": "association_to_verify",
+      "source_evidence": []
+    },
+    {
+      "unit_id": "yautja-game-extinction-military-hydra",
+      "equipment_id": "yautja-game-extinction-warhead-swarm",
+      "status": "association_to_verify",
+      "source_evidence": []
+    },
+    {
+      "unit_id": "yautja-game-extinction-vanguard",
+      "equipment_id": "yautja-game-extinction-plasma-glaive",
+      "status": "association_to_verify",
+      "source_evidence": []
+    },
+    {
+      "unit_id": "yautja-game-extinction-stalker",
+      "equipment_id": "yautja-game-extinction-predgun",
+      "status": "association_to_verify",
+      "source_evidence": []
+    }
+  ],
+  "leads": [
+    {
+      "label": "Hunter wristblades and caster",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Brawler weapon and upgrades",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Disc Master disc variants",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Hydra armament identity",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Vanguard equipment",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Unit upgrade names and visual states",
+      "status": "to_verify",
+      "confirmed_missing": false
+    }
+  ]
+}
