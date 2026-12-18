@@ -1,0 +1,3085 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-general-resource-stock-001",
+      "resource_ref": "human-draft-economic-resource-food-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-002",
+      "resource_ref": "human-draft-economic-resource-food-002",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-003",
+      "resource_ref": "human-draft-economic-resource-food-003",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-004",
+      "resource_ref": "human-draft-economic-resource-food-004",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "temperature_controlled_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-005",
+      "resource_ref": "human-draft-economic-resource-food-005",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-006",
+      "resource_ref": "human-draft-economic-resource-food-006",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "temperature_controlled_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-007",
+      "resource_ref": "human-draft-economic-resource-food-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-008",
+      "resource_ref": "human-draft-economic-resource-food-008",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "temperature_controlled_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-009",
+      "resource_ref": "human-draft-economic-resource-food-009",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "temperature_controlled_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-010",
+      "resource_ref": "human-draft-economic-resource-food-010",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-011",
+      "resource_ref": "human-draft-economic-resource-agriculture-001",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-012",
+      "resource_ref": "human-draft-economic-resource-agriculture-002",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-013",
+      "resource_ref": "human-draft-economic-resource-agriculture-003",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-014",
+      "resource_ref": "human-draft-economic-resource-agriculture-004",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-015",
+      "resource_ref": "human-draft-economic-resource-agriculture-005",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-016",
+      "resource_ref": "human-draft-economic-resource-agriculture-006",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-017",
+      "resource_ref": "human-draft-economic-resource-agriculture-007",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-018",
+      "resource_ref": "human-draft-economic-resource-agriculture-008",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-019",
+      "resource_ref": "human-draft-economic-resource-agriculture-009",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-020",
+      "resource_ref": "human-draft-economic-resource-agriculture-010",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-021",
+      "resource_ref": "human-draft-economic-resource-forest-001",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-022",
+      "resource_ref": "human-draft-economic-resource-forest-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-023",
+      "resource_ref": "human-draft-economic-resource-forest-003",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-024",
+      "resource_ref": "human-draft-economic-resource-forest-004",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-025",
+      "resource_ref": "human-draft-economic-resource-forest-005",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-026",
+      "resource_ref": "human-draft-economic-resource-forest-006",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-027",
+      "resource_ref": "human-draft-economic-resource-mining-001",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-028",
+      "resource_ref": "human-draft-economic-resource-mining-002",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-029",
+      "resource_ref": "human-draft-economic-resource-mining-003",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-030",
+      "resource_ref": "human-draft-economic-resource-mining-004",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-031",
+      "resource_ref": "human-draft-economic-resource-mining-005",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-032",
+      "resource_ref": "human-draft-economic-resource-mining-006",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-033",
+      "resource_ref": "human-draft-economic-resource-mining-007",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-034",
+      "resource_ref": "human-draft-economic-resource-mining-008",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-035",
+      "resource_ref": "human-draft-economic-resource-industry-001",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-036",
+      "resource_ref": "human-draft-economic-resource-industry-002",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-037",
+      "resource_ref": "human-draft-economic-resource-industry-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-038",
+      "resource_ref": "human-draft-economic-resource-industry-004",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-039",
+      "resource_ref": "human-draft-economic-resource-industry-005",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-040",
+      "resource_ref": "human-draft-economic-resource-industry-006",
+      "unit_candidate": "kilogram",
+      "storage_candidate": "bulk_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-041",
+      "resource_ref": "human-draft-economic-resource-industry-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-042",
+      "resource_ref": "human-draft-economic-resource-industry-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-043",
+      "resource_ref": "human-draft-economic-resource-medical-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-044",
+      "resource_ref": "human-draft-economic-resource-medical-002",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-045",
+      "resource_ref": "human-draft-economic-resource-medical-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-046",
+      "resource_ref": "human-draft-economic-resource-medical-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-047",
+      "resource_ref": "human-draft-economic-resource-medical-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-048",
+      "resource_ref": "human-draft-economic-resource-medical-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-049",
+      "resource_ref": "human-draft-economic-resource-energy-001",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-050",
+      "resource_ref": "human-draft-economic-resource-energy-002",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-051",
+      "resource_ref": "human-draft-economic-resource-energy-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-052",
+      "resource_ref": "human-draft-economic-resource-energy-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-053",
+      "resource_ref": "human-draft-economic-resource-energy-005",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-054",
+      "resource_ref": "human-draft-economic-resource-energy-006",
+      "unit_candidate": "kilowatt_hour",
+      "storage_candidate": "energy_account",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-055",
+      "resource_ref": "human-draft-economic-resource-colonial-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-056",
+      "resource_ref": "human-draft-economic-resource-colonial-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-057",
+      "resource_ref": "human-draft-economic-resource-colonial-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-058",
+      "resource_ref": "human-draft-economic-resource-colonial-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-059",
+      "resource_ref": "human-draft-economic-resource-colonial-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-060",
+      "resource_ref": "human-draft-economic-resource-colonial-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-061",
+      "resource_ref": "human-draft-economic-resource-colonial-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-062",
+      "resource_ref": "human-draft-economic-resource-colonial-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-063",
+      "resource_ref": "human-draft-economic-resource-processed_food-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-064",
+      "resource_ref": "human-draft-economic-resource-processed_food-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "temperature_controlled_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-065",
+      "resource_ref": "human-draft-economic-resource-processed_food-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "temperature_controlled_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-066",
+      "resource_ref": "human-draft-economic-resource-processed_food-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-067",
+      "resource_ref": "human-draft-economic-resource-processed_food-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-068",
+      "resource_ref": "human-draft-economic-resource-processed_food-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-069",
+      "resource_ref": "human-draft-economic-resource-processed_food-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-070",
+      "resource_ref": "human-draft-economic-resource-processed_food-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-071",
+      "resource_ref": "human-draft-economic-resource-processed_food-009",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-072",
+      "resource_ref": "human-draft-economic-resource-processed_food-010",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-073",
+      "resource_ref": "human-draft-economic-resource-textile-001",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-074",
+      "resource_ref": "human-draft-economic-resource-textile-002",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-075",
+      "resource_ref": "human-draft-economic-resource-textile-003",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-076",
+      "resource_ref": "human-draft-economic-resource-textile-004",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-077",
+      "resource_ref": "human-draft-economic-resource-textile-005",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-078",
+      "resource_ref": "human-draft-economic-resource-textile-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-079",
+      "resource_ref": "human-draft-economic-resource-textile-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-080",
+      "resource_ref": "human-draft-economic-resource-textile-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-081",
+      "resource_ref": "human-draft-economic-resource-electronics-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-082",
+      "resource_ref": "human-draft-economic-resource-electronics-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-083",
+      "resource_ref": "human-draft-economic-resource-electronics-003",
+      "unit_candidate": "metre",
+      "storage_candidate": "roll_or_bundle",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-084",
+      "resource_ref": "human-draft-economic-resource-electronics-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-085",
+      "resource_ref": "human-draft-economic-resource-electronics-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-086",
+      "resource_ref": "human-draft-economic-resource-electronics-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-087",
+      "resource_ref": "human-draft-economic-resource-electronics-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-088",
+      "resource_ref": "human-draft-economic-resource-electronics-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-089",
+      "resource_ref": "human-draft-economic-resource-construction-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-090",
+      "resource_ref": "human-draft-economic-resource-construction-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-091",
+      "resource_ref": "human-draft-economic-resource-construction-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-092",
+      "resource_ref": "human-draft-economic-resource-construction-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-093",
+      "resource_ref": "human-draft-economic-resource-construction-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-094",
+      "resource_ref": "human-draft-economic-resource-construction-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-095",
+      "resource_ref": "human-draft-economic-resource-construction-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-096",
+      "resource_ref": "human-draft-economic-resource-construction-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-097",
+      "resource_ref": "human-draft-economic-resource-spacecraft-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-098",
+      "resource_ref": "human-draft-economic-resource-spacecraft-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-099",
+      "resource_ref": "human-draft-economic-resource-spacecraft-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-100",
+      "resource_ref": "human-draft-economic-resource-spacecraft-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-101",
+      "resource_ref": "human-draft-economic-resource-spacecraft-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-102",
+      "resource_ref": "human-draft-economic-resource-spacecraft-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-103",
+      "resource_ref": "human-draft-economic-resource-spacecraft-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-104",
+      "resource_ref": "human-draft-economic-resource-spacecraft-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-105",
+      "resource_ref": "human-draft-economic-resource-xenotech-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-106",
+      "resource_ref": "human-draft-economic-resource-xenotech-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-107",
+      "resource_ref": "human-draft-economic-resource-xenotech-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-108",
+      "resource_ref": "human-draft-economic-resource-xenotech-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-109",
+      "resource_ref": "human-draft-economic-resource-xenotech-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-110",
+      "resource_ref": "human-draft-economic-resource-xenotech-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-111",
+      "resource_ref": "human-draft-economic-resource-hygiene-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-112",
+      "resource_ref": "human-draft-economic-resource-hygiene-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-113",
+      "resource_ref": "human-draft-economic-resource-hygiene-003",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-114",
+      "resource_ref": "human-draft-economic-resource-hygiene-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-115",
+      "resource_ref": "human-draft-economic-resource-hygiene-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-116",
+      "resource_ref": "human-draft-economic-resource-hygiene-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-117",
+      "resource_ref": "human-draft-economic-resource-hygiene-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-118",
+      "resource_ref": "human-draft-economic-resource-hygiene-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-119",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-001",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-120",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-121",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-122",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-004",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-123",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-124",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-125",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-007",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-126",
+      "resource_ref": "human-draft-economic-resource-industrial_consumables-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-127",
+      "resource_ref": "human-draft-economic-resource-automotive-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-128",
+      "resource_ref": "human-draft-economic-resource-automotive-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-129",
+      "resource_ref": "human-draft-economic-resource-automotive-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-130",
+      "resource_ref": "human-draft-economic-resource-automotive-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-131",
+      "resource_ref": "human-draft-economic-resource-automotive-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-132",
+      "resource_ref": "human-draft-economic-resource-automotive-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-133",
+      "resource_ref": "human-draft-economic-resource-automotive-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-134",
+      "resource_ref": "human-draft-economic-resource-automotive-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-135",
+      "resource_ref": "human-draft-economic-resource-aviation-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-136",
+      "resource_ref": "human-draft-economic-resource-aviation-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-137",
+      "resource_ref": "human-draft-economic-resource-aviation-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-138",
+      "resource_ref": "human-draft-economic-resource-aviation-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-139",
+      "resource_ref": "human-draft-economic-resource-aviation-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-140",
+      "resource_ref": "human-draft-economic-resource-aviation-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "general_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-141",
+      "resource_ref": "human-draft-economic-resource-synthetic-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-142",
+      "resource_ref": "human-draft-economic-resource-synthetic-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-143",
+      "resource_ref": "human-draft-economic-resource-synthetic-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-144",
+      "resource_ref": "human-draft-economic-resource-synthetic-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-145",
+      "resource_ref": "human-draft-economic-resource-synthetic-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-146",
+      "resource_ref": "human-draft-economic-resource-synthetic-006",
+      "unit_candidate": "litre",
+      "storage_candidate": "sealed_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-147",
+      "resource_ref": "human-draft-economic-resource-synthetic-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-148",
+      "resource_ref": "human-draft-economic-resource-synthetic-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-149",
+      "resource_ref": "human-draft-economic-resource-future_medical-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-150",
+      "resource_ref": "human-draft-economic-resource-future_medical-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-151",
+      "resource_ref": "human-draft-economic-resource-future_medical-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-152",
+      "resource_ref": "human-draft-economic-resource-future_medical-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-153",
+      "resource_ref": "human-draft-economic-resource-future_medical-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-154",
+      "resource_ref": "human-draft-economic-resource-future_medical-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-155",
+      "resource_ref": "human-draft-economic-resource-research-001",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-156",
+      "resource_ref": "human-draft-economic-resource-research-002",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-157",
+      "resource_ref": "human-draft-economic-resource-research-003",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-158",
+      "resource_ref": "human-draft-economic-resource-research-004",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-159",
+      "resource_ref": "human-draft-economic-resource-research-005",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-160",
+      "resource_ref": "human-draft-economic-resource-research-006",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-161",
+      "resource_ref": "human-draft-economic-resource-research-007",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-general-resource-stock-162",
+      "resource_ref": "human-draft-economic-resource-research-008",
+      "unit_candidate": "piece",
+      "storage_candidate": "shelf_or_container",
+      "storage_environment_candidate": "specialized_review",
+      "stock_states": [
+        "available",
+        "reserved",
+        "in_transit",
+        "depleted"
+      ],
+      "capacity": null,
+      "quantity": null,
+      "reorder_threshold": null,
+      "decay_rate": null,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Heuristic game inventory units and storage candidates; individual physical compatibility and specialized storage require review. No real-world handling guidance."
+}
