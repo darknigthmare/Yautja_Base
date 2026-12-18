@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-staffing-resolution-029",
+      "staffing_ref": "human-draft-establishment-staffing-029",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-029",
+      "archetype_ref": "human-draft-ouvrier-de-conserverie",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-046",
+      "staffing_ref": "human-draft-establishment-staffing-046",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-046",
+      "archetype_ref": "human-draft-operateur-de-raffinerie",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-059",
+      "staffing_ref": "human-draft-establishment-staffing-059",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-059",
+      "archetype_ref": "human-draft-praticien-en-massage",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-082",
+      "staffing_ref": "human-draft-establishment-staffing-082",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-082",
+      "archetype_ref": "human-draft-conservateur-de-musee",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-083",
+      "staffing_ref": "human-draft-establishment-staffing-083",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-083",
+      "archetype_ref": "human-draft-projectionniste",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-084",
+      "staffing_ref": "human-draft-establishment-staffing-084",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-084",
+      "archetype_ref": "human-draft-comedien",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-089",
+      "staffing_ref": "human-draft-establishment-staffing-089",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-089",
+      "archetype_ref": "human-draft-meteorologue-terrestre",
+      "status": "review_required",
+      "replace_existing": false
+    },
+    {
+      "id": "human-draft-staffing-resolution-097",
+      "staffing_ref": "human-draft-establishment-staffing-097",
+      "reconciliation_ref": "human-draft-staffing-reconciliation-097",
+      "archetype_ref": "human-draft-technicien-de-raffinerie-coloniale",
+      "status": "review_required",
+      "replace_existing": false
+    }
+  ],
+  "policy": "Contextual candidate resolutions, not automatic substitutions."
+}
