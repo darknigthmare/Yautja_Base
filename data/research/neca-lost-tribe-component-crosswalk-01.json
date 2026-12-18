@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "name": "Ultimate Snake",
+      "character_id": "yautja-reference-lost-tribe-snake",
+      "components": [
+        {
+          "component": "masked head",
+          "target_id": "yautja-reference-lost-tribe-mask-snake",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "unmasked head",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "throwing discs",
+          "target_id": "yautja-film-smart-disc-p2",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "skull and spine",
+          "target_id": "yautja-film-p87-skull-spine-trophy",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "extended spear",
+          "target_id": "yautja-film-combistick-p2",
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "collapsed spear",
+          "target_id": "yautja-film-combistick-p2",
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "paired double-bladed hand scythes",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Armored Combat Lost Series 11",
+      "character_id": "yautja-reference-lost-tribe-armored",
+      "components": [
+        {
+          "component": "new mask",
+          "target_id": "yautja-reference-lost-tribe-mask-armored",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "backpack",
+          "target_id": "yautja-film-p87-detail-combat-backpack",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "armor",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false
+        },
+        {
+          "component": "unspecified weaponry",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Guardian quarter scale",
+      "character_id": "yautja-reference-lost-tribe-guardian",
+      "components": [
+        {
+          "component": "separate body netting",
+          "target_id": "yautja-toy-prime1-city-body-netting",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "interchangeable hands",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "throwing disc",
+          "target_id": "yautja-film-smart-disc-p2",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "telescoping spear",
+          "target_id": "yautja-film-combistick-p2",
+          "status": "candidate_comparison",
+          "merge": false
+        }
+      ]
+    }
+  ],
+  "notes": "Candidate comparisons only; spear states not new weapons. Unspecified weaponry cannot be indexed as a concrete weapon."
+}
