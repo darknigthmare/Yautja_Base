@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "edition": "ultimate-ahab",
+      "entity_id": "yautja-print-ahab",
+      "component_index": 11,
+      "component": "Engineer skull trophy",
+      "category": "trophy",
+      "source_url": "https://store.necaonline.com/blogs/news/shipping-this-week-ultimate-ahab-ultimate-dream-sequence-jason-and-chucky-thanos-groot-head-knockers-1",
+      "verification": "source_recheck_required",
+      "scope": "licensed_product",
+      "canonical_component_id": null,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "research_key": "neca:ultimate-ahab:11",
+      "asset_slot": "trophy_mount",
+      "required_evidence": [
+        "edition-specific manufacturer description",
+        "component visual reference",
+        "existing entity and variant search"
+      ],
+      "runtime_export": false,
+      "status": "pending_evidence",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "source_blob": "1ffd947ef855bfcbb0ee485216b7764fe0e7fed1"
+    },
+    {
+      "edition": "golden-angel",
+      "entity_id": "yautja-print-golden-angel",
+      "component_index": 2,
+      "component": "trophy necklace",
+      "category": "trophy",
+      "source_url": "https://store.necaonline.com/blogs/toy-fair/toy-fair-2018-day-2-reveals-action-figures-from-aliens-series-13-alien-vs-predator-arcade-more",
+      "verification": "source_recheck_required",
+      "scope": "licensed_product",
+      "canonical_component_id": null,
+      "visual_fidelity_verified": false,
+      "candidate_entity_id": null,
+      "relation": "unresolved",
+      "research_key": "neca:golden-angel:2",
+      "asset_slot": "trophy_mount",
+      "required_evidence": [
+        "edition-specific manufacturer description",
+        "component visual reference",
+        "existing entity and variant search"
+      ],
+      "runtime_export": false,
+      "status": "pending_evidence",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "source_blob": "1ffd947ef855bfcbb0ee485216b7764fe0e7fed1"
+    }
+  ],
+  "notes": "Existing inventory extraction only; not exhaustive NECA product checklist. No attribution to Predator 2 wall without evidence."
+}
