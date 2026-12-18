@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Existing records and provisional component links; no new licensed assertion.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/longue-chasse-customisation-index-lot38.v1.json",
+      "blob_sha": "b917a11c726f5954a11543020f998e74b4625b90"
+    }
+  ],
+  "existing": [
+    {
+      "id": "yautja-game-phg-alpha-sickle",
+      "name": "Alpha Sickle — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-battle-axe",
+      "name": "Battle Axe — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-viking208",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-bear-trap",
+      "name": "Bear Trap — PHG",
+      "kind": "equipment",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-feral310",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-chain-whip",
+      "name": "Chain Whip — PHG",
+      "kind": "equipment",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-oni"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-classic-combistick",
+      "name": "Classic Combistick — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-cloak",
+      "name": "Camouflage optique — PHG",
+      "kind": "equipment",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-combistick",
+      "name": "Combi-Stick — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-crossbolt-gun",
+      "name": "Crossbolt Gun — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-drone",
+      "name": "Drone — PHG",
+      "kind": "equipment",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-witch"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-dual-swords",
+      "name": "Dual Swords — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-exalted"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-elder-sword",
+      "name": "Elder Sword — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-eye-of-ra",
+      "name": "Eye of Ra — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-anubis"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-feral-shield",
+      "name": "Shield — Feral — PHG",
+      "kind": "equipment",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-feral-spear",
+      "name": "Feral Spear — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-handheld-plasma",
+      "name": "Handheld Plasma Caster — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-anubis"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-b34s-t",
+      "name": "B34S-T — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-dutch-knife",
+      "name": "Couteau de Dutch — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-emp-mine",
+      "name": "EMP Mine — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-hammerhead",
+      "name": "QR5 Hammerhead — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dutch"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-mercenary87",
+      "name": "Mercenary 87 — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dutch87"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-nrv-e",
+      "name": "NRV-E — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-isabelle"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-pdl",
+      "name": "PDL — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-human-weapon-plasma-rifle",
+      "name": "Plasma Rifle OWLF — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-dante"
+      ],
+      "scope": "human"
+    },
+    {
+      "id": "yautja-game-phg-katana",
+      "name": "Predator Katana — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-samurai",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-netgun",
+      "name": "Net Gun — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-feral310"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-norse-hammer",
+      "name": "Norse Hammer — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-valkyrie"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-plasma-caster",
+      "name": "Plasma Caster — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-shock-gauntlet",
+      "name": "Shock Gauntlet — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-jotun"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-smart-disc",
+      "name": "Smart Disc — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-trident",
+      "name": "Trident — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-gladiator"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-war-club",
+      "name": "War Club — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-city116",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-wrist-blades",
+      "name": "Wrist Blades — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-predator"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-wrist-launcher",
+      "name": "Wrist Launcher — PHG",
+      "kind": "equipment",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-city116"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-yautja-bow",
+      "name": "Yautja Bow — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-predator",
+        "src-project-hive-tcg-arsenal-crosswalk"
+      ],
+      "scope": "predator_review"
+    },
+    {
+      "id": "yautja-game-phg-yautja-sword",
+      "name": "Yautja Sword — PHG",
+      "kind": "weapon",
+      "verification": "verified",
+      "source_ids": [
+        "src-game-phg-father"
+      ],
+      "scope": "predator_review"
+    }
+  ],
+  "rows": [
+    {
+      "component_id": "plasmacaster-phgsteam-falconer-cannon-mount-et-articulations",
+      "label": "Falconer — cannon mount et articulations",
+      "candidate_id": "yautja-game-phg-plasma-caster",
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "arme-phgsteam-feral-equipement-special",
+      "label": "Feral — équipement spécial",
+      "candidate_id": null,
+      "source_urls": [
+        "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-viking-battle-axe",
+      "label": "Viking — Battle Axe",
+      "candidate_id": "yautja-game-phg-battle-axe",
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-valkyrie-norse-hammer",
+      "label": "Valkyrie — Norse Hammer",
+      "candidate_id": "yautja-game-phg-norse-hammer",
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-samurai-katana",
+      "label": "Samurai — Katana",
+      "candidate_id": "yautja-game-phg-katana",
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-secondaire-city-hunter-97-classic-combistick",
+      "label": "City Hunter '97 — Classic Combistick",
+      "candidate_id": "yautja-game-phg-classic-combistick",
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-exiled-hook",
+      "label": "Exiled — Hook",
+      "candidate_id": null,
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    },
+    {
+      "component_id": "v182-illfonic-arme-secondaire-cleopatra-skin-de-smart-disc",
+      "label": "Cleopatra — skin de Smart Disc",
+      "candidate_id": "yautja-game-phg-smart-disc",
+      "source_urls": [
+        "https://predator.illfonic.com/"
+      ],
+      "status": "semantic_review_required",
+      "merge_authorized": false
+    }
+  ],
+  "leads": [
+    {
+      "label": "Exiled Hook identity and relationship to Elder Sword",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Feral special equipment identity",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Audio Decoy",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Motion Detector",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Healing Kit",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "label": "Throwable traps and DLC gear completeness",
+      "status": "to_verify",
+      "confirmed_missing": false
+    }
+  ]
+}
