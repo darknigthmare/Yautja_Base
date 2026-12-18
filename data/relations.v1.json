@@ -5283,6 +5283,39 @@
         "src-game-phg-community-maps-missions"
       ],
       "note": "Association historique communautaire: https://forum.predator.illfonic.com/t/maps-and-missions/13379 ; disponibilité actuelle non confirmée."
+    },
+    {
+      "id": "relation-phg-map-headquarters-night-parent",
+      "from_id": "yautja-game-phg-map-headquarters-night",
+      "to_id": "yautja-game-phg-map-headquarters",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "note": "Association historique explicitement documentée par le patch 2.28."
+    },
+    {
+      "id": "relation-phg-system-fireteam-night-vision-parent",
+      "from_id": "yautja-game-phg-system-fireteam-night-vision",
+      "to_id": "yautja-game-phg-system-night-maps",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "note": "Association historique explicitement documentée par le patch 2.28."
+    },
+    {
+      "id": "relation-phg-system-classic-hunt-no-bots-parent",
+      "from_id": "yautja-game-phg-system-classic-hunt-no-bots",
+      "to_id": "yautja-game-phg-system-custom-private",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-exiled228"
+      ],
+      "note": "Association historique explicitement documentée par le patch 2.28."
     }
   ]
 }
