@@ -121,8 +121,9 @@
         {
           "component": "severed left hand fluorescent paint",
           "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "status": "state_or_finish_review",
+          "merge": false,
+          "notes": "Damage state and paint effect; no independent anatomical model inferred."
         },
         {
           "component": "retracted/extended wristblades",
@@ -132,9 +133,10 @@
         },
         {
           "component": "razor disk",
-          "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "target_id": "yautja-film-smart-disc-p2",
+          "status": "candidate_comparison",
+          "merge": false,
+          "notes": "Commercial component comparison only; panel is a subcomponent, not equivalent to entire computer."
         },
         {
           "component": "skull and spine trophy",
@@ -162,9 +164,10 @@
         },
         {
           "component": "hinged wrist panel",
-          "target_id": null,
-          "status": "unresolved",
-          "merge": false
+          "target_id": "yautja-film-p2-detail-wrist-computer",
+          "status": "candidate_comparison",
+          "merge": false,
+          "notes": "Commercial component comparison only; panel is a subcomponent, not equivalent to entire computer."
         },
         {
           "component": "closed fist long thumb bonus",
