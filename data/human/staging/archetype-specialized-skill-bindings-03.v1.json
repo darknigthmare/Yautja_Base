@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-archetype-specialized-skill-link-071",
+      "archetype_ref": "human-draft-agriculteur",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-agriculture-003"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-072",
+      "archetype_ref": "human-draft-agriculteur-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-001",
+      "secondary_candidate_refs": [
+        "human-draft-specialized-skill-agriculture-006"
+      ],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-073",
+      "archetype_ref": "human-draft-agriculteur-hydroponique",
+      "primary_candidate_ref": "human-draft-specialized-skill-colonial-004",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-074",
+      "archetype_ref": "human-draft-eleveur",
+      "primary_candidate_ref": "human-draft-specialized-skill-agriculture-004",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-075",
+      "archetype_ref": "human-draft-officier-logistique",
+      "primary_candidate_ref": "human-draft-specialized-skill-military-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-076",
+      "archetype_ref": "human-draft-forgeron-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-077",
+      "archetype_ref": "human-draft-forgeron-medieval",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-078",
+      "archetype_ref": "human-draft-tisserand-antique",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-079",
+      "archetype_ref": "human-draft-tisserand-medieval",
+      "primary_candidate_ref": "human-draft-specialized-skill-craft-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-080",
+      "archetype_ref": "human-draft-informaticien",
+      "primary_candidate_ref": "human-draft-specialized-skill-computing-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-081",
+      "archetype_ref": "human-draft-meteorologue-terrestre",
+      "primary_candidate_ref": "human-draft-specialized-skill-meteorology-001",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-082",
+      "archetype_ref": "human-draft-meteorologue-maritime",
+      "primary_candidate_ref": "human-draft-specialized-skill-meteorology-002",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-083",
+      "archetype_ref": "human-draft-meteorologue-planetaire",
+      "primary_candidate_ref": "human-draft-specialized-skill-meteorology-003",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-084",
+      "archetype_ref": "human-draft-technicien-de-station-meteo",
+      "primary_candidate_ref": "human-draft-specialized-skill-meteorology-004",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    },
+    {
+      "id": "human-draft-archetype-specialized-skill-link-085",
+      "archetype_ref": "human-draft-climatologue",
+      "primary_candidate_ref": "human-draft-specialized-skill-meteorology-005",
+      "secondary_candidate_refs": [],
+      "status": "review_required",
+      "mandatory": false,
+      "minimum_experience_ref": null,
+      "automatic_permission": false
+    }
+  ],
+  "policy": "Contextual candidate associations; not automatic aliases or professional permissions."
+}
