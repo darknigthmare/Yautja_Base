@@ -31340,7 +31340,8 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-patch214"
+        "src-game-phg-patch214",
+        "src-game-phg-community-stats2024"
       ],
       "verification": "verified",
       "summary": "Spécialisation améliorant la santé des équipiers réanimés.",
@@ -31360,7 +31361,8 @@
         "work-game-phg"
       ],
       "source_ids": [
-        "src-game-phg-patch214"
+        "src-game-phg-patch214",
+        "src-game-phg-community-stats2024"
       ],
       "verification": "verified",
       "summary": "Spécialisation liée aux équipiers à terre, citée dans un correctif 2.14.",
@@ -34552,7 +34554,9 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34570,7 +34574,9 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34593,7 +34599,7 @@
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Aucune preuve documentaire indépendante rattachée. Ne pas utiliser comme capacité certifiée ni importer de statistiques.",
+      "notes": "Aucune preuve documentaire indépendante rattachée. Ne pas utiliser comme capacité certifiée ni importer de statistiques. Audit 124 : absent des listes de spécialisations consultées; homonyme attesté comme perk. Ne pas exporter comme spécialisation confirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -34606,7 +34612,10 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34624,7 +34633,10 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34642,7 +34654,10 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34660,7 +34675,10 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34678,7 +34696,9 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34696,7 +34716,10 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34714,7 +34737,10 @@
       "work_ids": [
         "work-game-phg"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
       "verification": "to_verify",
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
@@ -34737,7 +34763,7 @@
       "summary": "Capacité candidate issue du registre de recherche PHG; existence et effet à confirmer.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Aucune preuve documentaire indépendante rattachée. Ne pas utiliser comme capacité certifiée ni importer de statistiques.",
+      "notes": "Aucune preuve documentaire indépendante rattachée. Ne pas utiliser comme capacité certifiée ni importer de statistiques. Audit 124 : absent des listes de spécialisations consultées; homonyme attesté comme perk. Ne pas exporter comme spécialisation confirmée.",
       "visual_fidelity_verified": false
     },
     {
@@ -37458,6 +37484,109 @@
       "traits": [],
       "visual_notes": [],
       "notes": "Effet exact et disponibilité actuelle à confirmer.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-comms",
+      "name": "Comms — Spécialisation Fireteam PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-community-stats2024"
+      ],
+      "verification": "partial",
+      "summary": "Spécialisation Fireteam recensée historiquement.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Disponibilité actuelle non certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-overwatch",
+      "name": "Overwatch — Spécialisation Fireteam PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-community-stats2024"
+      ],
+      "verification": "partial",
+      "summary": "Spécialisation Fireteam recensée historiquement.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Disponibilité actuelle non certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-liberator",
+      "name": "Liberator — Spécialisation Fireteam PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
+      "verification": "partial",
+      "summary": "Spécialisation Fireteam recensée historiquement.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Disponibilité actuelle non certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-scavenger",
+      "name": "Scavenger — Spécialisation Fireteam PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
+      "verification": "partial",
+      "summary": "Spécialisation Fireteam recensée historiquement.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Disponibilité actuelle non certifiée.",
+      "visual_fidelity_verified": false
+    },
+    {
+      "id": "yautja-game-phg-specialization-fireteam-rushdown",
+      "name": "Rushdown — Spécialisation Fireteam PHG",
+      "kind": "gameplay",
+      "aliases": [],
+      "continuity": "phg",
+      "origin": "licensed",
+      "work_ids": [
+        "work-game-phg"
+      ],
+      "source_ids": [
+        "src-game-phg-community-stats2024",
+        "src-game-phg-viking208"
+      ],
+      "verification": "partial",
+      "summary": "Spécialisation Fireteam recensée historiquement.",
+      "traits": [],
+      "visual_notes": [],
+      "notes": "Disponibilité actuelle non certifiée.",
       "visual_fidelity_verified": false
     }
   ]
