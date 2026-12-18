@@ -57,6 +57,10 @@ Créature décrite comme presque impossible à tuer, recherchée par Dek.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
 
+**Complément de recherche (à vérifier)** : capacités régénératives et anatomie en couches signalées dans le registre de biodiversité. Ne pas déduire une vitesse de régénération, une immortalité ou une résistance chiffrée.
+
+**Registre complémentaire** : [Biodiversité de Genna](../data/research/badlands-genna-biodiversity-evidence-01.json)
+
 ## Predalien de Requiem
 
 - **ID** : `yautja-film-predalien`
