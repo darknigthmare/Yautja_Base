@@ -2211,11 +2211,100 @@
       "status": "to_verify",
       "source_lead": "https://forum.predator.illfonic.com/t/maps-and-missions/13379",
       "notes": "Prior audit lead; exact name, presence and associations require verification."
+    },
+    {
+      "category": "audio_collection",
+      "name": "OWLF Tapes — série 1",
+      "status": "to_verify",
+      "notes": "Collection candidate; existence and exact title require independent evidence."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 1 (titre provisoire)",
+      "ordinal": 1,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 2 (titre provisoire)",
+      "ordinal": 2,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 3 (titre provisoire)",
+      "ordinal": 3,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
+    },
+    {
+      "category": "audio_recording",
+      "name": "Isabelle — enregistrement 4 (titre provisoire)",
+      "ordinal": 4,
+      "status": "to_verify",
+      "parent_id": "yautja-game-phg-system-isabelle-tapes",
+      "source_lead": "https://blog.playstation.com/2021/08/31/become-the-fearsome-cleopatra-with-this-months-new-additions-to-predator-hunting-grounds/",
+      "notes": "Collection count documented in baseline; individual title and content not verified."
     }
   ],
   "notes": [
     "Candidate names from prior audit discussion, not independently source-certified in this commit.",
     "Substring matches are review hints, not identity matches.",
     "No generated exports modified."
-  ]
+  ],
+  "audio_research": {
+    "existing_collections": [
+      {
+        "id": "yautja-game-phg-system-dutch-tapes",
+        "summary": "Récit audio distribué par progression.",
+        "source_ids": [
+          "src-game-phg-dutch"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-system-isabelle-tapes",
+        "summary": "Quatre enregistrements de récit déblocables.",
+        "source_ids": [
+          "src-game-phg-cleopatra"
+        ]
+      },
+      {
+        "id": "yautja-game-phg-system-owlf-tapes2",
+        "summary": "Renseignements supplémentaires sur Stargazer et Keyes.",
+        "source_ids": [
+          "src-game-phg-isabelle"
+        ]
+      }
+    ],
+    "extraction_fields": [
+      "official_title",
+      "ordinal",
+      "speaker",
+      "in_universe_date",
+      "duration",
+      "timestamp",
+      "summary",
+      "mentioned_entities",
+      "unlock_condition",
+      "game_version",
+      "source"
+    ],
+    "research_topics": [
+      "Dutch chronology",
+      "OWLF personnel",
+      "Stargazer activities",
+      "Keyes identities",
+      "recovered technology",
+      "Yautja biology"
+    ],
+    "notes": "Research topics are not assertions about individual recordings."
+  }
 }
