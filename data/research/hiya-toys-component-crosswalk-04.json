@@ -1,0 +1,183 @@
+{
+  "rows": [
+    {
+      "name": "Wolf Classic",
+      "components": [
+        {
+          "component": "wristblades",
+          "target_id": "yautja-film-avp04-wristblades",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "plasmacaster",
+          "target_id": "yautja-film-dual-plasmacasters-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "shuriken",
+          "target_id": "yautja-film-shuriken-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "whip",
+          "target_id": "yautja-film-razor-whip-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "plasma pistol",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false,
+          "notes": "Do not merge with game plasma pistols without geometry and provenance comparison."
+        },
+        {
+          "component": "stand",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Wolf Unmasked",
+      "components": [
+        {
+          "component": "unmasked portrait",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "interchangeable hands",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "wristblades",
+          "target_id": "yautja-film-avp04-wristblades",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "plasmacaster",
+          "target_id": "yautja-film-dual-plasmacasters-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "combistick",
+          "target_id": "yautja-film-avp04-combistick",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "whip",
+          "target_id": "yautja-film-razor-whip-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "stand",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Wolf Invisible",
+      "components": [
+        {
+          "component": "invisible finish",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "interchangeable hands",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "wristblades",
+          "target_id": "yautja-film-avp04-wristblades",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "plasmacaster",
+          "target_id": "yautja-film-dual-plasmacasters-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "plasma pistol",
+          "target_id": null,
+          "status": "unresolved",
+          "merge": false,
+          "notes": "Do not merge with game plasma pistols without geometry and provenance comparison."
+        },
+        {
+          "component": "whip",
+          "target_id": "yautja-film-razor-whip-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "stand",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "name": "Wolf Active Camouflage",
+      "components": [
+        {
+          "component": "translucent finish",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "combistick",
+          "target_id": "yautja-film-avp04-combistick",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "whip",
+          "target_id": "yautja-film-razor-whip-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "shuriken",
+          "target_id": "yautja-film-shuriken-wolf",
+          "status": "candidate_comparison",
+          "merge": false
+        },
+        {
+          "component": "alternate hands",
+          "target_id": null,
+          "status": "state_or_finish_review",
+          "merge": false
+        },
+        {
+          "component": "stand",
+          "target_id": null,
+          "status": "display_accessory_review",
+          "merge": false
+        }
+      ]
+    }
+  ],
+  "notes": "Candidate comparisons only; single shoulder cannon accessory not automatically identical to dual system. Classic package discrepancy remains open."
+}
