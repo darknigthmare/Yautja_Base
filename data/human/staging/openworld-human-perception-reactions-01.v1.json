@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-perception-reaction-001",
+      "name": "Surprise sonore",
+      "encounter_ref": "human-draft-openworld-encounter-001",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-033"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-002",
+      "name": "Observation incertaine",
+      "encounter_ref": "human-draft-openworld-encounter-002",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-003",
+      "name": "Perception de distorsion fictive",
+      "encounter_ref": "human-draft-openworld-encounter-003",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-004",
+      "name": "Réaction au cri extraterrestre",
+      "encounter_ref": "human-draft-openworld-encounter-004",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-033"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-005",
+      "name": "Confusion sonore fictive",
+      "encounter_ref": "human-draft-openworld-encounter-005",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-006",
+      "name": "Curiosité face à une trace",
+      "encounter_ref": "human-draft-openworld-encounter-006",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-040"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-007",
+      "name": "Découverte d'objet inconnu",
+      "encounter_ref": "human-draft-openworld-encounter-007",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-032"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-008",
+      "name": "Étonnement face au vaisseau",
+      "encounter_ref": "human-draft-openworld-encounter-008",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-031",
+        "human-draft-behavior-040"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-009",
+      "name": "Réaction au contact pacifique",
+      "encounter_ref": "human-draft-openworld-encounter-013",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-041",
+        "human-draft-behavior-042",
+        "human-draft-behavior-044"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-010",
+      "name": "Reconnaissance de l'assistance",
+      "encounter_ref": "human-draft-openworld-encounter-014",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-043",
+        "human-draft-behavior-045"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-011",
+      "name": "Apaisement",
+      "encounter_ref": "human-draft-openworld-encounter-012",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-039",
+        "human-draft-behavior-040"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-perception-reaction-012",
+      "name": "Retour à l'activité",
+      "encounter_ref": "human-draft-openworld-encounter-020",
+      "behavior_candidate_refs": [
+        "human-draft-behavior-039"
+      ],
+      "expression_candidate": null,
+      "animation_ref": null,
+      "voice_asset_ref": null,
+      "confidence": "unknown",
+      "automatic_hostility": false,
+      "origin": "original_template",
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional expressive NPC reactions only; no detection thresholds, tactical response sequences or automatic hostility. Animation and audio bindings pending."
+}
