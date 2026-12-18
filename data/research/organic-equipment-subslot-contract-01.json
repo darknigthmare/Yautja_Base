@@ -1,0 +1,351 @@
+{
+  "source_path": "data/research/organic-equipment-slot-contract-01.json",
+  "source_blob": "da53c76e32cad06674a4702db06093f97ae8e975",
+  "parent_count": 12,
+  "subslot_count": 38,
+  "rows": [
+    {
+      "slot": "mask_shell",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "mask_shell",
+      "runtime_export": false
+    },
+    {
+      "slot": "visor",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "visor",
+      "runtime_export": false
+    },
+    {
+      "slot": "jaw_guard",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "jaw_guard",
+      "runtime_export": false
+    },
+    {
+      "slot": "head_ornament",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "head_ornament",
+      "runtime_export": false
+    },
+    {
+      "slot": "dread_left",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "dread_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "dread_right",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "dread_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "dread_rear",
+      "parent_slot": "head",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "dread_rear",
+      "runtime_export": false
+    },
+    {
+      "slot": "chest_plate",
+      "parent_slot": "chest",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "chest_plate",
+      "runtime_export": false
+    },
+    {
+      "slot": "bandolier",
+      "parent_slot": "chest",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "bandolier",
+      "runtime_export": false
+    },
+    {
+      "slot": "pauldron_left",
+      "parent_slot": "shoulder_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "pauldron_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "trophy_spike_left",
+      "parent_slot": "shoulder_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "trophy_spike_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "pauldron_right",
+      "parent_slot": "shoulder_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "pauldron_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "trophy_spike_right",
+      "parent_slot": "shoulder_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "trophy_spike_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "gauntlet_left",
+      "parent_slot": "forearm_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "gauntlet_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "wrist_device_left",
+      "parent_slot": "forearm_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "wrist_device_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "prosthesis_left",
+      "parent_slot": "forearm_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "prosthesis_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "gauntlet_right",
+      "parent_slot": "forearm_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "gauntlet_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "wrist_device_right",
+      "parent_slot": "forearm_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "wrist_device_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "prosthesis_right",
+      "parent_slot": "forearm_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "prosthesis_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "shin_plate_left",
+      "parent_slot": "shin_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "shin_plate_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "foot_guard_left",
+      "parent_slot": "shin_left",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "foot_guard_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "shin_plate_right",
+      "parent_slot": "shin_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "shin_plate_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "foot_guard_right",
+      "parent_slot": "shin_right",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "foot_guard_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "backpack",
+      "parent_slot": "back",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "backpack",
+      "runtime_export": false
+    },
+    {
+      "slot": "caster_mount",
+      "parent_slot": "back",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "caster_mount",
+      "runtime_export": false
+    },
+    {
+      "slot": "banner",
+      "parent_slot": "back",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "banner",
+      "runtime_export": false
+    },
+    {
+      "slot": "back_trophy",
+      "parent_slot": "back",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "back_trophy",
+      "runtime_export": false
+    },
+    {
+      "slot": "back_shield",
+      "parent_slot": "back",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "back_shield",
+      "runtime_export": false
+    },
+    {
+      "slot": "collar",
+      "parent_slot": "neck",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "collar",
+      "runtime_export": false
+    },
+    {
+      "slot": "pendant",
+      "parent_slot": "neck",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "pendant",
+      "runtime_export": false
+    },
+    {
+      "slot": "belt",
+      "parent_slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "belt",
+      "runtime_export": false
+    },
+    {
+      "slot": "loincloth",
+      "parent_slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "loincloth",
+      "runtime_export": false
+    },
+    {
+      "slot": "hip_left",
+      "parent_slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "hip_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "hip_right",
+      "parent_slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "hip_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "thigh_left",
+      "parent_slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "thigh_left",
+      "runtime_export": false
+    },
+    {
+      "slot": "thigh_right",
+      "parent_slot": "waist",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "thigh_right",
+      "runtime_export": false
+    },
+    {
+      "slot": "shield_grip",
+      "parent_slot": "shield",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "shield_grip",
+      "runtime_export": false
+    },
+    {
+      "slot": "shield_face",
+      "parent_slot": "shield",
+      "scope": "original_gameplay_proposal",
+      "anchor_required": true,
+      "compatibility": "pending",
+      "exclusive_group": "shield_face",
+      "runtime_export": false
+    }
+  ],
+  "notes": "Provisional hierarchy; collision, shared anchors and exclusivity across subslots require rig validation."
+}
