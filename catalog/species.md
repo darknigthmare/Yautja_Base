@@ -899,3 +899,81 @@ Candidat de documentation du film Prey.
 
 **Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 
+## Bone Bison — Badlands
+
+- **ID** : `yautja-film-badlands25-bone-bison`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire (fauna) de Genna : Armored grazer adapted to razor grass. Description héritée du registre de recherche, à revérifier sur la source originale.
+
+**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence 1](https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html) · [Référence 2](https://yautjaclan.com/news/official-predator-badlands-bone-bison-concept-art-gives-closer-look-at-genna-creature)
+
+## Rock Biter — Badlands
+
+- **ID** : `yautja-film-badlands25-rock-biter`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire (fauna) de Genna : Giant rock-associated worm; director working name. Description héritée du registre de recherche, à revérifier sur la source originale.
+
+**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence 1](https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html) · [Référence 2](https://www.artofvfx.com/predator-badlands-olivier-dumont-production-vfx-supervisor/)
+
+## Explosive caterpillars — Badlands
+
+- **ID** : `yautja-film-badlands25-explosive-caterpillars`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire (fauna) de Genna : Explosive organisms. Description héritée du registre de recherche, à revérifier sur la source originale.
+
+**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence 1](https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/)
+
+## Razor Grass — Badlands
+
+- **ID** : `yautja-film-badlands25-razor-grass`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire (flora) de Genna : Sharp vegetation. Description héritée du registre de recherche, à revérifier sur la source originale.
+
+**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence 1](https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html) · [Référence 2](https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/)
+
+## Elephant Tree vines — Badlands
+
+- **ID** : `yautja-film-badlands25-elephant-tree-vines`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire (flora) de Genna : Aggressive coordinated vines. Description héritée du registre de recherche, à revérifier sur la source originale.
+
+**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence 1](https://www.ausfilm.com.au/news/weta-fx-pilots-the-visual-effects-for-predator-badlands/)
+
+## Poison spike plant — Badlands
+
+- **ID** : `yautja-film-badlands25-poison-spike-plant`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Piste documentaire (flora) de Genna : Projectile-producing plant; descriptive label. Description héritée du registre de recherche, à revérifier sur la source originale.
+
+**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Référence 1](https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/)
+
