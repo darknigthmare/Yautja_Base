@@ -1,0 +1,613 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-establishment-economic-029",
+      "establishment_ref": "human-draft-establishment-013",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-agriculture-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-012",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-agriculture-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-014",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-food-009",
+          "stock_profile_ref": "human-draft-general-resource-stock-009",
+          "flow": "output",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-030",
+      "establishment_ref": "human-draft-establishment-016",
+      "slots": [
+        {
+          "resource_ref": "human-draft-historical-resource-011",
+          "stock_profile_ref": "human-draft-historical-resource-stock-011",
+          "flow": "retail",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-agriculture-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-011",
+          "flow": "retail",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-031",
+      "establishment_ref": "human-draft-establishment-021",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-032",
+      "establishment_ref": "human-draft-establishment-023",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-industry-008",
+          "stock_profile_ref": "human-draft-general-resource-stock-042",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-forest-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-022",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-033",
+      "establishment_ref": "human-draft-establishment-024",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-energy-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-049",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-034",
+      "establishment_ref": "human-draft-establishment-025",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-035",
+      "establishment_ref": "human-draft-establishment-026",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-049",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-036",
+      "establishment_ref": "human-draft-establishment-027",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-038",
+      "establishment_ref": "human-draft-establishment-029",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-food-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-004",
+          "flow": "retail",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-039",
+      "establishment_ref": "human-draft-establishment-030",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-industrial_consumables-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-119",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-industry-008",
+          "stock_profile_ref": "human-draft-general-resource-stock-042",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-040",
+      "establishment_ref": "human-draft-establishment-031",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-industry-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-035",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-industry-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-038",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-041",
+      "establishment_ref": "human-draft-establishment-033",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "output",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-042",
+      "establishment_ref": "human-draft-establishment-034",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-mining-005",
+          "stock_profile_ref": "human-draft-general-resource-stock-031",
+          "flow": "output",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-mining-008",
+          "stock_profile_ref": "human-draft-general-resource-stock-034",
+          "flow": "output",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-043",
+      "establishment_ref": "human-draft-establishment-037",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-006",
+          "stock_profile_ref": "human-draft-general-resource-stock-054",
+          "flow": "output",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-044",
+      "establishment_ref": "human-draft-establishment-038",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-electronics-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-081",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-electronics-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-084",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-electronics-008",
+          "stock_profile_ref": "human-draft-general-resource-stock-088",
+          "flow": "output",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-046",
+      "establishment_ref": "human-draft-establishment-040",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-industry-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-035",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-forest-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-022",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-construction-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-090",
+          "flow": "output",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-047",
+      "establishment_ref": "human-draft-establishment-041",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-111",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-114",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-energy-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-049",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-048",
+      "establishment_ref": "human-draft-establishment-042",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-111",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-energy-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-049",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-049",
+      "establishment_ref": "human-draft-establishment-043",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-049",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-008",
+          "stock_profile_ref": "human-draft-general-resource-stock-118",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-050",
+      "establishment_ref": "human-draft-establishment-044",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-food-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-001",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-food-006",
+          "stock_profile_ref": "human-draft-general-resource-stock-006",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-114",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-051",
+      "establishment_ref": "human-draft-establishment-047",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-111",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-energy-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-049",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-052",
+      "establishment_ref": "human-draft-establishment-052",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-medical-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-043",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-medical-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-044",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-053",
+      "establishment_ref": "human-draft-establishment-053",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-medical-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-046",
+          "flow": "retail",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-medical-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-043",
+          "flow": "retail",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-054",
+      "establishment_ref": "human-draft-establishment-056",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-medical-003",
+          "stock_profile_ref": "human-draft-general-resource-stock-045",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-medical-006",
+          "stock_profile_ref": "human-draft-general-resource-stock-048",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-055",
+      "establishment_ref": "human-draft-establishment-057",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-medical-005",
+          "stock_profile_ref": "human-draft-general-resource-stock-047",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-056",
+      "establishment_ref": "human-draft-establishment-059",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-medical-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-043",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-057",
+      "establishment_ref": "human-draft-establishment-060",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-food-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-001",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-food-006",
+          "stock_profile_ref": "human-draft-general-resource-stock-006",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-001",
+          "stock_profile_ref": "human-draft-general-resource-stock-111",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-058",
+      "establishment_ref": "human-draft-establishment-065",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-114",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-059",
+      "establishment_ref": "human-draft-establishment-067",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-energy-002",
+          "stock_profile_ref": "human-draft-general-resource-stock-050",
+          "flow": "retail",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-establishment-economic-060",
+      "establishment_ref": "human-draft-establishment-070",
+      "slots": [
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-004",
+          "stock_profile_ref": "human-draft-general-resource-stock-114",
+          "flow": "input",
+          "quantity": null
+        },
+        {
+          "resource_ref": "human-draft-economic-resource-hygiene-007",
+          "stock_profile_ref": "human-draft-general-resource-stock-117",
+          "flow": "input",
+          "quantity": null
+        }
+      ],
+      "service_or_logistics_review_required": true,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Candidate resource flows only; incomplete inputs and outputs are not executable recipes. Service and logistics profiles pending."
+}
