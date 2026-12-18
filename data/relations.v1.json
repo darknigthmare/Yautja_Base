@@ -2785,6 +2785,138 @@
         "src-game-phg-patch201-part2"
       ],
       "note": "Compatibilité historique candidate issue du registre PHG; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-classic-pebbles",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-pebbles",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-classic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-classic-lavender",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-lavender",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-classic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-classic-crimson",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-crimson",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-classic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-classic-swamp",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-swamp",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-classic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-classic-blood",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-blood",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-classic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-classic-bruise",
+      "from_id": "yautja-game-phg-cosmetic-skin-classic-bruise",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-classic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-default-pulse",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-pulse",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-default",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-default-seafoam",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-seafoam",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-default",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-default-brush",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-brush",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-default",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-default-ivy",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-ivy",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-default",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-default-cell",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-cell",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-default",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-skin-default-grave",
+      "from_id": "yautja-game-phg-cosmetic-skin-default-grave",
+      "to_id": "yautja-game-phg-cosmetic-skin-pattern-default",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Association motif-pigmentation candidate; source non relue pendant cette passe."
     }
   ]
 }
