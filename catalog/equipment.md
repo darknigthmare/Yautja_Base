@@ -2227,3 +2227,41 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
 
+## Crâne à cornes mandibulaires — NECA
+
+- **ID** : `yautja-licensed-neca-trophy-skull-chin-horned`
+- **Œuvres** : NECA Predator — accessoires sous licence
+- **Provenance** : licensed · NECA
+- **Vérification** : to_verify
+
+Référence commerciale candidate : SDCC Cloaked City Hunter. Appellation descriptive provisoire; espèce inconnue. Appartenance au Skull Pack et correspondance avec un accessoire du film non établies.
+
+**Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
+
+## Crâne à défenses — NECA
+
+- **ID** : `yautja-licensed-neca-trophy-skull-tusked`
+- **Œuvres** : NECA Predator — accessoires sous licence
+- **Provenance** : licensed · NECA
+- **Vérification** : to_verify
+
+Référence commerciale candidate : Battle-damaged TRU two-pack. Appellation descriptive provisoire; espèce inconnue. Appartenance au Skull Pack et correspondance avec un accessoire du film non établies.
+
+**Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
+
+## Petit crâne à nageoires — NECA
+
+- **ID** : `yautja-licensed-neca-trophy-skull-finned`
+- **Œuvres** : NECA Predator — accessoires sous licence
+- **Provenance** : licensed · NECA
+- **Vérification** : to_verify
+
+Référence commerciale candidate : Battle-damaged TRU two-pack. Appellation descriptive provisoire; espèce inconnue. Appartenance au Skull Pack et correspondance avec un accessoire du film non établies.
+
+**Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
+
+**Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
