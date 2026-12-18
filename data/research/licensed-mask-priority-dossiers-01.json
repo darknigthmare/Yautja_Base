@@ -1,0 +1,87 @@
+{
+  "source_path": "data/research/licensed-mask-review-01.json",
+  "source_blob": "a6cea778426d24e0aee36d90038564ef1e8d7f78",
+  "notes": "Existing inventory evidence only; no external verification or new canonical identity.",
+  "rows": [
+    {
+      "subject": "Ghost",
+      "status": "licensed_reference_pending_identity",
+      "references": [
+        {
+          "key": "neca:16:yautja-print-ghost:0",
+          "component": "removable mask",
+          "source_path": "data/research/neca-unresolved-component-intake-01.json"
+        }
+      ],
+      "geometry": null,
+      "canonical_id": null,
+      "required_views": [
+        "front",
+        "side",
+        "rear",
+        "interior"
+      ],
+      "runtime_export": false
+    },
+    {
+      "subject": "Viper",
+      "status": "licensed_reference_pending_identity",
+      "references": [
+        {
+          "key": "neca:12:yautja-print-viper:1",
+          "component": "removable mask",
+          "source_path": "data/research/neca-unresolved-component-intake-01.json"
+        }
+      ],
+      "geometry": null,
+      "canonical_id": null,
+      "required_views": [
+        "front",
+        "side",
+        "rear",
+        "interior"
+      ],
+      "runtime_export": false
+    },
+    {
+      "subject": "Gort",
+      "status": "licensed_reference_pending_identity",
+      "references": [
+        {
+          "key": "prime1:MMPR-01DXS:0",
+          "component": "Gort mask portrait",
+          "source_path": "data/research/prime1-unresolved-component-intake-01.json"
+        }
+      ],
+      "geometry": null,
+      "canonical_id": null,
+      "required_views": [
+        "front",
+        "side",
+        "rear",
+        "interior"
+      ],
+      "runtime_export": false
+    },
+    {
+      "subject": "Ram",
+      "status": "licensed_reference_pending_identity",
+      "references": [
+        {
+          "key": "prime1:MMPR-02DXS:1",
+          "component": "Ram mask portrait",
+          "source_path": "data/research/prime1-unresolved-component-intake-01.json"
+        }
+      ],
+      "geometry": null,
+      "canonical_id": null,
+      "required_views": [
+        "front",
+        "side",
+        "rear",
+        "interior"
+      ],
+      "runtime_export": false
+    }
+  ]
+}
