@@ -1476,6 +1476,380 @@
         "src-game-phg-spec219"
       ],
       "note": "Compatibilité historique de finition d’arme recensée dans le registre PHG; source non relue pendant cette passe, disponibilité actuelle non certifiée."
+    },
+    {
+      "id": "relation-phg-class-hunter-specialization-fervent",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-specialization-fervent",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-hunter-specialization-tactician",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-specialization-tactician",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-hunter-specialization-tracker",
+      "from_id": "yautja-game-phg-class-hunter",
+      "to_id": "yautja-game-phg-specialization-tracker",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-specialization-fervent",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-specialization-fervent",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-specialization-tactician",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-specialization-tactician",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-jungle-hunter-87-specialization-tracker",
+      "from_id": "yautja-game-phg-class-jungle-hunter-87",
+      "to_id": "yautja-game-phg-specialization-tracker",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-scout-specialization-ghost",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-specialization-ghost",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-scout-specialization-analytic",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-specialization-analytic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-scout-specialization-disciplined",
+      "from_id": "yautja-game-phg-class-scout",
+      "to_id": "yautja-game-phg-specialization-disciplined",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-berserker-specialization-enraged",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-specialization-enraged",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-berserker-specialization-savage",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-specialization-savage",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-berserker-specialization-brute",
+      "from_id": "yautja-game-phg-class-berserker",
+      "to_id": "yautja-game-phg-specialization-brute",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-alpha-specialization-wrathful",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-specialization-wrathful",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-alpha-specialization-warrior",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-specialization-warrior",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-alpha-specialization-assassin",
+      "from_id": "yautja-game-phg-class-alpha",
+      "to_id": "yautja-game-phg-specialization-assassin",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-elder-specialization-vicious",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-specialization-vicious",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-elder-specialization-stalker",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-specialization-stalker",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-elder-specialization-focused",
+      "from_id": "yautja-game-phg-class-elder",
+      "to_id": "yautja-game-phg-specialization-focused",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-specialization-tactician",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-specialization-tactician",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-specialization-analytic",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-specialization-analytic",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-city-hunter-97-specialization-focused",
+      "from_id": "yautja-game-phg-class-city-hunter-97",
+      "to_id": "yautja-game-phg-specialization-focused",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-samurai-specialization-fervent",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-specialization-fervent",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-samurai-specialization-ghost",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-specialization-ghost",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-samurai-specialization-warrior",
+      "from_id": "yautja-game-phg-class-samurai",
+      "to_id": "yautja-game-phg-specialization-warrior",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-viking-specialization-enraged",
+      "from_id": "yautja-game-phg-class-viking",
+      "to_id": "yautja-game-phg-specialization-enraged",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-viking-specialization-vicious",
+      "from_id": "yautja-game-phg-class-viking",
+      "to_id": "yautja-game-phg-specialization-vicious",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-viking-specialization-wrathful",
+      "from_id": "yautja-game-phg-class-viking",
+      "to_id": "yautja-game-phg-specialization-wrathful",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-valkyrie-specialization-fervent",
+      "from_id": "yautja-game-phg-class-valkyrie",
+      "to_id": "yautja-game-phg-specialization-fervent",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-valkyrie-specialization-ghost",
+      "from_id": "yautja-game-phg-class-valkyrie",
+      "to_id": "yautja-game-phg-specialization-ghost",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-class-valkyrie-specialization-savage",
+      "from_id": "yautja-game-phg-class-valkyrie",
+      "to_id": "yautja-game-phg-specialization-savage",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-spec219"
+      ],
+      "note": "Compatibilité historique recensée pour le patch 2.19; publication non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-human-reaper-finish-swamp-human-facewear-reaper-ballistic-mask",
+      "from_id": "yautja-game-phg-human-reaper-finish-swamp",
+      "to_id": "yautja-game-phg-human-facewear-reaper-ballistic-mask",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Finition historique candidate du masque Reaper; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-human-reaper-finish-snowblind-human-facewear-reaper-ballistic-mask",
+      "from_id": "yautja-game-phg-human-reaper-finish-snowblind",
+      "to_id": "yautja-game-phg-human-facewear-reaper-ballistic-mask",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Finition historique candidate du masque Reaper; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-human-reaper-finish-deepwoods-human-facewear-reaper-ballistic-mask",
+      "from_id": "yautja-game-phg-human-reaper-finish-deepwoods",
+      "to_id": "yautja-game-phg-human-facewear-reaper-ballistic-mask",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Finition historique candidate du masque Reaper; source non relue pendant cette passe."
+    },
+    {
+      "id": "relation-phg-human-reaper-finish-bloodred-human-facewear-reaper-ballistic-mask",
+      "from_id": "yautja-game-phg-human-reaper-finish-bloodred",
+      "to_id": "yautja-game-phg-human-facewear-reaper-ballistic-mask",
+      "relationship": "related_reference",
+      "verification": "partial",
+      "source_ids": [
+        "src-game-phg-patch201-part2"
+      ],
+      "note": "Finition historique candidate du masque Reaper; source non relue pendant cette passe."
     }
   ]
 }
