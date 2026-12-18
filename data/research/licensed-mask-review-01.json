@@ -1,0 +1,357 @@
+{
+  "source_path": "data/research/licensed-component-semantic-review-02.json",
+  "source_blob": "cdb22eba67e8afaff19f270cef163e5e1a3af656",
+  "notes": "Label-level triage only; mixed options require manual review, no new identity or external verification.",
+  "rows": [
+    {
+      "key": "neca:13:yautja-print-scavage:0",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:16:yautja-print-ghost:0",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:16:yautja-print-spiked-tail:0",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:16:yautja-print-stalker:0",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:18:yautja-print-hornhead:0",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:18:yautja-print-machiko:0",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:12:yautja-print-viper:1",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:sdcc-2014-ahab:1",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:ultimate-lasershot:1",
+      "component": "removable mask",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:deluxe-clan-leader:1",
+      "component": "removable helmet",
+      "source_path": "data/research/neca-unresolved-component-intake-02.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:ultimate-bad-blood:0",
+      "component": "two interchangeable heads including new masked head",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "neca:ultimate-enforcer:0",
+      "component": "two interchangeable heads including new unmasked head",
+      "source_path": "data/research/neca-unresolved-component-intake-03.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:0",
+      "component": "Gort mask portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:1",
+      "component": "prop mask mirror visor",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:2",
+      "component": "unmasked neutral portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-01DXS:3",
+      "component": "unmasked roaring portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:1",
+      "component": "Ram mask portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-02DXS:2",
+      "component": "neutral unmasked portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:PBPR-03:0",
+      "component": "damaged mask portrait",
+      "source_path": "data/research/prime1-unresolved-component-intake-01.json",
+      "review_class": "damage_state",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-03DXS:0",
+      "component": "masked and bare head options",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_class": "mixed_portrait_options",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:REMAVP-01DXS:0",
+      "component": "masked and two bare head expressions",
+      "source_path": "data/research/prime1-unresolved-component-intake-02.json",
+      "review_class": "mixed_portrait_options",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:MMPR-07DXS:Feral:0",
+      "component": "four masked and unmasked head options",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "mixed_portrait_options",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:0",
+      "component": "alternate biomask",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:PMDHPR-05EXS:Ahab:1",
+      "component": "unmasked head",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "prime1:UPMAVP-01DXS:Broken Tusk:0",
+      "component": "masked and unmasked heads",
+      "source_path": "data/research/prime1-unresolved-component-intake-03.json",
+      "review_class": "mixed_portrait_options",
+      "merge_authorized": false
+    },
+    {
+      "key": "sideshow:300159:10",
+      "component": "unmasked portrait",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "sideshow:300158:1",
+      "component": "masked portrait",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "sideshow:300158:2",
+      "component": "unmasked portrait",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "sideshow:400151:0",
+      "component": "life-size mask",
+      "source_path": "data/research/sideshow-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Cracked Tusk:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Lava Planet:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Nightstorm:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Clan Leader:0",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Scavage dark green:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Scavage light green:1",
+      "component": "helmet",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Spiked Tail:0",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Stalker:0",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kenner:Lasershot:1",
+      "component": "mask",
+      "source_path": "data/research/kenner-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "hcg:9437:0",
+      "component": "bio helmet replica",
+      "source_path": "data/research/hcg-component-crosswalk-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "kotobukiya:SV15:3",
+      "component": "masked head",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "kotobukiya:SV15:4",
+      "component": "unmasked head",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "kotobukiya:DC80558:1",
+      "component": "unmasked display configuration",
+      "source_path": "data/research/kotobukiya-component-crosswalk-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "historical:1:0",
+      "component": "helmet",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "mask_model_candidate",
+      "merge_authorized": false
+    },
+    {
+      "key": "historical:2:0",
+      "component": "scratched helmet",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "damage_state",
+      "merge_authorized": false
+    },
+    {
+      "key": "historical:6:0",
+      "component": "removable mask",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "removal_property",
+      "merge_authorized": false
+    },
+    {
+      "key": "historical:11:0",
+      "component": "masked vinyl design",
+      "source_path": "data/research/licensed-historical-multi-manufacturer-inventory-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "funko:31289:0",
+      "component": "human wearing biomask",
+      "source_path": "data/research/funko-component-inventory-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "funko:61732:chase:0",
+      "component": "unmasked variant",
+      "source_path": "data/research/funko-component-inventory-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    },
+    {
+      "key": "funko:90242b:0",
+      "component": "masked variant",
+      "source_path": "data/research/funko-component-inventory-01.json",
+      "review_class": "depicted_mask_or_pose",
+      "merge_authorized": false
+    },
+    {
+      "key": "funko:6532:1",
+      "component": "unmasked design",
+      "source_path": "data/research/funko-component-inventory-01.json",
+      "review_class": "unmasked_anatomy",
+      "merge_authorized": false
+    }
+  ]
+}
