@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-reputation-individual",
+      "name": "Confiance individuelle",
+      "memory_candidate_refs": [
+        "human-draft-openworld-memory-001",
+        "human-draft-openworld-memory-002",
+        "human-draft-openworld-memory-003"
+      ],
+      "scope": "individual",
+      "initial_value": null,
+      "update_rule": null,
+      "decay_rule": null,
+      "identity_confirmation_required": true,
+      "automatic_hostility": false,
+      "automatic_community_propagation": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-reputation-honor",
+      "name": "Reconnaissance du code d'honneur",
+      "memory_candidate_refs": [
+        "human-draft-openworld-memory-004",
+        "human-draft-openworld-memory-005",
+        "human-draft-openworld-memory-006"
+      ],
+      "scope": "individual",
+      "initial_value": null,
+      "update_rule": null,
+      "decay_rule": null,
+      "identity_confirmation_required": true,
+      "automatic_hostility": false,
+      "automatic_community_propagation": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-reputation-community",
+      "name": "Réputation communautaire",
+      "memory_candidate_refs": [
+        "human-draft-openworld-memory-010",
+        "human-draft-openworld-memory-011"
+      ],
+      "scope": "community",
+      "initial_value": null,
+      "update_rule": null,
+      "decay_rule": null,
+      "identity_confirmation_required": true,
+      "automatic_hostility": false,
+      "automatic_community_propagation": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-reputation-familiarity",
+      "name": "Familiarité avec le Yautja",
+      "memory_candidate_refs": [
+        "human-draft-openworld-memory-001",
+        "human-draft-openworld-memory-002",
+        "human-draft-openworld-memory-003",
+        "human-draft-openworld-memory-007",
+        "human-draft-openworld-memory-008",
+        "human-draft-openworld-memory-009"
+      ],
+      "scope": "individual",
+      "initial_value": null,
+      "update_rule": null,
+      "decay_rule": null,
+      "identity_confirmation_required": true,
+      "automatic_hostility": false,
+      "automatic_community_propagation": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-reputation-cooperation",
+      "name": "Disposition à coopérer",
+      "memory_candidate_refs": [
+        "human-draft-openworld-memory-001",
+        "human-draft-openworld-memory-002",
+        "human-draft-openworld-memory-003",
+        "human-draft-openworld-memory-004",
+        "human-draft-openworld-memory-005",
+        "human-draft-openworld-memory-006"
+      ],
+      "scope": "individual",
+      "initial_value": null,
+      "update_rule": null,
+      "decay_rule": null,
+      "identity_confirmation_required": true,
+      "automatic_hostility": false,
+      "automatic_community_propagation": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-openworld-reputation-uncertainty",
+      "name": "Incertitude sur l'identité",
+      "memory_candidate_refs": [
+        "human-draft-openworld-memory-007",
+        "human-draft-openworld-memory-008",
+        "human-draft-openworld-memory-009"
+      ],
+      "scope": "individual",
+      "initial_value": null,
+      "update_rule": null,
+      "decay_rule": null,
+      "identity_confirmation_required": true,
+      "automatic_hostility": false,
+      "automatic_community_propagation": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Independent fictional relationship dimensions; uncertain observations do not establish identity, community reputation does not determine individual hostility. Numeric tuning pending."
+}
