@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-openworld-weapon-family-001",
+      "name": "Pistolets historiques",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-001",
+        "human-draft-openworld-weapon-reference-002"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-002",
+      "name": "Pulse Rifle",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-003",
+        "human-draft-openworld-alien-weapon-reference-006",
+        "human-draft-openworld-alien-weapon-reference-010",
+        "human-draft-openworld-alien-weapon-reference-024"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-003",
+      "name": "Smartgun",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-004",
+        "human-draft-openworld-alien-weapon-reference-008"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-004",
+      "name": "Pistolets et revolvers",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-020",
+        "human-draft-openworld-weapon-reference-029",
+        "human-draft-openworld-alien-weapon-reference-003",
+        "human-draft-openworld-alien-weapon-reference-005",
+        "human-draft-openworld-alien-weapon-reference-009",
+        "human-draft-openworld-alien-weapon-reference-012",
+        "human-draft-openworld-alien-weapon-reference-019"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-005",
+      "name": "Fusils à pompe",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-022",
+        "human-draft-openworld-weapon-reference-026",
+        "human-draft-openworld-weapon-reference-027",
+        "human-draft-openworld-alien-weapon-reference-007",
+        "human-draft-openworld-alien-weapon-reference-020"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-006",
+      "name": "Lance-flammes",
+      "reference_ids": [
+        "human-draft-openworld-alien-weapon-reference-001",
+        "human-draft-openworld-alien-weapon-reference-004",
+        "human-draft-openworld-alien-weapon-reference-016"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-007",
+      "name": "Fusils génériques",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-012",
+        "human-draft-openworld-weapon-reference-013",
+        "human-draft-openworld-weapon-reference-018",
+        "human-draft-openworld-weapon-reference-024",
+        "human-draft-openworld-weapon-reference-028",
+        "human-draft-openworld-alien-weapon-reference-013",
+        "human-draft-openworld-alien-weapon-reference-023"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-008",
+      "name": "Armes automatiques génériques",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-015",
+        "human-draft-openworld-weapon-reference-017",
+        "human-draft-openworld-weapon-reference-023"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-009",
+      "name": "Armes de mêlée",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-006",
+        "human-draft-openworld-weapon-reference-030"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    },
+    {
+      "id": "human-draft-openworld-weapon-family-010",
+      "name": "Autres équipements de combat",
+      "reference_ids": [
+        "human-draft-openworld-weapon-reference-005",
+        "human-draft-openworld-weapon-reference-007",
+        "human-draft-openworld-weapon-reference-008",
+        "human-draft-openworld-weapon-reference-009",
+        "human-draft-openworld-weapon-reference-010",
+        "human-draft-openworld-weapon-reference-011",
+        "human-draft-openworld-weapon-reference-014",
+        "human-draft-openworld-weapon-reference-016",
+        "human-draft-openworld-weapon-reference-019",
+        "human-draft-openworld-weapon-reference-021",
+        "human-draft-openworld-weapon-reference-025",
+        "human-draft-openworld-alien-weapon-reference-002",
+        "human-draft-openworld-alien-weapon-reference-011",
+        "human-draft-openworld-alien-weapon-reference-014",
+        "human-draft-openworld-alien-weapon-reference-015",
+        "human-draft-openworld-alien-weapon-reference-017",
+        "human-draft-openworld-alien-weapon-reference-018",
+        "human-draft-openworld-alien-weapon-reference-021",
+        "human-draft-openworld-alien-weapon-reference-022"
+      ],
+      "relation": "visual_family_candidate_not_identity",
+      "merge_allowed": false,
+      "asset_reuse_requires_review": true,
+      "status": "review_required"
+    }
+  ],
+  "policy": "Provisional name-based visual grouping only; distinct source variants retained, no identity merges or gameplay specifications."
+}
