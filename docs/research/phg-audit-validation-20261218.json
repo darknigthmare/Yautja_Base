@@ -2,8 +2,8 @@
   "candidate_count": 292,
   "duplicate_keys": 0,
   "status_counts": {
-    "source_confirmed": 22,
-    "to_verify": 270
+    "source_confirmed": 28,
+    "to_verify": 264
   },
   "category_counts": {
     "biomask": 25,
@@ -35,5 +35,10 @@
   "visual_target_total": 3544,
   "source_contents_rechecked": false,
   "npm_tests_run": false,
-  "notes": "Structural recount at lot 70. Prior source confirmation flags are inherited and not independently substantiated in this audit. No npm tests run."
+  "notes": "Lot 80 structural recount. Inherited source-confirmation claims and association contents not independently substantiated in this audit. No canonical integration or npm tests.",
+  "association_counts": {
+    "weapon_finishes": 63,
+    "patch_201_cosmetics": 62,
+    "class_tints": 127
+  }
 }
