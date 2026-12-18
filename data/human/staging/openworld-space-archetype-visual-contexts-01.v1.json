@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-space-visual-context-001",
+      "archetype_ref": "human-draft-technicien-orbital",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-002",
+      "archetype_ref": "human-draft-pilote-de-navette",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-003",
+      "archetype_ref": "human-draft-mineur-extraterrestre",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-004",
+      "archetype_ref": "human-draft-ouvrier-de-chantier-spatial",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-005",
+      "archetype_ref": "human-draft-soudeur-orbital",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-006",
+      "archetype_ref": "human-draft-technicien-eva",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-007",
+      "archetype_ref": "human-draft-recuperateur-d-epaves",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-008",
+      "archetype_ref": "human-draft-inspecteur-de-coque",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-009",
+      "archetype_ref": "human-draft-explorateur-planetaire",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-010",
+      "archetype_ref": "human-draft-cartographe-planetaire",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-011",
+      "archetype_ref": "human-draft-geologue-planetaire",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-012",
+      "archetype_ref": "human-draft-astrobiologiste",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-013",
+      "archetype_ref": "human-draft-technicien-de-support-vital",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-014",
+      "archetype_ref": "human-draft-ingenieur-de-terraformation",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-015",
+      "archetype_ref": "human-draft-technicien-atmospherique",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-space-visual-context-016",
+      "archetype_ref": "human-draft-ingenieur-de-domes",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-space-001",
+        "human-draft-modern-armor-space-002",
+        "human-draft-modern-armor-space-003",
+        "human-draft-modern-armor-space-004",
+        "human-draft-modern-armor-space-005",
+        "human-draft-modern-armor-space-006"
+      ],
+      "selection_policy": "optional_visual_review_not_certified_suit",
+      "environment_context_candidates": [
+        "pressurized_interior",
+        "exterior_environment_review"
+      ],
+      "helmet_visibility_candidate": [
+        "closed",
+        "removed_in_safe_environment"
+      ],
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Fictional visual asset pools only. Environmental suitability and role-specific compatibility require review; no real-world protective claims."
+}
