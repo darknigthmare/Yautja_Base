@@ -2339,6 +2339,52 @@
       "name": "Hazard",
       "status": "to_verify",
       "notes": "Prior audit lead; exact official publication and weapon compatibility require independent review."
+    },
+    {
+      "category": "fireteam_facewear",
+      "name": "Reaper Ballistic Mask",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Swamp",
+      "parent": "Reaper Ballistic Mask",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Snowblind",
+      "parent": "Reaper Ballistic Mask",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Deepwoods",
+      "parent": "Reaper Ballistic Mask",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+    },
+    {
+      "category": "fireteam_facewear_finish",
+      "name": "Bloodred",
+      "parent": "Reaper Ballistic Mask",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
+    },
+    {
+      "category": "fireteam_facepaint",
+      "name": "Poncho",
+      "status": "to_verify",
+      "source_lead": "https://forum.predator.illfonic.com/t/patch-2-0-part-ii/13552",
+      "notes": "Prior audit lead; exact source and cosmetic compatibility pending independent review."
     }
   ],
   "notes": [
@@ -2460,5 +2506,22 @@
     "scope": "Five official forum publications read; all 22 named candidates confirmed in developer posts, including Immortal as existing mask and four skills as balance or bugfix mentions.",
     "canonical_integration": false,
     "tests_run": false
+  },
+  "human_customization_research": {
+    "families": [
+      "headwear",
+      "facewear",
+      "eyewear",
+      "facepaint",
+      "uniform",
+      "body_armor",
+      "gloves",
+      "boots",
+      "backpack",
+      "insignia",
+      "hair",
+      "facial_hair"
+    ],
+    "notes": "Original modular taxonomy, not confirmed PHG inventory."
   }
 }
