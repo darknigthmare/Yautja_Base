@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-modern-visual-context-001",
+      "archetype_ref": "human-draft-policier",
+      "protection_family_candidate": "security",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-security-001",
+        "human-draft-modern-armor-security-002",
+        "human-draft-modern-armor-security-003",
+        "human-draft-modern-armor-security-004",
+        "human-draft-modern-armor-security-005",
+        "human-draft-modern-armor-security-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-002",
+      "archetype_ref": "human-draft-agent-de-securite",
+      "protection_family_candidate": "security",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-security-001",
+        "human-draft-modern-armor-security-002",
+        "human-draft-modern-armor-security-003",
+        "human-draft-modern-armor-security-004",
+        "human-draft-modern-armor-security-005",
+        "human-draft-modern-armor-security-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-003",
+      "archetype_ref": "human-draft-douanier",
+      "protection_family_candidate": "security",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-security-001",
+        "human-draft-modern-armor-security-002",
+        "human-draft-modern-armor-security-003",
+        "human-draft-modern-armor-security-004",
+        "human-draft-modern-armor-security-005",
+        "human-draft-modern-armor-security-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-004",
+      "archetype_ref": "human-draft-gardien-de-prison",
+      "protection_family_candidate": "security",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-security-001",
+        "human-draft-modern-armor-security-002",
+        "human-draft-modern-armor-security-003",
+        "human-draft-modern-armor-security-004",
+        "human-draft-modern-armor-security-005",
+        "human-draft-modern-armor-security-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-005",
+      "archetype_ref": "human-draft-fantassin",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-006",
+      "archetype_ref": "human-draft-officier",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-007",
+      "archetype_ref": "human-draft-eclaireur",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-008",
+      "archetype_ref": "human-draft-medecin-militaire",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-009",
+      "archetype_ref": "human-draft-pilote-militaire",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-010",
+      "archetype_ref": "human-draft-ingenieur-militaire",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-011",
+      "archetype_ref": "human-draft-logisticien",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-012",
+      "archetype_ref": "human-draft-operateur-radio",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-013",
+      "archetype_ref": "human-draft-mercenaire",
+      "protection_family_candidate": "military",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-military-001",
+        "human-draft-modern-armor-military-002",
+        "human-draft-modern-armor-military-003",
+        "human-draft-modern-armor-military-004",
+        "human-draft-modern-armor-military-005",
+        "human-draft-modern-armor-military-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-014",
+      "archetype_ref": "human-draft-chasseur",
+      "protection_family_candidate": "civil",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-civil-001",
+        "human-draft-modern-armor-civil-002",
+        "human-draft-modern-armor-civil-003",
+        "human-draft-modern-armor-civil-004",
+        "human-draft-modern-armor-civil-005",
+        "human-draft-modern-armor-civil-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-modern-visual-context-015",
+      "archetype_ref": "human-draft-survivaliste",
+      "protection_family_candidate": "civil",
+      "protection_candidate_refs": [
+        "human-draft-modern-armor-civil-001",
+        "human-draft-modern-armor-civil-002",
+        "human-draft-modern-armor-civil-003",
+        "human-draft-modern-armor-civil-004",
+        "human-draft-modern-armor-civil-005",
+        "human-draft-modern-armor-civil-006"
+      ],
+      "selection_policy": "optional_visual_review_not_role_specific_loadout",
+      "unarmed_variant_allowed": true,
+      "automatic_hostility": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Broad visual asset review pools only, not tactical configurations or automatic equipment assignments. Role and activity compatibility pending."
+}
