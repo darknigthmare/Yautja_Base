@@ -1547,6 +1547,10 @@ Contenu documenté dans Amiga manual; détails par portage à confirmer.
 
 **Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
 
+**Comparaison commerciale NECA (à vérifier)** : les références de crâne humain avec colonne propre ou ensanglantée et de crâne seul sont conservées comme comparaisons, sans équivalence géométrique établie. Séparer modèle anatomique, assemblage de colonne et finition; ne pas assimiler automatiquement les éditions City Hunter au trophée de 1987.
+
+**Registre complémentaire** : [NECA Skull Pack](../data/research/neca-skull-pack-evidence-02.json)
+
 ## Ordinateur de poignet — Predator 1987
 
 - **ID** : `yautja-film-p87-wrist-computer`
