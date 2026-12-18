@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-weapon-animation-binding-023",
+      "weapon_ref": "human-draft-historical-weapon-prehistoric-001",
+      "weapon_name": "Massue primitive",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-07-historical-011",
+        "human-draft-openworld-animation-07-historical-012"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-024",
+      "weapon_ref": "human-draft-historical-weapon-antique-002",
+      "weapon_name": "Khopesh",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-06-melee-001",
+        "human-draft-openworld-animation-06-melee-002"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-025",
+      "weapon_ref": "human-draft-historical-weapon-antique-005",
+      "weapon_name": "Arc composite antique",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-07-historical-001",
+        "human-draft-openworld-animation-07-historical-002"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-026",
+      "weapon_ref": "human-draft-historical-weapon-medieval-004",
+      "weapon_name": "Hallebarde",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-06-melee-005",
+        "human-draft-openworld-animation-06-melee-006"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-027",
+      "weapon_ref": "human-draft-historical-weapon-east_asian-004",
+      "weapon_name": "Naginata",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-06-melee-005",
+        "human-draft-openworld-animation-06-melee-006"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-028",
+      "weapon_ref": "human-draft-historical-weapon-east_asian-007",
+      "weapon_name": "Dao",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-07-historical-015",
+        "human-draft-openworld-animation-07-historical-016"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-weapon-animation-binding-029",
+      "weapon_ref": "human-draft-historical-weapon-americas-004",
+      "weapon_name": "Arc autochtone historique",
+      "animation_candidate_refs": [
+        "human-draft-openworld-animation-07-historical-001",
+        "human-draft-openworld-animation-07-historical-002"
+      ],
+      "binding_type": "broad_visual_family_candidate",
+      "dedicated_animation_review_required": true,
+      "historical_fidelity_verified": false,
+      "rig_compatibility_verified": false,
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Broad placeholder visual families only; dedicated cultural and silhouette review mandatory. No historical technique or fidelity claim."
+}
