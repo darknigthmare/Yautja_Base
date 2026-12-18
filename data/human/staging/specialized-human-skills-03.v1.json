@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-specialized-skill-agriculture-001",
+      "name": "Culture des sols",
+      "family": "agriculture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-agriculture-002",
+      "name": "Entretien des vergers",
+      "family": "agriculture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-agriculture-003",
+      "name": "Gestion des récoltes",
+      "family": "agriculture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-agriculture-004",
+      "name": "Élevage domestique",
+      "family": "agriculture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-agriculture-005",
+      "name": "Irrigation agricole",
+      "family": "agriculture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-agriculture-006",
+      "name": "Gestion des semences",
+      "family": "agriculture",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-012",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-meteorology-001",
+      "name": "Observation météorologique terrestre",
+      "family": "meteorology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-meteorology-002",
+      "name": "Observation météorologique maritime",
+      "family": "meteorology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-meteorology-003",
+      "name": "Observation météorologique planétaire",
+      "family": "meteorology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-meteorology-004",
+      "name": "Maintenance de station météo",
+      "family": "meteorology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-meteorology-005",
+      "name": "Analyse climatologique",
+      "family": "meteorology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    },
+    {
+      "id": "human-draft-specialized-skill-meteorology-006",
+      "name": "Prévision météorologique fictive",
+      "family": "meteorology",
+      "parent_skill_candidate_ref": "human-draft-qualification-skill-005",
+      "origin": "original_template",
+      "status": "planned",
+      "experience_scale_refs": [
+        "human-draft-qualification-experience-001",
+        "human-draft-qualification-experience-002",
+        "human-draft-qualification-experience-003",
+        "human-draft-qualification-experience-004",
+        "human-draft-qualification-experience-005",
+        "human-draft-qualification-experience-006"
+      ],
+      "prerequisite_refs": [],
+      "automatic_permission": false,
+      "asset_ref": null
+    }
+  ]
+}
