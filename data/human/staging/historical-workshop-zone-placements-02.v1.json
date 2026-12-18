@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "status": "staging",
+  "entries": [
+    {
+      "id": "human-draft-historical-workshop-placement-extension-001",
+      "workshop_ref": "human-draft-historical-workshop-001",
+      "placements": [
+        {
+          "object_ref": "human-draft-historical-workshop-object-043",
+          "zone_index": 2,
+          "zone_name": "zone de collecte",
+          "position": null,
+          "rotation": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-placement-extension-002",
+      "workshop_ref": "human-draft-historical-workshop-002",
+      "placements": [
+        {
+          "object_ref": "human-draft-historical-workshop-object-044",
+          "zone_index": 2,
+          "zone_name": "réserve de matériaux",
+          "position": null,
+          "rotation": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-placement-extension-003",
+      "workshop_ref": "human-draft-historical-workshop-003",
+      "placements": [
+        {
+          "object_ref": "human-draft-historical-workshop-object-045",
+          "zone_index": 1,
+          "zone_name": "rangement de supports",
+          "position": null,
+          "rotation": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-placement-extension-004",
+      "workshop_ref": "human-draft-historical-workshop-004",
+      "placements": [
+        {
+          "object_ref": "human-draft-historical-workshop-object-046",
+          "zone_index": 1,
+          "zone_name": "réserve de tesselles",
+          "position": null,
+          "rotation": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-placement-extension-005",
+      "workshop_ref": "human-draft-historical-workshop-005",
+      "placements": [
+        {
+          "object_ref": "human-draft-historical-workshop-object-047",
+          "zone_index": 1,
+          "zone_name": "réserve de grains",
+          "position": null,
+          "rotation": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    },
+    {
+      "id": "human-draft-historical-workshop-placement-extension-006",
+      "workshop_ref": "human-draft-historical-workshop-006",
+      "placements": [
+        {
+          "object_ref": "human-draft-historical-workshop-object-048",
+          "zone_index": 2,
+          "zone_name": "réserve",
+          "position": null,
+          "rotation": null,
+          "asset_ref": null
+        }
+      ],
+      "status": "review_required",
+      "runtime_verified": false
+    }
+  ],
+  "policy": "Additive conceptual placements; previous profiles preserved."
+}
