@@ -1,0 +1,218 @@
+{
+  "source_path": "data/research/kotobukiya-chimasuta-edition-index-01.json",
+  "source_blob": "dbac1b73abf713c494c1ef24b078c3581433656d",
+  "notes": "Tags derived solely from existing edition labels; no external source recheck or new component counts.",
+  "rows": [
+    {
+      "key": "koto-chimasuta:basic:0",
+      "name": "Bio Helmet",
+      "series": "Yatja Race",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "mask"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:basic:1",
+      "name": "Howling Predator",
+      "series": "Yatja Race",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "expression"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:basic:2",
+      "name": "Predator Bust",
+      "series": "Yatja Race",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "bust_format"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:basic:3",
+      "name": "Predator Elder",
+      "series": "Yatja Race",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "elder_subject"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:basic:4",
+      "name": "Wounded Predator",
+      "series": "Yatja Race",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "injury_state"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:stealth:0",
+      "name": "Bio Helmet",
+      "series": "Stealth Mode",
+      "comparison_parent": "koto-chimasuta:basic:0",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "camouflage_finish",
+        "mask"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:stealth:1",
+      "name": "Howling Stealth Predator",
+      "series": "Stealth Mode",
+      "comparison_parent": "koto-chimasuta:basic:1",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "upc_reported": "643690192466",
+      "review_tags": [
+        "camouflage_finish",
+        "expression"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:stealth:2",
+      "name": "Stealth Predator Bust",
+      "series": "Stealth Mode",
+      "comparison_parent": "koto-chimasuta:basic:2",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "camouflage_finish",
+        "bust_format"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:stealth:3",
+      "name": "Stealth Predator Elder",
+      "series": "Stealth Mode",
+      "comparison_parent": "koto-chimasuta:basic:3",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "upc_reported": "643690192435",
+      "review_tags": [
+        "camouflage_finish",
+        "elder_subject"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:stealth:4",
+      "name": "Wounded Stealth Predator",
+      "series": "Stealth Mode",
+      "comparison_parent": "koto-chimasuta:basic:4",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "upc_reported": "643690192428",
+      "review_tags": [
+        "camouflage_finish",
+        "injury_state"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:secret:0",
+      "name": "Camouflage Howling Predator",
+      "series": "Special Himitsu",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "camouflage_finish",
+        "expression"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:secret:1",
+      "name": "Camouflage Smart Disc Predator",
+      "series": "Special Himitsu",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "camouflage_finish",
+        "depicted_weapon"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:secret:2",
+      "name": "Predator Trophies",
+      "series": "Special Himitsu",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "trophy_collection"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    },
+    {
+      "key": "koto-chimasuta:secret:3",
+      "name": "Unmasked Predator Bust",
+      "series": "Special Himitsu",
+      "year_reported": 2005,
+      "source_url": "https://www.figurerealm.com/actionfigure?action=seriesitemlist&figures=predator2&id=4191",
+      "components": null,
+      "runtime_export": false,
+      "review_tags": [
+        "bust_format"
+      ],
+      "evidence_level": "edition_label_only",
+      "component_inventory_verified": false
+    }
+  ]
+}
