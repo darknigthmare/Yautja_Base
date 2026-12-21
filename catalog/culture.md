@@ -17,9 +17,9 @@ Règles d’honneur souvent présentées comme communes à l’espèce; aucune s
 | Règles déclarées par la Bible de La Longue Chasse | Épargner les femmes enceintes et les enfants, choisir des proies dignes, rester caché, armes égales, récupérer matériel et frères tombés, petits groupes, pas de meurtre de Yautja hors Bad Blood, pas d’hybridation (l. 234, d’après une page AvP Central non consultée ici). | to_verify | [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md) |
 | Interdit de la « viande molle » pour les non-initiés | La Bible l’attribue à « Prey » sans préciser le roman de 1994 ou le film de 2022 (l. 224, 408); la page fandom citée n’est pas consultée ici. | to_verify | [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md) |
 
-**Notes** : Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse (voir review-longue-chasse-honor-code-ranks). Cas locaux déjà documentés, à ne pas généraliser: yautja-film-sport-hunt-1987, yautja-film-earned-equipment, yautja-film-initiation-avp, yautja-print-tichinde. Correspondance ouverte: T_Y_HUNT_CODE (TCG).
+**Notes** : Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse (voir review-longue-chasse-honor-code-ranks). Cas locaux déjà documentés, à ne pas généraliser: yautja-film-sport-hunt-1987, yautja-film-earned-equipment, yautja-film-initiation-avp, yautja-print-tichinde. Correspondance ouverte: T_Y_HUNT_CODE (TCG). Source de projet uniquement, pas une preuve canonique.
 
-**Sources de la fiche** : À documenter
+**Sources de la fiche** : [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md)
 
 ## Rangs et titres yautja — synthèse transversale à instruire
 
@@ -35,9 +35,9 @@ Hiérarchie de rangs (Unblooded, Young Blood, Blooded, Elite, Elder, Leader…) 
 | Échelle utilisée par la Bible de La Longue Chasse | Onze niveaux de Youngling à Black God (l. 339-355); la Bible déclare elle-même Adjudicator et Philosopher comme rangs du projet sans source canon (l. 357). | to_verify | [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md) |
 | Adjutant | La Bible attribue à Hunter’s Planet un Adjutant, second d’un Leader qui supervise les élèves (l. 224, 357); non relevé ici dans le roman. | to_verify | [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md) |
 
-**Notes** : Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse. Ne pas mapper un nom de rang sur un individu (voir review-generic-original-classes). Les classes PHG Elder, Father, etc. restent des profils de jeu distincts.
+**Notes** : Fiche d’attente ouverte pour la lacune relevée par l’audit de La Longue Chasse. Ne pas mapper un nom de rang sur un individu (voir review-generic-original-classes). Les classes PHG Elder, Father, etc. restent des profils de jeu distincts. Source de projet uniquement, pas une preuve canonique.
 
-**Sources de la fiche** : À documenter
+**Sources de la fiche** : [darknigthmare/yautja-la-longue-chasse — docs/campagne/BIBLE_DE_CAMPAGNE.md](https://github.com/darknigthmare/yautja-la-longue-chasse/blob/be87cc81798a454567a3de7c459cfa40f5ed78b8/docs/campagne/BIBLE_DE_CAMPAGNE.md)
 
 ## Équipement à gagner pour Dek
 

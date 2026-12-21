@@ -2,7 +2,7 @@
   "schema": "yautja-base/snapshot-v1",
   "version": "0.1.0",
   "as_of": "2026-11-06",
-  "dataset_sha256": "5b7f2d65cea9503b6704b4a1a970629bdf2114500ad09d6e7d8008b42a531123",
+  "dataset_sha256": "e99d69dde4ccca5e564392160503160c3c7a95f21110c750613f322b35181f35",
   "policy": {
     "scope": "documentary-reference",
     "canon_universality_asserted": false,
@@ -167,13 +167,16 @@
         "work-film-predator-2-1990"
       ],
       "source_ids": [
-        "src-film-winston-p2"
+        "src-film-winston-p2",
+        "src-toy-prime1-city-hunter-1",
+        "src-toy-prime1-city-hunter-2",
+        "src-toy-prime1-city-hunter-3"
       ],
       "verification": "verified",
       "summary": "Chasseur urbain dont tête et coloration diffèrent du premier costume.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Désignation descriptive employée dans la documentation de production.",
+      "notes": "Désignation descriptive employée dans la documentation de production. Prime 1 Studio lot 01 : documentation commerciale complémentaire, non preuve du canon.",
       "visual_fidelity_verified": false
     },
     {
@@ -354,7 +357,7 @@
       "summary": "Chef de l’équipe militaire envoyée dans la jungle.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Apparition candidate dans Killer of Killers, édition à confirmer : data/research/killer-of-killers-cast-cameo-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -391,13 +394,14 @@
         "work-film-predator-2-1990"
       ],
       "source_ids": [
-        "src-film-winston-p2"
+        "src-film-winston-p2",
+        "src-toy-hot-toys-902167"
       ],
       "verification": "verified",
       "summary": "Ancien chasseur remettant un pistolet à Harrigan.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Le nom de repérage n’établit ni biographie complète ni identité commune avec chaque Elder des autres œuvres.",
+      "notes": "Le nom de repérage n’établit ni biographie complète ni identité commune avec chaque Elder des autres œuvres. Référence commerciale Hot Toys 902167 (src-toy-hot-toys-902167) : accessoires sous licence, non preuve du canon.",
       "visual_fidelity_verified": false
     },
     {
@@ -577,7 +581,7 @@
       "summary": "Lieutenant du LAPD confronté à des morts liées à la guerre des gangs.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Apparition candidate dans Killer of Killers, édition à confirmer : data/research/killer-of-killers-cast-cameo-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -877,7 +881,7 @@
       "summary": "Jeune guerrière comanche protégeant les siens contre le chasseur.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Apparition candidate dans Killer of Killers, édition à confirmer : data/research/killer-of-killers-cast-cameo-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -1116,13 +1120,14 @@
       ],
       "source_ids": [
         "src-film-prey-flintlock",
-        "src-project-hive-tcg-arsenal-crosswalk"
+        "src-project-hive-tcg-arsenal-crosswalk",
+        "src-film-prey-production-notes-equipment"
       ],
       "verification": "verified",
       "summary": "Protection de bras utilisée pour dévier les flèches de Taabe.",
       "traits": [],
       "visual_notes": [],
-      "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.",
+      "notes": " Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Production notes reference shield; existing film identity retained.",
       "visual_fidelity_verified": false
     },
     {
@@ -1202,7 +1207,7 @@
       "summary": "Synthétique Weyland-Yutani privée de la partie inférieure du corps.",
       "traits": [],
       "visual_notes": [],
-      "notes": "",
+      "notes": " Pistes de modularité : partie supérieure et inférieure séparées, transport dorsal, reconnexion des jambes ; distinguer accessoires de figurine et équipement filmique. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -5502,7 +5507,11 @@
       ],
       "source_ids": [
         "src-print-neca18",
-        "src-project-long-biomask-editions-index"
+        "src-project-long-biomask-editions-index",
+        "src-toy-hot-toys-914875",
+        "src-toy-hot-toys-9148751",
+        "src-toy-neca-series18-2",
+        "src-toy-neca-series18-3"
       ],
       "verification": "verified",
       "summary": "Chasseur de la BD AVP originale lié au parcours de Machiko.",
@@ -5510,7 +5519,7 @@
       "visual_notes": [
         "Contrôler les accessoires BD et les ajouts propres à la figurine séparément."
       ],
-      "notes": " Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées.",
+      "notes": " Référence locale candidate comics-dachande (Aliens vs. Predator (1990)). Association documentaire seulement; identité et continuité non fusionnées. Rapprochement intercontinuités candidat : yautja-print-dachande (adaptation romanesque). Conserver les deux identifiants ; ne pas fusionner les événements. Référence commerciale Hot Toys 914875 (src-toy-hot-toys-914875) : accessoires sous licence, non preuve du canon. Référence sous licence Broken Tusk Special Edition : src-toy-hot-toys-9148751 ; ne valide pas les attributs du film. Special Edition 9148751 : biomask endommagé documenté comme état candidat, pas nouveau modèle sans comparaison; armure référencée par yautja-toy-broken-tusk-xeno-chestplate. NECA Series 18 : documentation commerciale complémentaire, non preuve du canon; voir data/research/neca-series-18-component-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -5652,13 +5661,15 @@
       ],
       "source_ids": [
         "src-print-neca18",
-        "src-project-long-biomask-editions-index"
+        "src-project-long-biomask-editions-index",
+        "src-toy-neca-series18-2",
+        "src-toy-neca-series18-3"
       ],
       "verification": "verified",
       "summary": "Predator de Life and Death représenté par NECA avec masque et épée dorsale.",
       "traits": [],
       "visual_notes": [],
-      "notes": " Référence de biomask local comics-hornhead ; œuvre déclarée Predator : Life and Death. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier.",
+      "notes": " Référence de biomask local comics-hornhead ; œuvre déclarée Predator : Life and Death. Rapprochement nominal du porteur seulement; continuité et masque exact à vérifier. NECA Series 18 : documentation commerciale complémentaire, non preuve du canon; voir data/research/neca-series-18-component-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -5811,13 +5822,15 @@
       "source_ids": [
         "src-print-avp-essential",
         "src-print-neca18",
-        "src-project-long-biomask-editions-index"
+        "src-project-long-biomask-editions-index",
+        "src-toy-neca-series18-2",
+        "src-toy-neca-series18-3"
       ],
       "verification": "verified",
       "summary": "Humaine au centre du cycle AVP original; elle gagne le respect de Broken Tusk et rejoint son groupe.",
       "traits": [],
       "visual_notes": [],
-      "notes": "Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja. Référence locale candidate comics-machiko-three-world-war (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-machiko-war (Aliens vs. Predator: War). Association documentaire seulement; identité et continuité non fusionnées.",
+      "notes": "Une légende commerciale «female Predator» ne doit pas transformer son espèce humaine en Yautja. Référence locale candidate comics-machiko-three-world-war (Aliens vs. Predator: Three World War). Association documentaire seulement; identité et continuité non fusionnées. Référence locale candidate comics-machiko-war (Aliens vs. Predator: War). Association documentaire seulement; identité et continuité non fusionnées. NECA Series 18 : documentation commerciale complémentaire, non preuve du canon; voir data/research/neca-series-18-component-review.json.",
       "visual_fidelity_verified": false
     },
     {
@@ -8974,6 +8987,1054 @@
       "bibliographic_type": "original",
       "publication_status": "published",
       "origin": "licensed"
+    },
+    {
+      "id": "work-toy-hot-toys-samurai-901696",
+      "title": "Hot Toys Samurai Predator Artist Collection",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-hot-toys-901696"
+      ],
+      "verification": "to_verify",
+      "notes": "Référence commerciale; date de publication non vérifiée.",
+      "origin": "licensed"
+    },
+    {
+      "id": "work-toy-hot-toys-jungle-deluxe-9136652",
+      "title": "Hot Toys Jungle Hunter 2.0 Deluxe",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-hot-toys-9136652-deluxe-preview"
+      ],
+      "verification": "to_verify",
+      "notes": "Référence commerciale; date de publication non vérifiée.",
+      "origin": "licensed"
+    },
+    {
+      "id": "work-toy-hot-toys-broken-tusk-special-9148751",
+      "title": "Hot Toys Broken Tusk Special Edition",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-hot-toys-9148751"
+      ],
+      "verification": "to_verify",
+      "origin": "licensed",
+      "notes": "SKU 9148751; date non vérifiée."
+    },
+    {
+      "id": "work-toy-hot-toys-broken-tusk-914875",
+      "title": "Hot Toys Broken Tusk CMS029",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-hot-toys-914875"
+      ],
+      "verification": "to_verify",
+      "origin": "licensed",
+      "notes": "SKU 914875; date non vérifiée."
+    },
+    {
+      "id": "work-toy-hot-toys-machiko-mms74",
+      "title": "Hot Toys She Predator Machiko MMS74",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-machiko-mms74-1",
+        "src-toy-machiko-mms74-2"
+      ],
+      "verification": "to_verify",
+      "origin": "licensed",
+      "notes": "Sortie annoncée Q3 2008, date effective non confirmée."
+    },
+    {
+      "id": "work-toy-sideshow-machiko-200251",
+      "title": "Sideshow Machiko Noguchi Premium Format",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-machiko-sideshow-1",
+        "src-toy-machiko-sideshow-2",
+        "src-toy-machiko-sideshow-3",
+        "src-toy-machiko-sideshow-4"
+      ],
+      "verification": "to_verify",
+      "origin": "licensed",
+      "notes": "Standard et exclusive; dates de livraison divergentes."
+    },
+    {
+      "id": "work-toy-hot-toys-akaoni-913809",
+      "title": "Hot Toys Akaoni Samurai Predator",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-akaoni-1",
+        "src-toy-akaoni-2",
+        "src-toy-akaoni-3"
+      ],
+      "verification": "to_verify",
+      "origin": "licensed",
+      "notes": "Standard 913809 et spéciale 9138091; présentation 2024."
+    },
+    {
+      "id": "work-toy-hot-toys-alien-girl-has002",
+      "title": "Hot Toys Alien Girl HAS002",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "source_ids": [
+        "src-toy-alien-girl-has002-1",
+        "src-toy-alien-girl-has002-2",
+        "src-toy-alien-girl-has002-3"
+      ],
+      "verification": "to_verify",
+      "origin": "licensed",
+      "notes": "Sortie annoncée 2016, livraison non confirmée."
+    },
+    {
+      "id": "work-toy-prime1-jungle-hunter",
+      "title": "Prime 1 Studio — Jungle Hunter editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-jungle-hunter-1",
+        "src-toy-prime1-jungle-hunter-2",
+        "src-toy-prime1-jungle-hunter-3"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; exact accessory edition attribution requires review."
+    },
+    {
+      "id": "work-toy-prime1-city-hunter",
+      "title": "Prime 1 Studio — City Hunter editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-city-hunter-1",
+        "src-toy-prime1-city-hunter-2",
+        "src-toy-prime1-city-hunter-3"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; exact accessory edition attribution requires review."
+    },
+    {
+      "id": "work-toy-prime1-berserker",
+      "title": "Prime 1 Studio — Berserker editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-berserker-1",
+        "src-toy-prime1-berserker-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-wolf",
+      "title": "Prime 1 Studio — Wolf editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-wolf-1",
+        "src-toy-prime1-wolf-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-feral",
+      "title": "Prime 1 Studio — Feral editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-feral-1",
+        "src-toy-prime1-feral-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-big-game-cover-art",
+      "title": "Prime 1 Studio — Big Game Cover Art editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-big-game-cover-art-1",
+        "src-toy-prime1-big-game-cover-art-2",
+        "src-toy-prime1-big-game-cover-art-3"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-big-game",
+      "title": "Prime 1 Studio — Big Game editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-big-game-1",
+        "src-toy-prime1-big-game-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-assassin",
+      "title": "Prime 1 Studio — Assassin editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-assassin-1"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-predator-killer",
+      "title": "Prime 1 Studio — Predator Killer editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-predator-killer-1"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions."
+    },
+    {
+      "id": "work-toy-prime1-cracked-tusk",
+      "title": "Prime 1 Studio — Cracked Tusk editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-cracked-tusk-1",
+        "src-toy-prime1-cracked-tusk-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; PMDHPR-01, PMDHPR-01EX"
+    },
+    {
+      "id": "work-toy-prime1-fugitive",
+      "title": "Prime 1 Studio — Fugitive editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-fugitive-1",
+        "src-toy-prime1-fugitive-2",
+        "src-toy-prime1-fugitive-3",
+        "src-toy-prime1-fugitive-4"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; PMTPR-01, PMTPR-01DX, LSTPR-01, LSTPR-01DX"
+    },
+    {
+      "id": "work-toy-prime1-scar",
+      "title": "Prime 1 Studio — Scar editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-scar-1",
+        "src-toy-prime1-scar-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; MMPR-04, MMPR-04DXS"
+    },
+    {
+      "id": "work-toy-prime1-celtic",
+      "title": "Prime 1 Studio — Celtic editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-celtic-1"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; MMPR-05S"
+    },
+    {
+      "id": "work-toy-prime1-machiko-and-broken-tusk",
+      "title": "Prime 1 Studio — Machiko and Broken Tusk editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-machiko-and-broken-tusk-1",
+        "src-toy-prime1-machiko-and-broken-tusk-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; UPMAVP-01, UPMAVP-01DXS"
+    },
+    {
+      "id": "work-toy-prime1-sengoku",
+      "title": "Prime 1 Studio — Sengoku editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-sengoku-1",
+        "src-toy-prime1-sengoku-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; PMDHPR-04, PMDHPR-04EX"
+    },
+    {
+      "id": "work-toy-prime1-ahab",
+      "title": "Prime 1 Studio — Ahab editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-ahab-1",
+        "src-toy-prime1-ahab-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; PMDHPR-05, PMDHPR-05EXS"
+    },
+    {
+      "id": "work-toy-prime1-chopper",
+      "title": "Prime 1 Studio — Chopper editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-chopper-1"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; MMPR-06"
+    },
+    {
+      "id": "work-toy-prime1-elder",
+      "title": "Prime 1 Studio — Elder editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-elder-1",
+        "src-toy-prime1-elder-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; MMPR-08, MMPR-08DXS"
+    },
+    {
+      "id": "work-toy-prime1-dek-and-thia",
+      "title": "Prime 1 Studio — Dek and Thia editions",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-prime1-dek-and-thia-1",
+        "src-toy-prime1-dek-and-thia-2"
+      ],
+      "verification": "to_verify",
+      "notes": "Grouped commercial editions; REMPR-01, REMPR-01DXS"
+    },
+    {
+      "id": "work-toy-hiya-jungle-hunter-battle-damaged",
+      "title": "Hiya Toys — Jungle Hunter Battle Damaged",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-jungle-hunter-battle-damaged"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-city-hunter-battle-damaged",
+      "title": "Hiya Toys — City Hunter Battle Damaged",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-city-hunter-battle-damaged"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-berserker-battle-damaged",
+      "title": "Hiya Toys — Berserker Battle Damaged",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-berserker-battle-damaged"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-wolf-battle-damage",
+      "title": "Hiya Toys — Wolf Battle Damage",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-wolf-battle-damage"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-jungle-hunter-v2",
+      "title": "Hiya Toys — Jungle Hunter V2",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-jungle-hunter-v2"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; cosmetic and pose variants do not establish new characters."
+    },
+    {
+      "id": "work-toy-hiya-jungle-hunter-invisible",
+      "title": "Hiya Toys — Jungle Hunter Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-jungle-hunter-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; cosmetic and pose variants do not establish new characters."
+    },
+    {
+      "id": "work-toy-hiya-jungle-hunter-water-emergence",
+      "title": "Hiya Toys — Jungle Hunter Water Emergence",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-jungle-hunter-water-emergence"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; cosmetic and pose variants do not establish new characters."
+    },
+    {
+      "id": "work-toy-hiya-jungle-hunter-open-mouth",
+      "title": "Hiya Toys — Jungle Hunter Open Mouth",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-jungle-hunter-open-mouth"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; cosmetic and pose variants do not establish new characters."
+    },
+    {
+      "id": "work-toy-hiya-jungle-hunter-classic",
+      "title": "Hiya Toys — Jungle Hunter Classic",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-jungle-hunter-classic"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; cosmetic and pose variants do not establish new characters."
+    },
+    {
+      "id": "work-toy-hiya-city-hunter-invisible",
+      "title": "Hiya Toys — City Hunter Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-city-hunter-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; cosmetic and pose variants do not establish new characters."
+    },
+    {
+      "id": "work-toy-hiya-temple-guard",
+      "title": "Hiya Toys — Temple Guard",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-temple-guard"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-chopper",
+      "title": "Hiya Toys — Chopper",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-chopper"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-celtic-battle-damage",
+      "title": "Hiya Toys — Celtic Battle Damage",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-celtic-battle-damage"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-scar-final-battle",
+      "title": "Hiya Toys — Scar Final Battle",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-scar-final-battle"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-celtic-invisible",
+      "title": "Hiya Toys — Celtic Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-celtic-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-scar-invisible",
+      "title": "Hiya Toys — Scar Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-scar-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-wolf-classic",
+      "title": "Hiya Toys — Wolf Classic",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-wolf-classic",
+        "src-toy-hiya-wolf-classic-alternate"
+      ],
+      "verification": "to_verify",
+      "notes": "BBTS lists spear instead of plasma pistol; unresolved packaging discrepancy."
+    },
+    {
+      "id": "work-toy-hiya-wolf-unmasked",
+      "title": "Hiya Toys — Wolf Unmasked",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-wolf-unmasked"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-wolf-invisible",
+      "title": "Hiya Toys — Wolf Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-wolf-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Description mentions shuriken but box contents omit it."
+    },
+    {
+      "id": "work-toy-hiya-wolf-active-camouflage",
+      "title": "Hiya Toys — Wolf Active Camouflage",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-wolf-active-camouflage"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-berserker-classic",
+      "title": "Hiya Toys — Berserker Classic",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-berserker-classic"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-berserker-unmasked",
+      "title": "Hiya Toys — Berserker Unmasked",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-berserker-unmasked"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-berserker-active-camouflage",
+      "title": "Hiya Toys — Berserker Active Camouflage",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-berserker-active-camouflage"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-falconer-invisible",
+      "title": "Hiya Toys — Falconer Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-falconer-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-tracker-invisible",
+      "title": "Hiya Toys — Tracker Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-tracker-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-crucified-predator",
+      "title": "Hiya Toys — Crucified Predator",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-crucified-predator"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-hound",
+      "title": "Hiya Toys — Hound",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-hound"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-falconer-classic",
+      "title": "Hiya Toys — Falconer Classic",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-falconer-classic",
+        "src-toy-hiya-falconer-classic-alternate"
+      ],
+      "verification": "to_verify",
+      "notes": "Drone mentioned in narrative only; not listed in package."
+    },
+    {
+      "id": "work-toy-hiya-tracker-classic",
+      "title": "Hiya Toys — Tracker Classic",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-tracker-classic",
+        "src-toy-hiya-tracker-classic-alternate"
+      ],
+      "verification": "to_verify",
+      "notes": "Stand documented for reissue HYTLP0053; hounds sold separately."
+    },
+    {
+      "id": "work-toy-hiya-avp-warrior-predator",
+      "title": "Hiya Toys — AVP Warrior Predator",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-avp-warrior-predator"
+      ],
+      "verification": "to_verify",
+      "notes": "AVP 2004 warrior, not confirmed Lost Tribe Warrior. Secondary announcement."
+    },
+    {
+      "id": "work-toy-hiya-predator-hounds-2018",
+      "title": "Hiya Toys — Predator Hounds 2018",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-predator-hounds-2018",
+        "src-toy-hiya-predator-hounds-2018-alternate"
+      ],
+      "verification": "to_verify",
+      "notes": "Secondary documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-chopper-invisible",
+      "title": "Hiya Toys — Chopper Invisible",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-chopper-invisible"
+      ],
+      "verification": "to_verify",
+      "notes": "Secondary documented 1:18 edition."
+    },
+    {
+      "id": "work-toy-hiya-predalien-avpr",
+      "title": "Hiya Toys — Predalien AVPR",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-predalien-avpr"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; biological family candidates recorded separately."
+    },
+    {
+      "id": "work-toy-hiya-queen-avp",
+      "title": "Hiya Toys — Queen AVP",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-queen-avp",
+        "src-toy-hiya-queen-avp-alternate"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; biological family candidates recorded separately."
+    },
+    {
+      "id": "work-toy-hiya-queen-aliens",
+      "title": "Hiya Toys — Queen Aliens",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-queen-aliens"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; biological family candidates recorded separately."
+    },
+    {
+      "id": "work-toy-hiya-queen-avp-battle-damaged",
+      "title": "Hiya Toys — Queen AVP Battle Damaged",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-queen-avp-battle-damaged"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; biological family candidates recorded separately."
+    },
+    {
+      "id": "work-toy-hiya-queen-cloned-resurrection",
+      "title": "Hiya Toys — Queen Cloned Resurrection",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-hiya-queen-cloned-resurrection"
+      ],
+      "verification": "to_verify",
+      "notes": "Retailer documented 1:18 edition; biological family candidates recorded separately."
+    },
+    {
+      "id": "work-toy-neca-ultimate-snake",
+      "title": "NECA — Ultimate Snake",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-snake"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in Lost Tribe review 01."
+    },
+    {
+      "id": "work-toy-neca-armored-combat-lost-series-11",
+      "title": "NECA — Armored Combat Lost Series 11",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-armored-combat-lost-series-11"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in Lost Tribe review 01."
+    },
+    {
+      "id": "work-toy-neca-guardian-quarter-scale",
+      "title": "NECA — Guardian quarter scale",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-guardian-quarter-scale"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in Lost Tribe review 01."
+    },
+    {
+      "id": "work-toy-neca-ultimate-shaman",
+      "title": "NECA — Ultimate Shaman",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-shaman"
+      ],
+      "verification": "to_verify",
+      "notes": "Product description recorded in Lost Tribe review 02."
+    },
+    {
+      "id": "work-toy-neca-ultimate-boar",
+      "title": "NECA — Ultimate Boar",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-boar"
+      ],
+      "verification": "to_verify",
+      "notes": "Product description recorded in Lost Tribe review 02."
+    },
+    {
+      "id": "work-toy-neca-ultimate-scout",
+      "title": "NECA — Ultimate Scout",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-scout"
+      ],
+      "verification": "to_verify",
+      "notes": "Product description recorded in Lost Tribe review 02."
+    },
+    {
+      "id": "work-toy-neca-ultimate-stalker",
+      "title": "NECA — Ultimate Stalker",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-stalker"
+      ],
+      "verification": "to_verify",
+      "notes": "Product description recorded in Lost Tribe review 02."
+    },
+    {
+      "id": "work-toy-neca-elder-greyback-quarter-scale",
+      "title": "NECA — Elder Greyback quarter scale",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-elder-greyback-quarter-scale"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in review 03."
+    },
+    {
+      "id": "work-toy-neca-ahab-sdcc-2014",
+      "title": "NECA — Ahab SDCC 2014",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-print-neca-ahab-origin"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in review 03."
+    },
+    {
+      "id": "work-toy-neca-ultimate-kwei",
+      "title": "NECA — Ultimate Kwei",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-kwei"
+      ],
+      "verification": "to_verify",
+      "notes": "Preorder; expected Q2 2027 per manufacturer."
+    },
+    {
+      "id": "work-toy-neca-ultimate-dek-bone-bison",
+      "title": "NECA — Ultimate Dek Bone Bison",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-dek-bone-bison"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in review 04."
+    },
+    {
+      "id": "work-toy-neca-ultimate-dek-training",
+      "title": "NECA — Ultimate Dek Training",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultimate-dek-training"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in review 04."
+    },
+    {
+      "id": "work-toy-neca-stone-heart",
+      "title": "NECA — Stone Heart",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-stone-heart"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in review 04."
+    },
+    {
+      "id": "work-toy-neca-ultramate-feral",
+      "title": "NECA — ULTRAmate Feral",
+      "medium": "toy",
+      "year": null,
+      "continuity": "licensed_merchandise",
+      "origin": "licensed",
+      "source_ids": [
+        "src-toy-neca-ultramate-feral",
+        "src-toy-neca-ultramate-feral-alternate"
+      ],
+      "verification": "to_verify",
+      "notes": "Manufacturer listing recorded in review 04."
     }
   ],
   "sources": [
@@ -10491,6 +11552,1041 @@
       "source_type": "secondary",
       "checked_at": "2026-12-16",
       "supports": "Individual hunter profiles and descriptive identities."
+    },
+    {
+      "id": "src-film-prey-production-notes-equipment",
+      "title": "Prey — notes de production",
+      "url": "https://indianz.com/News/wp-content/uploads/2022/09/12/prey_final_production_notes_bios_59_82be4e25.pdf#page=4",
+      "publisher": "20th Century Studios (copie Indianz)",
+      "source_type": "official",
+      "checked_at": "2026-12-17",
+      "supports": "Appellations Cut Clamp, cross bolts, E.N.D. et bouclier."
+    },
+    {
+      "id": "src-toy-hot-toys-902167",
+      "title": "Hot Toys — Elder",
+      "url": "https://www.sideshow.com/collectibles/predator-2-elder-predator-hot-toys-902167",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Inventaire commercial rapporté dans les registres Hot Toys; non revérifié dans cette passe, ne prouve pas le canon."
+    },
+    {
+      "id": "src-toy-hot-toys-914875",
+      "title": "Hot Toys — Broken Tusk",
+      "url": "https://www.sideshow.com/collectibles/predator-broken-tusk-predator-hot-toys-914875",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Inventaire commercial rapporté dans les registres Hot Toys; non revérifié dans cette passe, ne prouve pas le canon."
+    },
+    {
+      "id": "src-toy-hot-toys-901696",
+      "title": "Hot Toys — Samurai Predator",
+      "url": "https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Référence commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-hot-toys-9148751",
+      "title": "Hot Toys — Broken Tusk Special Edition",
+      "url": "https://www.sideshow.com/collectibles/predator-broken-tusk-predator-hot-toys-914875?var=9148751",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Référence commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-hot-toys-9136652-deluxe-preview",
+      "title": "Hot Toys — Jungle Hunter Deluxe",
+      "url": "https://www.sideshow.com/blog/first-look-predator-deluxe-version-figure-hot-toys",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Référence commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-machiko-mms74-1",
+      "title": "She Predator Machiko MMS74 — notice commerciale",
+      "url": "https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp",
+      "publisher": "Cool Toy Review",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Machiko antérieur; non revérifié dans cette passe."
+    },
+    {
+      "id": "src-toy-machiko-mms74-2",
+      "title": "She Predator Machiko MMS74 — notice commerciale",
+      "url": "https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/",
+      "publisher": "Hot Toys PH checklist",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Machiko antérieur; non revérifié dans cette passe."
+    },
+    {
+      "id": "src-toy-machiko-sideshow-1",
+      "title": "Machiko Premium Format — référence documentaire 1",
+      "url": "https://www.sideshow.com/whats-new/machiko-noguchi-premium-format-figure",
+      "publisher": "www.sideshow.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Machiko Sideshow; référence à revérifier."
+    },
+    {
+      "id": "src-toy-machiko-sideshow-2",
+      "title": "Machiko Premium Format — référence documentaire 2",
+      "url": "https://toynewsi.com/131-22468",
+      "publisher": "toynewsi.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Machiko Sideshow; référence à revérifier."
+    },
+    {
+      "id": "src-toy-machiko-sideshow-3",
+      "title": "Machiko Premium Format — référence documentaire 3",
+      "url": "https://www.midtowncomics.com/product/1357042",
+      "publisher": "www.midtowncomics.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Machiko Sideshow; référence à revérifier."
+    },
+    {
+      "id": "src-toy-machiko-sideshow-4",
+      "title": "Machiko Premium Format — référence documentaire 4",
+      "url": "https://www.avpgalaxy.net/merch/sideshow/",
+      "publisher": "www.avpgalaxy.net",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Machiko Sideshow; référence à revérifier."
+    },
+    {
+      "id": "src-toy-neca-series18-2",
+      "title": "NECA Series 18 — photo_review",
+      "url": "https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884",
+      "publisher": "www.toyark.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Series 18; non revérifié dans cette passe."
+    },
+    {
+      "id": "src-toy-neca-series18-3",
+      "title": "NECA Series 18 — review",
+      "url": "https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/",
+      "publisher": "toyhypeusa.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Series 18; non revérifié dans cette passe."
+    },
+    {
+      "id": "src-toy-akaoni-1",
+      "title": "Hot Toys Akaoni — reference 1",
+      "url": "https://www.sideshow.com/blog/first-look-akaoni-samurai-predator-sixth-scale-figure-hot-toys",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Akaoni antérieur; non revérifié."
+    },
+    {
+      "id": "src-toy-akaoni-2",
+      "title": "Hot Toys Akaoni — reference 2",
+      "url": "https://www.sideshow.com/collectibles/alien-vs-predator-akaoni-samurai-predator-hot-toys-913809",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Akaoni antérieur; non revérifié."
+    },
+    {
+      "id": "src-toy-akaoni-3",
+      "title": "Hot Toys Akaoni — reference 3",
+      "url": "https://www.sideshow.com/collectibles/alien-vs-predator-akaoni-samurai-predator-hot-toys-913809?var=9138091",
+      "publisher": "Sideshow",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre Akaoni antérieur; non revérifié."
+    },
+    {
+      "id": "src-toy-alien-girl-has002-1",
+      "title": "Alien Girl HAS002 — reference 1",
+      "url": "https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598",
+      "publisher": "www.sideshow.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre HAS002 antérieur; non revérifié."
+    },
+    {
+      "id": "src-toy-alien-girl-has002-2",
+      "title": "Alien Girl HAS002 — reference 2",
+      "url": "https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/",
+      "publisher": "www.hottoysph.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre HAS002 antérieur; non revérifié."
+    },
+    {
+      "id": "src-toy-alien-girl-has002-3",
+      "title": "Alien Girl HAS002 — reference 3",
+      "url": "https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html",
+      "publisher": "toyhaven.blogspot.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-17",
+      "supports": "Registre HAS002 antérieur; non revérifié."
+    },
+    {
+      "id": "src-toy-prime1-jungle-hunter-1",
+      "title": "Prime 1 Studio — Jungle Hunter — référence 1",
+      "url": "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-jungle-hunter-2",
+      "title": "Prime 1 Studio — Jungle Hunter — référence 2",
+      "url": "https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-jungle-hunter-3",
+      "title": "Prime 1 Studio — Jungle Hunter — référence 3",
+      "url": "https://www.prime1studio.com/news/predator-1987-update.html?lang=default",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-city-hunter-1",
+      "title": "Prime 1 Studio — City Hunter — référence 1",
+      "url": "https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-city-hunter-2",
+      "title": "Prime 1 Studio — City Hunter — référence 2",
+      "url": "https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-city-hunter-3",
+      "title": "Prime 1 Studio — City Hunter — référence 3",
+      "url": "https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-berserker-1",
+      "title": "Prime 1 Studio — Berserker — référence 1",
+      "url": "https://www.prime1studio.com/prs-berserker-predator/MMPR-03.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-berserker-2",
+      "title": "Prime 1 Studio — Berserker — référence 2",
+      "url": "https://www.prime1studio.com/prs-berserker-predator/MMPR-03DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-wolf-1",
+      "title": "Prime 1 Studio — Wolf — référence 1",
+      "url": "https://www.prime1studio.com/avpr-wolf-predator/REMAVP-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-wolf-2",
+      "title": "Prime 1 Studio — Wolf — référence 2",
+      "url": "https://www.prime1studio.com/avpr-wolf-predator/REMAVP-01DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale recensée dans le lot 01; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-feral-1",
+      "title": "Prime 1 Studio — Feral — référence 1",
+      "url": "https://www.prime1studio.com/fp-feral-predator/MMPR-07.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-feral-2",
+      "title": "Prime 1 Studio — Feral — référence 2",
+      "url": "https://www.prime1studio.com/fp-feral-predator/MMPR-07DXS.html/",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-big-game-1",
+      "title": "Prime 1 Studio — Big Game — référence 1",
+      "url": "https://www.prime1studio.com/dhpr-big-game-predator/PMDHPR-02.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-big-game-2",
+      "title": "Prime 1 Studio — Big Game — référence 2",
+      "url": "https://www.prime1studio.com/dhpr-big-game-predator/PMDHPR-02EX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-big-game-cover-art-1",
+      "title": "Prime 1 Studio — Big Game Cover Art — référence 1",
+      "url": "https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-big-game-cover-art-2",
+      "title": "Prime 1 Studio — Big Game Cover Art — référence 2",
+      "url": "https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-big-game-cover-art-3",
+      "title": "Prime 1 Studio — Big Game Cover Art — référence 3",
+      "url": "https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-assassin-1",
+      "title": "Prime 1 Studio — Assassin — référence 1",
+      "url": "https://www.prime1studio.com/tpr-assassin-predator/PMTPR-02UT.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-predator-killer-1",
+      "title": "Prime 1 Studio — Predator Killer — référence 1",
+      "url": "https://www.prime1studio.com/tpr-predator-killer/PMTPR-04.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 02; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-cracked-tusk-1",
+      "title": "Prime 1 Studio — Cracked Tusk — référence 1",
+      "url": "https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-cracked-tusk-2",
+      "title": "Prime 1 Studio — Cracked Tusk — référence 2",
+      "url": "https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01EX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-fugitive-1",
+      "title": "Prime 1 Studio — Fugitive — référence 1",
+      "url": "https://www.prime1studio.com/tpr-fugitive-predator/PMTPR-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-fugitive-2",
+      "title": "Prime 1 Studio — Fugitive — référence 2",
+      "url": "https://www.prime1studio.com/tpr-fugitive-predator/PMTPR-01DX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-fugitive-3",
+      "title": "Prime 1 Studio — Fugitive — référence 3",
+      "url": "https://www.prime1studio.com/tpr-fugitive-predator/LSTPR-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-fugitive-4",
+      "title": "Prime 1 Studio — Fugitive — référence 4",
+      "url": "https://www.prime1studio.com/tpr-fugitive-predator/LSTPR-01DX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-scar-1",
+      "title": "Prime 1 Studio — Scar — référence 1",
+      "url": "https://www.prime1studio.com/avp-scar-predator/MMPR-04.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-scar-2",
+      "title": "Prime 1 Studio — Scar — référence 2",
+      "url": "https://www.prime1studio.com/avp-scar-predator/MMPR-04DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-celtic-1",
+      "title": "Prime 1 Studio — Celtic — référence 1",
+      "url": "https://www.prime1studio.com/avp-celtic-predator/MMPR-05S.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-machiko-and-broken-tusk-1",
+      "title": "Prime 1 Studio — Machiko and Broken Tusk — référence 1",
+      "url": "https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-machiko-and-broken-tusk-2",
+      "title": "Prime 1 Studio — Machiko and Broken Tusk — référence 2",
+      "url": "https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 03; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-sengoku-1",
+      "title": "Prime 1 Studio — Sengoku — PMDHPR-04",
+      "url": "https://www.prime1studio.com/dhpr-sengoku-predator/PMDHPR-04.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 04; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-sengoku-2",
+      "title": "Prime 1 Studio — Sengoku — PMDHPR-04EX",
+      "url": "https://www.prime1studio.com/dhpr-sengoku-predator/PMDHPR-04EX.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 04; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-ahab-1",
+      "title": "Prime 1 Studio — Ahab — PMDHPR-05",
+      "url": "https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 04; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-ahab-2",
+      "title": "Prime 1 Studio — Ahab — PMDHPR-05EXS",
+      "url": "https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 04; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-chopper-1",
+      "title": "Prime 1 Studio — Chopper — MMPR-06",
+      "url": "https://www.prime1studio.com/avp-chopper-predator/MMPR-06.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 04; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-elder-1",
+      "title": "Prime 1 Studio — Elder — MMPR-08",
+      "url": "https://www.prime1studio.com/pr2-elder-predator/MMPR-08.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-elder-2",
+      "title": "Prime 1 Studio — Elder — MMPR-08DXS",
+      "url": "https://www.prime1studio.com/pr2-elder-predator/MMPR-08DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-dek-and-thia-1",
+      "title": "Prime 1 Studio — Dek and Thia — REMPR-01",
+      "url": "https://www.prime1studio.com/prb-dek-and-thia/REMPR-01.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-prime1-dek-and-thia-2",
+      "title": "Prime 1 Studio — Dek and Thia — REMPR-01DXS",
+      "url": "https://www.prime1studio.com/prb-dek-and-thia/REMPR-01DXS.html",
+      "publisher": "Prime 1 Studio",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Notice commerciale du lot 05; non revérifiée dans cette passe."
+    },
+    {
+      "id": "src-toy-hiya-jungle-hunter-battle-damaged",
+      "title": "Hiya Toys — Jungle Hunter Battle Damaged",
+      "url": "https://www.bigbadtoystore.com/product/predator-jungle-hunter-predator-battle-damaged-1-18-scale-px-previews-exclusive-action-figure-51992?variation=106976",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list, not manufacturer certification; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-city-hunter-battle-damaged",
+      "title": "Hiya Toys — City Hunter Battle Damaged",
+      "url": "https://www.bigbadtoystore.com/product/predator-2-city-hunter-battle-damaged-1-18-scale-action-figure-43751?variation=90266",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list, not manufacturer certification; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-berserker-battle-damaged",
+      "title": "Hiya Toys — Berserker Battle Damaged",
+      "url": "https://www.bigbadtoystore.com/product/predators-berserker-predator-battle-damaged-1-18-scale-px-previews-exclusive-action-figure-62270?o=18&variation=121841",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list, not manufacturer certification; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-wolf-battle-damage",
+      "title": "Hiya Toys — Wolf Battle Damage",
+      "url": "https://www.bigbadtoystore.com/product/alien-vs-predator-requiem-wolf-predator-battle-damage-1-18-scale-px-previews-exclusive-figure-93201?o=3&variation=182080",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list, not manufacturer certification; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-jungle-hunter-v2",
+      "title": "Hiya Toys — Jungle Hunter V2",
+      "url": "https://www.bigbadtoystore.com/product/predator-jungle-hunter-predator-ver2-1-18-scale-px-previews-exclusive-figure-79331?variation=155659",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-jungle-hunter-invisible",
+      "title": "Hiya Toys — Jungle Hunter Invisible",
+      "url": "https://www.bigbadtoystore.com/product/predator-jungle-hunter-predator-invisible-1-18-scale-px-previews-exclusive-action-figure-49875?variation=104628",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-jungle-hunter-water-emergence",
+      "title": "Hiya Toys — Jungle Hunter Water Emergence",
+      "url": "https://www.bigbadtoystore.com/product/predator-jungle-hunter-predator-water-emergence-1-18-scale-px-previews-exclusive-action-figure-51991?variation=106978",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-jungle-hunter-open-mouth",
+      "title": "Hiya Toys — Jungle Hunter Open Mouth",
+      "url": "https://www.bigbadtoystore.com/product/predator-jungle-predator-open-mouth-1-18-scale-px-previews-exclusive-figure-87085?variation=170509",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-jungle-hunter-classic",
+      "title": "Hiya Toys — Jungle Hunter Classic",
+      "url": "https://www.bigbadtoystore.com/product/predator-jungle-hunter-predator-1-18-scale-action-figure-39139?variation=79811",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-city-hunter-invisible",
+      "title": "Hiya Toys — City Hunter Invisible",
+      "url": "https://www.bigbadtoystore.com/product/predator-2-city-hunter-predator-invisible-1-18-scale-px-previews-exclusive-action-figure-40902",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-temple-guard",
+      "title": "Hiya Toys — Temple Guard",
+      "url": "https://tfsource.com/shop-by-series/temple-guard-predator-alien-vs-predator-118-scale-px-previews-exclusive/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-chopper",
+      "title": "Hiya Toys — Chopper",
+      "url": "https://tfsource.com/shop-by-series/alien-vs-predator-chopper-predator-118-scale-px-previews-exclusive/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-celtic-battle-damage",
+      "title": "Hiya Toys — Celtic Battle Damage",
+      "url": "https://www.bigbadtoystore.com/product/alien-vs-predator-celtic-predator-battle-damage-1-18-scale-px-previews-exclusive-action-figure-68259?variation=133761",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-scar-final-battle",
+      "title": "Hiya Toys — Scar Final Battle",
+      "url": "https://tfsource.com/shop-by-series/alien-vs-predator-scar-predator-final-battle-118-scale-px-previews-exclusive/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-celtic-invisible",
+      "title": "Hiya Toys — Celtic Invisible",
+      "url": "https://tfsource.com/shop-by-series/celtic-predator-invisible-alien-vs-predator-118-scale-px-previews-exclusive/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-scar-invisible",
+      "title": "Hiya Toys — Scar Invisible",
+      "url": "https://tfsource.com/shop-by-series/scar-predator-invisible-alien-vs-predator-118-scale-px-previews-exclusive/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-wolf-classic",
+      "title": "Hiya Toys — Wolf Classic",
+      "url": "https://tfsource.com/shop-by-series/wolf-predator-alien-vs-predator-requiem-118-scale-px-previews-exclusive/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; discrepancies retained; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-wolf-classic-alternate",
+      "title": "Hiya Toys — Wolf Classic",
+      "url": "https://www.bigbadtoystore.com/product/alien-vs-predator-requiem-wolf-predator-1-18-scale-px-previews-exclusive-figure-77708?o=4&variation=152703",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; discrepancies retained; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-wolf-unmasked",
+      "title": "Hiya Toys — Wolf Unmasked",
+      "url": "https://tfsource.com/shop-by-series/wolf-predator-unmasked-version-118-scale-alien-vs-predator-requiem-hiya-toys/",
+      "publisher": "TFSource",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; discrepancies retained; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-wolf-invisible",
+      "title": "Hiya Toys — Wolf Invisible",
+      "url": "https://www.bigbadtoystore.com/product/alien-vs-predator-requiem-wolf-predator-invisible-1-18-scale-px-previews-exclusive-figure-83762?variation=164435",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; discrepancies retained; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-wolf-active-camouflage",
+      "title": "Hiya Toys — Wolf Active Camouflage",
+      "url": "https://www.bigbadtoystore.com/product/alien-vs-predator-requiem-wolf-predator-active-camouflage-1-18-scale-px-previews-exclusive-figure-93200?o=18&variation=182081",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; discrepancies retained; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-berserker-classic",
+      "title": "Hiya Toys — Berserker Classic",
+      "url": "https://www.bigbadtoystore.com/product/predators-berserker-predator-1-18-scale-px-previews-exclusive-action-figure-47711",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-berserker-unmasked",
+      "title": "Hiya Toys — Berserker Unmasked",
+      "url": "https://www.bigbadtoystore.com/product/predators-berserker-predator-unmasked-1-18-scale-px-previews-exclusive-action-figure-56606",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-berserker-active-camouflage",
+      "title": "Hiya Toys — Berserker Active Camouflage",
+      "url": "https://www.bigbadtoystore.com/product/predators-berserker-predator-active-camouflage-1-18-scale-px-previews-exclusive-action-figure-65611",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-falconer-invisible",
+      "title": "Hiya Toys — Falconer Invisible",
+      "url": "https://www.bigbadtoystore.com/product/predators-falconer-predator-invisible-1-18-scale-px-previews-exclusive-action-figure-63785",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-tracker-invisible",
+      "title": "Hiya Toys — Tracker Invisible",
+      "url": "https://www.bigbadtoystore.com/product/predators-tracker-predator-invisible-1-18-scale-px-previews-exclusive-action-figure-65612",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-crucified-predator",
+      "title": "Hiya Toys — Crucified Predator",
+      "url": "https://www.bigbadtoystore.com/product/predators-crucified-predator-1-18-scale-px-previews-exclusive-action-figure-54911",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-hound",
+      "title": "Hiya Toys — Hound",
+      "url": "https://www.bigbadtoystore.com/product/predators-hound-1-18-scale-px-previews-exclusive-action-figure-49876",
+      "publisher": "BigBadToyStore",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Retailer accessory list; not independently rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-falconer-classic",
+      "title": "Hiya Toys — Falconer Classic",
+      "url": "https://tfsource.com/our-war/hiya-toys/predators/falconer-predator/px-previews-exclusive/",
+      "publisher": "tfsource.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-falconer-classic-alternate",
+      "title": "Hiya Toys — Falconer Classic",
+      "url": "https://www.entertainmentearth.com/product/predators-falconer-predator-118-scale-action-figure-previews-exclusive/dc420048",
+      "publisher": "www.entertainmentearth.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-tracker-classic",
+      "title": "Hiya Toys — Tracker Classic",
+      "url": "https://tfsource.com/our-war/hiya-toys/predators/tracker-predator/px-previews-exclusive/",
+      "publisher": "tfsource.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-tracker-classic-alternate",
+      "title": "Hiya Toys — Tracker Classic",
+      "url": "https://www.hlj.com/1-18-scale-predators-action-figure-tracker-predator-reissue-hytlp0053",
+      "publisher": "www.hlj.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-avp-warrior-predator",
+      "title": "Hiya Toys — AVP Warrior Predator",
+      "url": "https://www.avpgalaxy.net/2020/10/26/hiya-toys-has-a-plethora-of-new-alien-predator-and-avp-figures-coming-in-2021/",
+      "publisher": "www.avpgalaxy.net",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-predator-hounds-2018",
+      "title": "Hiya Toys — Predator Hounds 2018",
+      "url": "https://tfsource.com/our-war/predator-hound-the-predator-118-scale-px-previews-exclusive-figure/",
+      "publisher": "tfsource.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-predator-hounds-2018-alternate",
+      "title": "Hiya Toys — Predator Hounds 2018",
+      "url": "https://www.entertainmentearth.com/product/the-predator-hound-action-figure-2pack-previews-exclusive/dc420149",
+      "publisher": "www.entertainmentearth.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-chopper-invisible",
+      "title": "Hiya Toys — Chopper Invisible",
+      "url": "https://bleedingcool.com/collectibles/predator-hiya-toys-invisible-hounds-1-18-scale-figures/",
+      "publisher": "bleedingcool.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-predalien-avpr",
+      "title": "Hiya Toys — Predalien AVPR",
+      "url": "https://tfsource.com/products/view/product_id/18870",
+      "publisher": "tfsource.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-queen-avp",
+      "title": "Hiya Toys — Queen AVP",
+      "url": "https://tfsource.com/shop-by-series/alien-queen-alien-vs-predator-118-scale-px-previews-exclusive",
+      "publisher": "tfsource.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-queen-avp-alternate",
+      "title": "Hiya Toys — Queen AVP",
+      "url": "https://www.hlj.com/1-18-scale-avp-action-figure-alien-queen-hytla0132",
+      "publisher": "www.hlj.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-queen-aliens",
+      "title": "Hiya Toys — Queen Aliens",
+      "url": "https://www.bigbadtoystore.com/product/aliens-alien-queen-1-18-scale-px-previews-exclusive-action-figure-68251?variation=133752",
+      "publisher": "www.bigbadtoystore.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-queen-avp-battle-damaged",
+      "title": "Hiya Toys — Queen AVP Battle Damaged",
+      "url": "https://www.bigbadtoystore.com/product/alien-vs-predator-alien-queen-battle-damaged-1-18-scale-px-previews-exclusive-figure-83763?variation=164440",
+      "publisher": "www.bigbadtoystore.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-hiya-queen-cloned-resurrection",
+      "title": "Hiya Toys — Queen Cloned Resurrection",
+      "url": "https://tfsource.com/shop-by-series/alien-queen-cloned-version-118-scale-alien-resurrection-hiya-toys/",
+      "publisher": "tfsource.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded secondary listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-snake",
+      "title": "NECA — Ultimate Snake",
+      "url": "https://store.necaonline.com/products/predator-2-ultimate-snake-7-inch-action-figure",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-armored-combat-lost-series-11",
+      "title": "NECA — Armored Combat Lost Series 11",
+      "url": "https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-guardian-quarter-scale",
+      "title": "NECA — Guardian quarter scale",
+      "url": "https://store.necaonline.com/blogs/news/1-4-scale-predators-series-2-action-figures-guardian-unmasked-city-hunter",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-shaman",
+      "title": "NECA — Ultimate Shaman",
+      "url": "https://www.thechosenprime.com/nupshamanpred",
+      "publisher": "www.thechosenprime.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded product description; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-boar",
+      "title": "NECA — Ultimate Boar",
+      "url": "https://www.necaonline.com.au/products/predator-2-boar-ultimate-7-action-figure",
+      "publisher": "www.necaonline.com.au",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded product description; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-scout",
+      "title": "NECA — Ultimate Scout",
+      "url": "https://toyhypeusa.com/2020/12/16/neca-toys-ultimate-scout-predator-7-scale-figure-review/",
+      "publisher": "toyhypeusa.com",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded product description; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-stalker",
+      "title": "NECA — Ultimate Stalker",
+      "url": "https://www.mephitsu.co.uk/neca/lost-tribe-stalker-predator/predator/2020/08edcf72-e2d3-4a2b-9547-28a433e63c78",
+      "publisher": "www.mephitsu.co.uk",
+      "source_type": "secondary",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded product description; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-elder-greyback-quarter-scale",
+      "title": "NECA — Elder Greyback quarter scale",
+      "url": "https://store.necaonline.com/blogs/news/174240839-shipping-predators-1-4-scale-nightmare-on-elm-st-series-4-kick-ass-2-prop-replicas",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-kwei",
+      "title": "NECA — Ultimate Kwei",
+      "url": "https://store.necaonline.com/collections/alien-predator/products/predator-badlands-ultimate-kwei-predator-deks-brother-7-inch-scale-action-figure",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-dek-bone-bison",
+      "title": "NECA — Ultimate Dek Bone Bison",
+      "url": "https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultimate-dek-training",
+      "title": "NECA — Ultimate Dek Training",
+      "url": "https://store.necaonline.com/products/predator-badlands-ultimate-dek-training-armor-7-inch-scale-action-figure",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-stone-heart",
+      "title": "NECA — Stone Heart",
+      "url": "https://store.necaonline.com/products/predator-7-scale-action-figure-concrete-jungle-stone-heart-predator",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultramate-feral",
+      "title": "NECA — ULTRAmate Feral",
+      "url": "https://store.necaonline.com/collections/latest-drops/products/prey-ultramate-feral-predator-7-inch-scale-action-figure",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
+    },
+    {
+      "id": "src-toy-neca-ultramate-feral-alternate",
+      "title": "NECA — ULTRAmate Feral",
+      "url": "https://store.necaonline.com/collections/predator",
+      "publisher": "NECA",
+      "source_type": "official",
+      "checked_at": "2026-12-18",
+      "supports": "Previously recorded manufacturer listing; not rechecked in this pass."
     }
   ],
   "coverage": [
