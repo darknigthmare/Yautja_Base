@@ -1,4 +1,4 @@
-# species — 56 références
+# species — 65 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -56,10 +56,6 @@ Créature décrite comme presque impossible à tuer, recherchée par Dek.
 **Notes** : La formule promotionnelle ne constitue pas une immortalité absolue ni une fiche de statistiques.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
-
-**Complément de recherche (à vérifier)** : capacités régénératives et anatomie en couches signalées dans le registre de biodiversité. Ne pas déduire une vitesse de régénération, une immortalité ou une résistance chiffrée.
-
-**Registre complémentaire** : [Biodiversité de Genna](../data/research/badlands-genna-biodiversity-evidence-01.json)
 
 ## Predalien de Requiem
 
@@ -848,7 +844,7 @@ Candidat de documentation du film Predators.
 
 - Référence filmique individuelle à collecter.
 
-**Notes** : Source générale; vérifier identité et recoupements interœuvres.
+**Notes** : Source générale; vérifier identité et recoupements interœuvres. Audit à réaliser : silhouette, anatomie, locomotion et distinction entre créature du film et concepts de production. Pistes non vérifiées dans cette passe.
 
 **Sources de la fiche** : [Predators — fiche officielle](https://www.20thcenturystudios.com/movies/predators)
 
@@ -903,81 +899,158 @@ Candidat de documentation du film Prey.
 
 **Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 
-## Bone Bison — Badlands
+## Bone Bison
 
-- **ID** : `yautja-film-badlands25-bone-bison`
+- **ID** : `yautja-film-genna-bone-bison`
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Piste documentaire (fauna) de Genna : Armored grazer adapted to razor grass. Description héritée du registre de recherche, à revérifier sur la source originale.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Référence 1](https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html) · [Référence 2](https://yautjaclan.com/news/official-predator-badlands-bone-bison-concept-art-gives-closer-look-at-genna-creature)
+- Référence visuelle à vérifier.
 
-## Rock Biter — Badlands
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/bone-bison/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
 
-- **ID** : `yautja-film-badlands25-rock-biter`
+**Sources de la fiche** : [Genna — Bone Bison](https://www.avpgalaxy.net/predator-movies/predator-badlands/bone-bison/)
+
+## Spray Snake
+
+- **ID** : `yautja-film-genna-spray-snake`
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Piste documentaire (fauna) de Genna : Giant rock-associated worm; director working name. Description héritée du registre de recherche, à revérifier sur la source originale.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Référence 1](https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html) · [Référence 2](https://www.artofvfx.com/predator-badlands-olivier-dumont-production-vfx-supervisor/)
+- Référence visuelle à vérifier.
 
-## Explosive caterpillars — Badlands
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
 
-- **ID** : `yautja-film-badlands25-explosive-caterpillars`
+**Sources de la fiche** : [Genna — Spray Snake, Squirt](https://www.avpgalaxy.net/predator-movies/predator-badlands/spray-snake/)
+
+## Vulture
+
+- **ID** : `yautja-film-genna-vulture`
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Piste documentaire (fauna) de Genna : Explosive organisms. Description héritée du registre de recherche, à revérifier sur la source originale.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Référence 1](https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/)
+- Référence visuelle à vérifier.
 
-## Razor Grass — Badlands
+**Notes** : Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
 
-- **ID** : `yautja-film-badlands25-razor-grass`
+**Sources de la fiche** : [Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask](https://www.avpgalaxy.net/predator/dek/)
+
+## Explosive Worm
+
+- **ID** : `yautja-film-genna-explosive-worm`
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Piste documentaire (flora) de Genna : Sharp vegetation. Description héritée du registre de recherche, à revérifier sur la source originale.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Référence 1](https://nz.news.yahoo.com/predator-badlands-director-dan-trachtenberg-160000350.html) · [Référence 2](https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/)
+- Référence visuelle à vérifier.
 
-## Elephant Tree vines — Badlands
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/worms/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
 
-- **ID** : `yautja-film-badlands25-elephant-tree-vines`
+**Sources de la fiche** : [Genna — Explosive Worm](https://www.avpgalaxy.net/predator-movies/predator-badlands/worms/)
+
+## Razor Grass
+
+- **ID** : `yautja-film-genna-razor-grass`
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Piste documentaire (flora) de Genna : Aggressive coordinated vines. Description héritée du registre de recherche, à revérifier sur la source originale.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Référence 1](https://www.ausfilm.com.au/news/weta-fx-pilots-the-visual-effects-for-predator-badlands/)
+- Référence visuelle à vérifier.
 
-## Poison spike plant — Badlands
+**Notes** : Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
 
-- **ID** : `yautja-film-badlands25-poison-spike-plant`
+**Sources de la fiche** : [Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask](https://www.avpgalaxy.net/predator/dek/)
+
+## Puffer Plant
+
+- **ID** : `yautja-film-genna-puffer-plant`
 - **Œuvres** : Predator: Badlands
 - **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Piste documentaire (flora) de Genna : Projectile-producing plant; descriptive label. Description héritée du registre de recherche, à revérifier sur la source originale.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Appellation descriptive ou de production à confirmer. Géométrie, taxonomie et propriétés gameplay non validées. Ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Référence 1](https://comicbook.com/movies/feature/predator-badlands-best-trick-isnt-in-changing-the-franchises-weapons/)
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
+
+**Sources de la fiche** : [Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask](https://www.avpgalaxy.net/predator/dek/)
+
+## Vine Creature
+
+- **ID** : `yautja-film-genna-vine-creature`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpcentral.com/badlands-creatures-genna-monsters-guide ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
+
+**Sources de la fiche** : [Genna — Vine Creature, Giant Worm / Rock Biter, Sand Spider](https://www.avpcentral.com/badlands-creatures-genna-monsters-guide)
+
+## Luna Bug
+
+- **ID** : `yautja-film-genna-luna-bug`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+- **Alias** : Pod Creature
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpgalaxy.net/predator-movies/predator-badlands/luna-bug/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
+
+**Sources de la fiche** : [Genna — Luna Bug / Pod Creature](https://www.avpgalaxy.net/predator-movies/predator-badlands/luna-bug/)
+
+## Giant Worm
+
+- **ID** : `yautja-film-genna-giant-worm`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
+- **Vérification** : to_verify
+- **Alias** : Rock Biter
+
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
+
+**Points à examiner pour la réalisation visuelle**
+
+- Référence visuelle à vérifier.
+
+**Notes** : Piste source: https://www.avpcentral.com/badlands-creatures-genna-monsters-guide ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
+
+**Sources de la fiche** : [Genna — Vine Creature, Giant Worm / Rock Biter, Sand Spider](https://www.avpcentral.com/badlands-creatures-genna-monsters-guide)
 

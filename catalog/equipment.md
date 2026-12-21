@@ -1,4 +1,4 @@
-# equipment — 150 références
+# equipment — 265 références
 
 Fiches documentaires; le statut de chaque assertion reste attaché à sa source.
 
@@ -52,7 +52,7 @@ Liquide utilisé pour supprimer des traces de Xénomorphes.
 
 Dispositif volant de reconnaissance.
 
-**Notes** : Autonomie, capteurs et protocole de commande restent à documenter.
+**Notes** : Autonomie, capteurs et protocole de commande restent à documenter. Audit à réaliser : état replié, déployé, vol, reconnaissance et interface avec le chasseur ; séparer les fonctions attestées des propositions de gameplay. Pistes non vérifiées dans cette passe.
 
 **Sources de la fiche** : [Predators (2010 film)](https://en.wikipedia.org/wiki/Predators_(2010_film))
 
@@ -117,9 +117,9 @@ Dispositif activé après la blessure mortelle du chasseur.
 
 Protection de bras utilisée pour dévier les flèches de Taabe.
 
-**Notes** :  Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler.
+**Notes** :  Candidat documentaire Hive feral_shield / TCG item.yautja.feral_shield ; appellation locale non validée comme synonyme officiel, mécanisme et design à contrôler. Production notes reference shield; existing film identity retained.
 
-**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json)
+**Sources de la fiche** : [I’ll Show You How to Use It: Adolini’s Flintlock in Prey](https://www.avpgalaxy.net/predator-movies/prey/ill-show-you-how-to-use-it-adolinis-flintlock-in-prey/) · [Yautja_Base — rapprochement arsenaux Hive et TCG](https://github.com/darknigthmare/Yautja_Base/blob/db43349e36f31eb05eb3b583211eb4bb58b8eafa/data/research/hive-tcg-arsenal-crosswalk.20261216.json) · [Prey — notes de production](https://indianz.com/News/wp-content/uploads/2022/09/12/prey_final_production_notes_bios_59_82be4e25.pdf#page=4)
 
 ## Champ du vaisseau de The Predator
 
@@ -139,13 +139,13 @@ Champ énergétique intervenant dans l’affrontement sur le vaisseau.
 - **ID** : `yautja-film-thermal-mud`
 - **Œuvres** : Predator
 - **Provenance** : licensed · Predator
-- **Vérification** : to_verify
+- **Vérification** : partial
 
-Interaction à documenter par observation de séquence.
+Effet narratif confirmé par ASC ; aucune généralisation physique.
 
-**Notes** : Ne pas transformer ce cas en immunité permanente ou en règle valable pour tous les capteurs.
+**Notes** : Ne pas transformer ce cas en immunité permanente ou en règle valable pour tous les capteurs. Effet narratif confirmé par ASC ; aucune généralisation physique.
 
-**Sources de la fiche** : À documenter
+**Sources de la fiche** : [Predator Dispenses Invisible Terror](https://theasc.com/article/predator-dispenses-invisible-terror/)
 
 ## Dispositif de réparation de Thia
 
@@ -156,7 +156,7 @@ Interaction à documenter par observation de séquence.
 
 Dispositif de soin utilisé pour reconnecter les jambes.
 
-**Notes** : Fonction détaillée à relever dans la version finale du film.
+**Notes** : Fonction détaillée à relever dans la version finale du film. Pistes de documentation : interface de réparation, connexion mécanique, animation de reconnexion et état avant/après ; aucune géométrie certifiée. Registres : data/research/badlands-production-and-weyland-review.json et data/research/neca-badlands-accessory-source-review.json.
 
 **Sources de la fiche** : [Inside the VFX of Predator: Badlands](https://theyard-vfx.com/2026/01/20/inside-the-vfx-of-predator-badlands/)
 
@@ -1547,10 +1547,6 @@ Contenu documenté dans Amiga manual; détails par portage à confirmer.
 
 **Sources de la fiche** : [Predator — fiche officielle](https://www.20thcenturystudios.com/movies/predator)
 
-**Comparaison commerciale NECA (à vérifier)** : les références de crâne humain avec colonne propre ou ensanglantée et de crâne seul sont conservées comme comparaisons, sans équivalence géométrique établie. Séparer modèle anatomique, assemblage de colonne et finition; ne pas assimiler automatiquement les éditions City Hunter au trophée de 1987.
-
-**Registre complémentaire** : [NECA Skull Pack](../data/research/neca-skull-pack-evidence-02.json)
-
 ## Ordinateur de poignet — Predator 1987
 
 - **ID** : `yautja-film-p87-wrist-computer`
@@ -1823,10 +1819,6 @@ Candidat de documentation du film AVP 2004.
 
 **Sources de la fiche** : [Alien vs. Predator — fiche officielle](https://www.20thcenturystudios.com/movies/alien-vs-predator)
 
-**Complément de recherche biologique (à vérifier)** : Piste à vérifier sur le film : tête de Xenomorphe utilisée comme bouclier par Lex, préparée par Scar. Distinguer enveloppe crânienne, prise et éventuelles fixations; leur géométrie exacte reste à documenter. Ne pas généraliser ces matériaux à toutes les armes ou armures AVP.
-
-**Registre complémentaire** : [Audit des équipements dérivés](../data/research/xenomorph-derived-equipment-audit-01.json)
-
 ## Ancient Yautja statues — AVP 2004
 
 - **ID** : `yautja-film-avp04-pyramid-ancient-yautja-statues`
@@ -2061,7 +2053,7 @@ Candidat de documentation du film Prey.
 
 - Capture originale et contexte à rechercher.
 
-**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier.
+**Notes** : Source générale; attribution, classification et correspondances interœuvres à vérifier. Piste du scénario : alliage liquide de fermeture des plaies ; Cut Clamp à traiter séparément. Voir data/research/prey-2022-production-script-review.json.
 
 **Sources de la fiche** : [Prey — fiche officielle](https://www.20thcenturystudios.com/movies/prey)
 
@@ -2235,93 +2227,1502 @@ Piste documentaire du film Badlands; présence et appellation à confirmer.
 
 **Sources de la fiche** : [Everything You Need to Know About Predator: Badlands](https://thewaltdisneycompany.com/news/predator-badlands/)
 
-## Crâne à cornes mandibulaires — NECA
+## Bone Bison mask
 
-- **ID** : `yautja-licensed-neca-trophy-skull-chin-horned`
-- **Œuvres** : NECA Predator — accessoires sous licence
-- **Provenance** : licensed · NECA
+- **ID** : `yautja-film-genna-bone-bison-mask`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Predator: Badlands
 - **Vérification** : to_verify
 
-Référence commerciale candidate : SDCC Cloaked City Hunter. Appellation descriptive provisoire; espèce inconnue. Appartenance au Skull Pack et correspondance avec un accessoire du film non établies.
+Candidat Badlands issu du registre écologique; présence et classification à confirmer indépendamment.
 
-**Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
+**Points à examiner pour la réalisation visuelle**
 
-**Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
+- Référence visuelle à vérifier.
 
-## Crâne à défenses — NECA
+**Notes** : Piste source: https://www.avpgalaxy.net/predator/dek/ ; registre data/research/badlands-genna-verified-text-2026-12-17.json. 
 
-- **ID** : `yautja-licensed-neca-trophy-skull-tusked`
-- **Œuvres** : NECA Predator — accessoires sous licence
-- **Provenance** : licensed · NECA
+**Sources de la fiche** : [Genna — Vulture, Razor Grass, Puffer Plant, Bone Bison mask](https://www.avpgalaxy.net/predator/dek/)
+
+## Bone Bison armor
+
+- **ID** : `yautja-film-genna-bone-bison-armor`
+- **Œuvres** : Predator: Badlands
+- **Provenance** : licensed · Badlands — licensed product reference
 - **Vérification** : to_verify
 
-Référence commerciale candidate : Battle-damaged TRU two-pack. Appellation descriptive provisoire; espèce inconnue. Appartenance au Skull Pack et correspondance avec un accessoire du film non établies.
+Équipement distinct recensé dans le registre commercial MMS873.
 
-**Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
+**Notes** : Présence et forme au montage final à confirmer; relation candidate dans data/research/genna-organic-equipment-relations.json.
 
-**Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
+**Sources de la fiche** : [Hot Toys — Dek Bone Bison Armor and Bud](https://www.sideshow.com/collectibles/predator-dek-bone-bison-armor-and-bud-hot-toys-915532)
 
-## Petit crâne à nageoires — NECA
+## Biomask concept — Jungle Hunter Deluxe
 
-- **ID** : `yautja-licensed-neca-trophy-skull-finned`
-- **Œuvres** : NECA Predator — accessoires sous licence
-- **Provenance** : licensed · NECA
+- **ID** : `yautja-toy-hot-toys-jungle-deluxe-concept-mask`
+- **Œuvres** : Hot Toys Jungle Hunter 2.0 Deluxe
+- **Provenance** : licensed · licensed_merchandise
 - **Vérification** : to_verify
 
-Référence commerciale candidate : Battle-damaged TRU two-pack. Appellation descriptive provisoire; espèce inconnue. Appartenance au Skull Pack et correspondance avec un accessoire du film non établies.
+Design de production commercialisé, absent du film selon le registre antérieur.
 
-**Notes** : Géométrie et identité de moule à vérifier; ne pas exporter comme contenu validé.
+**Notes** : Référence issue du lot 05; non revérifiée.
 
-**Sources de la fiche** : [Inventaire comparatif](https://www.oafe.net/blog/2013/07/predator-trophy-wall-addendum/) · [Registre de recherche](../data/research/neca-skull-pack-evidence-02.json)
+**Sources de la fiche** : [Hot Toys — Jungle Hunter Deluxe](https://www.sideshow.com/blog/first-look-predator-deluxe-version-figure-hot-toys)
 
-## Accessoire de trophée Predator 2 — lot 1134 / 1
+## Broken Tusk — Xenomorph motif chestplate
 
-- **ID** : `yautja-reference-p2-trophy-prop-1134-1`
-- **Œuvres** : Predator 2 · références de production et produits dérivés
-- **Provenance** : licensed · référence accessoire de production
+- **ID** : `yautja-toy-broken-tusk-xeno-chestplate`
+- **Œuvres** : Hot Toys Broken Tusk Special Edition
+- **Provenance** : licensed · licensed_merchandise
 - **Vérification** : to_verify
 
-Dimensions physiques rapportées : 101.6 × 43.2 × 40.6 cm. Position à l'écran, espèce et correspondance avec les modèles NECA non établies.
+Armure thoracique à motif xénomorphe recensée dans le lot commercial 05.
 
-**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+**Notes** : Ne pas présumer une origine biologique xénomorphe ni une exclusivité de cette armure.
 
-**Sources de la fiche** : [Référence](https://entertainment.ha.com/itm/movie-tv-memorabilia/trophy-case-skulls-from-predator-2/a/997073-1134.s) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+**Sources de la fiche** : [Hot Toys — Broken Tusk Special Edition](https://www.sideshow.com/collectibles/predator-broken-tusk-predator-hot-toys-914875?var=9148751)
 
-## Accessoire de trophée Predator 2 — lot 1134 / 2
+## She Predator Machiko — scarred biomask
 
-- **ID** : `yautja-reference-p2-trophy-prop-1134-2`
-- **Œuvres** : Predator 2 · références de production et produits dérivés
-- **Provenance** : licensed · référence accessoire de production
+- **ID** : `yautja-toy-machiko-mms74-mask`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
 - **Vérification** : to_verify
 
-Dimensions physiques rapportées : 66 × 33 × 30.5 cm. Position à l'écran, espèce et correspondance avec les modèles NECA non établies.
+Référence commerciale MMS74, distincte de la continuité des comics.
 
-**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+**Notes** : Registre machiko-licensed-editions.json; aucune équivalence canonique présumée.
 
-**Sources de la fiche** : [Référence](https://entertainment.ha.com/itm/movie-tv-memorabilia/trophy-case-skulls-from-predator-2/a/997073-1134.s) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
 
-## Accessoire de trophée Predator 2 — lot 1134 / 3
+## She Predator Machiko — Alien head shield
 
-- **ID** : `yautja-reference-p2-trophy-prop-1134-3`
-- **Œuvres** : Predator 2 · références de production et produits dérivés
-- **Provenance** : licensed · référence accessoire de production
+- **ID** : `yautja-toy-machiko-mms74-shield`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
 - **Vérification** : to_verify
 
-Dimensions physiques rapportées : 43.2 × 20.3 × 22.9 cm. Position à l'écran, espèce et correspondance avec les modèles NECA non établies.
+Référence commerciale MMS74, distincte de la continuité des comics.
 
-**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+**Notes** : Registre machiko-licensed-editions.json; aucune équivalence canonique présumée.
 
-**Sources de la fiche** : [Référence](https://entertainment.ha.com/itm/movie-tv-memorabilia/trophy-case-skulls-from-predator-2/a/997073-1134.s) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
 
-## Grand crâne dinosaurien — NECA Trophy Wall
+## She Predator Machiko — skull necklace
 
-- **ID** : `yautja-licensed-neca-trophy-skull-dinosaur-like`
-- **Œuvres** : Predator 2 · références de production et produits dérivés
-- **Provenance** : licensed · NECA
+- **ID** : `yautja-toy-machiko-mms74-necklace`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
 - **Vérification** : to_verify
 
-Accessoire commercial du diorama; espèce inconnue, correspondance avec un accessoire du film non établie.
+Composant recensé dans l'inventaire commercial MMS74.
 
-**Notes** : Référence documentaire provisoire, pas une nouvelle espèce ni une géométrie unique confirmée. Ne pas exporter comme contenu validé.
+**Notes** : Référence sous licence; équivalence avec équipement générique non établie. Personnage associé : yautja-toy-machiko-mms74
 
-**Sources de la fiche** : [Référence](https://store.necaonline.com/blogs/news/now-shipping-predator-trophy-wall-diorama) · [Registre](../data/research/predator2-trophy-prop-evidence-01.json)
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
+
+## She Predator Machiko — neck wrap
+
+- **ID** : `yautja-toy-machiko-mms74-neck-wrap`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant recensé dans l'inventaire commercial MMS74.
+
+**Notes** : Référence sous licence; équivalence avec équipement générique non établie. Personnage associé : yautja-toy-machiko-mms74
+
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
+
+## She Predator Machiko — fabric mesh suit
+
+- **ID** : `yautja-toy-machiko-mms74-mesh`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant recensé dans l'inventaire commercial MMS74.
+
+**Notes** : Référence sous licence; équivalence avec équipement générique non établie. Personnage associé : yautja-toy-machiko-mms74
+
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
+
+## She Predator Machiko — body armor
+
+- **ID** : `yautja-toy-machiko-mms74-armor`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant recensé dans l'inventaire commercial MMS74.
+
+**Notes** : Référence sous licence; équivalence avec équipement générique non établie. Personnage associé : yautja-toy-machiko-mms74
+
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
+
+## She Predator Machiko — skull display base
+
+- **ID** : `yautja-toy-machiko-mms74-display-base`
+- **Œuvres** : Hot Toys She Predator Machiko MMS74
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Socle de présentation avec crâne, recensé dans l'inventaire commercial MMS74.
+
+**Notes** : Accessoire de collection, non équipement porté ni preuve d'un trophée canonique.
+
+**Sources de la fiche** : [She Predator Machiko MMS74 — notice commerciale](https://www.cooltoyreview.com/story/front/Hot_Toys_She_Predator_Machiko_115859.asp) · [She Predator Machiko MMS74 — notice commerciale](https://www.hottoysph.com/checklist/hot-toys-mms-74-avp-she-predator-machiko/)
+
+## Machiko — mask-to-cannon wires (NECA)
+
+- **ID** : `yautja-toy-neca18-machiko-mask-cables`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant du registre commercial NECA Series 18.
+
+**Notes** : Variante documentaire candidate; équivalence avec équipement générique non établie; aucune affirmation canonique.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Hornhead — back sheath (NECA)
+
+- **ID** : `yautja-toy-neca18-hornhead-back-sheath`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant du registre commercial NECA Series 18.
+
+**Notes** : Variante documentaire candidate; équivalence avec équipement générique non établie; aucune affirmation canonique.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Broken Tusk — gauntlet console (NECA)
+
+- **ID** : `yautja-toy-neca18-broken-tusk-gauntlet-console`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant du registre commercial NECA Series 18.
+
+**Notes** : Variante documentaire candidate; équivalence avec équipement générique non établie; aucune affirmation canonique.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Broken Tusk — skeletal trophy (NECA)
+
+- **ID** : `yautja-toy-neca18-broken-tusk-skeletal-trophy`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant du registre commercial NECA Series 18.
+
+**Notes** : Variante documentaire candidate; équivalence avec équipement générique non établie; aucune affirmation canonique.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Machiko Noguchi — interchangeable hands (NECA)
+
+- **ID** : `yautja-toy-neca18-machiko-hands`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial NECA Series 18, à comparer aux références existantes.
+
+**Notes** : Référence provisoire; mains et coiffure sont des composants de figurine, pas des équipements canoniques. Équivalence non établie.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Machiko Noguchi — braided hair (NECA)
+
+- **ID** : `yautja-toy-neca18-machiko-braided-hair`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial NECA Series 18, à comparer aux références existantes.
+
+**Notes** : Référence provisoire; mains et coiffure sont des composants de figurine, pas des équipements canoniques. Équivalence non établie.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Hornhead — removable mask (NECA)
+
+- **ID** : `yautja-toy-neca18-hornhead-mask`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial NECA Series 18, à comparer aux références existantes.
+
+**Notes** : Référence provisoire; mains et coiffure sont des composants de figurine, pas des équipements canoniques. Équivalence non établie.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Broken Tusk — fixed mask (NECA)
+
+- **ID** : `yautja-toy-neca18-broken-tusk-mask`
+- **Œuvres** : NECA Predator Series 18 — Dark Horse
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial NECA Series 18, à comparer aux références existantes.
+
+**Notes** : Référence provisoire; mains et coiffure sont des composants de figurine, pas des équipements canoniques. Équivalence non établie.
+
+**Sources de la fiche** : [NECA — Predator Series 18 shipment](https://store.necaonline.com/blogs/news/shipping-this-week-predator-series-18-aliens-ultimate-warriors-chucky-body-knocker-and-ultimate-chucky-restock-1) · [NECA Series 18 — photo_review](https://www.toyark.com/2019/01/22/neca-predator-series-18-figures-toyark-photo-shoot-329884) · [NECA Series 18 — review](https://toyhypeusa.com/2018/11/21/neca-toys-predator-series-18-review/)
+
+## Samurai Predator AC01 — head and body sculpt
+
+- **ID** : `yautja-toy-hot-toys-samurai-head-and-body-sculpt`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — interchangeable mandibles
+
+- **ID** : `yautja-toy-hot-toys-samurai-interchangeable-mandibles`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — articulated jaw
+
+- **ID** : `yautja-toy-hot-toys-samurai-articulated-jaw`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — interchangeable hands
+
+- **ID** : `yautja-toy-hot-toys-samurai-interchangeable-hands`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — chest mesh
+
+- **ID** : `yautja-toy-hot-toys-samurai-chest-mesh`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — fabric skirt
+
+- **ID** : `yautja-toy-hot-toys-samurai-fabric-skirt`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — helmet
+
+- **ID** : `yautja-toy-hot-toys-samurai-helmet`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — separate mouth mask
+
+- **ID** : `yautja-toy-hot-toys-samurai-separate-mouth-mask`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — neck armor
+
+- **ID** : `yautja-toy-hot-toys-samurai-neck-armor`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — shoulder armor
+
+- **ID** : `yautja-toy-hot-toys-samurai-shoulder-armor`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — left chest armor
+
+- **ID** : `yautja-toy-hot-toys-samurai-left-chest-armor`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — forearm gauntlets with movable hooks
+
+- **ID** : `yautja-toy-hot-toys-samurai-forearm-gauntlets-with-movable-hooks`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — waist and thigh armor
+
+- **ID** : `yautja-toy-hot-toys-samurai-waist-and-thigh-armor`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — leg armor
+
+- **ID** : `yautja-toy-hot-toys-samurai-leg-armor`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — extendable Alien tongue trophies
+
+- **ID** : `yautja-toy-hot-toys-samurai-extendable-lien-tongue-trophies`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — Alien head trophy
+
+- **ID** : `yautja-toy-hot-toys-samurai--lien-head-trophy`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Samurai Predator AC01 — Alien diorama base
+
+- **ID** : `yautja-toy-hot-toys-samurai--lien-diorama-base`
+- **Œuvres** : Hot Toys Samurai Predator Artist Collection
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial AC01 recensé dans le registre Samurai/Akaoni.
+
+**Notes** : Référence documentaire provisoire; articulation et pièces interchangeables peuvent relever du jouet uniquement. Aucun rapprochement canonique présumé.
+
+**Sources de la fiche** : [Hot Toys — Samurai Predator](https://www.sideshow.com/collectibles/alien-vs-predator-alien-vs-predator-samurai-predator-hot-toys-901696)
+
+## Akaoni Samurai — Doku crest helmet
+
+- **ID** : `yautja-toy-akaoni-doku-helmet`
+- **Œuvres** : Hot Toys Akaoni Samurai Predator
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Casque à ornement Doku attribué à l'édition spéciale dans le registre.
+
+**Notes** : Variante candidate, sculpture non vérifiée.
+
+**Sources de la fiche** : [Hot Toys Akaoni — reference 1](https://www.sideshow.com/blog/first-look-akaoni-samurai-predator-sixth-scale-figure-hot-toys) · [Hot Toys Akaoni — reference 2](https://www.sideshow.com/collectibles/alien-vs-predator-akaoni-samurai-predator-hot-toys-913809) · [Hot Toys Akaoni — reference 3](https://www.sideshow.com/collectibles/alien-vs-predator-akaoni-samurai-predator-hot-toys-913809?var=9138091)
+
+## Alien Girl — translucent head carapace
+
+- **ID** : `yautja-toy-alien-girl-has002-translucent-head-carapace`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Alien Girl — realistic face sculpt
+
+- **ID** : `yautja-toy-alien-girl-has002-realistic-face-sculpt`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Alien Girl — caricature face sculpt
+
+- **ID** : `yautja-toy-alien-girl-has002-caricature-face-sculpt`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Alien Girl — xenomorph-textured body
+
+- **ID** : `yautja-toy-alien-girl-has002-xenomorph-textured-body`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Alien Girl — articulated tail
+
+- **ID** : `yautja-toy-alien-girl-has002-articulated-tail`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Alien Girl — interchangeable hands
+
+- **ID** : `yautja-toy-alien-girl-has002-interchangeable-hands`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Alien Girl — Alien Queen display base
+
+- **ID** : `yautja-toy-alien-girl-has002-alien-queen-display-base`
+- **Œuvres** : Hot Toys Alien Girl HAS002
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence artistique commerciale HAS002.
+
+**Notes** : Non canonique; pièces anatomiques et socle sont des composants commerciaux, pas des équipements portés. Alien Base cross-reference candidate.
+
+**Sources de la fiche** : [Alien Girl HAS002 — reference 1](https://www.sideshow.com/collectibles/alien-vs-predator-alien-girl-hot-toys-902598) · [Alien Girl HAS002 — reference 2](https://www.hottoysph.com/checklist/hot-toys-has-02-alien-vs-predator-alien-girl/) · [Alien Girl HAS002 — reference 3](https://toyhaven.blogspot.com/2015/11/what-to-make-of-hot-toys-hot-angel.html)
+
+## Jungle Hunter — Gort biomask (Prime 1)
+
+- **ID** : `yautja-toy-prime1-gort-mask`
+- **Œuvres** : Prime 1 Studio — Jungle Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale recensée dans le lot Prime 1 Studio 01.
+
+**Notes** : Variante candidate; équivalence avec les modèles existants et attribution narrative non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — Jungle Hunter — référence 1](https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01.html) · [Prime 1 Studio — Jungle Hunter — référence 2](https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DX.html) · [Prime 1 Studio — Jungle Hunter — référence 3](https://www.prime1studio.com/news/predator-1987-update.html?lang=default)
+
+## City Hunter — Ram biomask (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ram-mask`
+- **Œuvres** : Prime 1 Studio — City Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale recensée dans le lot Prime 1 Studio 01.
+
+**Notes** : Variante candidate; équivalence avec les modèles existants et attribution narrative non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — City Hunter — référence 1](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html) · [Prime 1 Studio — City Hunter — référence 2](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html) · [Prime 1 Studio — City Hunter — référence 3](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html)
+
+## City Hunter — spear gun projectile bonus (Prime 1)
+
+- **ID** : `yautja-toy-prime1-spear-gun-projectile`
+- **Œuvres** : Prime 1 Studio — City Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale recensée dans le lot Prime 1 Studio 01.
+
+**Notes** : Variante candidate; équivalence avec les modèles existants et attribution narrative non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — City Hunter — référence 1](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html) · [Prime 1 Studio — City Hunter — référence 2](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html) · [Prime 1 Studio — City Hunter — référence 3](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html)
+
+## Jungle Hunter — jungle water-effect base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-jungle-water-base`
+- **Œuvres** : Prime 1 Studio — Jungle Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Socles de présentation distincts des lieux canoniques; accessoires à comparer aux références existantes.
+
+**Sources de la fiche** : [Prime 1 Studio — Jungle Hunter — référence 1](https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01.html) · [Prime 1 Studio — Jungle Hunter — référence 2](https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DX.html) · [Prime 1 Studio — Jungle Hunter — référence 3](https://www.prime1studio.com/news/predator-1987-update.html?lang=default)
+
+## City Hunter — ship deck base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-city-ship-deck-base`
+- **Œuvres** : Prime 1 Studio — City Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Socles de présentation distincts des lieux canoniques; accessoires à comparer aux références existantes.
+
+**Sources de la fiche** : [Prime 1 Studio — City Hunter — référence 1](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html) · [Prime 1 Studio — City Hunter — référence 2](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html) · [Prime 1 Studio — City Hunter — référence 3](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html)
+
+## City Hunter — satchels and straps (Prime 1)
+
+- **ID** : `yautja-toy-prime1-city-satchels-straps`
+- **Œuvres** : Prime 1 Studio — City Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Socles de présentation distincts des lieux canoniques; accessoires à comparer aux références existantes.
+
+**Sources de la fiche** : [Prime 1 Studio — City Hunter — référence 1](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html) · [Prime 1 Studio — City Hunter — référence 2](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html) · [Prime 1 Studio — City Hunter — référence 3](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html)
+
+## Berserker — Game Preserve Planet base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-berserker-preserve-base`
+- **Œuvres** : Prime 1 Studio — Berserker editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Socle ou ensemble de trophées commercial; espèces et équivalences narratives non confirmées.
+
+**Sources de la fiche** : [Prime 1 Studio — Berserker — référence 1](https://www.prime1studio.com/prs-berserker-predator/MMPR-03.html) · [Prime 1 Studio — Berserker — référence 2](https://www.prime1studio.com/prs-berserker-predator/MMPR-03DXS.html)
+
+## Wolf — AVPR themed base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-wolf-avpr-base`
+- **Œuvres** : Prime 1 Studio — Wolf editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Socle ou ensemble de trophées commercial; espèces et équivalences narratives non confirmées.
+
+**Sources de la fiche** : [Prime 1 Studio — Wolf — référence 1](https://www.prime1studio.com/avpr-wolf-predator/REMAVP-01.html) · [Prime 1 Studio — Wolf — référence 2](https://www.prime1studio.com/avpr-wolf-predator/REMAVP-01DXS.html)
+
+## Berserker — human primate and Yautja skulls (Prime 1)
+
+- **ID** : `yautja-toy-prime1-berserker-skull-set`
+- **Œuvres** : Prime 1 Studio — Berserker editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Socle ou ensemble de trophées commercial; espèces et équivalences narratives non confirmées.
+
+**Sources de la fiche** : [Prime 1 Studio — Berserker — référence 1](https://www.prime1studio.com/prs-berserker-predator/MMPR-03.html) · [Prime 1 Studio — Berserker — référence 2](https://www.prime1studio.com/prs-berserker-predator/MMPR-03DXS.html)
+
+## Jungle Hunter — hinged wrist panel (Prime 1)
+
+- **ID** : `yautja-toy-prime1-jungle-wrist-panel`
+- **Œuvres** : Prime 1 Studio — Jungle Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Référence provisoire; équivalence et distinction visuelle avec modèles existants à contrôler. Détachabilité ou articulation du jouet non preuve canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Jungle Hunter — référence 1](https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01.html) · [Prime 1 Studio — Jungle Hunter — référence 2](https://www.prime1studio.com/pr-jungle-hunter-predator/MMPR-01DX.html) · [Prime 1 Studio — Jungle Hunter — référence 3](https://www.prime1studio.com/news/predator-1987-update.html?lang=default)
+
+## City Hunter — skull and spine trophy (Prime 1)
+
+- **ID** : `yautja-toy-prime1-city-skull-spine`
+- **Œuvres** : Prime 1 Studio — City Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Référence provisoire; équivalence et distinction visuelle avec modèles existants à contrôler. Détachabilité ou articulation du jouet non preuve canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — City Hunter — référence 1](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html) · [Prime 1 Studio — City Hunter — référence 2](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html) · [Prime 1 Studio — City Hunter — référence 3](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html)
+
+## City Hunter — body netting (Prime 1)
+
+- **ID** : `yautja-toy-prime1-city-body-netting`
+- **Œuvres** : Prime 1 Studio — City Hunter editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Référence provisoire; équivalence et distinction visuelle avec modèles existants à contrôler. Détachabilité ou articulation du jouet non preuve canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — City Hunter — référence 1](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02.html) · [Prime 1 Studio — City Hunter — référence 2](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02DXS.html) · [Prime 1 Studio — City Hunter — référence 3](https://www.prime1studio.com/pr2-city-hunter-predator/MMPR-02UT.html)
+
+## Berserker — hinged wrist panel (Prime 1)
+
+- **ID** : `yautja-toy-prime1-berserker-wrist-panel`
+- **Œuvres** : Prime 1 Studio — Berserker editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 01.
+
+**Notes** : Référence provisoire; équivalence et distinction visuelle avec modèles existants à contrôler. Détachabilité ou articulation du jouet non preuve canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Berserker — référence 1](https://www.prime1studio.com/prs-berserker-predator/MMPR-03.html) · [Prime 1 Studio — Berserker — référence 2](https://www.prime1studio.com/prs-berserker-predator/MMPR-03DXS.html)
+
+## Feral — bear trap (Prime 1)
+
+- **ID** : `yautja-toy-prime1-feral-bear-trap`
+- **Œuvres** : Prime 1 Studio — Feral editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; attribution canonique et équivalence visuelle non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — Feral — référence 1](https://www.prime1studio.com/fp-feral-predator/MMPR-07.html) · [Prime 1 Studio — Feral — référence 2](https://www.prime1studio.com/fp-feral-predator/MMPR-07DXS.html/)
+
+## Feral — cut clamp bonus (Prime 1)
+
+- **ID** : `yautja-toy-prime1-feral-cut-clamp`
+- **Œuvres** : Prime 1 Studio — Feral editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Terminologie commerciale divergente whip/Cut Clamp; fonction non établie.
+
+**Sources de la fiche** : [Prime 1 Studio — Feral — référence 1](https://www.prime1studio.com/fp-feral-predator/MMPR-07.html) · [Prime 1 Studio — Feral — référence 2](https://www.prime1studio.com/fp-feral-predator/MMPR-07DXS.html/)
+
+## Feral — Prey base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-feral-prey-base`
+- **Œuvres** : Prime 1 Studio — Feral editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; attribution canonique et équivalence visuelle non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — Feral — référence 1](https://www.prime1studio.com/fp-feral-predator/MMPR-07.html) · [Prime 1 Studio — Feral — référence 2](https://www.prime1studio.com/fp-feral-predator/MMPR-07DXS.html/)
+
+## Big Game Cover Art — net with skulls (Prime 1)
+
+- **ID** : `yautja-toy-prime1-big-game-cover-skull-net`
+- **Œuvres** : Prime 1 Studio — Big Game Cover Art editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; attribution canonique et équivalence visuelle non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — Big Game Cover Art — référence 1](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03.html) · [Prime 1 Studio — Big Game Cover Art — référence 2](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DX.html) · [Prime 1 Studio — Big Game Cover Art — référence 3](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DXS.html)
+
+## Big Game Cover Art — spinal cord trophy (Prime 1)
+
+- **ID** : `yautja-toy-prime1-big-game-cover-spinal-trophy`
+- **Œuvres** : Prime 1 Studio — Big Game Cover Art editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; attribution canonique et équivalence visuelle non établies.
+
+**Sources de la fiche** : [Prime 1 Studio — Big Game Cover Art — référence 1](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03.html) · [Prime 1 Studio — Big Game Cover Art — référence 2](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DX.html) · [Prime 1 Studio — Big Game Cover Art — référence 3](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DXS.html)
+
+## Big Game — skull pile base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-big-game-skull-pile-base`
+- **Œuvres** : Prime 1 Studio — Big Game editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; équivalence canonique non établie. Socle de présentation distinct d'un dispositif fonctionnel.
+
+**Sources de la fiche** : [Prime 1 Studio — Big Game — référence 1](https://www.prime1studio.com/dhpr-big-game-predator/PMDHPR-02.html) · [Prime 1 Studio — Big Game — référence 2](https://www.prime1studio.com/dhpr-big-game-predator/PMDHPR-02EX.html)
+
+## Assassin — Fugitive head trophy (Prime 1)
+
+- **ID** : `yautja-toy-prime1-assassin-fugitive-trophy`
+- **Œuvres** : Prime 1 Studio — Assassin editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; équivalence canonique non établie. Socle de présentation distinct d'un dispositif fonctionnel.
+
+**Sources de la fiche** : [Prime 1 Studio — Assassin — référence 1](https://www.prime1studio.com/tpr-assassin-predator/PMTPR-02UT.html)
+
+## Predator Killer — pod base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-predator-killer-pod-base`
+- **Œuvres** : Prime 1 Studio — Predator Killer editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; équivalence canonique non établie. Socle de présentation distinct d'un dispositif fonctionnel.
+
+**Sources de la fiche** : [Prime 1 Studio — Predator Killer — référence 1](https://www.prime1studio.com/tpr-predator-killer/PMTPR-04.html)
+
+## Big Game — skull trophy (Prime 1)
+
+- **ID** : `yautja-toy-prime1-big-game-skull-trophy`
+- **Œuvres** : Prime 1 Studio — Big Game editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; dreadlocks de l'armure non anatomie biologique; gauntlet extension may be a display state.
+
+**Sources de la fiche** : [Prime 1 Studio — Big Game — référence 1](https://www.prime1studio.com/dhpr-big-game-predator/PMDHPR-02.html) · [Prime 1 Studio — Big Game — référence 2](https://www.prime1studio.com/dhpr-big-game-predator/PMDHPR-02EX.html)
+
+## Big Game Cover Art — theme base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-big-game-cover-base`
+- **Œuvres** : Prime 1 Studio — Big Game Cover Art editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; dreadlocks de l'armure non anatomie biologique; gauntlet extension may be a display state.
+
+**Sources de la fiche** : [Prime 1 Studio — Big Game Cover Art — référence 1](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03.html) · [Prime 1 Studio — Big Game Cover Art — référence 2](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DX.html) · [Prime 1 Studio — Big Game Cover Art — référence 3](https://www.prime1studio.com/dhpr-big-game-cover-art-predator/PMDHPR-03DXS.html)
+
+## Predator Killer — dreadlocks (Prime 1)
+
+- **ID** : `yautja-toy-prime1-predator-killer-dreadlocks`
+- **Œuvres** : Prime 1 Studio — Predator Killer editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; dreadlocks de l'armure non anatomie biologique; gauntlet extension may be a display state.
+
+**Sources de la fiche** : [Prime 1 Studio — Predator Killer — référence 1](https://www.prime1studio.com/tpr-predator-killer/PMTPR-04.html)
+
+## Predator Killer — extended gauntlet (Prime 1)
+
+- **ID** : `yautja-toy-prime1-predator-killer-gauntlet`
+- **Œuvres** : Prime 1 Studio — Predator Killer editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 02.
+
+**Notes** : Référence provisoire; dreadlocks de l'armure non anatomie biologique; gauntlet extension may be a display state.
+
+**Sources de la fiche** : [Prime 1 Studio — Predator Killer — référence 1](https://www.prime1studio.com/tpr-predator-killer/PMTPR-04.html)
+
+## Cracked Tusk — leather belt (Prime 1)
+
+- **ID** : `yautja-toy-prime1-cracked-tusk-leather-belt`
+- **Œuvres** : Prime 1 Studio — Cracked Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Les bras interchangeables peuvent relever du montage de la statue.
+
+**Sources de la fiche** : [Prime 1 Studio — Cracked Tusk — référence 1](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01.html) · [Prime 1 Studio — Cracked Tusk — référence 2](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01EX.html)
+
+## Cracked Tusk — leather armbands (Prime 1)
+
+- **ID** : `yautja-toy-prime1-cracked-tusk-leather-armbands`
+- **Œuvres** : Prime 1 Studio — Cracked Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Les bras interchangeables peuvent relever du montage de la statue.
+
+**Sources de la fiche** : [Prime 1 Studio — Cracked Tusk — référence 1](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01.html) · [Prime 1 Studio — Cracked Tusk — référence 2](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01EX.html)
+
+## Scar — xenomorph inner mouth (Prime 1)
+
+- **ID** : `yautja-toy-prime1-scar-xeno-inner-mouth`
+- **Œuvres** : Prime 1 Studio — Scar editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Les bras interchangeables peuvent relever du montage de la statue.
+
+**Sources de la fiche** : [Prime 1 Studio — Scar — référence 1](https://www.prime1studio.com/avp-scar-predator/MMPR-04.html) · [Prime 1 Studio — Scar — référence 2](https://www.prime1studio.com/avp-scar-predator/MMPR-04DXS.html)
+
+## Machiko and Broken Tusk — swappable arm sets and cables (Prime 1)
+
+- **ID** : `yautja-toy-prime1-broken-tusk-arm-cables`
+- **Œuvres** : Prime 1 Studio — Machiko and Broken Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Les bras interchangeables peuvent relever du montage de la statue.
+
+**Sources de la fiche** : [Prime 1 Studio — Machiko and Broken Tusk — référence 1](https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01.html) · [Prime 1 Studio — Machiko and Broken Tusk — référence 2](https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01DXS.html)
+
+## Cracked Tusk — spaceship base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-cracked-tusk-ship-base`
+- **Œuvres** : Prime 1 Studio — Cracked Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire de présentation; ne constitue pas un lieu canonique ni un trophée utilisable confirmé.
+
+**Sources de la fiche** : [Prime 1 Studio — Cracked Tusk — référence 1](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01.html) · [Prime 1 Studio — Cracked Tusk — référence 2](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01EX.html)
+
+## Scar — pyramid base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-scar-pyramid-base`
+- **Œuvres** : Prime 1 Studio — Scar editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire de présentation; ne constitue pas un lieu canonique ni un trophée utilisable confirmé.
+
+**Sources de la fiche** : [Prime 1 Studio — Scar — référence 1](https://www.prime1studio.com/avp-scar-predator/MMPR-04.html) · [Prime 1 Studio — Scar — référence 2](https://www.prime1studio.com/avp-scar-predator/MMPR-04DXS.html)
+
+## Celtic — AVP base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-celtic-avp-base`
+- **Œuvres** : Prime 1 Studio — Celtic editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire de présentation; ne constitue pas un lieu canonique ni un trophée utilisable confirmé.
+
+**Sources de la fiche** : [Prime 1 Studio — Celtic — référence 1](https://www.prime1studio.com/avp-celtic-predator/MMPR-05S.html)
+
+## Machiko and Broken Tusk — Ryushi themed base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ryushi-base`
+- **Œuvres** : Prime 1 Studio — Machiko and Broken Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire de présentation; ne constitue pas un lieu canonique ni un trophée utilisable confirmé.
+
+**Sources de la fiche** : [Prime 1 Studio — Machiko and Broken Tusk — référence 1](https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01.html) · [Prime 1 Studio — Machiko and Broken Tusk — référence 2](https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01DXS.html)
+
+## Scar — xenomorph skull details (Prime 1)
+
+- **ID** : `yautja-toy-prime1-scar-xeno-skull-details`
+- **Œuvres** : Prime 1 Studio — Scar editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire de présentation; ne constitue pas un lieu canonique ni un trophée utilisable confirmé.
+
+**Sources de la fiche** : [Prime 1 Studio — Scar — référence 1](https://www.prime1studio.com/avp-scar-predator/MMPR-04.html) · [Prime 1 Studio — Scar — référence 2](https://www.prime1studio.com/avp-scar-predator/MMPR-04DXS.html)
+
+## Cracked Tusk — dreadlocks (Prime 1)
+
+- **ID** : `yautja-toy-prime1-cracked-tusk-dreadlocks`
+- **Œuvres** : Prime 1 Studio — Cracked Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; configuration de statue, pas preuve de nouvelle espèce ou technologie. Comparaison visuelle requise.
+
+**Sources de la fiche** : [Prime 1 Studio — Cracked Tusk — référence 1](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01.html) · [Prime 1 Studio — Cracked Tusk — référence 2](https://www.prime1studio.com/dhpr-cracked-tusk-predator/PMDHPR-01EX.html)
+
+## Fugitive — left gauntlet with shuriken (Prime 1)
+
+- **ID** : `yautja-toy-prime1-fugitive-shuriken-gauntlet`
+- **Œuvres** : Prime 1 Studio — Fugitive editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; configuration de statue, pas preuve de nouvelle espèce ou technologie. Comparaison visuelle requise.
+
+**Sources de la fiche** : [Prime 1 Studio — Fugitive — référence 1](https://www.prime1studio.com/tpr-fugitive-predator/PMTPR-01.html) · [Prime 1 Studio — Fugitive — référence 2](https://www.prime1studio.com/tpr-fugitive-predator/PMTPR-01DX.html) · [Prime 1 Studio — Fugitive — référence 3](https://www.prime1studio.com/tpr-fugitive-predator/LSTPR-01.html) · [Prime 1 Studio — Fugitive — référence 4](https://www.prime1studio.com/tpr-fugitive-predator/LSTPR-01DX.html)
+
+## Fugitive — left gauntlet with rifle or fist (Prime 1)
+
+- **ID** : `yautja-toy-prime1-fugitive-rifle-gauntlet`
+- **Œuvres** : Prime 1 Studio — Fugitive editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; configuration de statue, pas preuve de nouvelle espèce ou technologie. Comparaison visuelle requise.
+
+**Sources de la fiche** : [Prime 1 Studio — Fugitive — référence 1](https://www.prime1studio.com/tpr-fugitive-predator/PMTPR-01.html) · [Prime 1 Studio — Fugitive — référence 2](https://www.prime1studio.com/tpr-fugitive-predator/PMTPR-01DX.html) · [Prime 1 Studio — Fugitive — référence 3](https://www.prime1studio.com/tpr-fugitive-predator/LSTPR-01.html) · [Prime 1 Studio — Fugitive — référence 4](https://www.prime1studio.com/tpr-fugitive-predator/LSTPR-01DX.html)
+
+## Machiko and Broken Tusk — Warrior Alien (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ryushi-warrior-alien`
+- **Œuvres** : Prime 1 Studio — Machiko and Broken Tusk editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 03.
+
+**Notes** : Référence provisoire; configuration de statue, pas preuve de nouvelle espèce ou technologie. Comparaison visuelle requise.
+
+**Sources de la fiche** : [Prime 1 Studio — Machiko and Broken Tusk — référence 1](https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01.html) · [Prime 1 Studio — Machiko and Broken Tusk — référence 2](https://www.prime1studio.com/avpc-machiko-and-broken-tusk-predator/UPMAVP-01DXS.html)
+
+## Sengoku — Sengoku armor design (Prime 1)
+
+- **ID** : `yautja-toy-prime1-sengoku-armor`
+- **Œuvres** : Prime 1 Studio — Sengoku editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 04.
+
+**Notes** : Référence provisoire; comparaison visuelle et équivalence canonique à vérifier.
+
+**Sources de la fiche** : [Prime 1 Studio — Sengoku — PMDHPR-04](https://www.prime1studio.com/dhpr-sengoku-predator/PMDHPR-04.html) · [Prime 1 Studio — Sengoku — PMDHPR-04EX](https://www.prime1studio.com/dhpr-sengoku-predator/PMDHPR-04EX.html)
+
+## Ahab — fur kilt (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-fur-kilt`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 04.
+
+**Notes** : Référence provisoire; comparaison visuelle et équivalence canonique à vérifier.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Ahab — fabric cloak (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-cloak`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 04.
+
+**Notes** : Référence provisoire; comparaison visuelle et équivalence canonique à vérifier.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Chopper — small skull necklace (Prime 1)
+
+- **ID** : `yautja-toy-prime1-chopper-skull-necklace`
+- **Œuvres** : Prime 1 Studio — Chopper editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Composant commercial du registre Prime 1 lot 04.
+
+**Notes** : Référence provisoire; comparaison visuelle et équivalence canonique à vérifier.
+
+**Sources de la fiche** : [Prime 1 Studio — Chopper — MMPR-06](https://www.prime1studio.com/avp-chopper-predator/MMPR-06.html)
+
+## Sengoku — human skull and skeleton base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-sengoku-skull-base`
+- **Œuvres** : Prime 1 Studio — Sengoku editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Sengoku — PMDHPR-04](https://www.prime1studio.com/dhpr-sengoku-predator/PMDHPR-04.html) · [Prime 1 Studio — Sengoku — PMDHPR-04EX](https://www.prime1studio.com/dhpr-sengoku-predator/PMDHPR-04EX.html)
+
+## Ahab — scarred biomask (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-scarred-mask`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Ahab — skeletal trophies (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-skeletal-trophies`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Ahab — leather straps (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-leather-straps`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Ahab — metal buckles (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-metal-buckles`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Ahab — giant centipede (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-giant-centipede`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Ahab — tree root and Tartarus aesthetic pedestal (Prime 1)
+
+- **ID** : `yautja-toy-prime1-ahab-tartarus-base`
+- **Œuvres** : Prime 1 Studio — Ahab editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Ahab — PMDHPR-05](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05.html) · [Prime 1 Studio — Ahab — PMDHPR-05EXS](https://www.prime1studio.com/dhpr-ahab-predator/PMDHPR-05EXS.html)
+
+## Chopper — ancient ruins base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-chopper-ruins-base`
+- **Œuvres** : Prime 1 Studio — Chopper editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Chopper — MMPR-06](https://www.prime1studio.com/avp-chopper-predator/MMPR-06.html)
+
+## Chopper — broken spearhead (Prime 1)
+
+- **ID** : `yautja-toy-prime1-chopper-broken-spearhead`
+- **Œuvres** : Prime 1 Studio — Chopper editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 04.
+
+**Notes** : Référence provisoire; aucune identité canonique ou équivalence visuelle présumée. Les socles sont des accessoires de présentation.
+
+**Sources de la fiche** : [Prime 1 Studio — Chopper — MMPR-06](https://www.prime1studio.com/avp-chopper-predator/MMPR-06.html)
+
+## Elder — tusk piercings (Prime 1)
+
+- **ID** : `yautja-toy-prime1-elder-tusk-piercings`
+- **Œuvres** : Prime 1 Studio — Elder editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Elder — MMPR-08](https://www.prime1studio.com/pr2-elder-predator/MMPR-08.html) · [Prime 1 Studio — Elder — MMPR-08DXS](https://www.prime1studio.com/pr2-elder-predator/MMPR-08DXS.html)
+
+## Elder — pendant (Prime 1)
+
+- **ID** : `yautja-toy-prime1-elder-pendant`
+- **Œuvres** : Prime 1 Studio — Elder editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Elder — MMPR-08](https://www.prime1studio.com/pr2-elder-predator/MMPR-08.html) · [Prime 1 Studio — Elder — MMPR-08DXS](https://www.prime1studio.com/pr2-elder-predator/MMPR-08DXS.html)
+
+## Elder — plasmacaster mount (Prime 1)
+
+- **ID** : `yautja-toy-prime1-elder-plasmacaster-mount`
+- **Œuvres** : Prime 1 Studio — Elder editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Elder — MMPR-08](https://www.prime1studio.com/pr2-elder-predator/MMPR-08.html) · [Prime 1 Studio — Elder — MMPR-08DXS](https://www.prime1studio.com/pr2-elder-predator/MMPR-08DXS.html)
+
+## Elder — spacecraft interior base (Prime 1)
+
+- **ID** : `yautja-toy-prime1-elder-spacecraft-base`
+- **Œuvres** : Prime 1 Studio — Elder editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Elder — MMPR-08](https://www.prime1studio.com/pr2-elder-predator/MMPR-08.html) · [Prime 1 Studio — Elder — MMPR-08DXS](https://www.prime1studio.com/pr2-elder-predator/MMPR-08DXS.html)
+
+## Elder — skull trophies (Prime 1)
+
+- **ID** : `yautja-toy-prime1-elder-skull-trophies`
+- **Œuvres** : Prime 1 Studio — Elder editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Elder — MMPR-08](https://www.prime1studio.com/pr2-elder-predator/MMPR-08.html) · [Prime 1 Studio — Elder — MMPR-08DXS](https://www.prime1studio.com/pr2-elder-predator/MMPR-08DXS.html)
+
+## Dek and Thia — right arm gauntlet (Prime 1)
+
+- **ID** : `yautja-toy-prime1-dek-right-gauntlet`
+- **Œuvres** : Prime 1 Studio — Dek and Thia editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Dek and Thia — REMPR-01](https://www.prime1studio.com/prb-dek-and-thia/REMPR-01.html) · [Prime 1 Studio — Dek and Thia — REMPR-01DXS](https://www.prime1studio.com/prb-dek-and-thia/REMPR-01DXS.html)
+
+## Dek and Thia — Weyland-Yutani uniform (Prime 1)
+
+- **ID** : `yautja-toy-prime1-thia-uniform`
+- **Œuvres** : Prime 1 Studio — Dek and Thia editions
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale du lot 05.
+
+**Notes** : Référence provisoire; comparaison visuelle requise. Socle de présentation non assimilé à un lieu canonique.
+
+**Sources de la fiche** : [Prime 1 Studio — Dek and Thia — REMPR-01](https://www.prime1studio.com/prb-dek-and-thia/REMPR-01.html) · [Prime 1 Studio — Dek and Thia — REMPR-01DXS](https://www.prime1studio.com/prb-dek-and-thia/REMPR-01DXS.html)
+
+## Scar Final Battle — removable xenomorph tail (Hiya)
+
+- **ID** : `yautja-toy-hiya-scar-final-battle-xeno-tail`
+- **Œuvres** : Hiya Toys — Scar Final Battle
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Accessoire décrit par distributeur Hiya 1:18.
+
+**Notes** : Accessoire de scène; ne constitue pas une anatomie de Scar ni une arme Yautja.
+
+**Sources de la fiche** : [Hiya Toys — Scar Final Battle](https://tfsource.com/shop-by-series/alien-vs-predator-scar-predator-final-battle-118-scale-px-previews-exclusive/)
+
+## AVP Warrior Predator — revised armor (Hiya)
+
+- **ID** : `yautja-toy-hiya-avp-warrior-revised-armor`
+- **Œuvres** : Hiya Toys — AVP Warrior Predator
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Armure révisée décrite dans une annonce secondaire.
+
+**Notes** : Référence provisoire; comparer Temple Guard et autres armures AVP. Pas une preuve de nouvelle armure canonique.
+
+**Sources de la fiche** : [Hiya Toys — AVP Warrior Predator](https://www.avpgalaxy.net/2020/10/26/hiya-toys-has-a-plethora-of-new-alien-predator-and-avp-figures-coming-in-2021/)
+
+## Armored Lost — combat armor (NECA)
+
+- **ID** : `yautja-toy-neca-armored-lost-combat-armor`
+- **Œuvres** : NECA — Armored Combat Lost Series 11
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA Lost Tribe 01.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées.
+
+**Sources de la fiche** : [NECA — Armored Combat Lost Series 11](https://store.necaonline.com/blogs/news/shipping-predators-series-11-a-new-pacific-rim-action-figure-2-pack-and-tf2-blu-soldier-and-heavy)
+
+## Boar — chest armor (NECA)
+
+- **ID** : `yautja-toy-neca-boar-chest-armor`
+- **Œuvres** : NECA — Ultimate Boar
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA Lost Tribe 02.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées.
+
+**Sources de la fiche** : [NECA — Ultimate Boar](https://www.necaonline.com.au/products/predator-2-boar-ultimate-7-action-figure)
+
+## Scout — small armor piece (NECA)
+
+- **ID** : `yautja-toy-neca-scout-small-armor-piece`
+- **Œuvres** : NECA — Ultimate Scout
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA Lost Tribe 02.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées.
+
+**Sources de la fiche** : [NECA — Ultimate Scout](https://toyhypeusa.com/2020/12/16/neca-toys-ultimate-scout-predator-7-scale-figure-review/)
+
+## Stalker — removable chest armor (NECA)
+
+- **ID** : `yautja-toy-neca-stalker-removable-chest-armor`
+- **Œuvres** : NECA — Ultimate Stalker
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA Lost Tribe 02.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées.
+
+**Sources de la fiche** : [NECA — Ultimate Stalker](https://www.mephitsu.co.uk/neca/lost-tribe-stalker-predator/predator/2020/08edcf72-e2d3-4a2b-9547-28a433e63c78)
+
+## Kwei — Yautja toy (NECA)
+
+- **ID** : `yautja-toy-neca-kwei-cultural-toy`
+- **Œuvres** : NECA — Ultimate Kwei
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 03.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées; Kwei annoncé en précommande.
+
+**Sources de la fiche** : [NECA — Ultimate Kwei](https://store.necaonline.com/collections/alien-predator/products/predator-badlands-ultimate-kwei-predator-deks-brother-7-inch-scale-action-figure)
+
+## Kwei — shield (NECA)
+
+- **ID** : `yautja-toy-neca-kwei-shield`
+- **Œuvres** : NECA — Ultimate Kwei
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 03.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées; Kwei annoncé en précommande.
+
+**Sources de la fiche** : [NECA — Ultimate Kwei](https://store.necaonline.com/collections/alien-predator/products/predator-badlands-ultimate-kwei-predator-deks-brother-7-inch-scale-action-figure)
+
+## Dek — Bone Bison armor (NECA)
+
+- **ID** : `yautja-toy-neca-dek-bone-bison-armor`
+- **Œuvres** : NECA — Ultimate Dek Bone Bison
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 04.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées; fixation physique de figurine non assimilée à une capacité diégétique.
+
+**Sources de la fiche** : [NECA — Ultimate Dek Bone Bison](https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure)
+
+## Dek — vulture beak gauntlet (NECA)
+
+- **ID** : `yautja-toy-neca-dek-vulture-beak-gauntlet`
+- **Œuvres** : NECA — Ultimate Dek Bone Bison
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 04.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées; fixation physique de figurine non assimilée à une capacité diégétique.
+
+**Sources de la fiche** : [NECA — Ultimate Dek Bone Bison](https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure)
+
+## Dek — Bone Bison mask (NECA)
+
+- **ID** : `yautja-toy-neca-dek-bone-bison-mask`
+- **Œuvres** : NECA — Ultimate Dek Bone Bison
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 04.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées; fixation physique de figurine non assimilée à une capacité diégétique.
+
+**Sources de la fiche** : [NECA — Ultimate Dek Bone Bison](https://store.necaonline.com/collections/latest-drops/products/predator-badlands-ultimate-dek-bone-bison-armor-7-inch-scale-action-figure)
+
+## Dek — training armor (NECA)
+
+- **ID** : `yautja-toy-neca-dek-training-armor`
+- **Œuvres** : NECA — Ultimate Dek Training
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 04.
+
+**Notes** : Géométrie et équivalence canonique non vérifiées; fixation physique de figurine non assimilée à une capacité diégétique.
+
+**Sources de la fiche** : [NECA — Ultimate Dek Training](https://store.necaonline.com/products/predator-badlands-ultimate-dek-training-armor-7-inch-scale-action-figure)
+
+## Feral — wolf head and spine trophy (NECA)
+
+- **ID** : `yautja-toy-neca-feral-wolf-head-spine`
+- **Œuvres** : NECA — ULTRAmate Feral
+- **Provenance** : licensed · licensed_merchandise
+- **Vérification** : to_verify
+
+Référence commerciale provisoire issue du registre NECA 04.
+
+**Notes** : Origine et géométrie exactes à vérifier; trophée distinct d'une identité animale.
+
+**Sources de la fiche** : [NECA — ULTRAmate Feral](https://store.necaonline.com/collections/latest-drops/products/prey-ultramate-feral-predator-7-inch-scale-action-figure) · [NECA — ULTRAmate Feral](https://store.necaonline.com/collections/predator)
+
