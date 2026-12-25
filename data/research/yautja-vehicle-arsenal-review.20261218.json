@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Vehicle existence does not establish armament. Commercial components remain licensed product references. Original vehicles remain separate.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/yautja-kenner-neca-arsenal-review.20261218.json",
+      "blob_sha": "497882a90381fbdbd0a1ba2880c473cc3913bc07"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "yautja-film-drop-pod-1987",
+      "name": "Capsule d’insertion de Predator",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-mothership-1987",
+      "name": "Vaisseau de l’ouverture de Predator",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-ship-p2",
+      "name": "Vaisseau de Predator 2",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-film-predator-2-1990"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-capcom-power-loader",
+      "name": "Power Loader — Capcom arcade",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-game-avp-capcom-1994"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-print-blade-fighter",
+      "name": "Blade Fighter",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-neca-blade"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-print-helios",
+      "name": "Helios",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-print-liberte",
+      "name": "Liberté",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-deadliest"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-print-perses",
+      "name": "Perses",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-avp-fire",
+        "work-print-predator-fire"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-print-sandpiper",
+      "name": "Sandpiper",
+      "origin": "licensed",
+      "verification": "verified",
+      "work_ids": [
+        "work-print-theta2023"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-print-zeere-za",
+      "name": "Zeere Za",
+      "origin": "licensed",
+      "verification": "partial",
+      "work_ids": [
+        "work-print-incursion",
+        "work-print-invasion",
+        "work-print-armageddon"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-trophy-barge",
+      "name": "Barge aux trophées Apex",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-scout-shuttle",
+      "name": "Navette éclaireuse Apex",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-clan-interceptor",
+      "name": "Intercepteur de clan Apex",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-project-apex-vehicle-apex-cleaner-shuttle",
+      "name": "Navette de confinement Apex",
+      "origin": "project_original",
+      "verification": "verified",
+      "work_ids": [
+        "work-project-apex-hunt"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-game-preserve-ship",
+      "name": "Transport de la planète-réserve",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predators-2010"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-feral-scout",
+      "name": "Éclaireur du Feral",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-prey-2022"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avp-clan-ship",
+      "name": "Vaisseau du rite antarctique",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avp-2004"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-wolf-cleaner-ship",
+      "name": "Appareil du nettoyeur Wolf",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-badlands-clan-craft",
+      "name": "Appareil du clan de Dek",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-fugitive-escape-craft",
+      "name": "Appareil du Fugitive",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-reference-vehicle-avpr-scout-wreck",
+      "name": "Éclaireur Yautja écrasé",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-avpr-2007"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp2-primal-hunt-uss-verloc",
+      "name": "USS Verloc — avp2-primal-hunt",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp2-primal-hunt"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-predator-ship",
+      "name": "Predator Ship — avp-evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-power-loader",
+      "name": "Power Loader — avp-evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-dropship",
+      "name": "Dropship — avp-evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp-evolution-apc",
+      "name": "APC — avp-evolution",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-evolution"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp-jaguar-predator-ship",
+      "name": "Predator Ship — avp-jaguar-1994",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-game-vehicle-avp-jaguar-alien-ship",
+      "name": "Alien Ship — avp-jaguar-1994",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-game-avp-jaguar-1994"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-p87-helicopter",
+      "name": "Hélicoptère de transport — Predator 1987",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-p87-detail-guerrilla-truck",
+      "name": "Guerrilla truck — Predator 1987",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-predator-1987"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-p2018-upgrade-predator-ship",
+      "name": "Upgrade Predator ship — The Predator 2018",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-the-predator-2018"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-kok25-aerial-hunter-spacecraft",
+      "name": "Aerial hunter spacecraft — Killer of Killers",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-kok25-human-fighter-aircraft",
+      "name": "Human fighter aircraft — Killer of Killers",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-killer-of-killers-2025"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-badlands25-skiff",
+      "name": "Skiff — Badlands",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "armament_status": "not_established_by_this_review"
+    },
+    {
+      "id": "yautja-film-badlands-super-power-loader",
+      "name": "Super Power Loader",
+      "origin": "licensed",
+      "verification": "to_verify",
+      "work_ids": [
+        "work-film-badlands-2025"
+      ],
+      "armament_status": "not_established_by_this_review"
+    }
+  ],
+  "commercial_components": [
+    {
+      "key": "data/research/neca-component-inventory-03.json:6:1",
+      "label": "pivoting cannons",
+      "manufacturer": "neca",
+      "edition": "blade-fighter",
+      "subject": "yautja-print-blade-fighter",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-blade-fighter-vehicle-and-packaging",
+      "source_verification": "manufacturer_text_checked",
+      "category": "weapon",
+      "scope": "licensed_product",
+      "candidate_ids": [],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:6:3",
+      "label": "detachable blades",
+      "manufacturer": "neca",
+      "edition": "blade-fighter",
+      "subject": "yautja-print-blade-fighter",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-blade-fighter-vehicle-and-packaging",
+      "source_verification": "manufacturer_text_checked",
+      "category": "weapon",
+      "scope": "licensed_product",
+      "candidate_ids": [],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    },
+    {
+      "key": "data/research/neca-component-inventory-03.json:6:4",
+      "label": "removable wing guns",
+      "manufacturer": "neca",
+      "edition": "blade-fighter",
+      "subject": "yautja-print-blade-fighter",
+      "source_path": "data/research/neca-component-inventory-03.json",
+      "source_url": "https://store.necaonline.com/blogs/behind-the-scenes/closer-look-predator-blade-fighter-vehicle-and-packaging",
+      "source_verification": "manufacturer_text_checked",
+      "category": "weapon",
+      "scope": "licensed_product",
+      "candidate_ids": [],
+      "merge_authorized": false,
+      "visual_fidelity_verified": false
+    }
+  ],
+  "stationary_weapon_candidates": [
+    {
+      "id": "yautja-reference-arsenal-plasma-turret",
+      "verification": "to_verify"
+    }
+  ],
+  "leads": [
+    {
+      "vehicle_id": "yautja-film-kok25-aerial-hunter-spacecraft",
+      "label": "Armement aérien du chasseur",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "vehicle_id": "yautja-film-badlands25-skiff",
+      "label": "Équipement embarqué et éventuel armement",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "vehicle_id": "yautja-film-reference-vehicle-avp-clan-ship",
+      "label": "Défenses éventuelles",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "vehicle_id": "yautja-film-p2018-upgrade-predator-ship",
+      "label": "Armement embarqué éventuel",
+      "status": "to_verify",
+      "confirmed_missing": false
+    },
+    {
+      "vehicle_id": "yautja-film-reference-vehicle-badlands-clan-craft",
+      "label": "Équipements militaires éventuels",
+      "status": "to_verify",
+      "confirmed_missing": false
+    }
+  ]
+}

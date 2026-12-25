@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "input": {
+    "path": "data/entities.v1.json",
+    "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+  },
+  "policy": "Upgrade records are gameplay candidates, not independently verified weapon geometry. Preserve existing IDs.",
+  "rows": [
+    {
+      "weapon_id": "yautja-game-concrete-combistick",
+      "name": "Combistick — Concrete Jungle",
+      "verification": "partial",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-combistick-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-combistick-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    },
+    {
+      "weapon_id": "yautja-game-concrete-glaive",
+      "name": "Glaive — Concrete Jungle",
+      "verification": "partial",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-glaive-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-glaive-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    },
+    {
+      "weapon_id": "yautja-game-concrete-maul",
+      "name": "Maul — Concrete Jungle",
+      "verification": "verified",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-maul-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-maul-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    },
+    {
+      "weapon_id": "yautja-game-concrete-plasmacaster",
+      "name": "Plasmacaster — Concrete Jungle",
+      "verification": "partial",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-plasmacaster-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-plasmacaster-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    },
+    {
+      "weapon_id": "yautja-game-concrete-smart-disc",
+      "name": "Smart Disc — Concrete Jungle",
+      "verification": "partial",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-smart-disc-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-smart-disc-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    },
+    {
+      "weapon_id": "yautja-game-concrete-speargun",
+      "name": "Spear Gun — Concrete Jungle",
+      "verification": "verified",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-speargun-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-speargun-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    },
+    {
+      "weapon_id": "yautja-game-concrete-wristblades",
+      "name": "Wristblades — Concrete Jungle",
+      "verification": "partial",
+      "upgrade_refs": [
+        {
+          "id": "yautja-game-concrete-wristblades-upgrade-1",
+          "verification": "to_verify"
+        },
+        {
+          "id": "yautja-game-concrete-wristblades-upgrade-2",
+          "verification": "to_verify"
+        }
+      ],
+      "visual_fidelity_verified": false,
+      "geometry_review_required": true
+    }
+  ],
+  "gear": [
+    {
+      "id": "yautja-game-concrete-alien-vision",
+      "name": "Vision Alien — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-fire-mine",
+      "name": "Fire Mine — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-medicomp",
+      "name": "Medicomp — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-neuro-scan",
+      "name": "Neuro Scan — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-plasma-mine",
+      "name": "Plasma Mine — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-pulse-mine",
+      "name": "Pulse Mine — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-sonic-mine",
+      "name": "Sonic Mine — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-thermal-vision",
+      "name": "Vision thermique — Concrete Jungle",
+      "verification": "partial"
+    },
+    {
+      "id": "yautja-game-concrete-vocal-mimicry",
+      "name": "Vocal Mimicry — Concrete Jungle",
+      "verification": "partial"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "yautja-game-concrete-long-spear",
+      "name": "Long Spear — Concrete Jungle",
+      "weapon_assignment_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-scarface",
+      "name": "Scarface — Concrete Jungle",
+      "weapon_assignment_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-stone-heart",
+      "name": "Stone Heart — Concrete Jungle",
+      "weapon_assignment_verified": false
+    },
+    {
+      "id": "yautja-game-concrete-swift-knife",
+      "name": "Swift Knife — Concrete Jungle",
+      "weapon_assignment_verified": false
+    }
+  ],
+  "additional_weapon_candidates": [
+    {
+      "id": "yautja-reference-arsenal-super-cleaver",
+      "verification": "to_verify"
+    }
+  ],
+  "leads": [
+    {
+      "label": "Exact upgrade names and visual differences",
+      "status": "to_verify"
+    },
+    {
+      "label": "Individual augmented hunter armament",
+      "status": "to_verify"
+    },
+    {
+      "label": "Borgia-derived equipment origin",
+      "status": "to_verify"
+    },
+    {
+      "label": "Mine visual variants and fictional effects",
+      "status": "to_verify"
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Original ornament concepts; platform types are proposed categories, not verified compatibility. Vehicle registry references retained separately.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/research/customisation-biological-trophy-mounts.20261218.json",
+      "blob_sha": "dd56d9243fe3e542605eb37a78685b96e0818ccd"
+    },
+    {
+      "path": "data/research/customisation-original-ornament-candidates.20261218.json",
+      "blob_sha": "498059bac79f8f2df3462d42b68266735c6641e1"
+    }
+  ],
+  "vehicle_reference_ids": [
+    "yautja-film-drop-pod-1987",
+    "yautja-film-mothership-1987",
+    "yautja-film-ship-p2",
+    "yautja-game-capcom-power-loader",
+    "yautja-print-blade-fighter",
+    "yautja-print-helios",
+    "yautja-print-liberte",
+    "yautja-print-perses",
+    "yautja-print-sandpiper",
+    "yautja-print-zeere-za",
+    "yautja-project-apex-vehicle-apex-trophy-barge",
+    "yautja-project-apex-vehicle-apex-scout-shuttle",
+    "yautja-project-apex-vehicle-apex-clan-interceptor",
+    "yautja-project-apex-vehicle-apex-cleaner-shuttle",
+    "yautja-film-reference-vehicle-game-preserve-ship",
+    "yautja-film-reference-vehicle-feral-scout",
+    "yautja-film-reference-vehicle-avp-clan-ship",
+    "yautja-film-reference-vehicle-wolf-cleaner-ship",
+    "yautja-film-reference-vehicle-badlands-clan-craft",
+    "yautja-film-reference-vehicle-fugitive-escape-craft",
+    "yautja-film-reference-vehicle-avpr-scout-wreck",
+    "yautja-game-vehicle-avp2-primal-hunt-uss-verloc",
+    "yautja-game-vehicle-avp-evolution-predator-ship",
+    "yautja-game-vehicle-avp-evolution-power-loader",
+    "yautja-game-vehicle-avp-evolution-dropship",
+    "yautja-game-vehicle-avp-evolution-apc",
+    "yautja-game-vehicle-avp-jaguar-predator-ship",
+    "yautja-game-vehicle-avp-jaguar-alien-ship",
+    "yautja-film-p87-helicopter",
+    "yautja-film-p87-detail-guerrilla-truck",
+    "yautja-film-p2018-upgrade-predator-ship",
+    "yautja-film-kok25-aerial-hunter-spacecraft",
+    "yautja-film-kok25-human-fighter-aircraft",
+    "yautja-film-badlands25-skiff",
+    "yautja-film-badlands-super-power-loader"
+  ],
+  "rows": [
+    {
+      "id": "vehicle-ornament-hull_trophy-1",
+      "family": "hull_trophy",
+      "label": "Trophée de coque — crâne",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [
+        "bio-trophy-concept-skull",
+        "bio-trophy-concept-mandible",
+        "bio-trophy-concept-tooth",
+        "bio-trophy-concept-claw",
+        "bio-trophy-concept-horn",
+        "bio-trophy-concept-vertebra",
+        "bio-trophy-concept-rib",
+        "bio-trophy-concept-carapace",
+        "bio-trophy-concept-hide",
+        "bio-trophy-concept-shell"
+      ],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-hull_trophy-2",
+      "family": "hull_trophy",
+      "label": "Trophée de coque — corne",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [
+        "bio-trophy-concept-skull",
+        "bio-trophy-concept-mandible",
+        "bio-trophy-concept-tooth",
+        "bio-trophy-concept-claw",
+        "bio-trophy-concept-horn",
+        "bio-trophy-concept-vertebra",
+        "bio-trophy-concept-rib",
+        "bio-trophy-concept-carapace",
+        "bio-trophy-concept-hide",
+        "bio-trophy-concept-shell"
+      ],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-hull_trophy-3",
+      "family": "hull_trophy",
+      "label": "Trophée de coque — carapace",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [
+        "bio-trophy-concept-skull",
+        "bio-trophy-concept-mandible",
+        "bio-trophy-concept-tooth",
+        "bio-trophy-concept-claw",
+        "bio-trophy-concept-horn",
+        "bio-trophy-concept-vertebra",
+        "bio-trophy-concept-rib",
+        "bio-trophy-concept-carapace",
+        "bio-trophy-concept-hide",
+        "bio-trophy-concept-shell"
+      ],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-hull_trophy-4",
+      "family": "hull_trophy",
+      "label": "Trophée de coque — mandibule",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [
+        "bio-trophy-concept-skull",
+        "bio-trophy-concept-mandible",
+        "bio-trophy-concept-tooth",
+        "bio-trophy-concept-claw",
+        "bio-trophy-concept-horn",
+        "bio-trophy-concept-vertebra",
+        "bio-trophy-concept-rib",
+        "bio-trophy-concept-carapace",
+        "bio-trophy-concept-hide",
+        "bio-trophy-concept-shell"
+      ],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-hull_trophy-5",
+      "family": "hull_trophy",
+      "label": "Trophée de coque — relique",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [
+        "bio-trophy-concept-skull",
+        "bio-trophy-concept-mandible",
+        "bio-trophy-concept-tooth",
+        "bio-trophy-concept-claw",
+        "bio-trophy-concept-horn",
+        "bio-trophy-concept-vertebra",
+        "bio-trophy-concept-rib",
+        "bio-trophy-concept-carapace",
+        "bio-trophy-concept-hide",
+        "bio-trophy-concept-shell"
+      ],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-hull_trophy-6",
+      "family": "hull_trophy",
+      "label": "Trophée de coque — rack amovible",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [
+        "bio-trophy-concept-skull",
+        "bio-trophy-concept-mandible",
+        "bio-trophy-concept-tooth",
+        "bio-trophy-concept-claw",
+        "bio-trophy-concept-horn",
+        "bio-trophy-concept-vertebra",
+        "bio-trophy-concept-rib",
+        "bio-trophy-concept-carapace",
+        "bio-trophy-concept-hide",
+        "bio-trophy-concept-shell"
+      ],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-heraldry-1",
+      "family": "heraldry",
+      "label": "Héraldique — emblème gravé",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-heraldry-2",
+      "family": "heraldry",
+      "label": "Héraldique — peinture clanique",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-heraldry-3",
+      "family": "heraldry",
+      "label": "Héraldique — plaque royale",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-heraldry-4",
+      "family": "heraldry",
+      "label": "Héraldique — marque de chasse",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-heraldry-5",
+      "family": "heraldry",
+      "label": "Héraldique — insigne de flotte",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-heraldry-6",
+      "family": "heraldry",
+      "label": "Héraldique — marque Bad Blood",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-external_mount-1",
+      "family": "external_mount",
+      "label": "Support extérieur — pique",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-external_mount-2",
+      "family": "external_mount",
+      "label": "Support extérieur — étendard",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-external_mount-3",
+      "family": "external_mount",
+      "label": "Support extérieur — totem",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-external_mount-4",
+      "family": "external_mount",
+      "label": "Support extérieur — bouclier décoratif",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-external_mount-5",
+      "family": "external_mount",
+      "label": "Support extérieur — sculpture de proue",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-external_mount-6",
+      "family": "external_mount",
+      "label": "Support extérieur — anneaux",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-interior-1",
+      "family": "interior",
+      "label": "Ornement intérieur — mur de trophées",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "clan_ship",
+        "royal_ship",
+        "transport"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-interior-2",
+      "family": "interior",
+      "label": "Ornement intérieur — autel",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "clan_ship",
+        "royal_ship",
+        "transport"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-interior-3",
+      "family": "interior",
+      "label": "Ornement intérieur — trône",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "clan_ship",
+        "royal_ship",
+        "transport"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-interior-4",
+      "family": "interior",
+      "label": "Ornement intérieur — reliquaire",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "clan_ship",
+        "royal_ship",
+        "transport"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-interior-5",
+      "family": "interior",
+      "label": "Ornement intérieur — présentoir",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "clan_ship",
+        "royal_ship",
+        "transport"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-interior-6",
+      "family": "interior",
+      "label": "Ornement intérieur — bannière",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "clan_ship",
+        "royal_ship",
+        "transport"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-mount_harness-1",
+      "family": "mount_harness",
+      "label": "Parure de monture — collier",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "mount"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-mount_harness-2",
+      "family": "mount_harness",
+      "label": "Parure de monture — harnais",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "mount"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-mount_harness-3",
+      "family": "mount_harness",
+      "label": "Parure de monture — plaque frontale",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "mount"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-mount_harness-4",
+      "family": "mount_harness",
+      "label": "Parure de monture — sacoche",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "mount"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-mount_harness-5",
+      "family": "mount_harness",
+      "label": "Parure de monture — ornement de selle",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "mount"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-mount_harness-6",
+      "family": "mount_harness",
+      "label": "Parure de monture — fanion",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "mount"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-finish-1",
+      "family": "finish",
+      "label": "Finition — patine",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-finish-2",
+      "family": "finish",
+      "label": "Finition — gravure",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-finish-3",
+      "family": "finish",
+      "label": "Finition — pigment tribal",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-finish-4",
+      "family": "finish",
+      "label": "Finition — métal poli",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-finish-5",
+      "family": "finish",
+      "label": "Finition — chitine décorative",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    },
+    {
+      "id": "vehicle-ornament-finish-6",
+      "family": "finish",
+      "label": "Finition — éclairage",
+      "origin": "project_original",
+      "status": "concept_candidate",
+      "platform_types": [
+        "skiff",
+        "ground_vehicle",
+        "spacecraft"
+      ],
+      "trophy_template_candidates": [],
+      "asset_generated": false,
+      "runtime_export": false,
+      "compatibility_tested": false
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "status": "review_only",
+  "policy": "Direct work links and lexical subject candidates only; toy weapons are not automatically comic weapons.",
+  "inputs": [
+    {
+      "path": "data/entities.v1.json",
+      "blob_sha": "c88f82cbbc8fd611bbe539285f4596c5c3398d1f"
+    },
+    {
+      "path": "data/works.v1.json",
+      "blob_sha": "f037027bb0a8da221abcdc0c2ca0f34cd4fdc969"
+    }
+  ],
+  "rows": [
+    {
+      "work_id": "work-print-1718",
+      "title": "Predator: 1718",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-golden-angel"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-annual",
+      "title": "Aliens vs. Predator Annual",
+      "bibliographic_type": "anthology_issue",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-chained",
+      "title": "Aliens vs. Predator: Chained to Life and Death",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-hell-bent",
+      "title": "Aliens vs. Predator: Hell-Bent",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-leftys-revenge",
+      "title": "Aliens vs. Predator: Lefty’s Revenge",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-old-secrets",
+      "title": "Aliens vs. Predator: Old Secrets",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-original",
+      "title": "Aliens vs. Predator — série originale",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-broken-tusk",
+        "yautja-print-machiko",
+        "yautja-print-top-knot"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-prologue",
+      "title": "Aliens vs. Predator — prologue Dark Horse Presents",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-avp-pursuit",
+      "title": "Aliens vs. Predator: Pursuit",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-bad-blood",
+      "title": "Predator: Bad Blood",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-bad-blood",
+        "yautja-print-enforcer",
+        "yautja-print-mandy"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-big-game-comic",
+      "title": "Predator: Big Game",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-blood-feud",
+      "title": "Predator: Blood Feud",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-blood-time",
+      "title": "Aliens vs. Predator: Blood Time",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-light-stepper",
+        "yautja-print-candidate-two-stripes"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-bloody-sands",
+      "title": "Predator: The Bloody Sands of Time",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-booty",
+      "title": "Aliens vs. Predator: Booty",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-bump-night",
+      "title": "Predator: Bump in the Night",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-captive",
+      "title": "Predator: Captive",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-civilized-beasts",
+      "title": "Alien vs. Predator: Civilized Beasts",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-smiley"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-cold-war-comic",
+      "title": "Predator: Cold War",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-concrete-jungle-comic",
+      "title": "Predator / Predator: Concrete Jungle",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-john-schaefer"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-dark-river",
+      "title": "Predator: Dark River",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-deadliest",
+      "title": "Aliens/Predator: Deadliest of the Species",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-big-mama",
+        "yautja-print-caryn",
+        "yautja-print-hybrid-king",
+        "yautja-print-toy"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-deadspace",
+      "title": "Aliens vs. Predator: Deadspace",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-demons-gold",
+      "title": "Predator: Demon’s Gold",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-duel",
+      "title": "Aliens vs. Predator: Duel",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-eternal",
+      "title": "Aliens vs. Predator: Eternal",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-fourth-dimension",
+      "title": "Predator: Invaders from the Fourth Dimension",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-gods-truth",
+      "title": "Predator: God’s Truth",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hell-hot-water",
+      "title": "Predator: Hell & Hot Water",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-sea-hunter"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hell-walkin",
+      "title": "Predator: Hell Come a-Walkin’",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-chasseur-des-ozarks"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-homeworld",
+      "title": "Predator: Homeworld",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-homeworld-elder"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hunted-city",
+      "title": "Predator: The Hunted City",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hunters",
+      "title": "Predator: Hunters",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-enoch",
+        "yautja-print-jaya",
+        "yautja-print-mandy",
+        "yautja-print-candidate-djinn"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hunters2",
+      "title": "Predator: Hunters II",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-djinn"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hunters3",
+      "title": "Predator: Hunters III",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-hunting-heroes",
+      "title": "Hunting the Heroes: Predators Attack!",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-jungle-tales",
+      "title": "Predator: Jungle Tales",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-kindred",
+      "title": "Predator: Kindred",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-chasseur-de-red-ridge"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-nemesis",
+      "title": "Predator: Nemesis",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-springheeled-jack"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-no-beast",
+      "title": "Predator: No Beast So Fierce",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-predator2-comic",
+      "title": "Predator 2 — adaptation BD",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-predators-adaptation",
+      "title": "Predators — Film Adaptation",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-predators-beating",
+      "title": "Predators: Beating the Bullet",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-predators-preserve",
+      "title": "Predators: Preserve the Game",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-four-armed-predator"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-predators2010",
+      "title": "Predators — série préquelle",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-prey-heavens",
+      "title": "Predator (2009) / Prey to the Heavens",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-pride-nghasa",
+      "title": "Predator: The Pride at Nghasa",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-forest-devil"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-primal",
+      "title": "Predator: Primal",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-primal"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-race-war",
+      "title": "Predator: Race War",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-rite-passage",
+      "title": "Predator: Rite of Passage",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-sand-trap",
+      "title": "Alien vs. Predator: Sand Trap",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-strange-roux",
+      "title": "Predator: Strange Roux",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-the-web",
+      "title": "Aliens vs. Predator: The Web",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-thicker",
+      "title": "Alien vs. Predator: Thicker Than Blood",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-hook",
+        "yautja-print-candidate-splitter"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-three-world",
+      "title": "Aliens vs. Predator: Three World War",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-machiko",
+        "yautja-print-candidate-captain-hunter"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-thrill-hunt",
+      "title": "Alien vs. Predator: Thrill of the Hunt",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-trophies",
+      "title": "Aliens vs. Predator: Trophies",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-two-witch",
+      "title": "Predator: Blood on Two-Witch Mesa",
+      "bibliographic_type": "short_story",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-war-comic",
+      "title": "Aliens vs. Predator: War",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-machiko",
+        "yautja-print-shorty-war",
+        "yautja-print-top-knot"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-whoever-wins",
+      "title": "Alien vs. Predator: Whoever Wins… We Lose",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-xenogenesis-avp",
+      "title": "Aliens vs. Predator: Xenogenesis",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-xenogenesis-predator",
+      "title": "Predator: Xenogenesis",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-old-dragon"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-overkill",
+      "title": "Overkill: Witchblade / Aliens / The Darkness / Predator",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-overkill"
+      ],
+      "status": "issue_review_required"
+    },
+    {
+      "work_id": "work-print-mindhunter",
+      "title": "Witchblade / Aliens / The Darkness / Predator: Mindhunter",
+      "bibliographic_type": "original",
+      "weapon_ids": [],
+      "subject_ids": [
+        "yautja-print-candidate-sister-midnight"
+      ],
+      "status": "issue_review_required"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "dachande",
+      "entity_ids": [
+        "yautja-print-dachande"
+      ],
+      "weapon_candidates": [],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "broken-tusk",
+      "entity_ids": [
+        "yautja-print-broken-tusk"
+      ],
+      "weapon_candidates": [
+        "yautja-toy-broken-tusk-burner",
+        "yautja-toy-broken-tusk-double-sword"
+      ],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "machiko",
+      "entity_ids": [
+        "yautja-print-machiko",
+        "yautja-toy-machiko-mms74"
+      ],
+      "weapon_candidates": [
+        "yautja-toy-machiko-mms74-shoulder-cannon",
+        "yautja-toy-machiko-mms74-spear",
+        "yautja-toy-machiko-mms74-shuriken",
+        "yautja-toy-machiko-mms74-wristblades",
+        "yautja-toy-machiko-mms74-sword",
+        "yautja-toy-machiko-sideshow-ceremonial-knife",
+        "yautja-toy-neca18-machiko-rifle"
+      ],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "ahab",
+      "entity_ids": [
+        "yautja-print-ahab"
+      ],
+      "weapon_candidates": [
+        "yautja-print-ahab-engineer-gun"
+      ],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "hornhead",
+      "entity_ids": [
+        "yautja-print-hornhead"
+      ],
+      "weapon_candidates": [
+        "yautja-toy-neca18-hornhead-removable-blades",
+        "yautja-toy-neca18-hornhead-sword"
+      ],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "bad-blood",
+      "entity_ids": [
+        "yautja-print-bad-blood"
+      ],
+      "weapon_candidates": [],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "enforcer",
+      "entity_ids": [
+        "yautja-print-enforcer"
+      ],
+      "weapon_candidates": [],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "tichinde",
+      "entity_ids": [
+        "yautja-print-tichinde"
+      ],
+      "weapon_candidates": [],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "top-knot",
+      "entity_ids": [
+        "yautja-print-top-knot"
+      ],
+      "weapon_candidates": [],
+      "status": "cross_medium_identity_review_required"
+    },
+    {
+      "term": "big-mama",
+      "entity_ids": [
+        "yautja-print-big-mama"
+      ],
+      "weapon_candidates": [],
+      "status": "cross_medium_identity_review_required"
+    }
+  ]
+}
